@@ -1,0 +1,186 @@
+{
+  "atualizado": "2026-12-09",
+  "itens": [
+    {
+      "id": "2026-12-09-confeitaria-sinal",
+      "tipo": "problema",
+      "data": "2026-12-09",
+      "nicho": "confeitaria",
+      "app": "com.confeitariafacil.app",
+      "titulo": {
+        "pt": "Encomenda pronta, cliente sumido: o sinal resolve antes do forno",
+        "en": "Order ready, customer gone: a deposit fixes it before baking",
+        "es": "Pedido listo, cliente desaparecido: la seña lo resuelve antes del horno"
+      },
+      "problema": {
+        "pt": "Um caso que chegou à Justiça no RN mostra a dor de muita confeiteira: o doce fica pronto, a cliente não busca e não paga. E expor a pessoa nas redes ainda pode virar processo contra quem cobrou.",
+        "en": "A court case in Brazil shows a common pain for bakers: the cake is ready, the customer never picks it up or pays. Exposing them on social media can even backfire legally.",
+        "es": "Un caso judicial en Brasil muestra un dolor común de las reposteras: el pedido queda listo, la clienta no lo retira ni lo paga. Y exponerla en redes puede terminar en demanda."
+      },
+      "solucao": {
+        "pt": "No Confeitaria Fácil cada encomenda registra o sinal pago e o saldo, gera orçamento, contrato e recibo em PDF e traz mensagens prontas de WhatsApp para lembrar do sinal e avisar que o pedido está pronto.",
+        "en": "In Confeitaria Fácil every order tracks the deposit and balance, creates quote, contract and receipt PDFs, and has ready-made WhatsApp messages to remind about the deposit and announce pickup.",
+        "es": "En Confeitaria Fácil cada pedido registra la seña y el saldo, genera presupuesto, contrato y recibo en PDF y trae mensajes de WhatsApp listos para recordar la seña y avisar que está listo."
+      },
+      "print": "prints/confeitaria-sinal.webp",
+      "fonte": { "nome": "Lex", "url": "https://www.lex.com.br/confeiteira-sera-indenizada-por-doces-nao-pagos-mas-e-condenada-por-danos-morais-apos-exposicao-de-cliente/" }
+    },
+    {
+      "id": "2026-12-09-panificacao-sebrae",
+      "tipo": "novidade",
+      "data": "2026-12-09",
+      "nicho": "confeitaria",
+      "app": "com.confeitariafacil.app",
+      "titulo": {
+        "pt": "Doces e panificação: mais de 81 mil negócios novos em 2026",
+        "en": "Bakery and sweets: over 81,000 new businesses in 2026",
+        "es": "Panadería y dulces: más de 81 mil negocios nuevos en 2026"
+      },
+      "resumo": {
+        "pt": "Levantamento do Sebrae com dados da Receita Federal aponta 81.437 pequenos negócios de panificação e doces abertos de janeiro a setembro de 2026, 22,5% a mais que no mesmo período de 2025. Mais concorrência pede preço bem calculado e organização.",
+        "en": "Sebrae data based on federal tax records shows 81,437 small bakery and sweets businesses opened in Brazil from January to September 2026, up 22.5% year over year. More competition calls for accurate pricing and organization.",
+        "es": "Datos del Sebrae con registros de la Receita Federal muestran 81.437 pequeños negocios de panadería y dulces abiertos en Brasil de enero a septiembre de 2026, un 22,5% más que en 2025. Más competencia exige precios bien calculados."
+      },
+      "fonte": { "nome": "Agência Sebrae", "url": "https://agenciasebrae.com.br/dados/brasil-registra-mais-de-81-mil-novos-negocios-no-setor-de-panificacao-em-2026/" }
+    },
+    {
+      "id": "2026-12-09-serralheria-aco",
+      "tipo": "problema",
+      "data": "2026-12-09",
+      "nicho": "serralheria",
+      "app": "com.serralheriafacil.app",
+      "titulo": {
+        "pt": "O preço do aço mudou e o orçamento ficou velho",
+        "en": "Steel prices changed and the quote is outdated",
+        "es": "El precio del acero cambió y el presupuesto quedó viejo"
+      },
+      "problema": {
+        "pt": "Orçar um portão sem conferir o preço atual do ferro é um erro comum entre serralheiros. Quando o aço sobe entre o orçamento e a compra, a diferença sai do lucro.",
+        "en": "Quoting a gate without checking today's steel price is a common mistake. When steel goes up between the quote and the purchase, the difference comes out of the profit.",
+        "es": "Presupuestar un portón sin revisar el precio actual del hierro es un error común. Si el acero sube entre el presupuesto y la compra, la diferencia sale de la ganancia."
+      },
+      "solucao": {
+        "pt": "O Serralheria Fácil calcula o peso do aço pelo modelo, separa material, mão de obra, pintura e instalação, aplica a margem e gera o orçamento em PDF com condições e validade, pronto para o WhatsApp.",
+        "en": "Serralheria Fácil estimates steel weight from the model, splits material, labor, painting and installation, applies your margin and creates a PDF quote with terms and validity date, ready for WhatsApp.",
+        "es": "Serralheria Fácil calcula el peso del acero según el modelo, separa material, mano de obra, pintura e instalación, aplica el margen y genera el presupuesto en PDF con condiciones y validez."
+      },
+      "print": "prints/serralheria-orcamento.webp",
+      "fonte": { "nome": "Freelas em Crise", "url": "https://www.freelasemcrise.com.br/blog/serralheiro-quanto-cobrar" }
+    },
+    {
+      "id": "2026-12-09-vidracaria-medida",
+      "tipo": "problema",
+      "data": "2026-12-09",
+      "nicho": "vidracaria",
+      "app": "com.vidracariafacil.app",
+      "titulo": {
+        "pt": "Medida errada custa uma peça de temperado",
+        "en": "A wrong measurement costs a tempered glass panel",
+        "es": "Una medida errónea cuesta una pieza de vidrio templado"
+      },
+      "problema": {
+        "pt": "Reclamações públicas de clientes de vidraçarias repetem o mesmo enredo: erro de medida, peça refeita, atraso e discussão sobre quem passou a medida. Temperado não se corta depois de pronto.",
+        "en": "Public complaints about glass shops keep telling the same story: wrong measurement, panel remade, delays and arguments over who provided the size. Tempered glass can't be cut after it's made.",
+        "es": "Los reclamos públicos contra vidrierías repiten la historia: medida errónea, pieza rehecha, atraso y discusión sobre quién pasó la medida. El templado no se corta después."
+      },
+      "solucao": {
+        "pt": "No Vidraçaria Fácil você escolhe um modelo pronto, digita as medidas do vão e o app mostra o croqui da peça com área, peso e preço. A proposta sai com as medidas registradas, por WhatsApp ou PDF.",
+        "en": "In Vidraçaria Fácil you pick a ready model, type the opening size and the app draws the panel with area, weight and price. The proposal keeps the measurements on record, via WhatsApp or PDF.",
+        "es": "En Vidraçaria Fácil eliges un modelo, escribes las medidas del vano y la app dibuja la pieza con área, peso y precio. La propuesta queda con las medidas registradas, por WhatsApp o PDF."
+      },
+      "print": "prints/vidracaria-medidas.webp",
+      "fonte": { "nome": "Reclame Aqui", "url": "https://www.reclameaqui.com.br/vidralia/vidralia-nao-se-responsabiliza-por-defeitos-nos-produtos_14246865/" }
+    },
+    {
+      "id": "2026-12-09-marido-visita",
+      "tipo": "problema",
+      "data": "2026-12-09",
+      "nicho": "manutencao",
+      "app": "com.maridodealuguel.app",
+      "titulo": {
+        "pt": "Visita feita, orçamento entregue, cliente sumiu",
+        "en": "Visit done, quote delivered, customer vanished",
+        "es": "Visita hecha, presupuesto entregado, el cliente desapareció"
+      },
+      "problema": {
+        "pt": "Guias de preço para marido de aluguel apontam a visita improdutiva e o orçamento \"de boca\" como grandes ralos de dinheiro. O mercado sugere cobrar a visita e descontar do serviço, com tudo por escrito.",
+        "en": "Pricing guides for handymen point to unpaid visits and verbal quotes as big money drains. The market suggests charging for the visit and deducting it from the job, with everything in writing.",
+        "es": "Las guías de precios para técnicos a domicilio señalan la visita improductiva y el presupuesto verbal como grandes pérdidas. Se sugiere cobrar la visita y descontarla del servicio."
+      },
+      "solucao": {
+        "pt": "O Marido de Aluguel monta o orçamento tocando nos serviços do catálogo e envia em PDF ou WhatsApp. Aprovado, vira visita com cronômetro, checklist e fotos de antes e depois.",
+        "en": "Marido de Aluguel builds the quote by tapping services from your catalog and sends it as PDF or WhatsApp. Once approved, it becomes a visit with timer, checklist and before/after photos.",
+        "es": "Marido de Aluguel arma el presupuesto tocando los servicios del catálogo y lo envía en PDF o WhatsApp. Aprobado, se vuelve visita con cronómetro, checklist y fotos de antes y después."
+      },
+      "print": "prints/marido-visita.webp",
+      "fonte": { "nome": "Inteligência Setorial", "url": "https://inteligenciasetorial.com.br/carreira/marido-de-aluguel/" }
+    },
+    {
+      "id": "2026-12-09-atelie-combinado",
+      "tipo": "problema",
+      "data": "2026-12-09",
+      "nicho": "atelie",
+      "app": "com.ateliefacil.app",
+      "titulo": {
+        "pt": "A cliente mudou o ajuste e agora diz que você atrasou",
+        "en": "The client changed the alteration and now says you're late",
+        "es": "La clienta cambió el arreglo y ahora dice que te atrasaste"
+      },
+      "problema": {
+        "pt": "Sem registro do que foi pedido, mudança de última hora vira briga sobre prazo. Matérias sobre o setor recomendam ordem de serviço e combinado por escrito para evitar a discussão.",
+        "en": "Without a record of what was ordered, last-minute changes turn into fights about deadlines. Industry articles recommend a work order and written agreement to avoid it.",
+        "es": "Sin registro de lo pedido, un cambio de último momento se vuelve pelea por el plazo. Notas del sector recomiendan orden de servicio y acuerdo por escrito."
+      },
+      "solucao": {
+        "pt": "No Ateliê Fácil a ordem de serviço guarda cada peça, o serviço, o preço, a instrução da cliente, defeitos na entrada, foto e a data de entrega. Quando fica pronto, o aviso vai pelo WhatsApp com o saldo.",
+        "en": "In Ateliê Fácil the work order stores each piece, service, price, the client's instructions, existing defects, a photo and the due date. When it's done, a WhatsApp notice goes out with the balance.",
+        "es": "En Ateliê Fácil la orden de servicio guarda cada prenda, servicio, precio, instrucción de la clienta, defectos previos, foto y fecha de entrega. Al terminar, avisa por WhatsApp con el saldo."
+      },
+      "print": "prints/atelie-os.webp",
+      "fonte": { "nome": "Estado de Minas", "url": "https://www.em.com.br/emfoco/?p=264552" }
+    },
+    {
+      "id": "2026-12-09-excursao-minimo",
+      "tipo": "problema",
+      "data": "2026-12-09",
+      "nicho": "turismo",
+      "app": "com.excursaofacil.app",
+      "titulo": {
+        "pt": "Excursão cancelada por falta de passageiros",
+        "en": "Bus trip cancelled for lack of passengers",
+        "es": "Excursión cancelada por falta de pasajeros"
+      },
+      "problema": {
+        "pt": "Cancelar a viagem porque o ônibus não encheu é uma das queixas mais comuns contra organizadores de excursão, e quase sempre vem junto com briga por reembolso.",
+        "en": "Cancelling a trip because the bus didn't fill up is one of the most common complaints against tour organizers, and it usually comes with a refund dispute.",
+        "es": "Cancelar el viaje porque el ómnibus no se llenó es una de las quejas más comunes contra organizadores de excursiones, y casi siempre trae disputa por reembolso."
+      },
+      "solucao": {
+        "pt": "O Excursão Fácil calcula o ponto de equilíbrio: quantos pagantes cobrem os custos e quantos ainda faltam. Assim você decide a tempo e controla inscrições e pagamentos de cada passageiro.",
+        "en": "Excursão Fácil calculates your break-even point: how many paying passengers cover the costs and how many are still missing, so you decide in time and track sign-ups and payments.",
+        "es": "Excursão Fácil calcula el punto de equilibrio: cuántos pasajeros pagos cubren los costos y cuántos faltan, para decidir a tiempo y controlar inscripciones y pagos."
+      },
+      "print": "prints/excursao-equilibrio.webp",
+      "fonte": { "nome": "Reclame Aqui", "url": "https://www.reclameaqui.com.br/original-estradeiros-agencia-de-viagens/insatisfacao-com-agencia-de-excursoes-cancelamento-unilateral-e-recusa-de-reembolso_NWjR5fPG-9YuxXoc/" }
+    },
+    {
+      "id": "2026-12-09-reciclagem-abrema",
+      "tipo": "novidade",
+      "data": "2026-12-09",
+      "nicho": "reciclagem",
+      "app": "com.reciclapro.app",
+      "titulo": {
+        "pt": "Brasil recicla só 8,8% dos materiais secos",
+        "en": "Brazil recycles only 8.8% of dry waste",
+        "es": "Brasil recicla solo el 8,8% de los residuos secos"
+      },
+      "resumo": {
+        "pt": "O Panorama dos Resíduos Sólidos 2026 da Abrema mostra que o país gerou cerca de 83 milhões de toneladas de lixo urbano em 2025 e reciclou só 8,8% dos materiais secos. Há muito espaço para crescer, e cada quilo bem pesado conta.",
+        "en": "Abrema's 2026 Solid Waste Panorama shows Brazil generated about 83 million tonnes of urban waste in 2025 and recycled only 8.8% of dry materials. There's plenty of room to grow, and every well-weighed kilo counts.",
+        "es": "El Panorama de Residuos Sólidos 2026 de Abrema muestra que Brasil generó cerca de 83 millones de toneladas de basura urbana en 2025 y recicló solo el 8,8% de los materiales secos."
+      },
+      "print": "prints/recicla-pesagem.webp",
+      "fonte": { "nome": "Abrema, via Acessa.com", "url": "https://www.acessa.com/noticias/2026/12/345648-reducao-do-numero-de-lixoes-melhora-governanca-de-residuos-no-pais.html" }
+    }
+  ]
+}
