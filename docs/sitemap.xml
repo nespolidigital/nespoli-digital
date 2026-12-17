@@ -3,4 +3,7 @@
   <url><loc>https://nespolidigital.com/</loc><xhtml:link rel="alternate" hreflang="en" href="https://nespolidigital.com/en/"/><xhtml:link rel="alternate" hreflang="es" href="https://nespolidigital.com/es/"/></url>
   <url><loc>https://nespolidigital.com/en/</loc></url>
   <url><loc>https://nespolidigital.com/es/</loc></url>
+  <url><loc>https://nespolidigital.com/noticias/</loc><xhtml:link rel="alternate" hreflang="en" href="https://nespolidigital.com/en/news/"/><xhtml:link rel="alternate" hreflang="es" href="https://nespolidigital.com/es/noticias/"/></url>
+  <url><loc>https://nespolidigital.com/en/news/</loc></url>
+  <url><loc>https://nespolidigital.com/es/noticias/</loc></url>
 </urlset>

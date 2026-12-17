@@ -1,6 +1,194 @@
 {
-  "atualizado": "2026-12-09",
+  "atualizado": "2026-12-16",
   "itens": [
+    {
+      "id": "2026-12-16-mercado-ipca-tomate",
+      "tipo": "novidade",
+      "data": "2026-12-16",
+      "nicho": "mercado",
+      "app": "com.nespolidigital.mercadofacil",
+      "titulo": {
+        "pt": "Comida puxou a inflação de novembro, e o tomate disparou 43%",
+        "en": "Food drove November inflation, and tomatoes jumped 43%",
+        "es": "La comida impulsó la inflación de noviembre y el tomate subió 43%"
+      },
+      "resumo": {
+        "pt": "O IPCA de novembro de 2026 ficou em 0,36%, com alimentação e bebidas subindo 1,70% e o tomate 43,36% no mês, segundo o IBGE. Em 12 meses a inflação chegou a 4,82%. Anotar o preço pago em cada compra ajuda a ver o que subiu e a trocar de produto ou de mercado.",
+        "en": "Brazil’s IPCA for November 2026 was 0.36%, with food and beverages up 1.70% and tomatoes up 43.36% in the month, according to IBGE. Twelve-month inflation reached 4.82%. Writing down what you pay on every trip helps you spot what went up and switch product or store.",
+        "es": "El IPCA de noviembre de 2026 fue de 0,36%, con alimentos y bebidas subiendo 1,70% y el tomate 43,36% en el mes, según el IBGE. En 12 meses la inflación llegó a 4,82%. Anotar el precio pagado en cada compra ayuda a ver qué subió y a cambiar de producto o de mercado."
+      },
+      "fonte": {
+        "nome": "Agência Brasil (via Brasil de Fato)",
+        "url": "https://www.brasildefato.com.br/2026/12/11/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos/"
+      }
+    },
+    {
+      "id": "2026-12-16-mei-aberturas-sebrae",
+      "tipo": "novidade",
+      "data": "2026-12-16",
+      "nicho": "mei",
+      "app": "com.diariomei.app",
+      "titulo": {
+        "pt": "Abertura de MEIs cresce 14,5% em 2026",
+        "en": "New MEI registrations up 14.5% in 2026",
+        "es": "La apertura de MEI crece 14,5% en 2026"
+      },
+      "resumo": {
+        "pt": "De janeiro a julho de 2026 o Brasil abriu 3,6 milhões de negócios, e a abertura de MEIs subiu 14,5% sobre o mesmo período de 2025, segundo o Sebrae com dados da Receita Federal. Os MEIs são cerca de 77% dos pequenos negócios novos. Para quem está começando, acompanhar o faturamento e o limite anual desde o primeiro mês evita sustos.",
+        "en": "From January to July 2026 Brazil opened 3.6 million businesses, and new MEI (individual micro-entrepreneur) registrations rose 14.5% over the same period of 2025, according to Sebrae using Federal Revenue data. MEIs make up about 77% of new small businesses. For beginners, tracking revenue and the annual limit from month one avoids surprises.",
+        "es": "De enero a julio de 2026 Brasil abrió 3,6 millones de negocios, y la apertura de MEI (microemprendedor individual) subió 14,5% frente al mismo período de 2025, según el Sebrae con datos de la Receita Federal. Los MEI son cerca del 77% de los pequeños negocios nuevos. Para quien empieza, seguir la facturación y el límite anual desde el primer mes evita sustos."
+      },
+      "fonte": {
+        "nome": "Agência Sebrae",
+        "url": "https://agenciasebrae.com.br/dados/abertura-de-pequenos-negocios-cresce-quase-14-em-2026/"
+      }
+    },
+    {
+      "id": "2026-12-16-mecanica-frota-11-anos",
+      "tipo": "problema",
+      "data": "2026-12-16",
+      "nicho": "mecânica",
+      "app": "com.mecanicar.app",
+      "titulo": {
+        "pt": "Carro com mais de 11 anos: cliente que some da revisão volta com problema maior",
+        "en": "Cars over 11 years old: customers who skip service come back with bigger problems",
+        "es": "Autos de más de 11 años: el cliente que se olvida de la revisión vuelve con un problema mayor"
+      },
+      "problema": {
+        "pt": "A idade média dos carros no Brasil chegou a 11 anos e 5 meses, segundo o relatório 2026 do Sindipeças. Carro velho pede revisão em dia, mas a oficina perde o controle de quem precisa voltar e de quando foi o último serviço.",
+        "en": "The average age of cars in Brazil reached 11 years and 5 months, according to Sindipeças’ 2026 report. Older cars need regular service, but the shop loses track of who should come back and when the last job was done.",
+        "es": "La edad media de los autos en Brasil llegó a 11 años y 5 meses, según el informe 2026 de Sindipeças. Un auto viejo necesita revisiones al día, pero el taller pierde el control de quién debe volver y de cuándo fue el último servicio."
+      },
+      "solucao": {
+        "pt": "No MecâniCar cada veículo tem o histórico de serviços com a km de cada um, e o app mostra os clientes para contatar com a mensagem de revisão pronta no WhatsApp. A agenda transforma o horário marcado em OS quando o carro chega.",
+        "en": "In MecâniCar every vehicle keeps its service history with the mileage of each job, and the app lists customers to contact with a ready-made service reminder for WhatsApp. The schedule turns the booking into a work order when the car arrives.",
+        "es": "En MecâniCar cada vehículo guarda el historial de servicios con el kilometraje de cada uno, y la app muestra los clientes a contactar con el mensaje de revisión listo para WhatsApp. La agenda convierte la cita en orden de servicio cuando llega el auto."
+      },
+      "fonte": {
+        "nome": "Vrum (Estado de Minas)",
+        "url": "https://www.vrum.com.br/aceleradas/2026/12/7550540-carros-no-brasil-passam-dos-11-anos-veja-como-evitar-problemas.html"
+      }
+    },
+    {
+      "id": "2026-12-16-lanchonete-fim-de-ano-abrasel",
+      "tipo": "novidade",
+      "data": "2026-12-16",
+      "nicho": "lanchonete",
+      "app": "com.minhalanchonete.app",
+      "titulo": {
+        "pt": "79% dos bares e restaurantes esperam vender mais no fim de ano",
+        "en": "79% of bars and restaurants expect higher holiday sales",
+        "es": "El 79% de bares y restaurantes espera vender más a fin de año"
+      },
+      "resumo": {
+        "pt": "Pesquisa da Abrasel mostra que 79% dos estabelecimentos esperam faturar mais nas festas de 2026 do que em 2025, e 31% pretendem contratar. Entre os que vão contratar, 88% acham difícil achar gente. Com equipe curta, pedido bem organizado no balcão, nas mesas e no delivery faz diferença.",
+        "en": "An Abrasel survey shows 79% of establishments expect higher revenue in the 2026 holidays than in 2025, and 31% plan to hire. Among those hiring, 88% find recruiting hard. With a short staff, well-organized orders at the counter, tables and delivery make a difference.",
+        "es": "Una encuesta de Abrasel muestra que el 79% de los establecimientos espera facturar más en las fiestas de 2026 que en 2025, y el 31% piensa contratar. Entre quienes contratarán, el 88% ve difícil encontrar personal. Con poco equipo, pedidos bien organizados en mostrador, mesas y delivery marcan la diferencia."
+      },
+      "fonte": {
+        "nome": "Vinetur",
+        "url": "https://www.vinetur.com/pt/20261208112795/79-of-bars-and-restaurants-surveyed-in-brazil-expect-higher-holiday-revenue.html"
+      }
+    },
+    {
+      "id": "2026-12-16-guincho-rodovida-vistoria",
+      "tipo": "problema",
+      "data": "2026-12-16",
+      "nicho": "guincho",
+      "app": "com.guinchopro.app",
+      "titulo": {
+        "pt": "Operação de fim de ano nas estradas: chamado cheio e risco de briga por avaria",
+        "en": "Holiday road operation: busy calls and disputes over vehicle damage",
+        "es": "Operativo de fin de año en las rutas: muchos llamados y riesgo de discusión por daños"
+      },
+      "problema": {
+        "pt": "A PRF começou em 11/12/2026 a operação de fim de ano, que vai até o Carnaval; na edição anterior foram 34.636 autuações por veículo em mau estado de conservação. Com mais carros na estrada, o guincheiro roda mais e corre o risco de ser cobrado por um amassado que já existia.",
+        "en": "Brazil’s Federal Highway Police started its holiday operation on 12/11/2026, running until Carnival; the previous edition recorded 34,636 fines for vehicles in poor condition. With more cars on the road, tow operators drive more and risk being blamed for a dent that was already there.",
+        "es": "La Policía Rodoviaria Federal de Brasil empezó el 11/12/2026 su operativo de fin de año, que sigue hasta el Carnaval; en la edición anterior hubo 34.636 multas por vehículo en mal estado. Con más autos en la ruta, el operador de grúa trabaja más y corre el riesgo de que le reclamen un golpe que ya existía."
+      },
+      "solucao": {
+        "pt": "No Guincho Pro a vistoria na retirada e na entrega registra fotos com data e hora, combustível, pertences, diagrama de avarias e assinatura na tela, e gera o termo em PDF. O chamado mostra as etapas e abre a rota no Google Maps ou no Waze.",
+        "en": "In Guincho Pro the pickup and delivery inspection records time-stamped photos, fuel level, belongings, a damage diagram and an on-screen signature, and creates the report as a PDF. Each call shows its stages and opens the route in Google Maps or Waze.",
+        "es": "En Guincho Pro la inspección al retirar y entregar registra fotos con fecha y hora, combustible, pertenencias, diagrama de daños y firma en pantalla, y genera el acta en PDF. Cada llamado muestra sus etapas y abre la ruta en Google Maps o Waze."
+      },
+      "fonte": {
+        "nome": "SBT News",
+        "url": "https://sbtnews.sbt.com.br/noticia/brasil/policia-rodoviaria-comeca-hoje-operacao-de-fim-de-ano-nas-rodovias"
+      }
+    },
+    {
+      "id": "2026-12-16-eletrica-abracopel-choques",
+      "tipo": "problema",
+      "data": "2026-12-16",
+      "nicho": "elétrica",
+      "app": "com.eletricafacil.app",
+      "titulo": {
+        "pt": "646 mortes por choque em 2025: instalação mal dimensionada ainda mata",
+        "en": "646 electric shock deaths in 2025: undersized wiring still kills",
+        "es": "646 muertes por choque eléctrico en 2025: la instalación mal dimensionada aún mata"
+      },
+      "problema": {
+        "pt": "O anuário 2026 da Abracopel registrou 917 choques elétricos e 646 mortes no Brasil em 2025, além de 1.304 incêndios de origem elétrica. Para o eletricista, errar a bitola ou o disjuntor, ou não deixar registrado o que foi entregue, vira risco para o cliente e para ele.",
+        "en": "Abracopel’s 2026 yearbook recorded 917 electric shocks and 646 deaths in Brazil in 2025, plus 1,304 electrical fires. For electricians, the wrong wire gauge or breaker, or no record of what was delivered, becomes a risk for the customer and for them.",
+        "es": "El anuario 2026 de Abracopel registró 917 choques eléctricos y 646 muertes en Brasil en 2025, además de 1.304 incendios de origen eléctrico. Para el electricista, equivocar el calibre del cable o el disyuntor, o no dejar registro de lo entregado, se vuelve un riesgo para el cliente y para él."
+      },
+      "solucao": {
+        "pt": "O Elétrica Fácil traz calculadoras de corrente, queda de tensão, bitola e disjuntor, quadro de carga com demanda e equilíbrio de fases, e inspeções e laudos em PDF com fotos e assinatura na ordem de serviço.",
+        "en": "Elétrica Fácil has calculators for current, voltage drop, wire gauge and breaker, a load panel with demand and phase balance, and inspections and reports in PDF, with photos and signature on the work order.",
+        "es": "Elétrica Fácil trae calculadoras de corriente, caída de tensión, calibre y disyuntor, cuadro de cargas con demanda y equilibrio de fases, e inspecciones e informes en PDF, con fotos y firma en la orden de servicio."
+      },
+      "fonte": {
+        "nome": "Canal Solar",
+        "url": "https://canalsolar.com.br/acidentes-origem-eletrica-superam-2-mil-casos-brasil/"
+      }
+    },
+    {
+      "id": "2026-12-16-limpeza-diaristas-dieese",
+      "tipo": "problema",
+      "data": "2026-12-16",
+      "nicho": "limpeza",
+      "app": "com.limpclean.app",
+      "titulo": {
+        "pt": "Quase metade das domésticas são diaristas, e a renda média é de R$ 1.335",
+        "en": "Nearly half of domestic workers are day cleaners, earning R$ 1,335 on average",
+        "es": "Casi la mitad de las trabajadoras domésticas son por día, con ingreso medio de R$ 1.335"
+      },
+      "problema": {
+        "pt": "Com dados da PNAD Contínua do IBGE, o DIEESE mostra que 47% das trabalhadoras domésticas são diaristas, 76% não têm carteira assinada e a renda média é de R$ 1.335. Quem vive de faxina avulsa precisa saber quanto entra, quem ainda deve e quanto vale cada hora.",
+        "en": "Using IBGE’s PNAD survey, DIEESE shows that 47% of domestic workers are day cleaners, 76% have no formal contract and the average income is R$ 1,335. Anyone living on one-off cleanings needs to know what comes in, who still owes and what each hour is worth.",
+        "es": "Con datos de la PNAD Continua del IBGE, el DIEESE muestra que el 47% de las trabajadoras domésticas trabaja por día, el 76% no tiene contrato formal y el ingreso medio es de R$ 1.335. Quien vive de limpiezas sueltas necesita saber cuánto entra, quién debe y cuánto vale cada hora."
+      },
+      "solucao": {
+        "pt": "No LimpClean cada faxina registra os recebimentos, inteiros ou em partes, e o financeiro mostra recebido, a receber, despesas, lucro líquido e ganho por hora trabalhada. A calculadora de orçamento monta o preço por horas, m², cômodos e extras.",
+        "en": "In LimpClean each cleaning records payments, in full or in parts, and the finance screen shows received, receivable, expenses, net profit and earnings per hour worked. The quote calculator prices by hours, m², rooms and extras.",
+        "es": "En LimpClean cada limpieza registra los cobros, enteros o en partes, y las finanzas muestran lo recibido, por cobrar, gastos, ganancia neta y ganancia por hora trabajada. La calculadora de presupuesto arma el precio por horas, m², ambientes y extras."
+      },
+      "fonte": {
+        "nome": "DIEESE",
+        "url": "https://www.dieese.org.br/infografico/2026/2026trabalhadorasDomesticas.pdf"
+      }
+    },
+    {
+      "id": "2026-12-16-procuracao-enotariado",
+      "tipo": "novidade",
+      "data": "2026-12-16",
+      "nicho": "procuração",
+      "app": "com.procuracaofacil.app",
+      "titulo": {
+        "pt": "Cartórios passam de 10 milhões de atos digitais, com 650 mil procurações",
+        "en": "Notary offices pass 10 million digital acts, including 650,000 powers of attorney",
+        "es": "Las notarías superan 10 millones de actos digitales, con 650 mil poderes"
+      },
+      "resumo": {
+        "pt": "A plataforma e-Notariado passou de 10 milhões de atos feitos de forma 100% eletrônica, entre eles cerca de 650 mil procurações, segundo o Colégio Notarial. Quando a lei não exige escritura pública, a procuração particular continua sendo a saída mais simples, e convém ter um texto claro com os poderes e a validade.",
+        "en": "The e-Notariado platform passed 10 million fully electronic notarial acts, including about 650,000 powers of attorney, according to Brazil’s Notarial College. When the law does not require a public deed, a private power of attorney is still the simplest route, ideally with clear powers and a validity date.",
+        "es": "La plataforma e-Notariado superó los 10 millones de actos 100% electrónicos, entre ellos cerca de 650 mil poderes, según el Colegio Notarial de Brasil. Cuando la ley no exige escritura pública, el poder privado sigue siendo la vía más simple, con los poderes y la validez bien claros."
+      },
+      "fonte": {
+        "nome": "JuriNews",
+        "url": "https://jurinews.com.br/instituicoes/e-notariado-chega-a-10-milhoes-de-atos-digitais-e-consolida-transformacao-eletronica-dos-cartorios-de-notas-no-brasil"
+      }
+    },
     {
       "id": "2026-12-09-confeitaria-sinal",
       "tipo": "problema",
@@ -23,7 +211,10 @@
         "es": "En Confeitaria Fácil cada pedido registra la seña y el saldo, genera presupuesto, contrato y recibo en PDF y trae mensajes de WhatsApp listos para recordar la seña y avisar que está listo."
       },
       "print": "prints/confeitaria-sinal.webp",
-      "fonte": { "nome": "Lex", "url": "https://www.lex.com.br/confeiteira-sera-indenizada-por-doces-nao-pagos-mas-e-condenada-por-danos-morais-apos-exposicao-de-cliente/" }
+      "fonte": {
+        "nome": "Lex",
+        "url": "https://www.lex.com.br/confeiteira-sera-indenizada-por-doces-nao-pagos-mas-e-condenada-por-danos-morais-apos-exposicao-de-cliente/"
+      }
     },
     {
       "id": "2026-12-09-panificacao-sebrae",
@@ -41,7 +232,10 @@
         "en": "Sebrae data based on federal tax records shows 81,437 small bakery and sweets businesses opened in Brazil from January to September 2026, up 22.5% year over year. More competition calls for accurate pricing and organization.",
         "es": "Datos del Sebrae con registros de la Receita Federal muestran 81.437 pequeños negocios de panadería y dulces abiertos en Brasil de enero a septiembre de 2026, un 22,5% más que en 2025. Más competencia exige precios bien calculados."
       },
-      "fonte": { "nome": "Agência Sebrae", "url": "https://agenciasebrae.com.br/dados/brasil-registra-mais-de-81-mil-novos-negocios-no-setor-de-panificacao-em-2026/" }
+      "fonte": {
+        "nome": "Agência Sebrae",
+        "url": "https://agenciasebrae.com.br/dados/brasil-registra-mais-de-81-mil-novos-negocios-no-setor-de-panificacao-em-2026/"
+      }
     },
     {
       "id": "2026-12-09-serralheria-aco",
@@ -65,7 +259,10 @@
         "es": "Serralheria Fácil calcula el peso del acero según el modelo, separa material, mano de obra, pintura e instalación, aplica el margen y genera el presupuesto en PDF con condiciones y validez."
       },
       "print": "prints/serralheria-orcamento.webp",
-      "fonte": { "nome": "Freelas em Crise", "url": "https://www.freelasemcrise.com.br/blog/serralheiro-quanto-cobrar" }
+      "fonte": {
+        "nome": "Freelas em Crise",
+        "url": "https://www.freelasemcrise.com.br/blog/serralheiro-quanto-cobrar"
+      }
     },
     {
       "id": "2026-12-09-vidracaria-medida",
@@ -89,7 +286,10 @@
         "es": "En Vidraçaria Fácil eliges un modelo, escribes las medidas del vano y la app dibuja la pieza con área, peso y precio. La propuesta queda con las medidas registradas, por WhatsApp o PDF."
       },
       "print": "prints/vidracaria-medidas.webp",
-      "fonte": { "nome": "Reclame Aqui", "url": "https://www.reclameaqui.com.br/vidralia/vidralia-nao-se-responsabiliza-por-defeitos-nos-produtos_14246865/" }
+      "fonte": {
+        "nome": "Reclame Aqui",
+        "url": "https://www.reclameaqui.com.br/vidralia/vidralia-nao-se-responsabiliza-por-defeitos-nos-produtos_14246865/"
+      }
     },
     {
       "id": "2026-12-09-marido-visita",
@@ -113,7 +313,10 @@
         "es": "Marido de Aluguel arma el presupuesto tocando los servicios del catálogo y lo envía en PDF o WhatsApp. Aprobado, se vuelve visita con cronómetro, checklist y fotos de antes y después."
       },
       "print": "prints/marido-visita.webp",
-      "fonte": { "nome": "Inteligência Setorial", "url": "https://inteligenciasetorial.com.br/carreira/marido-de-aluguel/" }
+      "fonte": {
+        "nome": "Inteligência Setorial",
+        "url": "https://inteligenciasetorial.com.br/carreira/marido-de-aluguel/"
+      }
     },
     {
       "id": "2026-12-09-atelie-combinado",
@@ -137,7 +340,10 @@
         "es": "En Ateliê Fácil la orden de servicio guarda cada prenda, servicio, precio, instrucción de la clienta, defectos previos, foto y fecha de entrega. Al terminar, avisa por WhatsApp con el saldo."
       },
       "print": "prints/atelie-os.webp",
-      "fonte": { "nome": "Estado de Minas", "url": "https://www.em.com.br/emfoco/?p=264552" }
+      "fonte": {
+        "nome": "Estado de Minas",
+        "url": "https://www.em.com.br/emfoco/?p=264552"
+      }
     },
     {
       "id": "2026-12-09-excursao-minimo",
@@ -161,7 +367,10 @@
         "es": "Excursão Fácil calcula el punto de equilibrio: cuántos pasajeros pagos cubren los costos y cuántos faltan, para decidir a tiempo y controlar inscripciones y pagos."
       },
       "print": "prints/excursao-equilibrio.webp",
-      "fonte": { "nome": "Reclame Aqui", "url": "https://www.reclameaqui.com.br/original-estradeiros-agencia-de-viagens/insatisfacao-com-agencia-de-excursoes-cancelamento-unilateral-e-recusa-de-reembolso_NWjR5fPG-9YuxXoc/" }
+      "fonte": {
+        "nome": "Reclame Aqui",
+        "url": "https://www.reclameaqui.com.br/original-estradeiros-agencia-de-viagens/insatisfacao-com-agencia-de-excursoes-cancelamento-unilateral-e-recusa-de-reembolso_NWjR5fPG-9YuxXoc/"
+      }
     },
     {
       "id": "2026-12-09-reciclagem-abrema",
@@ -180,7 +389,10 @@
         "es": "El Panorama de Residuos Sólidos 2026 de Abrema muestra que Brasil generó cerca de 83 millones de toneladas de basura urbana en 2025 y recicló solo el 8,8% de los materiales secos."
       },
       "print": "prints/recicla-pesagem.webp",
-      "fonte": { "nome": "Abrema, via Acessa.com", "url": "https://www.acessa.com/noticias/2026/12/345648-reducao-do-numero-de-lixoes-melhora-governanca-de-residuos-no-pais.html" }
+      "fonte": {
+        "nome": "Abrema, via Acessa.com",
+        "url": "https://www.acessa.com/noticias/2026/12/345648-reducao-do-numero-de-lixoes-melhora-governanca-de-residuos-no-pais.html"
+      }
     }
   ]
 }
