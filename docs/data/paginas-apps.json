@@ -8424,6 +8424,15 @@
   {
    "slug": "izimovel",
    "pacote": "com.izimovel.app",
+   "ebook": {
+    "titulo": "Guia Prático de Organização para Corretores de Imóveis — Vol. 1",
+    "descricao": "Guia prático em PDF pro corretor parar de perder negócio com imóvel parado, resposta demorada e cliente esquecido: carteira acompanhada por movimento, contato direto pelo WhatsApp, funil de negócios com lembretes, avaliação de imóvel em PDF, gestão de aluguéis com painel do mês e simulador de financiamento na visita. Método completo com passo a passo manual — e quem compra ainda ganha 14 dias de Premium grátis no izImóvel.",
+    "preco": "R$ 9,99",
+    "capa": "ebooks/izimovel-guia.webp",
+    "capaW": 480,
+    "capaH": 679,
+    "checkout": "https://pay.hotmart.com/O109073280M"
+   },
    "nome": "izImóvel: Gerencie imóveis",
    "nomeCurto": "izImóvel",
    "funcao": "Gerencie imóveis",
@@ -8623,6 +8632,15 @@
   {
    "slug": "lavajatofacil",
    "pacote": "com.lavajatofacil.app",
+   "ebook": {
+    "titulo": "Guia Prático de Organização para Lava Jatos — Vol. 1",
+    "descricao": "Guia prático em PDF pro dono de lava jato parar de perder dinheiro em fila bagunçada, caixa que não fecha e pacote sem controle: ordens de serviço, vistoria com foto, caixa por turno, pacotes e convênios com saldo e comissão calculada das OS. Método completo com passo a passo manual — e quem compra ainda ganha 14 dias de Premium grátis no Lava Jato Fácil.",
+    "preco": "R$ 9,99",
+    "capa": "ebooks/lavajatofacil-guia.webp",
+    "capaW": 480,
+    "capaH": 679,
+    "checkout": "https://pay.hotmart.com/D109073211V"
+   },
    "nome": "Lava Jato Fácil: Gestão",
    "nomeCurto": "Lava Jato Fácil",
    "funcao": "Gestão",
@@ -12428,6 +12446,15 @@
   {
    "slug": "obrafacil",
    "pacote": "com.nespolidigital.obrafacil",
+   "ebook": {
+    "titulo": "Guia Prático de Organização para Construtoras e Empreiteiros — Vol. 1",
+    "descricao": "Guia prático em PDF pro construtor e pro empreiteiro pararem de perder dinheiro em orçamento de boca, extra discutido e obra sem lucro conhecido: orçamento em PDF com itens e BDI, aditivos registrados, calculadoras de materiais, cronograma e diário com fotos, termos de garantia e financeiro por obra. Método completo com passo a passo manual — e quem compra ainda ganha 14 dias de Premium grátis no Obra Fácil.",
+    "preco": "R$ 9,99",
+    "capa": "ebooks/obrafacil-guia.webp",
+    "capaW": 480,
+    "capaH": 679,
+    "checkout": "https://pay.hotmart.com/Q109073142G"
+   },
    "nome": "Obra Fácil: Gestão de Obras",
    "nomeCurto": "Obra Fácil",
    "funcao": "Gestão de Obras",
@@ -15350,6 +15377,15 @@
   {
    "slug": "reciclapro",
    "pacote": "com.reciclapro.app",
+   "ebook": {
+    "titulo": "Guia Prático de Organização para Recicladoras e Ferros-Velhos — Vol. 1",
+    "descricao": "Guia prático em PDF pro dono de recicladora parar de perder dinheiro em pesagem sem registro, tabela velha e vale sem controle: compras com pesagem ligadas a caixa e estoque, tabela de preços atualizada com margem por material, vales por catador com saldo, rotas de coleta planejadas e licenças com vencimento acompanhado. Método completo com passo a passo manual — e quem compra ainda ganha 14 dias de Premium grátis no Recicla Pro.",
+    "preco": "R$ 9,99",
+    "capa": "ebooks/reciclapro-guia.webp",
+    "capaW": 480,
+    "capaH": 679,
+    "checkout": "https://pay.hotmart.com/G109073247D"
+   },
    "nome": "Recicla Pro: Gestão",
    "nomeCurto": "Recicla Pro",
    "funcao": "Gestão",
