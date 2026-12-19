@@ -9499,6 +9499,15 @@
   {
    "slug": "marcenariafacil",
    "pacote": "com.marcenariafacil.app",
+   "ebook": {
+    "titulo": "Guia Prático de Organização para Marcenarias — Vol. 1",
+    "descricao": "Guia prático em PDF pra marceneiro parar de perder dinheiro em chapa desperdiçada, compra duplicada e retrabalho: plano de corte, etiquetas de peças, estoque sob controle, pós-venda que gera indicação e fechamento do mês com preço sem chute. Método completo com passo a passo manual — e quem compra ainda ganha 14 dias de Premium grátis no Marcenaria Fácil.",
+    "preco": "R$ 9,99",
+    "capa": "ebooks/marcenariafacil-guia.webp",
+    "capaW": 480,
+    "capaH": 679,
+    "checkout": "https://pay.hotmart.com/E109070232R"
+   },
    "nome": "Marcenaria Fácil",
    "nomeCurto": "Marcenaria Fácil",
    "funcao": "",
