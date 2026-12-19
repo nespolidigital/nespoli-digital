@@ -42,8 +42,8 @@
         "sameAs": ["https://instagram.com/nespolidigital", "https://play.google.com/store/apps/developer?id=Nespoli+Digital"]
       }
     </script>
-    <script type="module" crossorigin src="/assets/index-BJsvNXUs.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-CNscsH6A.css">
+    <script type="module" crossorigin src="/assets/index-1iwgSEe1.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BoazcksO.css">
   </head>
   <body>
     <a class="skip" href="#noticias" data-i18n="skip">Pular para o conteúdo</a>
@@ -61,6 +61,9 @@
           <a href="#como" data-i18n="nav.how">Como trabalhamos</a>
           <a href="#contato" class="nav__cta" data-i18n="nav.contact">Contato</a>
         </nav>
+        <a class="navsearch" id="searchLink" href="/busca/" aria-label="Buscar no site" title="Buscar no site">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.1l4.3 4.3-1.4 1.4-4.3-4.3A7.5 7.5 0 1 1 10.5 3Zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 1 0 0-11Z" /></svg>
+        </a>
         <div class="lang" role="group" aria-label="Idioma / Language">
           <button data-lang="pt" aria-label="Português">PT</button>
           <button data-lang="en" aria-label="English">EN</button>
@@ -121,6 +124,14 @@
               <p class="sec-sub" data-i18n="apps.sub">Todos grátis para baixar. Procure pela sua profissão ou filtre por área.</p>
             </div>
           </div>
+          <div class="quiz-cta reveal">
+            <div>
+              <p class="kicker" data-i18n="quiz.kicker">Descubra seu app</p>
+              <h3 data-i18n="quiz.title">Não sabe qual app é pra você?</h3>
+              <p data-i18n="quiz.sub">Responda 3 perguntas rápidas e a gente indica os apps certos para o seu trabalho.</p>
+            </div>
+            <a class="btn btn--primary" href="/quiz/" data-i18n="quiz.cta">Fazer o quiz (1 minuto)</a>
+          </div>
           <div class="search reveal">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.1l4.3 4.3-1.4 1.4-4.3-4.3A7.5 7.5 0 1 1 10.5 3Zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Z" /></svg>
             <input id="q" type="search" autocomplete="off" data-i18n-ph="apps.search" placeholder="Busque: confeitaria, obra, oficina..." aria-label="Buscar apps" />
@@ -144,6 +155,17 @@
           </div>
           <div class="ig__profile reveal" id="igProfile"></div>
           <div class="ig__grid" id="igGrid"></div>
+        </div>
+      </section>
+
+      <section class="intl" id="internacional">
+        <div class="wrap intl__in reveal">
+          <div>
+            <p class="kicker" data-i18n="intl.kicker">Pelo mundo</p>
+            <h2 data-i18n="intl.title">Em breve: apps da Nespoli em outros países</h2>
+            <p class="sec-sub" data-i18n="intl.sub">Estamos preparando apps para profissionais de outros países, no idioma e nas regras de cada lugar.</p>
+          </div>
+          <a class="btn btn--ghost-dark" id="intlLink" href="/internacional/" data-i18n="intl.cta">Ver os apps internacionais</a>
         </div>
       </section>
 
@@ -191,6 +213,7 @@
             <ul class="contact__list">
               <li><span>✉</span> <a href="mailto:nespolidigital@gmail.com">nespolidigital@gmail.com</a></li>
               <li><span>◎</span> <a href="https://instagram.com/nespolidigital" target="_blank" rel="noopener">@nespolidigital</a></li>
+              <li id="wppItem" hidden><span>✆</span> <a id="wppContact" href="#" target="_blank" rel="noopener">WhatsApp</a></li>
             </ul>
           </div>
           <form class="form reveal" id="form" novalidate>
@@ -228,6 +251,9 @@
             <a href="#sobre" data-i18n="nav.about">Sobre</a>
             <a href="#apps" data-i18n="nav.apps">Apps</a>
             <a href="#contato" data-i18n="nav.contact">Contato</a>
+            <a href="/quiz/" data-i18n="footer.quiz">Qual app é pra você?</a>
+            <a href="/problemas/" data-i18n="footer.problems">Problemas que resolvemos</a>
+            <a href="/ajuda/" data-i18n="footer.help">Central de ajuda</a>
             <a href="#" id="openPriv" data-i18n="footer.privacy">Políticas de privacidade</a>
           </div>
           <div>
@@ -244,6 +270,10 @@
         <span data-i18n="footer.android">Google Play e o logotipo do Google Play são marcas da Google LLC.</span>
       </div>
     </footer>
+
+    <a class="wpp" id="wppFloat" href="#" target="_blank" rel="noopener" hidden aria-label="Falar no WhatsApp">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 15.2L2 22l4.9-1.5A10 10 0 1 0 12.04 2Zm5.8 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.1.3.7 1.2 1.6 1.9 1.1.9 2 1.2 2.3 1.3.3.1.5.1.6-.1l1-1.2c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .4-.2.9Z" /></svg>
+    </a>
 
     <dialog class="priv" id="privDialog" aria-labelledby="privTitle">
       <div class="priv__head">
