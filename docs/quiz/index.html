@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- SEO: o build (scripts/pos-build.mjs) gera /en/ e /es/ trocando o bloco abaixo -->
+    <!--seo-->
+    <title>Qual app é pra você? | Quiz Nespoli Digital</title>
+    <meta name="description" content="Responda 3 perguntas rápidas — área de trabalho, maior dor e tamanho da equipe — e descubra quais apps Android da Nespoli Digital foram feitos para você." />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content="Qual app é pra você? | Nespoli Digital" />
+    <meta property="og:description" content="Quiz rápido: 3 perguntas e a gente indica os apps certos para o seu trabalho." />
+    <meta property="og:url" content="https://nespolidigital.com/quiz/" />
+    <link rel="canonical" href="https://nespolidigital.com/quiz/" />
+    <!--/seo-->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Nespoli Digital" />
+    <meta property="og:image" content="https://nespolidigital.com/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://nespolidigital.com/og-image.png" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#0b0d17" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Nespoli Digital",
+        "url": "https://nespolidigital.com/",
+        "logo": "https://nespolidigital.com/apple-touch-icon.png",
+        "email": "nespolidigital@gmail.com",
+        "sameAs": ["https://instagram.com/nespolidigital", "https://play.google.com/store/apps/developer?id=Nespoli+Digital"]
+      }
+    </script>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+      var b = document.getElementById('burger'), n = document.getElementById('nav');
+      if (b && n) b.addEventListener('click', function () { var open = document.body.classList.toggle('menu-open'); b.setAttribute('aria-expanded', open); });
+      var t = document.querySelector('.topbar');
+      addEventListener('scroll', function () { if (t) t.classList.toggle('scrolled', scrollY > 8); }, { passive: true });
+    </script>
+    <script>
+(function () {
+  var root = document.getElementById('quizRoot');
+  if (!root) return;
+  var DORES = [
+    { id: 'orcamento', rotulo: 'Fazer orçamentos e passar preço', kw: ['orcamento', 'preco', 'proposta', 'calculo', 'cotacao', 'cobrar'] },
+    { id: 'agenda', rotulo: 'Agenda, clientes e horários', kw: ['agenda', 'cliente', 'horario', 'agendamento', 'atendimento', 'compromisso'] },
+    { id: 'dinheiro', rotulo: 'Controlar dinheiro, vendas e cobranças', kw: ['dinheiro', 'pagamento', 'cobranca', 'financeiro', 'fiado', 'caixa', 'venda', 'lucro'] },
+    { id: 'estoque', rotulo: 'Estoque, produtos e materiais', kw: ['estoque', 'produto', 'material', 'peca', 'inventario', 'mercadoria'] },
+    { id: 'rotina', rotulo: 'Organizar a rotina e não esquecer nada', kw: ['lembrete', 'rotina', 'controle', 'organizacao', 'tarefa', 'lembrar'] },
+    { id: 'qualquer', rotulo: 'Só quero conhecer os apps da minha área', kw: [] },
+  ];
+  var norm = function (s) { return (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); };
+  var esc = function (s) { return (s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); };
+  var GP = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M3.6 1.8 13.4 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#ffce00" d="m16.8 8.6-3.4 3.4 3.4 3.4 3.8-2.2c.9-.5.9-1.9 0-2.4z"/><path fill="#00f076" d="M3.6 1.8c.3-.2.8-.2 1.2 0l12 6.8-3.4 3.4z"/><path fill="#f53349" d="m13.4 12 3.4 3.4-12 6.8c-.4.2-.9.2-1.2 0z"/></svg>';
+  var estado = { area: null, dor: null, equipe: null, passo: 0 };
+  var paginas = [], segmentos = {};
+
+  function playUrl(play, slug) {
+    return play + '&referrer=' + encodeURIComponent('utm_source=site&utm_medium=quiz&utm_campaign=' + slug);
+  }
+  function opcoes(html) {
+    root.innerHTML = html;
+    root.querySelectorAll('[data-r]').forEach(function (b) {
+      b.addEventListener('click', function () { responder(b.getAttribute('data-r')); });
+    });
+  }
+  function barra(passo) {
+    return '<div class="quiz__prog" aria-hidden="true"><span style="width:' + (passo / 3 * 100) + '%"></span></div><p class="quiz__passo">Pergunta ' + passo + ' de 3</p>';
+  }
+  function telaArea() {
+    var itens = Object.keys(segmentos).map(function (k) {
+      return { v: k, r: segmentos[k] };
+    });
+    itens.push({ v: 'jogos', r: 'Jogos e diversão' });
+    opcoes(barra(1) + '<h2>Qual é a sua área de trabalho?</h2><div class="quiz__opts">' +
+      itens.map(function (i) { return '<button type="button" class="quiz__opt" data-r="' + esc(i.v) + '">' + esc(i.r) + '</button>'; }).join('') + '</div>');
+  }
+  function telaDor() {
+    opcoes(barra(2) + '<h2>O que mais te atrapalha hoje?</h2><div class="quiz__opts">' +
+      DORES.map(function (d) { return '<button type="button" class="quiz__opt" data-r="' + d.id + '">' + esc(d.rotulo) + '</button>'; }).join('') + '</div>');
+  }
+  function telaEquipe() {
+    opcoes(barra(3) + '<h2>Como é o seu trabalho?</h2><div class="quiz__opts">' +
+      '<button type="button" class="quiz__opt" data-r="sozinho">Trabalho sozinho(a)</button>' +
+      '<button type="button" class="quiz__opt" data-r="equipe">Tenho uma equipe pequena</button>' +
+      '<button type="button" class="quiz__opt" data-r="negocio">É um negócio com vários funcionários</button></div>');
+  }
+  function responder(v) {
+    if (estado.passo === 0) { estado.area = v; estado.passo = 1; telaDor(); }
+    else if (estado.passo === 1) { estado.dor = v; estado.passo = 2; telaEquipe(); }
+    else { estado.equipe = v; resultado(); }
+  }
+  function resultado() {
+    var dor = DORES.find(function (d) { return d.id === estado.dor; }) || DORES[5];
+    var daArea = paginas.filter(function (p) {
+      return estado.area === 'jogos' ? p.categoria === 'GAME' : (p.segmento === estado.area && p.categoria !== 'GAME');
+    });
+    var base = daArea.length >= 3 ? daArea : paginas;
+    var pontos = base.map(function (p) {
+      var texto = norm([p.nome, p.funcao, p.publico || '', (p.intro || []).join(' '),
+        (p.recursos || []).map(function (r) { return (r.t || '') + ' ' + r.d; }).join(' '),
+        (p.dores || []).map(function (d) { return d.problema + ' ' + d.solucao; }).join(' ')].join(' '));
+      var pts = 0;
+      dor.kw.forEach(function (k) { if (texto.indexOf(k) !== -1) pts += 2; });
+      if (estado.equipe !== 'sozinho' && /equipe|funcionario|negocio|empresa/.test(texto)) pts += 1;
+      if (p.print) pts += 0.5;
+      return { p: p, pts: pts };
+    }).sort(function (a, b) { return b.pts - a.pts || a.p.nome.localeCompare(b.p.nome); }).slice(0, 3);
+    var cards = pontos.map(function (x) {
+      var p = x.p;
+      var dor1 = (p.dores || [])[0];
+      return '<article class="ac quiz__card">' +
+        (p.icone ? '<img class="ac__icon" src="/' + esc(p.icone) + '" alt="" width="64" height="64" />' : '<div class="ac__icon"></div>') +
+        '<div class="quiz__card-txt"><h3>' + esc(p.nome) + '</h3>' +
+        (dor1 ? '<p><strong>Resolve:</strong> ' + esc(dor1.problema) + '</p>' : (p.funcao ? '<p>' + esc(p.funcao) + '</p>' : '')) +
+        '<div class="quiz__card-cta"><a class="btn btn--ghost-dark" href="/apps/' + esc(p.slug) + '/">Ver o app</a>' +
+        '<a class="gp" href="' + esc(playUrl(p.play, p.slug)) + '" target="_blank" rel="noopener">' + GP + '<span>Baixar na Google Play</span></a></div></div></article>';
+    }).join('');
+    root.innerHTML = '<p class="quiz__passo">Resultado</p><h2>Estes apps foram feitos para você:</h2>' +
+      '<div class="quiz__results">' + cards + '</div>' +
+      '<p class="quiz__again"><button type="button" class="btn btn--ghost-dark" id="quizAgain">Refazer o quiz</button> <a class="btn btn--ghost-dark" href="/#apps">Ver todos os apps</a></p>';
+    var again = document.getElementById('quizAgain');
+    if (again) again.addEventListener('click', function () { estado = { area: null, dor: null, equipe: null, passo: 0 }; telaArea(); });
+    root.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  fetch('/data/paginas-apps.json', { cache: 'no-cache' })
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      paginas = d.paginas || [];
+      return fetch('/data/apps.json', { cache: 'no-cache' });
+    })
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      Object.keys(d.segmentos || {}).forEach(function (k) { segmentos[k] = d.segmentos[k].pt; });
+      telaArea();
+    })
+    .catch(function () {
+      root.innerHTML = '<p>Não deu para carregar o quiz agora. <a href="/#apps">Veja a vitrine de apps</a>.</p>';
+    });
+})();
+</script>
+    <link rel="stylesheet" crossorigin href="/assets/index-w_8yCf1c.css">
+      <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Qual app é pra você?","url":"https://nespolidigital.com/quiz/","description":"Quiz de 3 perguntas que recomenda apps Android da Nespoli Digital conforme a área de trabalho, a maior dor e o tamanho da equipe.","inLanguage":"pt-BR","isPartOf":{"@type":"WebSite","name":"Nespoli Digital","url":"https://nespolidigital.com/"}}</script>
+  </head>
+  <body class="page-quiz">
+    <a class="skip" href="#topo" data-i18n="skip">Pular para o conteúdo</a>
+
+    <header class="topbar" id="topo">
+      <div class="wrap topbar__in">
+        <a class="logo" href="/" aria-label="Nespoli Digital">
+          <span class="logo__b">Nespoli</span><span class="logo__l">Digital</span><span class="logo__dot"></span>
+        </a>
+        <nav class="nav" id="nav" aria-label="Menu">
+          <a href="/#noticias" data-i18n="nav.news">Notícias</a>
+          <a href="/#apps" data-i18n="nav.apps">Apps</a>
+          <a href="/#instagram">Instagram</a>
+          <a href="/#sobre" data-i18n="nav.about">Sobre</a>
+          <a href="/#como" data-i18n="nav.how">Como trabalhamos</a>
+          <a href="/#contato" class="nav__cta" data-i18n="nav.contact">Contato</a>
+        </nav>
+        <a class="navsearch" id="searchLink" href="/busca/" aria-label="Buscar no site" title="Buscar no site">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.1l4.3 4.3-1.4 1.4-4.3-4.3A7.5 7.5 0 1 1 10.5 3Zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 1 0 0-11Z" /></svg>
+        </a>
+        <div class="lang" role="group" aria-label="Idioma / Language"><a href="/quiz/" aria-current="true">PT</a><a href="/en/" aria-label="English">EN</a><a href="/es/" aria-label="Español">ES</a></div>
+        <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+      </div>
+    </header>
+
+    <main>
+      <section class="app-hero">
+        <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="grid-bg" aria-hidden="true"></div>
+        <div class="wrap app-hero__in">
+          <nav class="app-crumb" aria-label="Trilha"><a href="/">Início</a> <span>›</span> <span>Quiz</span></nav>
+          <h1 class="art-title">Qual app é pra você?</h1>
+          <p class="app-hero__sub">São 166 apps. Responda 3 perguntas e a gente indica os certos para o seu trabalho — sem cadastro e sem baixar nada.</p>
+        </div>
+      </section>
+      <section class="app-body">
+        <div class="wrap app-col">
+          <div id="quizRoot" class="quiz">
+            <p class="quiz__loading">Carregando as perguntas…</p>
+          </div>
+          <p class="quiz__alt">Prefere olhar tudo? <a href="/#apps">Veja a vitrine completa de apps</a>.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer__in">
+        <div>
+          <a class="logo logo--light" href="#topo"><span class="logo__b">Nespoli</span><span class="logo__l">Digital</span><span class="logo__dot"></span></a>
+          <p class="footer__tag" data-i18n="footer.tag">Apps Android para profissionais e pequenos negócios.</p>
+        </div>
+        <div class="footer__cols">
+          <div>
+            <h4 data-i18n="footer.company">Empresa</h4>
+            <a href="/#sobre" data-i18n="nav.about">Sobre</a>
+            <a href="/#apps" data-i18n="nav.apps">Apps</a>
+            <a href="/#contato" data-i18n="nav.contact">Contato</a>
+            <a href="/quiz/" data-i18n="footer.quiz">Qual app é pra você?</a>
+            <a href="/problemas/" data-i18n="footer.problems">Problemas que resolvemos</a>
+            <a href="/ajuda/" data-i18n="footer.help">Central de ajuda</a>
+            <a href="/#apps">Ver os apps</a>
+          </div>
+          <div>
+            <h4 data-i18n="footer.social">Redes</h4>
+            <a href="https://instagram.com/nespolidigital" target="_blank" rel="noopener">@nespolidigital</a>
+            <a href="https://instagram.com/app.obrafacil" target="_blank" rel="noopener">@app.obrafacil</a>
+            <a href="https://instagram.com/izimovel.app" target="_blank" rel="noopener">@izimovel.app</a>
+            <a href="https://play.google.com/store/apps/developer?id=Nespoli+Digital" target="_blank" rel="noopener">Google Play</a>
+          </div>
+        </div>
+      </div>
+      <div class="wrap footer__bottom">
+        <span>© <span id="year">2026</span> Nespoli Digital</span>
+        <span data-i18n="footer.android">Google Play e o logotipo do Google Play são marcas da Google LLC.</span>
+      </div>
+    </footer>
+
+    
+
+    
+
+  </body>
+</html>
