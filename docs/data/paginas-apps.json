@@ -3524,6 +3524,15 @@
   {
    "slug": "confeitariafacil",
    "pacote": "com.confeitariafacil.app",
+   "ebook": {
+    "titulo": "Guia Prático de Organização para Confeitarias — Vol. 1",
+    "descricao": "Guia prático em PDF pra confeiteira parar de perder dinheiro em preço no chute, encomenda esquecida e insumo que falta no meio da produção: precificação pela conta completa, ficha técnica com custo e escala, agenda de produção, estoque com baixa e fechamento do mês com reajuste de preços. Método completo com passo a passo manual — e quem compra ainda ganha 14 dias de Premium grátis no Confeitaria Fácil.",
+    "preco": "R$ 9,99",
+    "capa": "ebooks/confeitariafacil-guia.webp",
+    "capaW": 480,
+    "capaH": 679,
+    "checkout": "https://pay.hotmart.com/M109070661Y"
+   },
    "nome": "Confeitaria Fácil",
    "nomeCurto": "Confeitaria Fácil",
    "funcao": "",
@@ -6959,6 +6968,15 @@
   {
    "slug": "excursaofacil",
    "pacote": "com.excursaofacil.app",
+   "ebook": {
+    "titulo": "Guia Prático de Organização para Organizadores de Excursões — Vol. 1",
+    "descricao": "Guia prático em PDF pro organizador de excursões e caravanas parar de perder passageiro, assento e dinheiro: inscrições com pagamentos por passageiro, mapa de assentos digital, ponto de equilíbrio calculado antes de vender, lista de embarque gerada das inscrições e carnê em PDF. Método completo com passo a passo manual — e quem compra ainda ganha 14 dias de Premium grátis no Excursão Fácil.",
+    "preco": "R$ 9,99",
+    "capa": "ebooks/excursaofacil-guia.webp",
+    "capaW": 480,
+    "capaH": 679,
+    "checkout": "https://pay.hotmart.com/P109070522G"
+   },
    "nome": "Excursão Fácil",
    "nomeCurto": "Excursão Fácil",
    "funcao": "",
@@ -9624,6 +9642,15 @@
   {
    "slug": "maridodealuguel",
    "pacote": "com.maridodealuguel.app",
+   "ebook": {
+    "titulo": "Guia Prático de Organização para Maridos de Aluguel — Vol. 1",
+    "descricao": "Guia prático em PDF pro profissional de reparos parar de perder serviço no WhatsApp, tempo sem medir e garantia sem papel: pedidos por foto virando atendimentos, cronômetro em cada serviço, planos mensais de manutenção, documentos e garantias em PDF, portfólio organizado e fechamento do mês com o valor/hora real. Método completo com passo a passo manual — e quem compra ainda ganha 14 dias de Premium grátis no Marido de Aluguel.",
+    "preco": "R$ 9,99",
+    "capa": "ebooks/maridodealuguel-guia.webp",
+    "capaW": 480,
+    "capaH": 679,
+    "checkout": "https://pay.hotmart.com/S109070834S"
+   },
    "nome": "Marido de Aluguel: Gestão",
    "nomeCurto": "Marido de Aluguel",
    "funcao": "Gestão",
@@ -15972,6 +15999,15 @@
   {
    "slug": "serralheriafacil",
    "pacote": "com.serralheriafacil.app",
+   "ebook": {
+    "titulo": "Guia Prático de Organização para Serralherias — Vol. 1",
+    "descricao": "Guia prático em PDF pro serralheiro parar de perder dinheiro em perfil desperdiçado, peso chutado e parcela discutida: plano de corte com retalho cadastrado, orçamento por peso calculado, ordem de serviço com parcelas e saldo, apontamento de horas por obra e fechamento do mês com faturamento, custos e lucro separados. Método completo com passo a passo manual — e quem compra ainda ganha 14 dias de Premium grátis no Serralheria Fácil.",
+    "preco": "R$ 9,99",
+    "capa": "ebooks/serralheriafacil-guia.webp",
+    "capaW": 480,
+    "capaH": 679,
+    "checkout": "https://pay.hotmart.com/J109070748F"
+   },
    "nome": "Serralheria Fácil",
    "nomeCurto": "Serralheria Fácil",
    "funcao": "",
