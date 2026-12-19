@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-09",
-  "total": 141,
+  "atualizado": "2026-12-18",
+  "total": 166,
   "segmentos": {
     "construcao": {
       "pt": "Construção e reformas",
@@ -340,6 +340,21 @@
       "privacidade": "https://nespolidigital.github.io/privacy/borrachariafacil.html"
     },
     {
+      "id": "com.bottlespinner.app",
+      "nome": "Bottle Spinner: Social Game",
+      "pasta": "BottleSpinnerSG",
+      "segmento": "gestao",
+      "categoria": "GAME",
+      "categoriaNome": {
+        "pt": "Jogos",
+        "en": "Games",
+        "es": "Juegos"
+      },
+      "icone": "icons/com.bottlespinner.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.bottlespinner.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/bottlespinner.html"
+    },
+    {
       "id": "com.brechofacil.app",
       "nome": "Brechó Fácil: Gestão de Brechó",
       "pasta": "BrechoFacil",
@@ -473,6 +488,36 @@
       "icone": "icons/com.casorio.app.webp",
       "play": "https://play.google.com/store/apps/details?id=com.casorio.app",
       "privacidade": "https://nespolidigital.github.io/privacy/casorio.html"
+    },
+    {
+      "id": "com.challengecards.app",
+      "nome": "Challenge Cards: Social Game",
+      "pasta": "ChallengeCardsSG",
+      "segmento": "gestao",
+      "categoria": "GAME",
+      "categoriaNome": {
+        "pt": "Jogos",
+        "en": "Games",
+        "es": "Juegos"
+      },
+      "icone": "icons/com.challengecards.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.challengecards.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/challengecards.html"
+    },
+    {
+      "id": "com.challengedice.app",
+      "nome": "Challenge Dice: Social Game",
+      "pasta": "ChallengeDiceSG",
+      "segmento": "gestao",
+      "categoria": "GAME",
+      "categoriaNome": {
+        "pt": "Jogos",
+        "en": "Games",
+        "es": "Juegos"
+      },
+      "icone": "icons/com.challengedice.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.challengedice.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/challengedice.html"
     },
     {
       "id": "com.chaveirofacil.app",
@@ -760,6 +805,21 @@
       "privacidade": "https://nespolidigital.github.io/privacy/fraldinha.html"
     },
     {
+      "id": "com.dareparty.app",
+      "nome": "Dare Party: Social Game",
+      "pasta": "DarePartySG",
+      "segmento": "gestao",
+      "categoria": "GAME",
+      "categoriaNome": {
+        "pt": "Jogos",
+        "en": "Games",
+        "es": "Juegos"
+      },
+      "icone": "icons/com.dareparty.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.dareparty.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/dareparty.html"
+    },
+    {
       "id": "com.decorafacil.app",
       "nome": "Decora Fácil: Gestão",
       "pasta": "DecoraFacil",
@@ -818,6 +878,21 @@
       "icone": "icons/com.depilacaopro.app.webp",
       "play": "https://play.google.com/store/apps/details?id=com.depilacaopro.app",
       "privacidade": "https://nespolidigital.github.io/privacy/depilacaopro.html"
+    },
+    {
+      "id": "com.desentulhafacil.app",
+      "nome": "Desentulha Fácil: Gestão",
+      "pasta": "DesentulhaFacil",
+      "segmento": "gestao",
+      "categoria": "PRODUCTIVITY",
+      "categoriaNome": {
+        "pt": "Produtividade",
+        "en": "Productivity",
+        "es": "Productividad"
+      },
+      "icone": "icons/com.desentulhafacil.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.desentulhafacil.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/desentulhafacil.html"
     },
     {
       "id": "com.orvalho.app",
@@ -925,6 +1000,21 @@
       "privacidade": "https://nespolidigital.github.io/privacy/encanadorpro.html"
     },
     {
+      "id": "com.engenhariafacil.app",
+      "nome": "Engenharia Fácil: Gestão",
+      "pasta": "EngenhariaFacil",
+      "segmento": "gestao",
+      "categoria": "PRODUCTIVITY",
+      "categoriaNome": {
+        "pt": "Produtividade",
+        "en": "Productivity",
+        "es": "Productividad"
+      },
+      "icone": "icons/com.engenhariafacil.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.engenhariafacil.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/engenhariafacil.html"
+    },
+    {
       "id": "com.enxovalfacil.app",
       "nome": "Enxoval Fácil",
       "pasta": "EnxovalFacil",
@@ -938,6 +1028,21 @@
       "icone": "icons/com.enxovalfacil.app.webp",
       "play": "https://play.google.com/store/apps/details?id=com.enxovalfacil.app",
       "privacidade": "https://nespolidigital.github.io/privacy/enxovalfacil.html"
+    },
+    {
+      "id": "com.estampariapro.app",
+      "nome": "Estamparia Pro: Gestão",
+      "pasta": "EstampariaPro",
+      "segmento": "gestao",
+      "categoria": "PRODUCTIVITY",
+      "categoriaNome": {
+        "pt": "Produtividade",
+        "en": "Productivity",
+        "es": "Productividad"
+      },
+      "icone": "icons/com.estampariapro.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.estampariapro.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/estampariapro.html"
     },
     {
       "id": "com.tattoohub.app",
@@ -1375,6 +1480,21 @@
       "privacidade": "https://nespolidigital.github.io/privacy/marmorariafacil.html"
     },
     {
+      "id": "com.massagempro.app",
+      "nome": "Massagem Pro: Gestão",
+      "pasta": "MassagemPro",
+      "segmento": "gestao",
+      "categoria": "PRODUCTIVITY",
+      "categoriaNome": {
+        "pt": "Produtividade",
+        "en": "Productivity",
+        "es": "Productividad"
+      },
+      "icone": "icons/com.massagempro.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.massagempro.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/massagempro.html"
+    },
+    {
       "id": "com.mestredeobraspro.app",
       "nome": "Mestre de Obras Pro",
       "pasta": "MestredeObrasPro",
@@ -1450,6 +1570,21 @@
       "privacidade": "https://nespolidigital.github.io/privacy/petluv.html"
     },
     {
+      "id": "com.meutemplo.app",
+      "nome": "Meu Templo: Gestão",
+      "pasta": "MeuTemplo",
+      "segmento": "gestao",
+      "categoria": "PRODUCTIVITY",
+      "categoriaNome": {
+        "pt": "Produtividade",
+        "en": "Productivity",
+        "es": "Productividad"
+      },
+      "icone": "icons/com.meutemplo.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.meutemplo.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/meutemplo.html"
+    },
+    {
       "id": "com.capello.app",
       "nome": "Minha Barbearia: Gestão",
       "pasta": "Capello",
@@ -1463,6 +1598,21 @@
       "icone": "icons/com.capello.app.webp",
       "play": "https://play.google.com/store/apps/details?id=com.capello.app",
       "privacidade": "https://nespolidigital.github.io/privacy/capello.html"
+    },
+    {
+      "id": "com.minhacafeteria.app",
+      "nome": "Minha Cafeteria: Gestão",
+      "pasta": "MinhaCafeteria",
+      "segmento": "gestao",
+      "categoria": "PRODUCTIVITY",
+      "categoriaNome": {
+        "pt": "Produtividade",
+        "en": "Productivity",
+        "es": "Productividad"
+      },
+      "icone": "icons/com.minhacafeteria.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.minhacafeteria.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/minhacafeteria.html"
     },
     {
       "id": "com.minhalanchonete.app",
@@ -1495,6 +1645,21 @@
       "privacidade": "https://nespolidigital.github.io/privacy/desiderium.html"
     },
     {
+      "id": "com.minhapadaria.app",
+      "nome": "Minha Padaria: Gestão",
+      "pasta": "MinhaPadaria",
+      "segmento": "gestao",
+      "categoria": "PRODUCTIVITY",
+      "categoriaNome": {
+        "pt": "Produtividade",
+        "en": "Productivity",
+        "es": "Productividad"
+      },
+      "icone": "icons/com.minhapadaria.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.minhapadaria.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/minhapadaria.html"
+    },
+    {
       "id": "com.minhapapelaria.app",
       "nome": "Minha Papelaria: Gestão",
       "pasta": "MinhaPapelaria",
@@ -1525,6 +1690,36 @@
       "privacidade": "https://nespolidigital.github.io/privacy/minhapastelaria.html"
     },
     {
+      "id": "com.minhapizzaria.app",
+      "nome": "Minha Pizzaria: Gestão",
+      "pasta": "MinhaPizzaria",
+      "segmento": "gestao",
+      "categoria": "PRODUCTIVITY",
+      "categoriaNome": {
+        "pt": "Produtividade",
+        "en": "Productivity",
+        "es": "Productividad"
+      },
+      "icone": "icons/com.minhapizzaria.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.minhapizzaria.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/minhapizzaria.html"
+    },
+    {
+      "id": "com.minhasorveteria.app",
+      "nome": "Minha Sorveteria: Gestão",
+      "pasta": "MinhaSorveteria",
+      "segmento": "gestao",
+      "categoria": "PRODUCTIVITY",
+      "categoriaNome": {
+        "pt": "Produtividade",
+        "en": "Productivity",
+        "es": "Productividad"
+      },
+      "icone": "icons/com.minhasorveteria.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.minhasorveteria.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/minhasorveteria.html"
+    },
+    {
       "id": "com.minhasdividas.app",
       "nome": "Minhas Dívidas",
       "pasta": "MinhasDividas",
@@ -1538,6 +1733,21 @@
       "icone": "icons/com.minhasdividas.app.webp",
       "play": "https://play.google.com/store/apps/details?id=com.minhasdividas.app",
       "privacidade": "https://nespolidigital.github.io/privacy/minhasdividas.html"
+    },
+    {
+      "id": "com.montadordemoveispro.app",
+      "nome": "Montador de Móveis Pro",
+      "pasta": "MontadordeMoveisPro",
+      "segmento": "gestao",
+      "categoria": "PRODUCTIVITY",
+      "categoriaNome": {
+        "pt": "Produtividade",
+        "en": "Productivity",
+        "es": "Productividad"
+      },
+      "icone": "icons/com.montadordemoveispro.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.montadordemoveispro.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/montadordemoveispro.html"
     },
     {
       "id": "com.motoristafacil.app",
@@ -1568,6 +1778,21 @@
       "icone": "icons/com.gigflow.app.webp",
       "play": "https://play.google.com/store/apps/details?id=com.gigflow.app",
       "privacidade": "https://nespolidigital.github.io/privacy/gigflow.html"
+    },
+    {
+      "id": "com.nightquests.app",
+      "nome": "Night Quests: Social Game",
+      "pasta": "NightQuestsSG",
+      "segmento": "gestao",
+      "categoria": "GAME",
+      "categoriaNome": {
+        "pt": "Jogos",
+        "en": "Games",
+        "es": "Juegos"
+      },
+      "icone": "icons/com.nightquests.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.nightquests.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/nightquests.html"
     },
     {
       "id": "com.nightflow.app",
@@ -1643,6 +1868,21 @@
       "icone": "icons/com.mecanicar.app.webp",
       "play": "https://play.google.com/store/apps/details?id=com.mecanicar.app",
       "privacidade": "https://nespolidigital.github.io/privacy/mecanicar.html"
+    },
+    {
+      "id": "com.optometristapro.app",
+      "nome": "Optometrista Pro: Gestão",
+      "pasta": "OptometristaPro",
+      "segmento": "gestao",
+      "categoria": "PRODUCTIVITY",
+      "categoriaNome": {
+        "pt": "Produtividade",
+        "en": "Productivity",
+        "es": "Productividad"
+      },
+      "icone": "icons/com.optometristapro.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.optometristapro.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/optometristapro.html"
     },
     {
       "id": "com.pautta.app",
@@ -1733,6 +1973,21 @@
       "icone": "icons/com.pedreiropro.app.webp",
       "play": "https://play.google.com/store/apps/details?id=com.pedreiropro.app",
       "privacidade": "https://nespolidigital.github.io/privacy/pedreiropro.html"
+    },
+    {
+      "id": "com.penaltyroulette.app",
+      "nome": "Penalty Roulette: Social Game",
+      "pasta": "PenaltyRouletteSG",
+      "segmento": "gestao",
+      "categoria": "GAME",
+      "categoriaNome": {
+        "pt": "Jogos",
+        "en": "Games",
+        "es": "Juegos"
+      },
+      "icone": "icons/com.penaltyroulette.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.penaltyroulette.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/penaltyroulette.html"
     },
     {
       "id": "com.peritopro.app",
@@ -1840,6 +2095,21 @@
       "privacidade": "https://nespolidigital.github.io/privacy/planejamentoestrategicofacil.html"
     },
     {
+      "id": "com.pointfingers.app",
+      "nome": "Point Fingers: Social Game",
+      "pasta": "PointFingersSG",
+      "segmento": "gestao",
+      "categoria": "GAME",
+      "categoriaNome": {
+        "pt": "Jogos",
+        "en": "Games",
+        "es": "Juegos"
+      },
+      "icone": "icons/com.pointfingers.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.pointfingers.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/pointfingers.html"
+    },
+    {
       "id": "com.pomarium.app",
       "nome": "Pomarium: Criação de plantas",
       "pasta": "Pomarium",
@@ -1853,6 +2123,21 @@
       "icone": "icons/com.pomarium.app.webp",
       "play": "https://play.google.com/store/apps/details?id=com.pomarium.app",
       "privacidade": "https://nespolidigital.github.io/privacy/pomarium.html"
+    },
+    {
+      "id": "com.potatoonfire.app",
+      "nome": "Potato on Fire: Social Game",
+      "pasta": "PotatoOnFireSG",
+      "segmento": "gestao",
+      "categoria": "GAME",
+      "categoriaNome": {
+        "pt": "Jogos",
+        "en": "Games",
+        "es": "Juegos"
+      },
+      "icone": "icons/com.potatoonfire.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.potatoonfire.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/potatoonfire.html"
     },
     {
       "id": "com.preludium.app",
@@ -2005,6 +2290,21 @@
       "privacidade": "https://nespolidigital.github.io/privacy/refrigeracaofacil.html"
     },
     {
+      "id": "com.restaurantefacil.app",
+      "nome": "Restaurante Fácil: Gestão",
+      "pasta": "RestauranteFacil",
+      "segmento": "gestao",
+      "categoria": "PRODUCTIVITY",
+      "categoriaNome": {
+        "pt": "Produtividade",
+        "en": "Productivity",
+        "es": "Productividad"
+      },
+      "icone": "icons/com.restaurantefacil.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.restaurantefacil.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/restaurantefacil.html"
+    },
+    {
       "id": "com.revendafacil.app",
       "nome": "Revenda Fácil: Gestão",
       "pasta": "RevendaFacil",
@@ -2035,6 +2335,21 @@
       "privacidade": "https://nespolidigital.github.io/privacy/sapatariafacil.html"
     },
     {
+      "id": "com.segurancapro.app",
+      "nome": "Segurança Pro: Gestão",
+      "pasta": "SegurancaPro",
+      "segmento": "gestao",
+      "categoria": "PRODUCTIVITY",
+      "categoriaNome": {
+        "pt": "Produtividade",
+        "en": "Productivity",
+        "es": "Productividad"
+      },
+      "icone": "icons/com.segurancapro.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.segurancapro.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/segurancapro.html"
+    },
+    {
       "id": "com.serralheriafacil.app",
       "nome": "Serralheria Fácil",
       "pasta": "SerralheriaFacil",
@@ -2063,6 +2378,36 @@
       "icone": "icons/com.sindicofacil.app.webp",
       "play": "https://play.google.com/store/apps/details?id=com.sindicofacil.app",
       "privacidade": "https://nespolidigital.github.io/privacy/sindicofacil.html"
+    },
+    {
+      "id": "com.soldadorpro.app",
+      "nome": "Soldador Pro: Gestão",
+      "pasta": "SoldadorPro",
+      "segmento": "gestao",
+      "categoria": "PRODUCTIVITY",
+      "categoriaNome": {
+        "pt": "Produtividade",
+        "en": "Productivity",
+        "es": "Productividad"
+      },
+      "icone": "icons/com.soldadorpro.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.soldadorpro.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/soldadorpro.html"
+    },
+    {
+      "id": "com.spicelevels.app",
+      "nome": "Spice Levels: Social Game",
+      "pasta": "SpiceLevelsSG",
+      "segmento": "gestao",
+      "categoria": "GAME",
+      "categoriaNome": {
+        "pt": "Jogos",
+        "en": "Games",
+        "es": "Juegos"
+      },
+      "icone": "icons/com.spicelevels.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.spicelevels.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/spicelevels.html"
     },
     {
       "id": "com.sporteo.app",
@@ -2110,6 +2455,21 @@
       "privacidade": "https://nespolidigital.github.io/privacy/tapecariafacil.html"
     },
     {
+      "id": "com.transporteescolarfacil.app",
+      "nome": "Transporte Escolar Fácil",
+      "pasta": "TransporteEscolarFacil",
+      "segmento": "gestao",
+      "categoria": "BUSINESS",
+      "categoriaNome": {
+        "pt": "Negócios",
+        "en": "Business",
+        "es": "Negocios"
+      },
+      "icone": "icons/com.transporteescolarfacil.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.transporteescolarfacil.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/transporteescolarfacil.html"
+    },
+    {
       "id": "com.fitmap.app",
       "nome": "Treino Fácil: Academia e Casa",
       "pasta": "FitMap",
@@ -2123,6 +2483,21 @@
       "icone": "icons/com.fitmap.app.webp",
       "play": "https://play.google.com/store/apps/details?id=com.fitmap.app",
       "privacidade": "https://nespolidigital.github.io/privacy/fitmap.html"
+    },
+    {
+      "id": "com.vetfacil.app",
+      "nome": "Vet Fácil: Gestão",
+      "pasta": "VetFacil",
+      "segmento": "gestao",
+      "categoria": "PRODUCTIVITY",
+      "categoriaNome": {
+        "pt": "Produtividade",
+        "en": "Productivity",
+        "es": "Productividad"
+      },
+      "icone": "icons/com.vetfacil.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.vetfacil.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/vetfacil.html"
     },
     {
       "id": "com.vexio.app",

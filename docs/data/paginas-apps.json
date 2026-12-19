@@ -1,6 +1,6 @@
 {
  "atualizado": "2026-12-18",
- "total": 145,
+ "total": 166,
  "paginas": [
   {
    "slug": "adegafacil",
@@ -1949,6 +1949,103 @@
    "palavras": 493
   },
   {
+   "slug": "bottlespinner",
+   "pacote": "com.bottlespinner.app",
+   "nome": "Bottle Spinner: Social Game",
+   "nomeCurto": "Bottle Spinner",
+   "funcao": "Social Game",
+   "segmento": "gestao",
+   "segmentoNome": "Finanças e documentos",
+   "categoria": "GAME",
+   "categoriaNome": {
+    "pt": "Jogos",
+    "en": "Games",
+    "es": "Juegos"
+   },
+   "icone": "icons/com.bottlespinner.app.webp",
+   "play": "https://play.google.com/store/apps/details?id=com.bottlespinner.app",
+   "privacidade": "https://nespolidigital.github.io/privacy/bottlespinner.html",
+   "noAppsJson": true,
+   "titulo": "Bottle Spinner: Social Game | App Android grátis — Nespoli Digital",
+   "metaDescricao": "gira a garrafa para adultos (18+): jogadores em roda (3 a 12), a garrafa gira e aponta quem tira a carta — perguntas, micos e desafios para fazer sozinho ou em…",
+   "intro": [
+    "gira a garrafa para adultos (18+): jogadores em roda (3 a 12), a garrafa gira e aponta quem tira a carta — perguntas, micos e desafios para fazer sozinho ou em dupla (modo pares). 232 cartas em 5 pacotes (Clássico, Festa, Casais, Picante e Selvagem) e 3 níveis, cartas próprias, modo bebida (goles opcionais) e backup em arquivo. Offline, sem conta: dados só no aparelho. Em 3 idiomas (pt/en/es)."
+   ],
+   "publico": "grupos de amigos em festas e encontros (18+).",
+   "recursos": [
+    {
+     "t": null,
+     "d": "Jogadores em roda (3 a 12)"
+    },
+    {
+     "t": null,
+     "d": "A garrafa gira e aponta quem tira a carta — perguntas"
+    },
+    {
+     "t": null,
+     "d": "Cartas próprias"
+    },
+    {
+     "t": null,
+     "d": "Modo bebida (goles opcionais) e backup em arquivo. Offline"
+    },
+    {
+     "t": null,
+     "d": "Sem conta: dados só no aparelho. Em 3 idiomas (pt/en/es)"
+    }
+   ],
+   "dores": [
+    {
+     "problema": "Festas entre amigos frequentemente perdem a energia porque ninguém toma a iniciativa de começar uma brincadeira, e o grupo se dispersa nos celulares.",
+     "solucao": "O Bottle Spinner coloca de 3 a 12 jogadores em roda: a garrafa gira e aponta quem tira a carta, com perguntas, micos e desafios prontos."
+    },
+    {
+     "problema": "Grupos têm limites muito diferentes, e um jogo de intensidade única ou entedia quem quer mais ousadia ou constrange quem prefere leveza.",
+     "solucao": "São 232 cartas em 5 pacotes (Clássico, Festa, Casais, Picante e Selvagem) e 3 níveis de intensidade, para ajustar a partida ao grupo."
+    },
+    {
+     "problema": "Desafios genéricos perdem a graça comparados às piadas e situações internas de cada grupo de amigos.",
+     "solucao": "O Bottle Spinner permite criar cartas próprias com os temas do grupo — até 10 no plano gratuito."
+    },
+    {
+     "problema": "Muitos encontros acontecem em locais sem cobertura de internet, onde jogos online simplesmente não funcionam.",
+     "solucao": "O Bottle Spinner é totalmente offline e não exige conta: a partida acontece em qualquer lugar."
+    }
+   ],
+   "doresFonte": "pesquisa",
+   "gratis": [
+    "Pacotes Clássico e Festa no nível 1 (37 cartas)",
+    "Até 10 cartas próprias",
+    "Modo bebida, modo pares, todas as opções da partida e backup",
+    "Com anúncios (banner em Minhas cartas, Ajustes, Sobre e Privacidade; nunca na tela inicial nem na partida)"
+   ],
+   "premium": [
+    "Assinatura bottlespinner_premium (planos básicos monthly e yearly, sem teste grátis)",
+    "Preços do app: R$ 3,99/mês e R$ 39,99/ano: (conferir os base plans ativos na subida)",
+    "Pacotes Casais, Picante e Selvagem completos",
+    "Níveis 2 e 3: em todos os pacotes (232 cartas)",
+    "Cartas próprias ilimitadas",
+    "Sem anúncios"
+   ],
+   "faq": [
+    {
+     "q": "O Bottle Spinner é grátis?",
+     "a": "Sim. O Bottle Spinner é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Pacotes Clássico e Festa no nível 1 (37 cartas); Até 10 cartas próprias; Modo bebida, modo pares, todas as opções da partida e backup. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+    },
+    {
+     "q": "O que o Premium do Bottle Spinner libera?",
+     "a": "Assinatura bottlespinner_premium (planos básicos monthly e yearly, sem teste grátis); Preços do app: R$ 3,99/mês e R$ 39,99/ano: (conferir os base plans ativos na subida); Pacotes Casais, Picante e Selvagem completos; Níveis 2 e 3: em todos os pacotes (232 cartas)."
+    },
+    {
+     "q": "Onde baixo o Bottle Spinner?",
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+    }
+   ],
+   "print": null,
+   "gancho": "A festa esfriou? Gira a garrafa: quem a garrafa apontar, joga.",
+   "palavras": 504
+  },
+  {
    "slug": "brechofacil",
    "pacote": "com.brechofacil.app",
    "nome": "Brechó Fácil: Gestão de Brechó",
@@ -2773,6 +2870,205 @@
    "print": null,
    "gancho": "Contratado, pago e resta pagar por categoria: o orçamento do casamento sem susto no fim.",
    "palavras": 478
+  },
+  {
+   "slug": "challengecards",
+   "pacote": "com.challengecards.app",
+   "nome": "Challenge Cards: Social Game",
+   "nomeCurto": "Challenge Cards",
+   "funcao": "Social Game",
+   "segmento": "gestao",
+   "segmentoNome": "Finanças e documentos",
+   "categoria": "GAME",
+   "categoriaNome": {
+    "pt": "Jogos",
+    "en": "Games",
+    "es": "Juegos"
+   },
+   "icone": "icons/com.challengecards.app.webp",
+   "play": "https://play.google.com/store/apps/details?id=com.challengecards.app",
+   "privacidade": "https://nespolidigital.github.io/privacy/challengecards.html",
+   "noAppsJson": true,
+   "titulo": "Challenge Cards: Social Game | App Android grátis — Nespoli Digital",
+   "metaDescricao": "baralho digital de verdades, desafios e ações para festas entre adultos (18+): 240 cartas em 4 pacotes (Clássico, Festa, Profundo e Picante) e 3 níveis de…",
+   "intro": [
+    "baralho digital de verdades, desafios e ações para festas entre adultos (18+): 240 cartas em 4 pacotes (Clássico, Festa, Profundo e Picante) e 3 níveis de intensidade (Aquecimento, Diversão e Ousado), cartas próprias criadas pelo usuário, modo bebida (goles opcionais), cronômetro, jogadores nomeados e backup em arquivo. Offline, sem conta: dados só no aparelho. Em 3 idiomas (pt/en/es).",
+    "Baralho digital de verdades, desafios e ações para animar festas e encontros entre adultos (18+): basta juntar a galera, passar o celular e deixar as cartas comandarem a rodada."
+   ],
+   "publico": "grupos de amigos em festas e encontros (18+).",
+   "recursos": [
+    {
+     "t": null,
+     "d": "Baralho digital de verdades"
+    },
+    {
+     "t": null,
+     "d": "Cartas próprias criadas pelo usuário"
+    },
+    {
+     "t": null,
+     "d": "Modo bebida (goles opcionais)"
+    },
+    {
+     "t": null,
+     "d": "Cronômetro"
+    },
+    {
+     "t": null,
+     "d": "Jogadores nomeados e backup em arquivo. Offline"
+    },
+    {
+     "t": null,
+     "d": "Sem conta: dados só no aparelho. Em 3 idiomas (pt/en/es)"
+    }
+   ],
+   "dores": [
+    {
+     "problema": "O verdade ou desafio tradicional se esgota rápido porque os grupos repetem sempre as mesmas perguntas e desafios improvisados.",
+     "solucao": "O Challenge Cards traz 240 cartas de verdades, desafios e ações em 4 pacotes temáticos."
+    },
+    {
+     "problema": "Jogos de festa de intensidade fixa não acompanham a evolução natural da noite, que começa leve e pode esquentar.",
+     "solucao": "Os 3 níveis de intensidade — Aquecimento, Diversão e Ousado — permitem ajustar a partida ao momento do grupo."
+    },
+    {
+     "problema": "Desafios sem limite de tempo quebram o ritmo da brincadeira e fazem o grupo perder o interesse.",
+     "solucao": "O Challenge Cards tem cronômetro nas cartas e jogadores nomeados por turno."
+    },
+    {
+     "problema": "Em jogos de festa, o desrespeito aos limites individuais é o que mais rápido estraga a experiência de alguém.",
+     "solucao": "As opções da partida do Challenge Cards permitem jogar sem contato físico, adaptando o jogo ao grupo."
+    }
+   ],
+   "doresFonte": "pesquisa",
+   "gratis": [
+    "Pacotes Clássico e Festa no nível 1 (45 cartas)",
+    "Até 10 cartas próprias",
+    "Modo bebida, todas as opções da partida (sem contato físico, cronômetro etc.) e backup",
+    "Com anúncios (banner em Minhas cartas, Ajustes, Sobre e Privacidade; nunca na tela inicial nem na partida)"
+   ],
+   "premium": [
+    "Assinatura challengecards_premium (planos básicos monthly e yearly, sem teste grátis)",
+    "Preços do app: R$ 3,99/mês e R$ 39,99/ano: (conferir os base plans ativos na subida)",
+    "Pacotes Profundo e Picante completos",
+    "Níveis 2 e 3: em todos os pacotes (240 cartas)",
+    "Cartas próprias ilimitadas",
+    "Sem anúncios"
+   ],
+   "faq": [
+    {
+     "q": "O Challenge Cards é grátis?",
+     "a": "Sim. O Challenge Cards é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Pacotes Clássico e Festa no nível 1 (45 cartas); Até 10 cartas próprias; Modo bebida, todas as opções da partida (sem contato físico, cronômetro etc.) e backup. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+    },
+    {
+     "q": "O que o Premium do Challenge Cards libera?",
+     "a": "Assinatura challengecards_premium (planos básicos monthly e yearly, sem teste grátis); Preços do app: R$ 3,99/mês e R$ 39,99/ano: (conferir os base plans ativos na subida); Pacotes Profundo e Picante completos; Níveis 2 e 3: em todos os pacotes (240 cartas)."
+    },
+    {
+     "q": "Onde baixo o Challenge Cards?",
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+    }
+   ],
+   "print": null,
+   "gancho": "240 cartas depois, 'as mesmas perguntas de sempre' acabaram.",
+   "palavras": 497
+  },
+  {
+   "slug": "challengedice",
+   "pacote": "com.challengedice.app",
+   "nome": "Challenge Dice: Social Game",
+   "nomeCurto": "Challenge Dice",
+   "funcao": "Social Game",
+   "segmento": "gestao",
+   "segmentoNome": "Finanças e documentos",
+   "categoria": "GAME",
+   "categoriaNome": {
+    "pt": "Jogos",
+    "en": "Games",
+    "es": "Juegos"
+   },
+   "icone": "icons/com.challengedice.app.webp",
+   "play": "https://play.google.com/store/apps/details?id=com.challengedice.app",
+   "privacidade": "https://nespolidigital.github.io/privacy/challengedice.html",
+   "noAppsJson": true,
+   "titulo": "Challenge Dice: Social Game | App Android grátis — Nespoli Digital",
+   "metaDescricao": "dados de desafios para adultos (18+): dois dados sorteiam ação/desafio + alvo entre os jogadores nomeados. 240 faces em 5 pacotes (Clássico, Festa, Casais…",
+   "intro": [
+    "dados de desafios para adultos (18+): dois dados sorteiam ação/desafio + alvo entre os jogadores nomeados. 240 faces em 5 pacotes (Clássico, Festa, Casais, Picante e Selvagem) e 3 níveis, ações e desafios próprios, modo bebida (goles opcionais), dado 3D, som/vibração e backup em arquivo. Offline, sem conta: dados só no aparelho. Em 3 idiomas (pt/en/es)."
+   ],
+   "publico": "grupos de amigos em festas e encontros (18+).",
+   "recursos": [
+    {
+     "t": null,
+     "d": "Ações e desafios próprios"
+    },
+    {
+     "t": null,
+     "d": "Modo bebida (goles opcionais)"
+    },
+    {
+     "t": null,
+     "d": "Dado 3D"
+    },
+    {
+     "t": null,
+     "d": "Som/vibração e backup em arquivo. Offline"
+    },
+    {
+     "t": null,
+     "d": "Sem conta: dados só no aparelho. Em 3 idiomas (pt/en/es)"
+    }
+   ],
+   "dores": [
+    {
+     "problema": "Em jogos de desafios, a escolha de quem executa a ação gera reclamações de perseguição e quebra o clima da festa.",
+     "solucao": "No Challenge Dice, dois dados sorteiam a ação ou desafio e o alvo entre os jogadores nomeados — a decisão é sempre do sorteio."
+    },
+    {
+     "problema": "Dados físicos se perdem facilmente em ambientes de festa, interrompendo a brincadeira.",
+     "solucao": "O dado 3D do Challenge Dice, com som e vibração, está sempre no celular."
+    },
+    {
+     "problema": "Jogos de dados com poucas ações repetem as combinações em pouco tempo e perdem a graça.",
+     "solucao": "São 240 faces em 5 pacotes e 3 níveis de intensidade, além de ações e desafios próprios criados pelo grupo."
+    },
+    {
+     "problema": "Jogos de festa que exigem internet falham nos locais onde as festas costumam acontecer, como sítios e casas de praia.",
+     "solucao": "O Challenge Dice funciona totalmente offline, sem conta."
+    }
+   ],
+   "doresFonte": "pesquisa",
+   "gratis": [
+    "Pacotes Clássico e Festa no nível 1 (36 faces)",
+    "Até 10 ações/desafios próprios",
+    "Modo bebida, jogadores, todas as opções da partida e backup",
+    "Com anúncios (banner em Minhas ações, Ajustes, Sobre e Privacidade; nunca na tela inicial nem na partida)"
+   ],
+   "premium": [
+    "Assinatura challengedice_premium (planos básicos monthly e yearly, sem teste grátis)",
+    "Preços do app: R$ 3,99/mês e R$ 39,99/ano: (conferir os base plans ativos na subida)",
+    "Pacotes Casais, Picante e Selvagem completos",
+    "Níveis 2 e 3: em todos os pacotes (240 faces)",
+    "Ações e desafios próprios ilimitados",
+    "Sem anúncios"
+   ],
+   "faq": [
+    {
+     "q": "O Challenge Dice é grátis?",
+     "a": "Sim. O Challenge Dice é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Pacotes Clássico e Festa no nível 1 (36 faces); Até 10 ações/desafios próprios; Modo bebida, jogadores, todas as opções da partida e backup. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+    },
+    {
+     "q": "O que o Premium do Challenge Dice libera?",
+     "a": "Assinatura challengedice_premium (planos básicos monthly e yearly, sem teste grátis); Preços do app: R$ 3,99/mês e R$ 39,99/ano: (conferir os base plans ativos na subida); Pacotes Casais, Picante e Selvagem completos; Níveis 2 e 3: em todos os pacotes (240 faces)."
+    },
+    {
+     "q": "Onde baixo o Challenge Dice?",
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+    }
+   ],
+   "print": null,
+   "gancho": "Quem decide é o dado: ninguém pode reclamar de perseguição.",
+   "palavras": 455
   },
   {
    "slug": "chaveirofacil",
@@ -4654,6 +4950,101 @@
    "palavras": 192
   },
   {
+   "slug": "dareparty",
+   "pacote": "com.dareparty.app",
+   "nome": "Dare Party: Social Game",
+   "nomeCurto": "Dare Party",
+   "funcao": "Social Game",
+   "segmento": "gestao",
+   "segmentoNome": "Finanças e documentos",
+   "categoria": "GAME",
+   "categoriaNome": {
+    "pt": "Jogos",
+    "en": "Games",
+    "es": "Juegos"
+   },
+   "icone": "icons/com.dareparty.app.webp",
+   "play": "https://play.google.com/store/apps/details?id=com.dareparty.app",
+   "privacidade": "https://nespolidigital.github.io/privacy/dareparty.html",
+   "noAppsJson": true,
+   "titulo": "Dare Party: Social Game | App Android grátis — Nespoli Digital",
+   "metaDescricao": "Jogo de festa verdade ou desafio para adultos (18+): jogadores em turnos (2 a 12), cada um escolhe Verdade ou Desafio e tira uma carta. Consentimento em…",
+   "intro": [
+    "Jogo de festa verdade ou desafio para adultos (18+): jogadores em turnos (2 a 12), cada um escolhe Verdade ou Desafio e tira uma carta. Consentimento em primeiro lugar: todo mundo pode pular e toque físico é sempre opcional.",
+    "Jogo de verdade ou desafio para festas de adultos: mais de 260 perguntas e desafios em 5 pacotes para animar a festa com os amigos."
+   ],
+   "publico": "Grupos de amigos, casais e festas que querem animar o encontro sem depender de jogos em inglês, cartas repetidas ou apps com conteúdo sem consentimento: quebrar o gelo, variar as perguntas e ter desafio na medida (do leve ao ousado).",
+   "recursos": [
+    {
+     "t": "268 cartas",
+     "d": "em 5 pacotes (Clássico, Festa, Casais, Picante e Selvagem) × 3 níveis de intensidade (Aquecimento, Diversão, Ousado), em verdade e desafio."
+    },
+    {
+     "t": "Cartas próprias",
+     "d": "o usuário cria as dele, com nível e pacote."
+    },
+    {
+     "t": "Partida configurável",
+     "d": "jogadores, pacotes, níveis, modo bebida (goles opcionais), cronômetro em alguns desafios, equilíbrio de escolhas, \"manter leve\" e \"sem contato\"."
+    },
+    {
+     "t": "Backup",
+     "d": "em arquivo .json (cartas próprias, ajustes e configuração da partida) e restauração validada."
+    },
+    {
+     "t": null,
+     "d": "Tema claro/escuro, som com volume e vibração, tela ligada durante a partida."
+    }
+   ],
+   "dores": [
+    {
+     "problema": "Verdade ou desafio improvisado se esgota rapidamente porque o grupo fica sem ideias de perguntas e desafios.",
+     "solucao": "No Dare Party, de 2 a 12 jogadores em turnos escolhem Verdade ou Desafio e tiram cartas prontas a cada rodada."
+    },
+    {
+     "problema": "A pressão social é o maior problema dos jogos de desafios: participantes aceitam o que não querem para não parecerem sem graça.",
+     "solucao": "O Dare Party coloca o consentimento em primeiro lugar: qualquer jogador pode pular, e o toque físico é sempre opcional."
+    },
+    {
+     "problema": "Grupos de tamanhos muito diferentes — de um casal a uma festa com doze pessoas — raramente são atendidos pelo mesmo jogo.",
+     "solucao": "As partidas do Dare Party aceitam de 2 a 12 jogadores em turnos."
+    },
+    {
+     "problema": "Jogos de festa que exigem cadastro e conexão afastam justamente o uso espontâneo para o qual foram feitos.",
+     "solucao": "O Dare Party funciona no aparelho, sem burocracia para começar a partida."
+    }
+   ],
+   "doresFonte": "pesquisa",
+   "gratis": [
+    "Pacotes Clássico e Festa no nível 1 (40 cartas)",
+    "Até 10 cartas próprias",
+    "Modo bebida, cronômetro, todas as opções da partida e backup",
+    "Banner de anúncio nas telas internas (nunca na tela inicial nem na partida)"
+   ],
+   "premium": [
+    "Todos os pacotes (inclui Casais, Picante e Selvagem) e todos os níveis",
+    "Cartas próprias ilimitadas",
+    "Sem anúncios"
+   ],
+   "faq": [
+    {
+     "q": "O Dare Party é grátis?",
+     "a": "Sim. O Dare Party é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Pacotes Clássico e Festa no nível 1 (40 cartas); Até 10 cartas próprias; Modo bebida, cronômetro, todas as opções da partida e backup. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+    },
+    {
+     "q": "O que o Premium do Dare Party libera?",
+     "a": "Todos os pacotes (inclui Casais, Picante e Selvagem) e todos os níveis; Cartas próprias ilimitadas; Sem anúncios."
+    },
+    {
+     "q": "Onde baixo o Dare Party?",
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+    }
+   ],
+   "print": null,
+   "gancho": "Carta pronta a cada turno: a criatividade do grupo pode descansar.",
+   "palavras": 501
+  },
+  {
    "slug": "decorafacil",
    "pacote": "com.decorafacil.app",
    "nome": "Decora Fácil: Gestão",
@@ -5062,6 +5453,115 @@
    "print": null,
    "gancho": "Anamnese com alerta e termo assinado: a segurança da cliente começa antes da cera.",
    "palavras": 674
+  },
+  {
+   "slug": "desentulhafacil",
+   "pacote": "com.desentulhafacil.app",
+   "nome": "Desentulha Fácil: Gestão",
+   "nomeCurto": "Desentulha Fácil",
+   "funcao": "Gestão",
+   "segmento": "gestao",
+   "segmentoNome": "Finanças e documentos",
+   "categoria": "PRODUCTIVITY",
+   "categoriaNome": {
+    "pt": "Produtividade",
+    "en": "Productivity",
+    "es": "Productividad"
+   },
+   "icone": "icons/com.desentulhafacil.app.webp",
+   "play": "https://play.google.com/store/apps/details?id=com.desentulhafacil.app",
+   "privacidade": "https://nespolidigital.github.io/privacy/desentulhafacil.html",
+   "noAppsJson": true,
+   "titulo": "Desentulha Fácil: Gestão | App Android grátis — Nespoli Digital",
+   "metaDescricao": "App de gestão para empresas e autônomos de locação de caçambas e retirada de entulho: serviços, caçambas, descartes, clientes e dinheiro num lugar só, com os…",
+   "intro": [
+    "App de gestão para empresas e autônomos de locação de caçambas e retirada de entulho: serviços, caçambas, descartes, clientes e dinheiro num lugar só, com os dados só no aparelho (offline)."
+   ],
+   "publico": null,
+   "recursos": [
+    {
+     "t": "Início",
+     "d": "serviços de hoje, caçambas na rua, atrasos, a receber e atalhos."
+    },
+    {
+     "t": "Serviços",
+     "d": "orçamento e ordem de serviço do pedido ao recebimento — cliente, endereço (com mapa), caçamba, volume em m³ calculado (medidas, sacos ou carrinhos), preço sugerido por tabela/distância, desconto, sinal, diária excedente e troca de caçamba; status completo (orcado → agendado → entregue → coletado → concluído), reagendar, duplicar, cancelar com motivo e assinatura do cliente na tela."
+    },
+    {
+     "t": "Agenda",
+     "d": "dia/semana/mês com entregas, coletas e vencimentos; tocar num dia abre o \"Novo serviço\" já com a data."
+    },
+    {
+     "t": "Caçambas",
+     "d": "frota com número, tamanho (3/4/5/7 m³) e status (disponível, na rua, manutenção); posição atual e dias na rua."
+    },
+    {
+     "t": "Descartes",
+     "d": "cargas nos destinos licenciados (ecopontos e aterros), com volume, custo, foto do comprovante e rateio entre os serviços da carga."
+    },
+    {
+     "t": "Clientes e endereços",
+     "d": "cadastro com telefone/WhatsApp, vários endereços por cliente (casa, obra), ponto de referência e histórico de serviços."
+    },
+    {
+     "t": "Financeiro",
+     "d": "a receber (vencido primeiro), registrar pagamento total/parcial, caixa do mês por forma de pagamento e contas a pagar."
+    },
+    {
+     "t": "PDFs",
+     "d": "orçamento/OS e recibo com Pix, logo da empresa e assinatura do cliente."
+    }
+   ],
+   "dores": [
+    {
+     "problema": "Empresas de caçambas perdem o controle de onde suas caçambas estão e há quantos dias, deixando equipamentos parados sem gerar receita.",
+     "solucao": "O Desentulha Fácil mostra a posição atual e os dias na rua de cada caçamba da frota, com tamanhos de 3 a 7 m³ e status."
+    },
+    {
+     "problema": "Diárias excedentes de caçambas raramente são cobradas por falta de registro do prazo combinado e do tempo real de permanência.",
+     "solucao": "Os serviços do Desentulha Fácil registram diária excedente e troca de caçamba, com preço sugerido por tabela e distância."
+    },
+    {
+     "problema": "Sem calcular o volume do entulho, a empresa envia caçambas de tamanho errado e desperdiça viagens.",
+     "solucao": "O Desentulha Fácil calcula o volume em m³ a partir de medidas, sacos ou carrinhos, dimensionando a caçamba adequada."
+    },
+    {
+     "problema": "Entregas, coletas e vencimentos controlados pela memória fazem serviços escaparem e clientes esperarem sem necessidade.",
+     "solucao": "A agenda do Desentulha Fácil organiza o dia, a semana e o mês da operação, com os serviços de hoje, atrasos e valores a receber na tela inicial."
+    }
+   ],
+   "doresFonte": "pesquisa",
+   "gratis": [
+    "Até 15 serviços novos por mês (orçamentos e ordens de serviço)",
+    "Até 5 caçambas",
+    "Clientes, endereços, destinos, descartes, financeiro, PDFs, agenda e backup sem limite",
+    "PDFs com a linha \"Feito com Desentulha Fácil\"",
+    "Anúncio discreto (banner) só nas telas de listas — nunca na tela inicial, formulários ou detalhes"
+   ],
+   "premium": [
+    "Serviços, caçambas e veículos sem limite; 20 fotos por serviço",
+    "Equipe (veículos e ajudantes) liberada",
+    "PDFs com a logo da empresa e sem a linha do app",
+    "Cláusulas dos documentos editáveis",
+    "Relatórios gerenciais e exportação CSV"
+   ],
+   "faq": [
+    {
+     "q": "O Desentulha Fácil é grátis?",
+     "a": "Sim. O Desentulha Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Até 15 serviços novos por mês (orçamentos e ordens de serviço); Até 5 caçambas; Clientes, endereços, destinos, descartes, financeiro, PDFs, agenda e backup sem limite. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+    },
+    {
+     "q": "O que o Premium do Desentulha Fácil libera?",
+     "a": "Serviços, caçambas e veículos sem limite; 20 fotos por serviço; Equipe (veículos e ajudantes) liberada; PDFs com a logo da empresa e sem a linha do app; Cláusulas dos documentos editáveis."
+    },
+    {
+     "q": "Onde baixo o Desentulha Fácil?",
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+    }
+   ],
+   "print": null,
+   "gancho": "Dias na rua por caçamba: nenhuma caçamba some do seu radar.",
+   "palavras": 593
   },
   {
    "slug": "orvalho",
@@ -5783,6 +6283,114 @@
    "palavras": 568
   },
   {
+   "slug": "engenhariafacil",
+   "pacote": "com.engenhariafacil.app",
+   "nome": "Engenharia Fácil: Gestão",
+   "nomeCurto": "Engenharia Fácil",
+   "funcao": "Gestão",
+   "segmento": "gestao",
+   "segmentoNome": "Finanças e documentos",
+   "categoria": "PRODUCTIVITY",
+   "categoriaNome": {
+    "pt": "Produtividade",
+    "en": "Productivity",
+    "es": "Productividad"
+   },
+   "icone": "icons/com.engenhariafacil.app.webp",
+   "play": "https://play.google.com/store/apps/details?id=com.engenhariafacil.app",
+   "privacidade": "https://nespolidigital.github.io/privacy/engenhariafacil.html",
+   "noAppsJson": true,
+   "titulo": "Engenharia Fácil: Gestão | App Android grátis — Nespoli Digital",
+   "metaDescricao": "Pacote: com.engenhariafacil.app (Nespoli Digital) Fonte: descrição oficial enviada pelo Marcelo no ENTREGA.md (entrega para a Play Store), em 2026-12-12. App…",
+   "intro": [
+    "Pacote: com.engenhariafacil.app (Nespoli Digital) Fonte: descrição oficial enviada pelo Marcelo no ENTREGA.md (entrega para a Play Store), em 2026-12-12. App que faltava no catálogo de 145. Obras, orçamento com BDI, cronograma, medições, diário e ARTs para engenheiros Engenharia Fácil reúne a gestão das suas obras e projetos no celular, sem internet e sem cadastro. Feito para engenheiros civis e responsáveis técnicos autônomos. • Obras com cliente, endereço, prazo, avanço físico e financeiro, dias impraticáveis e término ajustado. • Orçamentos por etapas com insumos e composições próprias, encargos sociais e BDI pela fórmula do TCU. PDF sintético grátis. • Cronograma físico-financeiro gerado do orçamento, com curva S prevista × realizada e semáforo de atraso. • Boletins de medição com saldo contratual, % acumulado e status medida, faturada e paga. • Diário de obra: clima, dias impraticáveis, efetivo por função, equipamentos, atividades, ocorrências e fotos. PDF do dia ou do período. • Vistorias e laudos (vistoria técnica, inspeção predial, entrega de obra, cautelar de vizinhança) com checklist por ambiente, fotos com legenda e assinatura. • ARTs com PDF anexado e alerta de vencimento. • Clientes, contratos e honorários com parcelas e cobrança Pix (QR e Copia e Cola). • Controle de horas com cronômetro e valor-hora real. • Calculadoras de campo: concreto por fck, alvenaria, revestimento, tinta, aço CA-50, áreas e volumes e BDI. • Lembretes de ART, parcelas e medições. • Backup completo (com fotos) e exclusão de dados a qualquer momento. Seus dados ficam só no aparelho. Os cálculos são de apoio e não substituem o projeto, as normas técnicas nem a responsabilidade do engenheiro. O app não emite ART nem nota fiscal. Premium: obras, clientes e vistorias sem limite, sua logomarca nos PDFs, orçamento analítico e curva ABC, importação de insumos por CSV, relatórios em PDF e planilha, sem anúncios."
+   ],
+   "publico": "Engenheiros civis e responsáveis técnicos autônomos que tocam várias obras ao mesmo tempo.",
+   "recursos": [
+    {
+     "t": null,
+     "d": "Gestão de obras no celular para engenheiros civis e responsáveis técnicos autônomos: obras e clientes"
+    },
+    {
+     "t": null,
+     "d": "Registro de ARTs com alerta de vencimento"
+    },
+    {
+     "t": null,
+     "d": "Orçamento por etapas com composições"
+    },
+    {
+     "t": null,
+     "d": "Encargos e BDI (TCU)"
+    },
+    {
+     "t": null,
+     "d": "Cronograma físico-financeiro com curva S"
+    },
+    {
+     "t": null,
+     "d": "Boletins de medição"
+    },
+    {
+     "t": null,
+     "d": "Diário de obra com fotos"
+    },
+    {
+     "t": null,
+     "d": "Vistorias/laudos com checklist"
+    }
+   ],
+   "dores": [
+    {
+     "problema": "Engenheiros autônomos com várias obras simultâneas perdem o controle dos vencimentos das ARTs, descobrindo irregularidades apenas em fiscalizações.",
+     "solucao": "O Engenharia Fácil registra as ARTs com alerta de vencimento, vinculadas a obras e clientes."
+    },
+    {
+     "problema": "Orçamentos de obras sem composições de custo e BDI fundamentados são facilmente questionados por clientes e órgãos.",
+     "solucao": "O orçamento por etapas do Engenharia Fácil trabalha com composições, encargos e BDI conforme referência do TCU."
+    },
+    {
+     "problema": "Sem conectar cronograma e medições, o engenheiro não consegue demonstrar ao cliente a diferença entre o planejado e o executado.",
+     "solucao": "O cronograma físico-financeiro com curva S e os boletins de medição do Engenharia Fácil conectam planejamento e execução."
+    },
+    {
+     "problema": "Vistorias registradas com fotos e anotações dispersas transformam a elaboração do laudo em um trabalho de um dia inteiro.",
+     "solucao": "As vistorias e laudos do Engenharia Fácil usam checklist, fotos e assinatura na tela, gerando o PDF no local."
+    }
+   ],
+   "doresFonte": "pesquisa",
+   "gratis": [
+    "Até 2 obras em aberto ao mesmo tempo (concluídas não contam)",
+    "Até 8 clientes",
+    "Até 2 vistorias/laudos por mês",
+    "PDFs grátis levam a linha \"Feito com Engenharia Fácil\" no rodapé",
+    "Bloqueados no grátis: logomarca nos PDFs, orçamento analítico e curva ABC, importação de insumos por CSV, relatórios em PDF e planilha",
+    "Backup e exclusão de dados sempre grátis; quem já passou do limite não perde nada (só não cria novos até voltar ao limite ou assinar)"
+   ],
+   "premium": [],
+   "faq": [
+    {
+     "q": "O Engenharia Fácil é grátis?",
+     "a": "Sim. O Engenharia Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Até 2 obras em aberto ao mesmo tempo (concluídas não contam); Até 8 clientes; Até 2 vistorias/laudos por mês."
+    },
+    {
+     "q": "Para quem é o Engenharia Fácil?",
+     "a": "Engenheiros civis e responsáveis técnicos autônomos que tocam várias obras ao mesmo tempo."
+    },
+    {
+     "q": "Onde baixo o Engenharia Fácil?",
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+    }
+   ],
+   "print": {
+    "src": "prints/engenhariafacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
+   "gancho": "ART com alerta de vencimento: fiscalização não é lugar de descobrir documento vencido.",
+   "palavras": 673
+  },
+  {
    "slug": "enxovalfacil",
    "pacote": "com.enxovalfacil.app",
    "nome": "Enxoval Fácil",
@@ -5891,6 +6499,101 @@
    "print": null,
    "gancho": "Desejado × possuído por categoria: o enxoval completo sem o supérfluo.",
    "palavras": 441
+  },
+  {
+   "slug": "estampariapro",
+   "pacote": "com.estampariapro.app",
+   "nome": "Estamparia Pro: Gestão",
+   "nomeCurto": "Estamparia Pro",
+   "funcao": "Gestão",
+   "segmento": "gestao",
+   "segmentoNome": "Finanças e documentos",
+   "categoria": "PRODUCTIVITY",
+   "categoriaNome": {
+    "pt": "Produtividade",
+    "en": "Productivity",
+    "es": "Productividad"
+   },
+   "icone": "icons/com.estampariapro.app.webp",
+   "play": "https://play.google.com/store/apps/details?id=com.estampariapro.app",
+   "privacidade": "https://nespolidigital.github.io/privacy/estampariapro.html",
+   "noAppsJson": true,
+   "titulo": "Estamparia Pro: Gestão | App Android grátis — Nespoli Digital",
+   "metaDescricao": "gestão completa de estamparia sob encomenda: pedidos, orçamentos, fila de produção, produtos com custo (insumos + mão de obra), insumos e estoque com baixa…",
+   "intro": [
+    "gestão completa de estamparia sob encomenda: pedidos, orçamentos, fila de produção, produtos com custo (insumos + mão de obra), insumos e estoque com baixa pelo pedido, clientes, agenda e relatórios."
+   ],
+   "publico": "estamparias e oficinas de personalização (camisetas, canecas, brindes) — MEI e pequenas empresas.",
+   "recursos": [
+    {
+     "t": null,
+     "d": "Pedidos"
+    },
+    {
+     "t": null,
+     "d": "Orçamentos"
+    },
+    {
+     "t": null,
+     "d": "Fila de produção"
+    },
+    {
+     "t": null,
+     "d": "Produtos com custo (insumos + mão de obra)"
+    },
+    {
+     "t": null,
+     "d": "Insumos e estoque com baixa pelo pedido"
+    },
+    {
+     "t": null,
+     "d": "Clientes"
+    },
+    {
+     "t": null,
+     "d": "Agenda e relatórios"
+    }
+   ],
+   "dores": [
+    {
+     "problema": "Estamparias sob encomenda frequentemente precificam sem somar insumos e mão de obra, trabalhando com margens desconhecidas.",
+     "solucao": "Os produtos do Estamparia Pro têm custo calculado com insumos e mão de obra."
+    },
+    {
+     "problema": "Sem uma fila de produção visível, pedidos com prazos diferentes se atropelam e atrasos se tornam rotina.",
+     "solucao": "Os pedidos do Estamparia Pro entram em uma fila de produção organizada, com orçamentos e agenda no mesmo app."
+    },
+    {
+     "problema": "Insumos insuficientes descobertos no meio de um pedido grande param a produção e comprometem o prazo de entrega.",
+     "solucao": "O estoque do Estamparia Pro dá baixa de insumos por pedido, evidenciando as necessidades antes da produção."
+    },
+    {
+     "problema": "Cobrar o mesmo preço unitário em pedidos de 10 e de 500 peças faz a estamparia perder os pedidos grandes ou a margem nos pequenos.",
+     "solucao": "No Premium, o Estamparia Pro oferece faixas de preço por quantidade e kits, além de revendedores, canais de venda e equipe com comissões."
+    }
+   ],
+   "doresFonte": "pesquisa",
+   "gratis": [
+    "4 pedidos/mês, 3 orçamentos/mês, 8 clientes, 5 produtos, 2 artes por pedido. PDF e backup sempre grátis. Quem já passou do limite não perde nada."
+   ],
+   "premium": [],
+   "faq": [
+    {
+     "q": "O Estamparia Pro é grátis?",
+     "a": "Sim. O Estamparia Pro é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: 4 pedidos/mês, 3 orçamentos/mês, 8 clientes, 5 produtos, 2 artes por pedido. PDF e backup sempre grátis. Quem já passou do limite não perde nada.."
+    },
+    {
+     "q": "Para quem é o Estamparia Pro?",
+     "a": "estamparias e oficinas de personalização (camisetas, canecas, brindes) — MEI e pequenas empresas."
+    },
+    {
+     "q": "Onde baixo o Estamparia Pro?",
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+    }
+   ],
+   "print": null,
+   "gancho": "Custo = insumo + mão de obra: personalizado com margem conhecida.",
+   "palavras": 340
   },
   {
    "slug": "tattoohub",
@@ -8762,6 +9465,116 @@
    "palavras": 308
   },
   {
+   "slug": "massagempro",
+   "pacote": "com.massagempro.app",
+   "nome": "Massagem Pro: Gestão",
+   "nomeCurto": "Massagem Pro",
+   "funcao": "Gestão",
+   "segmento": "gestao",
+   "segmentoNome": "Finanças e documentos",
+   "categoria": "PRODUCTIVITY",
+   "categoriaNome": {
+    "pt": "Produtividade",
+    "en": "Productivity",
+    "es": "Productividad"
+   },
+   "icone": "icons/com.massagempro.app.webp",
+   "play": "https://play.google.com/store/apps/details?id=com.massagempro.app",
+   "privacidade": "https://nespolidigital.github.io/privacy/massagempro.html",
+   "noAppsJson": true,
+   "titulo": "Massagem Pro: Gestão | App Android grátis — Nespoli Digital",
+   "metaDescricao": "App de gestão offline para massoterapeutas e espaços de massagem/terapias manuais. Organiza agenda, clientes, sessões, pacotes e caixa direto no celular — os…",
+   "intro": [
+    "App de gestão offline para massoterapeutas e espaços de massagem/terapias manuais. Organiza agenda, clientes, sessões, pacotes e caixa direto no celular — os dados ficam no aparelho, protegidos por PIN."
+   ],
+   "publico": "Massoterapeutas autônomas e donas de espaço de massagem que controlam a agenda no papel/WhatsApp: cliente que falta sem avisar, pacote sem controle de sessões restantes, caixa misturado com o pessoal, ficha de anamnese em papel, cliente que some e nunca é chamada de volta.",
+   "recursos": [
+    {
+     "t": "Agenda",
+     "d": "com salas e profissionais, detecção de conflito de horário e horários livres para enviar à cliente."
+    },
+    {
+     "t": "Ficha da cliente",
+     "d": "com anamnese, mapa corporal, termos com assinatura (consentimento e conduta) e histórico de sessões."
+    },
+    {
+     "t": "Registro de sessão",
+     "d": "com pagamento, pacote (baixa automática), produtos usados (baixa de estoque) e saldo pendente."
+    },
+    {
+     "t": "Pacotes, planos mensais e vales-presente",
+     "d": "com saldo e validade."
+    },
+    {
+     "t": "Caixa e pagamentos",
+     "d": ", relatórios e planilha CSV."
+    },
+    {
+     "t": "Atendimento em domicílio",
+     "d": "com check-in de segurança."
+    },
+    {
+     "t": "Convênios corporativos",
+     "d": ", retenção (clientes para chamar de volta), aniversários e indicações."
+    },
+    {
+     "t": "Vitrine de serviços",
+     "d": "para enviar às clientes."
+    }
+   ],
+   "dores": [
+    {
+     "problema": "Espaços de massagem com mais de uma sala ou profissional costumam controlar a agenda em cadernos ou aplicativos genéricos. O resultado são conflitos de horário descobertos só quando dois clientes chegam ao mesmo tempo.",
+     "solucao": "O Massagem Pro organiza a agenda por salas e profissionais, detecta conflitos de horário automaticamente e mostra os horários livres para enviar à cliente."
+    },
+    {
+     "problema": "Sem ficha organizada, a anamnese da cliente, suas restrições e os termos de consentimento ficam em papéis soltos ou nem são coletados. Isso fragiliza o atendimento e expõe o profissional em qualquer questionamento.",
+     "solucao": "A ficha da cliente do Massagem Pro reúne anamnese, mapa corporal, termos com assinatura de consentimento e conduta e todo o histórico de sessões."
+    },
+    {
+     "problema": "Pacotes de sessões controlados de memória geram divergência entre o espaço e a cliente sobre quantas sessões restam. A falta de registro desgasta a relação e pode significar sessões dadas a mais sem perceber.",
+     "solucao": "No Massagem Pro, cada sessão registrada dá baixa automática no pacote, mantendo saldo e validade visíveis. O app também organiza planos mensais e vales-presente."
+    },
+    {
+     "problema": "Massoterapeutas que atendem em domicílio frequentemente somem do radar da própria rede de contatos: clientes antigas e satisfeitas nunca são chamadas de volta, embora sejam a fonte mais barata de novas sessões.",
+     "solucao": "O Massagem Pro mantém recursos de retenção, com clientes para chamar de volta, aniversários e indicações acompanhados dentro da gestão do espaço."
+    }
+   ],
+   "doresFonte": "pesquisa",
+   "gratis": [
+    "Até 5 clientes ativas",
+    "Até 10 sessões novas por mês",
+    "1 profissional: e 1 sala",
+    "Sempre grátis: agenda, ficha, anamnese e mapa corporal, termos com assinatura, recibos em PDF (com a linha \"Feito com Massagem Pro\"), bloqueio por PIN, backup e exclusão de dados.",
+    "Anúncio discreto (banner) só nas listas de consulta — nunca na tela inicial, agenda do dia, ficha, sessão, caixa ou formulários."
+   ],
+   "premium": [
+    "Clientes e sessões sem limite; equipe e salas sem limite, com comissões",
+    "Pacotes e vales-presente; produtos e estoque com baixa automática",
+    "Atendimento em domicílio com check-in de segurança",
+    "Convênios corporativos, retenção e relacionamento",
+    "Vitrine de serviços; financeiro completo e relatórios com CSV",
+    "PDF com a sua logo e sem a linha do app"
+   ],
+   "faq": [
+    {
+     "q": "O Massagem Pro é grátis?",
+     "a": "Sim. O Massagem Pro é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Até 5 clientes ativas; Até 10 sessões novas por mês; 1 profissional: e 1 sala. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+    },
+    {
+     "q": "O que o Premium do Massagem Pro libera?",
+     "a": "Clientes e sessões sem limite; equipe e salas sem limite, com comissões; Pacotes e vales-presente; produtos e estoque com baixa automática; Atendimento em domicílio com check-in de segurança; Convênios corporativos, retenção e relacionamento."
+    },
+    {
+     "q": "Onde baixo o Massagem Pro?",
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+    }
+   ],
+   "print": null,
+   "gancho": "Conflito de horário se resolve na agenda, não na porta do espaço.",
+   "palavras": 638
+  },
+  {
    "slug": "mestredeobraspro",
    "pacote": "com.mestredeobraspro.app",
    "nome": "Mestre de Obras Pro",
@@ -9273,6 +10086,115 @@
    "palavras": 317
   },
   {
+   "slug": "meutemplo",
+   "pacote": "com.meutemplo.app",
+   "nome": "Meu Templo: Gestão",
+   "nomeCurto": "Meu Templo",
+   "funcao": "Gestão",
+   "segmento": "gestao",
+   "segmentoNome": "Finanças e documentos",
+   "categoria": "PRODUCTIVITY",
+   "categoriaNome": {
+    "pt": "Produtividade",
+    "en": "Productivity",
+    "es": "Productividad"
+   },
+   "icone": "icons/com.meutemplo.app.webp",
+   "play": "https://play.google.com/store/apps/details?id=com.meutemplo.app",
+   "privacidade": "https://nespolidigital.github.io/privacy/meutemplo.html",
+   "noAppsJson": true,
+   "titulo": "Meu Templo: Gestão | App Android grátis — Nespoli Digital",
+   "metaDescricao": "App de secretaria para igrejas e comunidades religiosas: membros, famílias, agenda, presença, escalas, finanças e prestação de contas, tudo no celular, com os…",
+   "intro": [
+    "App de secretaria para igrejas e comunidades religiosas: membros, famílias, agenda, presença, escalas, finanças e prestação de contas, tudo no celular, com os dados só no aparelho."
+   ],
+   "publico": "Secretários, tesoureiros e líderes de igrejas/comunidades que controlam tudo em caderno ou planilha: lista de membros desatualizada, presença no papel, prestação de contas demorada, aniversariantes esquecidos e medo de perder os dados da comunidade.",
+   "recursos": [
+    {
+     "t": "Membros e famílias",
+     "d": "cadastro com foto, status, aniversários e carteirinha."
+    },
+    {
+     "t": "Visitantes",
+     "d": "registro e acompanhamento de quem visita a comunidade."
+    },
+    {
+     "t": "Agenda e presença",
+     "d": "eventos, controle de presença e escalas de ministérios."
+    },
+    {
+     "t": "Kids com retirada segura",
+     "d": "crianças com código de segurança para retirada."
+    },
+    {
+     "t": "Ritos e atas",
+     "d": "registros de ritos e atas de reunião."
+    },
+    {
+     "t": "Pedidos de oração",
+     "d": "controle dos pedidos da comunidade."
+    },
+    {
+     "t": "Finanças",
+     "d": "entradas e saídas, contas a pagar, contagem de caixa e relatório do mês na tela e em PDF."
+    },
+    {
+     "t": "Backup",
+     "d": "completo em arquivo .json (com fotos), restauração e exclusão de dados — sempre grátis."
+    }
+   ],
+   "dores": [
+    {
+     "problema": "Cadastros de membros de igrejas em fichas de papel ficam desatualizados rapidamente, com telefones e endereços que não correspondem mais à realidade.",
+     "solucao": "O Meu Templo cadastra membros e famílias com foto, status e aniversários, e emite carteirinha de membro."
+    },
+    {
+     "problema": "Visitantes de comunidades religiosas raramente recebem acompanhamento após a primeira visita, e a maioria nunca retorna.",
+     "solucao": "O Meu Templo registra visitantes e organiza o acompanhamento de quem visita a comunidade."
+    },
+    {
+     "problema": "Escalas de ministérios montadas informalmente geram faltas e improvisos a cada culto ou evento.",
+     "solucao": "A agenda do Meu Templo organiza eventos, controle de presença e escalas de ministérios."
+    },
+    {
+     "problema": "Finanças de comunidades sem prestação de contas estruturada geram desconfiança entre membros e liderança.",
+     "solucao": "O Meu Templo inclui finanças e prestação de contas na gestão da comunidade, com os dados guardados apenas no aparelho."
+    }
+   ],
+   "doresFonte": "pesquisa",
+   "gratis": [
+    "Até 30 membros ativos",
+    "Até 2 ministérios/grupos",
+    "Finanças básicas (entradas, saídas, contas a pagar, contagem de caixa) e relatório do mês simples, com a linha \"Feito com Meu Templo\" nos PDFs",
+    "Anúncio discreto (banner) só nas telas de listas — nunca na tela inicial, formulários ou detalhes"
+   ],
+   "premium": [
+    "Membros e ministérios sem limite",
+    "Células/pequenos grupos com reuniões e frequência",
+    "Contribuição individual com extrato por membro",
+    "Orçamentos e campanhas com meta",
+    "Relatórios e prestação de contas em PDF com a logomarca da comunidade + CSV",
+    "PDFs sem a linha \"Feito com Meu Templo\" e app sem anúncios"
+   ],
+   "faq": [
+    {
+     "q": "O Meu Templo é grátis?",
+     "a": "Sim. O Meu Templo é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Até 30 membros ativos; Até 2 ministérios/grupos; Finanças básicas (entradas, saídas, contas a pagar, contagem de caixa) e relatório do mês simples, com a linha \"Feito com Meu Templo\" nos PDFs. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+    },
+    {
+     "q": "O que o Premium do Meu Templo libera?",
+     "a": "Membros e ministérios sem limite; Células/pequenos grupos com reuniões e frequência; Contribuição individual com extrato por membro; Orçamentos e campanhas com meta."
+    },
+    {
+     "q": "Onde baixo o Meu Templo?",
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+    }
+   ],
+   "print": null,
+   "gancho": "Cadastro de membros com foto, status e aniversário: a secretaria da igreja no celular.",
+   "palavras": 511
+  },
+  {
    "slug": "capello",
    "pacote": "com.capello.app",
    "nome": "Minha Barbearia: Gestão",
@@ -9376,6 +10298,115 @@
    "print": null,
    "gancho": "Agenda com aviso de conflito pra até 4 profissionais: a cadeira certa, na hora certa.",
    "palavras": 467
+  },
+  {
+   "slug": "minhacafeteria",
+   "pacote": "com.minhacafeteria.app",
+   "nome": "Minha Cafeteria: Gestão",
+   "nomeCurto": "Minha Cafeteria",
+   "funcao": "Gestão",
+   "segmento": "gestao",
+   "segmentoNome": "Finanças e documentos",
+   "categoria": "PRODUCTIVITY",
+   "categoriaNome": {
+    "pt": "Produtividade",
+    "en": "Productivity",
+    "es": "Productividad"
+   },
+   "icone": "icons/com.minhacafeteria.app.webp",
+   "play": "https://play.google.com/store/apps/details?id=com.minhacafeteria.app",
+   "privacidade": "https://nespolidigital.github.io/privacy/minhacafeteria.html",
+   "noAppsJson": true,
+   "titulo": "Minha Cafeteria: Gestão | App Android grátis — Nespoli Digital",
+   "metaDescricao": "Gestão completa de cafeteria: cardápio com custo por item e fichas técnicas, PDV de balcão e mesas com comandas, caixa, estoque de insumos com validade…",
+   "intro": [
+    "Gestão completa de cafeteria: cardápio com custo por item e fichas técnicas, PDV de balcão e mesas com comandas, caixa, estoque de insumos com validade, compras, clientes com fidelidade e cupons, clube de assinantes da cafeteria, encomendas, delivery, equipe com ponto e folha, relatórios (CSV, ponto de equilíbrio, despesas fixas) e backup em arquivo. Funciona offline, com modo escuro e três idiomas na interface (pt/en/es)."
+   ],
+   "publico": "Donos e equipes de cafeterias e cafés pequenos que controlam custo, cardápio e caixa pelo celular.",
+   "recursos": [
+    {
+     "t": null,
+     "d": "Cardápio com custo por item e fichas técnicas"
+    },
+    {
+     "t": null,
+     "d": "PDV de balcão e mesas com comandas"
+    },
+    {
+     "t": null,
+     "d": "Caixa"
+    },
+    {
+     "t": null,
+     "d": "Estoque de insumos com validade"
+    },
+    {
+     "t": null,
+     "d": "Compras"
+    },
+    {
+     "t": null,
+     "d": "Clientes com fidelidade e cupons"
+    },
+    {
+     "t": null,
+     "d": "Clube de assinantes da cafeteria"
+    },
+    {
+     "t": null,
+     "d": "Encomendas"
+    }
+   ],
+   "dores": [
+    {
+     "problema": "Cafeterias precificam cardápios pela concorrência, sem conhecer a margem de cada item — e itens populares podem estar dando prejuízo.",
+     "solucao": "O Minha Cafeteria calcula o custo dos itens a partir das fichas técnicas e mostra a margem por item do cardápio."
+    },
+    {
+     "problema": "Insumos perecíveis de cafeteria vencem no estoque sem que ninguém perceba, gerando perda e risco no preparo.",
+     "solucao": "O estoque do Minha Cafeteria tem alertas de mínimo e de validade dos insumos."
+    },
+    {
+     "problema": "Programas de fidelidade e clubes de assinantes controlados manualmente geram erros de saldo e frustração dos clientes mais fiéis.",
+     "solucao": "O Minha Cafeteria organiza clientes com fidelidade, cupons e o clube de assinantes da cafeteria."
+    },
+    {
+     "problema": "Sem conhecer o ponto de equilíbrio, donos de cafeteria não sabem quanto precisam vender por dia para cobrir as despesas fixas.",
+     "solucao": "Os relatórios do Minha Cafeteria incluem ponto de equilíbrio e despesas fixas, além de exportação em CSV."
+    }
+   ],
+   "doresFonte": "pesquisa",
+   "gratis": [
+    "Itens no cardápio: 15",
+    "Insumos: 15",
+    "Mesas: 3",
+    "Clientes: 25",
+    "Fichas técnicas: 2",
+    "Usuários: 1"
+   ],
+   "premium": [
+    "Tudo sem limite (itens, insumos, mesas, clientes, fichas)",
+    "Relatórios completos: CSV, ponto de equilíbrio, despesas fixas",
+    "Clube de assinantes e cupons sem trava",
+    "Logo da cafeteria nos PDFs"
+   ],
+   "faq": [
+    {
+     "q": "O Minha Cafeteria é grátis?",
+     "a": "Sim. O Minha Cafeteria é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Itens no cardápio: 15; Insumos: 15; Mesas: 3. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+    },
+    {
+     "q": "O que o Premium do Minha Cafeteria libera?",
+     "a": "Tudo sem limite (itens, insumos, mesas, clientes, fichas); Relatórios completos: CSV, ponto de equilíbrio, despesas fixas; Clube de assinantes e cupons sem trava; Logo da cafeteria nos PDFs."
+    },
+    {
+     "q": "Onde baixo o Minha Cafeteria?",
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+    }
+   ],
+   "print": null,
+   "gancho": "Margem por item do cardápio: o campeão de venda pode ser o vilão do caixa — confira.",
+   "palavras": 415
   },
   {
    "slug": "minhalanchonete",
@@ -9592,6 +10623,115 @@
    "palavras": 500
   },
   {
+   "slug": "minhapadaria",
+   "pacote": "com.minhapadaria.app",
+   "nome": "Minha Padaria: Gestão",
+   "nomeCurto": "Minha Padaria",
+   "funcao": "Gestão",
+   "segmento": "gestao",
+   "segmentoNome": "Finanças e documentos",
+   "categoria": "PRODUCTIVITY",
+   "categoriaNome": {
+    "pt": "Produtividade",
+    "en": "Productivity",
+    "es": "Productividad"
+   },
+   "icone": "icons/com.minhapadaria.app.webp",
+   "play": "https://play.google.com/store/apps/details?id=com.minhapadaria.app",
+   "privacidade": "https://nespolidigital.github.io/privacy/minhapadaria.html",
+   "noAppsJson": true,
+   "titulo": "Minha Padaria: Gestão | App Android grátis — Nespoli Digital",
+   "metaDescricao": "Gestão completa de padaria no celular, tudo local no aparelho (sem conta nem servidor de dados): frente de caixa do balcão (venda por unidade e por peso…",
+   "intro": [
+    "Gestão completa de padaria no celular, tudo local no aparelho (sem conta nem servidor de dados): frente de caixa do balcão (venda por unidade e por peso, atalhos do pão francês, pagamento dividido, troco e Pix), produção por fornadas com previsão (massa, sacos de farinha, lista de ingredientes), ficha técnica e custo do pão, estoque de insumos, encomendas, clientes com caderneta, empresas com entregas fixas e fechamento mensal, caixa, sobras e perdas, e relatórios. Cupons 58/80 mm e PDFs de extratos, fechamentos e resumo de vendas. Backup completo em arquivo (com fotos) e exclusão de dados no aparelho."
+   ],
+   "publico": "Donos e equipes de padarias pequenas e médias que vendem no balcão por unidade e por quilo.",
+   "recursos": [
+    {
+     "t": null,
+     "d": "Gestão completa de padaria no celular"
+    },
+    {
+     "t": null,
+     "d": "Produção por fornadas com previsão (massa, sacos de farinha, lista de ingredientes)"
+    },
+    {
+     "t": null,
+     "d": "Ficha técnica e custo do pão"
+    },
+    {
+     "t": null,
+     "d": "Estoque de insumos"
+    },
+    {
+     "t": null,
+     "d": "Encomendas"
+    },
+    {
+     "t": null,
+     "d": "Clientes com caderneta"
+    },
+    {
+     "t": null,
+     "d": "Empresas com entregas fixas e fechamento mensal"
+    },
+    {
+     "t": null,
+     "d": "Caixa"
+    }
+   ],
+   "dores": [
+    {
+     "problema": "Sobras diárias de pão e produtos de padaria são um prejuízo silencioso: sem registro, o dono não sabe se produz demais, de menos ou nos dias errados.",
+     "solucao": "O Minha Padaria registra sobras e perdas e organiza a produção por fornadas com previsão de massa, farinha e ingredientes."
+    },
+    {
+     "problema": "Muitas padarias definem o preço do pão pelo valor da concorrência, sem conhecer o próprio custo — e descobrem o prejuízo apenas quando a farinha já subiu várias vezes.",
+     "solucao": "A ficha técnica e o custo do pão do Minha Padaria dão o custo real de cada fornada."
+    },
+    {
+     "problema": "No pico da manhã, cada segundo no caixa conta, e sistemas lentos para venda por peso formam filas que espantam clientes.",
+     "solucao": "A frente de caixa do Minha Padaria tem venda por unidade e por peso, atalhos do pão francês, pagamento dividido, troco e Pix."
+    },
+    {
+     "problema": "Empresas atendidas com entregas diárias exigem fechamento mensal, e somar entregas manualmente é uma fonte constante de erros e conflitos.",
+     "solucao": "O Minha Padaria organiza empresas com entregas fixas e fechamento mensal, com extratos e resumos em PDF."
+    }
+   ],
+   "doresFonte": "pesquisa",
+   "gratis": [
+    "Até 20 produtos",
+    "Até 13 insumos",
+    "Até 15 clientes na caderneta",
+    "Até 3 fornecedores",
+    "Até 2 empresas"
+   ],
+   "premium": [
+    "Cadastros sem limite (produtos, insumos, clientes, fornecedores e empresas)",
+    "Relatórios completos: vendas por horário, ranking de produtos, margem por produto e quilos de pão vendidos",
+    "Planilha CSV das vendas",
+    "PDFs com o logotipo da padaria e sem a linha \"Feito com Minha Padaria\"",
+    "Sem anúncios"
+   ],
+   "faq": [
+    {
+     "q": "O Minha Padaria é grátis?",
+     "a": "Sim. O Minha Padaria é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Até 20 produtos; Até 13 insumos; Até 15 clientes na caderneta. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+    },
+    {
+     "q": "O que o Premium do Minha Padaria libera?",
+     "a": "Cadastros sem limite (produtos, insumos, clientes, fornecedores e empresas); Relatórios completos: vendas por horário, ranking de produtos, margem por produto e quilos de pão vendidos; Planilha CSV das vendas; PDFs com o logotipo da padaria e sem a linha \"Feito com Minha Padaria\"."
+    },
+    {
+     "q": "Onde baixo o Minha Padaria?",
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+    }
+   ],
+   "print": null,
+   "gancho": "Sobra registrada + produção com previsão: pão francês se faz na medida da venda.",
+   "palavras": 523
+  },
+  {
    "slug": "minhapapelaria",
    "pacote": "com.minhapapelaria.app",
    "nome": "Minha Papelaria: Gestão",
@@ -9787,6 +10927,220 @@
    "palavras": 586
   },
   {
+   "slug": "minhapizzaria",
+   "pacote": "com.minhapizzaria.app",
+   "nome": "Minha Pizzaria: Gestão",
+   "nomeCurto": "Minha Pizzaria",
+   "funcao": "Gestão",
+   "segmento": "gestao",
+   "segmentoNome": "Finanças e documentos",
+   "categoria": "PRODUCTIVITY",
+   "categoriaNome": {
+    "pt": "Produtividade",
+    "en": "Productivity",
+    "es": "Productividad"
+   },
+   "icone": "icons/com.minhapizzaria.app.webp",
+   "play": "https://play.google.com/store/apps/details?id=com.minhapizzaria.app",
+   "privacidade": "https://nespolidigital.github.io/privacy/minhapizzaria.html",
+   "noAppsJson": true,
+   "titulo": "Minha Pizzaria: Gestão | App Android grátis — Nespoli Digital",
+   "metaDescricao": "App de gestão para pizzarias: pedidos, forno, entregas, mesas e comandas, fidelidade, massa e caixa no celular. Os dados ficam no aparelho (sem conta nem…",
+   "intro": [
+    "App de gestão para pizzarias: pedidos, forno, entregas, mesas e comandas, fidelidade, massa e caixa no celular. Os dados ficam no aparelho (sem conta nem login); a internet só entra na assinatura Premium, no WhatsApp/mapas quando o usuário toca e no banner do plano grátis."
+   ],
+   "publico": null,
+   "recursos": [
+    {
+     "t": "Pedidos sem limite",
+     "d": "balcão, mesa, retirada e delivery; pizza de 1 a 4 sabores (meio a meio) tocando nas partes da pizza, com a regra de preço da casa (maior valor, média ou proporcional), bordas recheadas e adicionais por tamanho."
+    },
+    {
+     "t": "Fila do forno",
+     "d": "com tempo de cada pizza."
+    },
+    {
+     "t": "Entregas por bairro",
+     "d": "com taxa, rota e acerto dos motoboys."
+    },
+    {
+     "t": "Mesas e comandas",
+     "d": "com divisão da conta e Pix."
+    },
+    {
+     "t": "Fidelidade",
+     "d": "de clientes, previsão de massa, fichas técnicas com custo/CMV e estoque de insumos."
+    },
+    {
+     "t": "Caixa",
+     "d": "com fechamento cego, comprovante e via da cozinha 58/80 mm e resumo de vendas em PDF."
+    },
+    {
+     "t": "Backup",
+     "d": "em arquivo, restauração e exclusão de dados pelo próprio app."
+    }
+   ],
+   "dores": [
+    {
+     "problema": "A precificação de pizzas de vários sabores é uma fonte constante de inconsistência: cada atendente aplica um critério, e o cliente percebe.",
+     "solucao": "O Minha Pizzaria monta pizzas de 1 a 4 sabores tocando nas partes da pizza e aplica automaticamente a regra de preço da casa — maior valor, média ou proporcional."
+    },
+    {
+     "problema": "Sem uma fila organizada, o forno produz fora de ordem e os pedidos de delivery atrasam em cadeia.",
+     "solucao": "A fila do forno do Minha Pizzaria organiza a produção com o tempo de cada pizza."
+    },
+    {
+     "problema": "O acerto com motoboys, com taxas diferentes por bairro e dezenas de entregas por noite, é uma das maiores fontes de conflito em pizzarias.",
+     "solucao": "O Minha Pizzaria registra entregas por bairro com taxa e rota, organizando o acerto de cada motoboy."
+    },
+    {
+     "problema": "A previsão de massa feita sem base faz a pizzaria ficar sem massa no pico de sexta-feira ou desperdiçar produção durante a semana.",
+     "solucao": "A previsão de massa do Minha Pizzaria, com fichas técnicas de custo e CMV e estoque de insumos, planeja a produção."
+    }
+   ],
+   "doresFonte": "pesquisa",
+   "gratis": [
+    "Até 15 sabores de pizza",
+    "Até 10 bebidas e outros produtos",
+    "Até 2 combos",
+    "Até 50 clientes",
+    "Até 4 mesas",
+    "Até 2 motoboys"
+   ],
+   "premium": [
+    "Cadastros sem limite",
+    "Relatórios completos: horários de pico, sabores e meio a meio, CMV, tempo de entrega, motoboys e bairros",
+    "Planilha CSV: com todos os pedidos",
+    "PDFs com o logotipo da pizzaria e sem a linha \"Feito com\""
+   ],
+   "faq": [
+    {
+     "q": "O Minha Pizzaria é grátis?",
+     "a": "Sim. O Minha Pizzaria é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Até 15 sabores de pizza; Até 10 bebidas e outros produtos; Até 2 combos. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+    },
+    {
+     "q": "O que o Premium do Minha Pizzaria libera?",
+     "a": "Cadastros sem limite; Relatórios completos: horários de pico, sabores e meio a meio, CMV, tempo de entrega, motoboys e bairros; Planilha CSV: com todos os pedidos; PDFs com o logotipo da pizzaria e sem a linha \"Feito com\"."
+    },
+    {
+     "q": "Onde baixo o Minha Pizzaria?",
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+    }
+   ],
+   "print": null,
+   "gancho": "A regra de preço do meio a meio é da casa — e o app aplica sozinho.",
+   "palavras": 516
+  },
+  {
+   "slug": "minhasorveteria",
+   "pacote": "com.minhasorveteria.app",
+   "nome": "Minha Sorveteria: Gestão",
+   "nomeCurto": "Minha Sorveteria",
+   "funcao": "Gestão",
+   "segmento": "gestao",
+   "segmentoNome": "Finanças e documentos",
+   "categoria": "PRODUCTIVITY",
+   "categoriaNome": {
+    "pt": "Produtividade",
+    "en": "Productivity",
+    "es": "Productividad"
+   },
+   "icone": "icons/com.minhasorveteria.app.webp",
+   "play": "https://play.google.com/store/apps/details?id=com.minhasorveteria.app",
+   "privacidade": "https://nespolidigital.github.io/privacy/minhasorveteria.html",
+   "noAppsJson": true,
+   "titulo": "Minha Sorveteria: Gestão | App Android grátis — Nespoli Digital",
+   "metaDescricao": "App de gestão offline para sorveterias e açaíterias. Organiza a venda por quilo, a vitrine, a produção, os parceiros com freezer e o delivery direto no celular…",
+   "intro": [
+    "App de gestão offline para sorveterias e açaíterias. Organiza a venda por quilo, a vitrine, a produção, os parceiros com freezer e o delivery direto no celular — os dados ficam no aparelho."
+   ],
+   "publico": "Sorveterias e açaíterias que controlam produção e parceiros no caderno: não saber o custo real do pote, freezer do parceiro sem controle de acerto, sabor que acaba no pico, estoque de picolé vencendo, caixa que não fecha.",
+   "recursos": [
+    {
+     "t": "Vender por quilo",
+     "d": "(com tara), casquinhas, potes, picolés e açaí, sem limite de vendas."
+    },
+    {
+     "t": "Vitrine",
+     "d": "com níveis e alertas; estoque de picolés e potes com validade."
+    },
+    {
+     "t": "Receitas",
+     "d": "com custo e overrun, lotes com baixa de insumos, sugestão do que fabricar e lista de compras."
+    },
+    {
+     "t": "Parceiros com freezer",
+     "d": "termo de comodato assinado na tela, rota e acerto pelo WhatsApp."
+    },
+    {
+     "t": "Delivery",
+     "d": "com bairros e taxas, entregadores, fidelidade e aniversariantes."
+    },
+    {
+     "t": "Caixa",
+     "d": "com fechamento cego, cupons e QR Pix."
+    },
+    {
+     "t": "PDFs",
+     "d": "cupom 58/80 mm, comprovante, fechamento, termo e resumo de vendas."
+    },
+    {
+     "t": "Backup",
+     "d": "em arquivo e exclusão de dados."
+    }
+   ],
+   "dores": [
+    {
+     "problema": "A venda de sorvete e açaí por quilo exige descontar a tara do recipiente, e o cálculo manual gera erros frequentes no caixa.",
+     "solucao": "O Minha Sorveteria vende por quilo com tara, além de casquinhas, potes e picolés, sem limite de vendas."
+    },
+    {
+     "problema": "Sem custo e overrun por receita, a sorveteria não sabe a margem real de cada sabor que produz.",
+     "solucao": "As receitas do Minha Sorveteria têm custo e overrun calculados, com lotes, baixa de insumos e sugestão do que fabricar."
+    },
+    {
+     "problema": "Freezers deixados em estabelecimentos parceiros sem documento colocam o equipamento da sorveteria em risco.",
+     "solucao": "O Minha Sorveteria registra parceiros com freezer com termo de comodato assinado na tela, rota e acerto pelo WhatsApp."
+    },
+    {
+     "problema": "Vitrines que esvaziam sem alerta fazem a sorveteria perder justamente as vendas dos sabores mais procurados.",
+     "solucao": "A vitrine do Minha Sorveteria tem níveis e alertas, com estoque de picolés e potes controlado por validade."
+    }
+   ],
+   "doresFonte": "pesquisa",
+   "gratis": [
+    "Até 20 sabores",
+    "Até 15 produtos e 15 insumos",
+    "Até 4 receitas",
+    "Até 2 parceiros com freezer",
+    "Até 30 clientes",
+    "Até 5 bairros de entrega e 2 entregadores"
+   ],
+   "premium": [
+    "Sabores, produtos, insumos, receitas, parceiros, clientes, bairros e entregadores sem limite",
+    "Relatórios completos (mais vendidos, horários de pico, tempo do dia x vendas, custo da produção)",
+    "Planilha CSV das vendas",
+    "PDFs, cupons e imagem \"Sabores de hoje\" com o seu logotipo, sem a linha do app"
+   ],
+   "faq": [
+    {
+     "q": "O Minha Sorveteria é grátis?",
+     "a": "Sim. O Minha Sorveteria é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Até 20 sabores; Até 15 produtos e 15 insumos; Até 4 receitas. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+    },
+    {
+     "q": "O que o Premium do Minha Sorveteria libera?",
+     "a": "Sabores, produtos, insumos, receitas, parceiros, clientes, bairros e entregadores sem limite; Relatórios completos (mais vendidos, horários de pico, tempo do dia x vendas, custo da produção); Planilha CSV das vendas; PDFs, cupons e imagem \"Sabores de hoje\" com o seu logotipo, sem a linha do app."
+    },
+    {
+     "q": "Onde baixo o Minha Sorveteria?",
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+    }
+   ],
+   "print": null,
+   "gancho": "Venda por quilo com tara automática: o pote do cliente sem conta de cabeça.",
+   "palavras": 519
+  },
+  {
    "slug": "minhasdividas",
    "pacote": "com.minhasdividas.app",
    "nome": "Minhas Dívidas",
@@ -9886,6 +11240,105 @@
    "print": null,
    "gancho": "O primeiro passo pra sair da dívida é encarar o número total. Você sabe o seu?",
    "palavras": 475
+  },
+  {
+   "slug": "montadordemoveispro",
+   "pacote": "com.montadordemoveispro.app",
+   "nome": "Montador de Móveis Pro",
+   "nomeCurto": "Montador de Móveis Pro",
+   "funcao": "",
+   "segmento": "gestao",
+   "segmentoNome": "Finanças e documentos",
+   "categoria": "PRODUCTIVITY",
+   "categoriaNome": {
+    "pt": "Produtividade",
+    "en": "Productivity",
+    "es": "Productividad"
+   },
+   "icone": "icons/com.montadordemoveispro.app.webp",
+   "play": "https://play.google.com/store/apps/details?id=com.montadordemoveispro.app",
+   "privacidade": "https://nespolidigital.github.io/privacy/montadordemoveispro.html",
+   "noAppsJson": true,
+   "titulo": "Montador de Móveis Pro | App Android grátis — Nespoli Digital",
+   "metaDescricao": "App de gestão para montadores de móveis: orçamentos, ordens de serviço com vistoria, agenda com lembretes, lojas parceiras, equipe e financeiro no celular. Os…",
+   "intro": [
+    "App de gestão para montadores de móveis: orçamentos, ordens de serviço com vistoria, agenda com lembretes, lojas parceiras, equipe e financeiro no celular. Os dados ficam no aparelho (sem conta nem login); a internet só entra na assinatura Premium, no WhatsApp/mapas quando o usuário toca e no banner do plano grátis."
+   ],
+   "publico": null,
+   "recursos": [
+    {
+     "t": "Orçamentos",
+     "d": "com PDF e envio por WhatsApp."
+    },
+    {
+     "t": "Ordens de serviço",
+     "d": "com vistoria, fotos, avarias, assinaturas e termo de entrega."
+    },
+    {
+     "t": "Cronômetro",
+     "d": "de montagem, pagamento e recibo em PDF."
+    },
+    {
+     "t": "Agenda",
+     "d": "com lembretes (véspera às 18h ou 1 hora antes)."
+    },
+    {
+     "t": "Clientes",
+     "d": ", lojas parceiras com fechamento e financeiro do mês."
+    },
+    {
+     "t": "Backup",
+     "d": "em arquivo, restauração e exclusão de dados pelo próprio app."
+    }
+   ],
+   "dores": [
+    {
+     "problema": "Avarias de fábrica ou de transporte em móveis novos são frequentemente atribuídas ao montador, que não tem como provar o estado original das peças.",
+     "solucao": "As ordens de serviço do Montador de Móveis Pro têm vistoria com fotos e avarias registradas, assinaturas e termo de entrega."
+    },
+    {
+     "problema": "Sem medir o tempo real de cada montagem, o montador precifica por estimativa e subestima sistematicamente os móveis mais complexos.",
+     "solucao": "O cronômetro de montagem do Montador de Móveis Pro registra o tempo de cada serviço."
+    },
+    {
+     "problema": "Montadores que atendem várias lojas parceiras perdem o controle dos serviços executados e dos valores a receber de cada uma.",
+     "solucao": "O Montador de Móveis Pro organiza lojas parceiras com fechamento por loja."
+    },
+    {
+     "problema": "Agendas cheias de montadores autônomos geram esquecimentos que custam o cliente e a reputação.",
+     "solucao": "A agenda do Montador de Móveis Pro envia lembretes na véspera às 18h ou uma hora antes de cada serviço."
+    }
+   ],
+   "doresFonte": "pesquisa",
+   "gratis": [
+    "Até 4 OS em aberto ao mesmo tempo",
+    "Até 8 orçamentos por mês",
+    "Até 1 loja parceira",
+    "Até 1 ajudante na equipe",
+    "Sempre grátis: o uso principal (orçamento com PDF e WhatsApp, OS completa, agenda com lembretes, clientes, fechamento da loja e financeiro); os PDFs grátis levam só a linha \"Feito com Montador de Móveis Pro\" no rodapé.",
+    "Anúncio discreto (banner) só nas listas de Orçamentos, Serviços, Agenda e Clientes — nunca na tela inicial, detalhes, formulários ou caixa."
+   ],
+   "premium": [
+    "OS, orçamentos, lojas e ajudantes sem limite",
+    "Logomarca: nos PDFs (sem a linha \"Feito com\")"
+   ],
+   "faq": [
+    {
+     "q": "O Montador de Móveis Pro é grátis?",
+     "a": "Sim. O Montador de Móveis Pro é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Até 4 OS em aberto ao mesmo tempo; Até 8 orçamentos por mês; Até 1 loja parceira. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+    },
+    {
+     "q": "O que o Premium do Montador de Móveis Pro libera?",
+     "a": "OS, orçamentos, lojas e ajudantes sem limite; Logomarca: nos PDFs (sem a linha \"Feito com\")."
+    },
+    {
+     "q": "Onde baixo o Montador de Móveis Pro?",
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+    }
+   ],
+   "print": null,
+   "gancho": "Vistoria com foto e avaria registrada: o defeito de fábrica não é sua culpa.",
+   "palavras": 467
   },
   {
    "slug": "motoristafacil",
@@ -10090,6 +11543,101 @@
    "print": null,
    "gancho": "Modo Palco com fonte grande e rolagem automática: a setlist trabalha enquanto você toca.",
    "palavras": 417
+  },
+  {
+   "slug": "nightquests",
+   "pacote": "com.nightquests.app",
+   "nome": "Night Quests: Social Game",
+   "nomeCurto": "Night Quests",
+   "funcao": "Social Game",
+   "segmento": "gestao",
+   "segmentoNome": "Finanças e documentos",
+   "categoria": "GAME",
+   "categoriaNome": {
+    "pt": "Jogos",
+    "en": "Games",
+    "es": "Juegos"
+   },
+   "icone": "icons/com.nightquests.app.webp",
+   "play": "https://play.google.com/store/apps/details?id=com.nightquests.app",
+   "privacidade": "https://nespolidigital.github.io/privacy/nightquests.html",
+   "noAppsJson": true,
+   "titulo": "Night Quests: Social Game | App Android grátis — Nespoli Digital",
+   "metaDescricao": "Jogo de festa de missões secretas para adultos (18+): cada convidado (3 a 12) recebe uma missão escondida, diferente da dos outros — o celular passa de mão em…",
+   "intro": [
+    "Jogo de festa de missões secretas para adultos (18+): cada convidado (3 a 12) recebe uma missão escondida, diferente da dos outros — o celular passa de mão em mão e só a própria pessoa vê a sua. Durante a festa, cada um tenta cumprir a missão sem ser pego; no fim da noite o grupo adivinha, revela e vê quem foi a estrela da noite. Só entre amigos do grupo, e qualquer um pode pular a sua missão.",
+    "Jogo de missões secretas para festas de adultos: no início da noite cada convidado recebe uma missão secreta no celular e tenta cumpri-la durante a festa sem ser descoberto; no final, todos revelam suas missões."
+   ],
+   "publico": "Grupos de amigos em festa que querem um jogo diferente do verdade ou desafio: missões secretas que acontecem durante a festa inteira, com suspense de quem está cumprindo missão e revelação no fim da noite — sem repetir as mesmas brincadeiras de sempre e com regras de consentimento claras.",
+   "recursos": [
+    {
+     "t": "255 missões",
+     "d": "em 5 pacotes (Clássico, Festa, Casais, Picante e Selvagem) × 3 níveis de intensidade."
+    },
+    {
+     "t": "Missões próprias",
+     "d": "o usuário cria as dele, com nível e pacote."
+    },
+    {
+     "t": "Partida configurável",
+     "d": "convidados, pacotes, níveis, modo bebida (goles opcionais) e regras de segurança (só com o grupo, nunca em público)."
+    },
+    {
+     "t": "Backup",
+     "d": "em arquivo .json (missões próprias, ajustes e configuração) e restauração validada."
+    },
+    {
+     "t": null,
+     "d": "Tema claro/escuro, som com volume e vibração, tela ligada na entrega das missões e durante a noite."
+    }
+   ],
+   "dores": [
+    {
+     "problema": "Muitas festas acontecem sem interação real entre os convidados, com grupos isolados em seus cantos durante toda a noite.",
+     "solucao": "O Night Quests distribui missões secretas para 3 a 12 convidados, que tentam cumpri-las durante a festa sem serem descobertos."
+    },
+    {
+     "problema": "Jogos de festa tradicionais interrompem o evento, exigindo que todos parem para participar de uma rodada.",
+     "solucao": "As missões do Night Quests acontecem enquanto a festa rola: o celular passa de mão em mão e cada pessoa vê apenas a própria missão."
+    },
+    {
+     "problema": "Sem um elemento de mistério, as brincadeiras de grupo perdem o suspense que mantém todos atentos uns aos outros.",
+     "solucao": "No fim da noite, o grupo adivinha e revela as missões de todos, elegendo a estrela da noite."
+    },
+    {
+     "problema": "Missões impostas sem saída geram desconforto e podem travar a brincadeira.",
+     "solucao": "No Night Quests, qualquer participante pode pular a própria missão, e tudo acontece apenas entre os amigos presentes."
+    }
+   ],
+   "doresFonte": "pesquisa",
+   "gratis": [
+    "Pacotes Clássico e Festa no nível 1 (41 missões)",
+    "Até 10 missões próprias",
+    "Modo bebida, todas as opções da partida e backup",
+    "Banner de anúncio nas telas internas (nunca na tela inicial nem na partida)"
+   ],
+   "premium": [
+    "Todos os pacotes (inclui Casais, Picante e Selvagem) e todos os níveis (1, 2 e 3)",
+    "Missões próprias ilimitadas",
+    "Sem anúncios"
+   ],
+   "faq": [
+    {
+     "q": "O Night Quests é grátis?",
+     "a": "Sim. O Night Quests é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Pacotes Clássico e Festa no nível 1 (41 missões); Até 10 missões próprias; Modo bebida, todas as opções da partida e backup. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+    },
+    {
+     "q": "O que o Premium do Night Quests libera?",
+     "a": "Todos os pacotes (inclui Casais, Picante e Selvagem) e todos os níveis (1, 2 e 3); Missões próprias ilimitadas; Sem anúncios."
+    },
+    {
+     "q": "Onde baixo o Night Quests?",
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+    }
+   ],
+   "print": null,
+   "gancho": "Missão secreta pra cada convidado: a festa inteira vira um jogo.",
+   "palavras": 562
   },
   {
    "slug": "nightflow",
@@ -10585,6 +12133,114 @@
    "print": null,
    "gancho": "Post de apresentação do Oficina Mecânica Fácil: gestão — o que ele faz e para quem é.",
    "palavras": 336
+  },
+  {
+   "slug": "optometristapro",
+   "pacote": "com.optometristapro.app",
+   "nome": "Optometrista Pro: Gestão",
+   "nomeCurto": "Optometrista Pro",
+   "funcao": "Gestão",
+   "segmento": "gestao",
+   "segmentoNome": "Finanças e documentos",
+   "categoria": "PRODUCTIVITY",
+   "categoriaNome": {
+    "pt": "Produtividade",
+    "en": "Productivity",
+    "es": "Productividad"
+   },
+   "icone": "icons/com.optometristapro.app.webp",
+   "play": "https://play.google.com/store/apps/details?id=com.optometristapro.app",
+   "privacidade": "https://nespolidigital.github.io/privacy/optometristapro.html",
+   "noAppsJson": true,
+   "titulo": "Optometrista Pro: Gestão | App Android grátis — Nespoli Digital",
+   "metaDescricao": "App de gestão offline para optometristas, consultórios de optometria e óticas. Organiza pacientes, exames de refração, receitas, vendas e financeiro direto no…",
+   "intro": [
+    "App de gestão offline para optometristas, consultórios de optometria e óticas. Organiza pacientes, exames de refração, receitas, vendas e financeiro direto no celular — os dados ficam no aparelho, protegidos por PIN."
+   ],
+   "publico": "Optometristas e óticas que controlam pacientes e receitas em papel ou planilha: receita perdida, retorno que ninguém chama, estoque que não bate com as vendas, exame sem histórico para comparar, financeiro misturado.",
+   "recursos": [
+    {
+     "t": "Pacientes",
+     "d": "com anamnese, exames de refração, comparação de exames e anexos (fotos)."
+    },
+    {
+     "t": "Receitas",
+     "d": "de óculos e lentes de contato, com validade e retornos programados."
+    },
+    {
+     "t": "Calculadoras ópticas",
+     "d": "(transposição, vértice, acuidade etc.)."
+    },
+    {
+     "t": "Agenda",
+     "d": "de atendimentos e retornos (recalls)."
+    },
+    {
+     "t": "Vendas",
+     "d": "com baixa de estoque, pagamentos e parcelas, cupons e QR Pix."
+    },
+    {
+     "t": "Estoque",
+     "d": ", ordens de laboratório e garantias."
+    },
+    {
+     "t": "Financeiro",
+     "d": "com recebíveis e comissões da equipe."
+    },
+    {
+     "t": "Termos com assinatura",
+     "d": ", encaminhamentos e PDFs de exame/receita."
+    }
+   ],
+   "dores": [
+    {
+     "problema": "A receita de óculos e lentes tem validade, mas a maioria dos pacientes não controla esse prazo. Sem um retorno programado, o paciente só volta quando o desconforto aparece — muitas vezes em outro estabelecimento, usando uma receita vencida.",
+     "solucao": "O Optometrista Pro registra as receitas com validade e organiza retornos programados (recalls), para que o consultório chame o paciente de volta na época certa."
+    },
+    {
+     "problema": "Avaliar se o grau do paciente mudou exige comparar o exame atual com os anteriores. Quando as fichas ficam em papel, essa comparação é lenta e sujeita a extravio, prejudicando a conduta clínica.",
+     "solucao": "O Optometrista Pro mantém pacientes com anamnese, exames de refração e comparação de exames no mesmo cadastro, com anexos de fotos."
+    },
+    {
+     "problema": "Cálculos como transposição de receita e distância ao vértice são feitos várias vezes ao dia, muitas vezes manualmente durante o atendimento. Um erro pequeno nesses cálculos compromete o resultado final dos óculos.",
+     "solucao": "As calculadoras ópticas do Optometrista Pro — transposição, vértice, acuidade e outras — são gratuitas e ficam disponíveis junto do exame, sem depender de internet."
+    },
+    {
+     "problema": "Óticas e consultórios enviam trabalhos para laboratórios externos e, sem registro, perdem o controle do que foi enviado, do que retornou e do que está atrasado, gerando cobrança e desgaste com o paciente.",
+     "solucao": "O Optometrista Pro registra ordens de laboratório e garantias, integradas às vendas com baixa de estoque, pagamentos e parcelas."
+    }
+   ],
+   "doresFonte": "pesquisa",
+   "gratis": [
+    "Até 5 pacientes ativos",
+    "Até 8 exames novos por mês (pela data de criação)",
+    "Sempre grátis: anamnese, exame de refração e receitas de óculos e lentes, PDF do exame e da receita (com a linha \"Feito com Optometrista Pro\"), calculadoras ópticas, termos com assinatura, encaminhamentos e retornos, bloqueio por PIN, backup e exclusão de dados.",
+    "Anúncio discreto (banner) só nas listas de consulta — nunca na tela inicial, prontuário, exame ou formulários."
+   ],
+   "premium": [
+    "Pacientes e exames sem limite",
+    "Comparação de exames, lentes de contato, vendas, estoque, laboratório e garantias",
+    "Financeiro completo, exportação CSV e QR Pix",
+    "PDF com a sua logo e sem a linha do app; layout de documentos personalizado",
+    "Lembretes e vários perfis de consultório"
+   ],
+   "faq": [
+    {
+     "q": "O Optometrista Pro é grátis?",
+     "a": "Sim. O Optometrista Pro é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Até 5 pacientes ativos; Até 8 exames novos por mês (pela data de criação); Sempre grátis: anamnese, exame de refração e receitas de óculos e lentes, PDF do exame e da receita (com a linha \"Feito com Optometrista Pro\"), calculadoras ópticas, termos com assinatura, encaminhamentos e retornos, bloqueio por PIN, backup e exclusão de dados.. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+    },
+    {
+     "q": "O que o Premium do Optometrista Pro libera?",
+     "a": "Pacientes e exames sem limite; Comparação de exames, lentes de contato, vendas, estoque, laboratório e garantias; Financeiro completo, exportação CSV e QR Pix; PDF com a sua logo e sem a linha do app; layout de documentos personalizado."
+    },
+    {
+     "q": "Onde baixo o Optometrista Pro?",
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+    }
+   ],
+   "print": null,
+   "gancho": "Receita tem validade. Quem programa o retorno, mantém o paciente.",
+   "palavras": 649
   },
   {
    "slug": "pautta",
@@ -11216,6 +12872,100 @@
    },
    "gancho": "Papel no canteiro molha, rasga e some. Seu orçamento merece morar no celular.",
    "palavras": 463
+  },
+  {
+   "slug": "penaltyroulette",
+   "pacote": "com.penaltyroulette.app",
+   "nome": "Penalty Roulette: Social Game",
+   "nomeCurto": "Penalty Roulette",
+   "funcao": "Social Game",
+   "segmento": "gestao",
+   "segmentoNome": "Finanças e documentos",
+   "categoria": "GAME",
+   "categoriaNome": {
+    "pt": "Jogos",
+    "en": "Games",
+    "es": "Juegos"
+   },
+   "icone": "icons/com.penaltyroulette.app.webp",
+   "play": "https://play.google.com/store/apps/details?id=com.penaltyroulette.app",
+   "privacidade": "https://nespolidigital.github.io/privacy/penaltyroulette.html",
+   "noAppsJson": true,
+   "titulo": "Penalty Roulette: Social Game | App Android grátis — Nespoli Digital",
+   "metaDescricao": "Jogo de festa para adultos (18+): uma roleta sorteia um jogador e um castigo/desafio engraçado; quem não cumpre, bebe (se o grupo ativar o modo bebida). Tem…",
+   "intro": [
+    "Jogo de festa para adultos (18+): uma roleta sorteia um jogador e um castigo/desafio engraçado; quem não cumpre, bebe (se o grupo ativar o modo bebida). Tem ainda a roda do grupo, com os castigos que o próprio grupo cria. Tudo só entre amigos presentes — nada é feito em público nem com desconhecidos, e qualquer um pode pular a vez."
+   ],
+   "publico": "Grupos de amigos em festa/churrasco que querem animar a noite sem repetir o verdade ou desafio de sempre: a roleta decide quem paga o castigo, o nível de intensidade é do grupo e a roda do grupo deixa a brincadeira com a cara da galera — com regras claras de consentimento e opção de pular.",
+   "recursos": [
+    {
+     "t": "245 castigos",
+     "d": "em 5 pacotes (Clássico, Entre amigos, No rolê, Picante e Sem filtro) × 3 níveis de intensidade (Leve, Animado e Pesado)."
+    },
+    {
+     "t": "Roda do grupo",
+     "d": "castigos próprios do grupo entram na roleta."
+    },
+    {
+     "t": "Modo bebida opcional",
+     "d": "quem não cumpre o castigo bebe (goles definidos pelo grupo)."
+    },
+    {
+     "t": null,
+     "d": "2 a 12 jogadores, verificação de idade 18+ ao abrir, regras de consentimento na tela."
+    },
+    {
+     "t": null,
+     "d": "Tema claro/escuro, som e vibração."
+    }
+   ],
+   "dores": [
+    {
+     "problema": "Em brincadeiras de castigo, a escolha manual de quem paga a prenda gera acusações de perseguição e desentendimento.",
+     "solucao": "No Penalty Roulette, a roleta sorteia o jogador e o castigo ou desafio, eliminando qualquer discussão sobre a escolha."
+    },
+    {
+     "problema": "Castigos prontos de fábrica raramente têm a graça das piadas internas de cada grupo de amigos.",
+     "solucao": "A roda do grupo do Penalty Roulette permite criar os próprios castigos, que entram no sorteio da roleta."
+    },
+    {
+     "problema": "Sem uma consequência combinada, os participantes simplesmente recusam os castigos e o jogo perde o sentido.",
+     "solucao": "Quem não cumpre o castigo bebe — apenas se o grupo ativar o modo bebida, que é opcional."
+    },
+    {
+     "problema": "Forçar um participante a cumprir algo que ele não aceita é a forma mais rápida de estragar uma festa.",
+     "solucao": "No Penalty Roulette, qualquer um pode pular a vez, e tudo acontece apenas entre os amigos presentes."
+    }
+   ],
+   "doresFonte": "pesquisa",
+   "gratis": [
+    "Pacotes Clássico e Entre amigos no nível Leve (50 castigos)",
+    "Até 4 castigos próprios na roda do grupo",
+    "Modo bebida e todas as opções da partida",
+    "Banner de anúncio só nas telas internas (Roda do grupo, Ajustes e Sobre — nunca na tela inicial nem na partida)"
+   ],
+   "premium": [
+    "Todos os 5 pacotes e todos os níveis (245 castigos)",
+    "Castigos próprios ilimitados",
+    "Sem anúncios"
+   ],
+   "faq": [
+    {
+     "q": "O Penalty Roulette é grátis?",
+     "a": "Sim. O Penalty Roulette é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Pacotes Clássico e Entre amigos no nível Leve (50 castigos); Até 4 castigos próprios na roda do grupo; Modo bebida e todas as opções da partida. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+    },
+    {
+     "q": "O que o Premium do Penalty Roulette libera?",
+     "a": "Todos os 5 pacotes e todos os níveis (245 castigos); Castigos próprios ilimitados; Sem anúncios."
+    },
+    {
+     "q": "Onde baixo o Penalty Roulette?",
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+    }
+   ],
+   "print": null,
+   "gancho": "A roleta decide: castigo sorteado não tem complô.",
+   "palavras": 504
   },
   {
    "slug": "peritopro",
@@ -11922,6 +13672,100 @@
    "palavras": 300
   },
   {
+   "slug": "pointfingers",
+   "pacote": "com.pointfingers.app",
+   "nome": "Point Fingers: Social Game",
+   "nomeCurto": "Point Fingers",
+   "funcao": "Social Game",
+   "segmento": "gestao",
+   "segmentoNome": "Finanças e documentos",
+   "categoria": "GAME",
+   "categoriaNome": {
+    "pt": "Jogos",
+    "en": "Games",
+    "es": "Juegos"
+   },
+   "icone": "icons/com.pointfingers.app.webp",
+   "play": "https://play.google.com/store/apps/details?id=com.pointfingers.app",
+   "privacidade": "https://nespolidigital.github.io/privacy/pointfingers.html",
+   "noAppsJson": true,
+   "titulo": "Point Fingers: Social Game | App Android grátis — Nespoli Digital",
+   "metaDescricao": "Jogo de festa para adultos (18+): dois jogos de roda em um app só — Eu nunca (quem já fez, se entrega) e Quem é mais provável (todos apontam ao mesmo tempo).…",
+   "intro": [
+    "Jogo de festa para adultos (18+): dois jogos de roda em um app só — Eu nunca (quem já fez, se entrega) e Quem é mais provável (todos apontam ao mesmo tempo). Tem placar opcional, modo bebida opcional e frases próprias da galera. Tudo entre amigos presentes; qualquer um pode pular."
+   ],
+   "publico": null,
+   "recursos": [
+    {
+     "t": "250 cartas",
+     "d": "em 5 pacotes (Clássico, Entre amigos, Rolê, Picante e Sem filtro) × 3 intensidades (Leve, Animado e Ousado), nos dois jogos."
+    },
+    {
+     "t": "Frases próprias",
+     "d": "a galera cria as piadas internas e elas entram no baralho."
+    },
+    {
+     "t": "Placar opcional",
+     "d": "e modo bebida opcional (água e refri também valem)."
+    },
+    {
+     "t": null,
+     "d": "2 a 12 jogadores, verificação de idade 18+ ao abrir."
+    },
+    {
+     "t": null,
+     "d": "Tema claro/escuro e vibração."
+    }
+   ],
+   "dores": [
+    {
+     "problema": "Jogos de roda como \"eu nunca\" dependem da criatividade do grupo e se esgotam em poucas rodadas.",
+     "solucao": "O Point Fingers traz frases prontas para dois jogos de roda: Eu nunca e Quem é mais provável."
+    },
+    {
+     "problema": "No \"quem é mais provável\", votos sequenciais se influenciam e eliminam a espontaneidade que torna o jogo engraçado.",
+     "solucao": "No Point Fingers, todos apontam ao mesmo tempo, e o voto do grupo é revelado de uma vez."
+    },
+    {
+     "problema": "Um único jogo raramente sustenta uma festa inteira sem enjoar os participantes.",
+     "solucao": "O Point Fingers reúne dois jogos completos em um único aplicativo, com frases próprias criadas pelo grupo."
+    },
+    {
+     "problema": "Formatos rígidos de placar e de bebida afastam grupos que preferem jogar apenas pela diversão.",
+     "solucao": "Placar e modo bebida são opcionais no Point Fingers: o grupo define as próprias regras."
+    }
+   ],
+   "doresFonte": "pesquisa",
+   "gratis": [
+    "43 cartas: nível Leve do Clássico (nos dois jogos) e do Entre amigos (só no Eu nunca)",
+    "Até 4 frases próprias",
+    "Placar e modo bebida liberados",
+    "Banner de anúncio só em Ajustes e Sobre (nunca na tela inicial nem na partida)"
+   ],
+   "premium": [
+    "Todos os 5 pacotes e todas as intensidades (250 cartas)",
+    "Frases próprias ilimitadas",
+    "Sem anúncios"
+   ],
+   "faq": [
+    {
+     "q": "O Point Fingers é grátis?",
+     "a": "Sim. O Point Fingers é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: 43 cartas: nível Leve do Clássico (nos dois jogos) e do Entre amigos (só no Eu nunca); Até 4 frases próprias; Placar e modo bebida liberados. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+    },
+    {
+     "q": "O que o Premium do Point Fingers libera?",
+     "a": "Todos os 5 pacotes e todas as intensidades (250 cartas); Frases próprias ilimitadas; Sem anúncios."
+    },
+    {
+     "q": "Onde baixo o Point Fingers?",
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+    }
+   ],
+   "print": null,
+   "gancho": "Frase pronta atrás de frase pronta: o 'eu nunca' não seca mais.",
+   "palavras": 417
+  },
+  {
    "slug": "pomarium",
    "pacote": "com.pomarium.app",
    "nome": "Pomarium: Criação de plantas",
@@ -12024,6 +13868,101 @@
    "print": null,
    "gancho": "Lembrete de rega por planta: cada espécie no seu ritmo, não no seu esquecimento.",
    "palavras": 585
+  },
+  {
+   "slug": "potatoonfire",
+   "pacote": "com.potatoonfire.app",
+   "nome": "Potato on Fire: Social Game",
+   "nomeCurto": "Potato on Fire",
+   "funcao": "Social Game",
+   "segmento": "gestao",
+   "segmentoNome": "Finanças e documentos",
+   "categoria": "GAME",
+   "categoriaNome": {
+    "pt": "Jogos",
+    "en": "Games",
+    "es": "Juegos"
+   },
+   "icone": "icons/com.potatoonfire.app.webp",
+   "play": "https://play.google.com/store/apps/details?id=com.potatoonfire.app",
+   "privacidade": "https://nespolidigital.github.io/privacy/potatoonfire.html",
+   "noAppsJson": true,
+   "titulo": "Potato on Fire: Social Game | App Android grátis — Nespoli Digital",
+   "metaDescricao": "Jogo de festa \"batata quente\" para adultos (18+, com verificação de idade ao abrir): o celular passa de mão em mão com um pavio de tempo aleatório; quando a…",
+   "intro": [
+    "Jogo de festa \"batata quente\" para adultos (18+, com verificação de idade ao abrir): o celular passa de mão em mão com um pavio de tempo aleatório; quando a batata explode, quem está com ela cumpre o desafio sorteado. 229 desafios em 5 pacotes (Clássico, Festa, Casais, Picante, Selvagem) × 3 níveis de intensidade (Aquecimento, Diversão, Ousado), modo rápido ou com placar, desafios próprios criados pelo usuário, modo bebida opcional e tamanhos de pavio. Tudo fica no aparelho, sem conta."
+   ],
+   "publico": null,
+   "recursos": [
+    {
+     "t": null,
+     "d": "Quando a batata explode"
+    },
+    {
+     "t": null,
+     "d": "Modo rápido ou com placar"
+    },
+    {
+     "t": null,
+     "d": "Desafios próprios criados pelo usuário"
+    },
+    {
+     "t": null,
+     "d": "Modo bebida opcional e tamanhos de pavio. Tudo fica no aparelho"
+    },
+    {
+     "t": null,
+     "d": "Sem conta"
+    }
+   ],
+   "dores": [
+    {
+     "problema": "A brincadeira da batata quente tradicional exige uma pessoa controlando a música, que fica de fora do jogo.",
+     "solucao": "No Potato on Fire, o celular passa de mão em mão com um pavio de tempo aleatório; quem estiver com ele quando explodir cumpre o desafio sorteado."
+    },
+    {
+     "problema": "Sem uma consequência para quem perde, a batata quente perde a graça em poucas rodadas.",
+     "solucao": "O jogo traz 229 desafios em 5 pacotes e 3 níveis de intensidade para quem ficar com a batata."
+    },
+    {
+     "problema": "Tempos previsíveis eliminam a tensão que faz a brincadeira funcionar.",
+     "solucao": "O Potato on Fire usa tempo aleatório com tamanhos de pavio configuráveis, em modo rápido ou com placar."
+    },
+    {
+     "problema": "Jogos adultos sem qualquer barreira de idade podem ser abertos por menores sem aviso.",
+     "solucao": "O Potato on Fire tem verificação de idade ao abrir, com todo o conteúdo no aparelho e sem necessidade de conta."
+    }
+   ],
+   "doresFonte": "pesquisa",
+   "gratis": [
+    "Pacotes Clássico e Festa, só no nível 1 (37 de 229 desafios)",
+    "Até 10 desafios próprios",
+    "Modo bebida, modo placar, todos os tamanhos de pavio e backup",
+    "Com anúncios (banner AdMob nas telas de menu, exceto o Início)"
+   ],
+   "premium": [
+    "Pacotes Casais, Picante e Selvagem + níveis 2 e 3 em todos os pacotes",
+    "Desafios próprios ilimitados",
+    "Sem anúncios",
+    "Preços só os da Google Play (sem valor fixo no app); compra validada pelo servidor potatoonfire-server (Render)"
+   ],
+   "faq": [
+    {
+     "q": "O Potato on Fire é grátis?",
+     "a": "Sim. O Potato on Fire é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Pacotes Clássico e Festa, só no nível 1 (37 de 229 desafios); Até 10 desafios próprios; Modo bebida, modo placar, todos os tamanhos de pavio e backup. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+    },
+    {
+     "q": "O que o Premium do Potato on Fire libera?",
+     "a": "Pacotes Casais, Picante e Selvagem + níveis 2 e 3 em todos os pacotes; Desafios próprios ilimitados; Sem anúncios; Preços só os da Google Play (sem valor fixo no app); compra validada pelo servidor potatoonfire-server (Render)."
+    },
+    {
+     "q": "Onde baixo o Potato on Fire?",
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+    }
+   ],
+   "print": null,
+   "gancho": "Pavio aleatório no próprio celular: ninguém fica de fora controlando a música.",
+   "palavras": 468
   },
   {
    "slug": "preludium",
@@ -13056,6 +14995,115 @@
    "palavras": 760
   },
   {
+   "slug": "restaurantefacil",
+   "pacote": "com.restaurantefacil.app",
+   "nome": "Restaurante Fácil: Gestão",
+   "nomeCurto": "Restaurante Fácil",
+   "funcao": "Gestão",
+   "segmento": "gestao",
+   "segmentoNome": "Finanças e documentos",
+   "categoria": "PRODUCTIVITY",
+   "categoriaNome": {
+    "pt": "Produtividade",
+    "en": "Productivity",
+    "es": "Productividad"
+   },
+   "icone": "icons/com.restaurantefacil.app.webp",
+   "play": "https://play.google.com/store/apps/details?id=com.restaurantefacil.app",
+   "privacidade": "https://nespolidigital.github.io/privacy/restaurantefacil.html",
+   "noAppsJson": true,
+   "titulo": "Restaurante Fácil: Gestão | App Android grátis — Nespoli Digital",
+   "metaDescricao": "App de gestão para restaurantes, marmitas e lanchonetes: pedidos, cardápio, cozinha, entregas, planos de marmita, convênios, estoque e caixa no celular. Os…",
+   "intro": [
+    "App de gestão para restaurantes, marmitas e lanchonetes: pedidos, cardápio, cozinha, entregas, planos de marmita, convênios, estoque e caixa no celular. Os dados ficam no aparelho (sem conta nem login); a internet só entra na assinatura Premium, no WhatsApp/mapas quando o usuário toca e no banner do plano grátis."
+   ],
+   "publico": null,
+   "recursos": [
+    {
+     "t": "Pedidos sem limite",
+     "d": "balcão, mesa, retirada e delivery; marmitas por tamanho com adicionais, comida por quilo com tara, bebidas e troco."
+    },
+    {
+     "t": "Cardápio da semana",
+     "d": "com imagem e texto prontos para o WhatsApp."
+    },
+    {
+     "t": "Cozinha",
+     "d": "com tempo decorrido de cada pedido e produção do dia com baixa automática do estoque."
+    },
+    {
+     "t": "Entregas por bairro",
+     "d": "com taxa, rota e acerto dos entregadores."
+    },
+    {
+     "t": "Planos de marmita",
+     "d": "com saldo, pausas e Pix; convênios com fechamento do mês em PDF."
+    },
+    {
+     "t": "Caixa",
+     "d": "com fechamento cego, comprovante e via da cozinha 58/80 mm, resumo de vendas em PDF."
+    },
+    {
+     "t": "Fichas técnicas",
+     "d": "com custo e CMV por prato; estoque de insumos."
+    },
+    {
+     "t": "Backup",
+     "d": "em arquivo, restauração e exclusão de dados pelo próprio app."
+    }
+   ],
+   "dores": [
+    {
+     "problema": "Restaurantes que vendem pelo WhatsApp redigitam o cardápio todos os dias, com erros e itens esquecidos, consumindo o tempo da abertura.",
+     "solucao": "O Restaurante Fácil monta o cardápio da semana com imagem e texto prontos para enviar pelo WhatsApp."
+    },
+    {
+     "problema": "Sem visibilidade do tempo de cada pedido na cozinha, atrasos só são percebidos quando o cliente reclama.",
+     "solucao": "A cozinha do Restaurante Fácil exibe o tempo decorrido de cada pedido, e a produção do dia dá baixa automática no estoque."
+    },
+    {
+     "problema": "Planos de marmita controlados em cadernos geram divergência permanente sobre quantas marmitas cada cliente já consumiu.",
+     "solucao": "Os planos de marmita do Restaurante Fácil controlam saldo e pausas, com pagamento por Pix."
+    },
+    {
+     "problema": "Convênios com empresas exigem fechamento mensal consolidado, e fazê-lo manualmente consome horas e gera erros.",
+     "solucao": "Os convênios do Restaurante Fácil têm fechamento do mês em PDF."
+    }
+   ],
+   "doresFonte": "pesquisa",
+   "gratis": [
+    "Até 20 pratos",
+    "Até 50 clientes",
+    "Até 5 assinantes de plano de marmita",
+    "Até 2 empresas conveniadas",
+    "Até 2 entregadores",
+    "Até 8 bairros com taxa de entrega"
+   ],
+   "premium": [
+    "Cadastros sem limite",
+    "Relatórios completos: pratos mais vendidos, tamanhos de marmita, horários de pico, canais, CMV do período, desempenho de entregadores e bairros",
+    "Planilha CSV: com todos os pedidos",
+    "PDFs com o logotipo do restaurante e sem a linha \"Feito com\""
+   ],
+   "faq": [
+    {
+     "q": "O Restaurante Fácil é grátis?",
+     "a": "Sim. O Restaurante Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Até 20 pratos; Até 50 clientes; Até 5 assinantes de plano de marmita. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+    },
+    {
+     "q": "O que o Premium do Restaurante Fácil libera?",
+     "a": "Cadastros sem limite; Relatórios completos: pratos mais vendidos, tamanhos de marmita, horários de pico, canais, CMV do período, desempenho de entregadores e bairros; Planilha CSV: com todos os pedidos; PDFs com o logotipo do restaurante e sem a linha \"Feito com\"."
+    },
+    {
+     "q": "Onde baixo o Restaurante Fácil?",
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+    }
+   ],
+   "print": null,
+   "gancho": "Cardápio da semana pronto pra enviar: o cliente recebe bonito, todo dia.",
+   "palavras": 494
+  },
+  {
    "slug": "revendafacil",
    "pacote": "com.revendafacil.app",
    "nome": "Revenda Fácil: Gestão",
@@ -13262,6 +15310,115 @@
    },
    "gancho": "Foto de entrada com data e hora: o risco que já existia não é seu.",
    "palavras": 671
+  },
+  {
+   "slug": "segurancapro",
+   "pacote": "com.segurancapro.app",
+   "nome": "Segurança Pro: Gestão",
+   "nomeCurto": "Segurança Pro",
+   "funcao": "Gestão",
+   "segmento": "gestao",
+   "segmentoNome": "Finanças e documentos",
+   "categoria": "PRODUCTIVITY",
+   "categoriaNome": {
+    "pt": "Produtividade",
+    "en": "Productivity",
+    "es": "Productividad"
+   },
+   "icone": "icons/com.segurancapro.app.webp",
+   "play": "https://play.google.com/store/apps/details?id=com.segurancapro.app",
+   "privacidade": "https://nespolidigital.github.io/privacy/segurancapro.html",
+   "noAppsJson": true,
+   "titulo": "Segurança Pro: Gestão | App Android grátis — Nespoli Digital",
+   "metaDescricao": "Segurança Pro: Gestão: app Android grátis da Nespoli Digital.",
+   "intro": [],
+   "publico": "Vigilantes, porteiros, supervisores e empresas de segurança patrimonial e facilities que controlam rondas e portaria em postos fixos (condomínios, empresas, obras).",
+   "recursos": [
+    {
+     "t": "Posto de serviço",
+     "d": "tela inicial com próxima ronda, visitantes no local e última passagem de turno."
+    },
+    {
+     "t": "Rondas com QR Code",
+     "d": "rotas com pontos de ronda; o vigilante lê o QR impresso de cada ponto (pelo seletor/galeria), com horário previsto, tolerância e alerta de atraso."
+    },
+    {
+     "t": "Ocorrências",
+     "d": "registro com fotos, tipo, gravidade e descrição."
+    },
+    {
+     "t": "Portaria/Acessos",
+     "d": "entrada e saída de visitantes e veículos, com foto e documento."
+    },
+    {
+     "t": "Passagem de turno",
+     "d": "checklist de passagem (viatura, armamento, chaves, rádio etc.) com assinatura de quem sai e de quem entra."
+    },
+    {
+     "t": "Escalas",
+     "d": "turnos da equipe por posto."
+    },
+    {
+     "t": "Relatórios",
+     "d": "relatório diário, fluxo de visitantes e gráficos, exportáveis em PDF."
+    },
+    {
+     "t": "Equipe com perfis e PIN",
+     "d": "Supervisor, Vigilante e Porteiro, cada um com seu PIN."
+    }
+   ],
+   "dores": [
+    {
+     "problema": "Empresas de vigilância não têm como comprovar aos clientes que as rondas foram realmente executadas nos horários previstos.",
+     "solucao": "As rondas do Segurança Pro usam QR Code nos pontos da rota, lidos pelo vigilante a cada passagem, com horário previsto, tolerância e alerta de atraso."
+    },
+    {
+     "problema": "Passagens de turno verbais perdem ocorrências e informações críticas entre equipes de vigilância.",
+     "solucao": "O posto de serviço do Segurança Pro exibe próxima ronda, visitantes no local e a última passagem de turno."
+    },
+    {
+     "problema": "Ocorrências registradas em livros físicos de portaria se perdem e não geram histórico consultável do local.",
+     "solucao": "As ocorrências do Segurança Pro têm fotos, tipo, gravidade e descrição, protegidas por PIN por usuário."
+    },
+    {
+     "problema": "Postos de serviço em locais sem conectividade não podem depender de sistemas online de gestão.",
+     "solucao": "O Segurança Pro é 100% offline, com todos os dados guardados no aparelho."
+    }
+   ],
+   "doresFonte": "pesquisa",
+   "gratis": [
+    "1 posto",
+    "1 rota de ronda",
+    "3 pontos por rota (era 6)",
+    "2 usuários ativos (era 3)",
+    "PDFs com a linha \"Feito com Segurança Pro\" no rodapé",
+    "Anúncios discretos (banner) só para o Supervisor, em Relatórios, Escalas e Postos"
+   ],
+   "premium": [
+    "Postos, rotas, pontos e usuários sem limite",
+    "Veículos na portaria",
+    "Escalas da equipe",
+    "Gráficos nos relatórios",
+    "Logo da empresa nos PDFs (e sem a linha \"Feito com Segurança Pro\")",
+    "Lembretes automáticos de ronda"
+   ],
+   "faq": [
+    {
+     "q": "O Segurança Pro é grátis?",
+     "a": "Sim. O Segurança Pro é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: 1 posto; 1 rota de ronda; 3 pontos por rota (era 6). Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+    },
+    {
+     "q": "O que o Premium do Segurança Pro libera?",
+     "a": "Postos, rotas, pontos e usuários sem limite; Veículos na portaria; Escalas da equipe; Gráficos nos relatórios."
+    },
+    {
+     "q": "Onde baixo o Segurança Pro?",
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+    }
+   ],
+   "print": null,
+   "gancho": "Ronda com leitura de QR no ponto: a prova da ronda é o registro, não a palavra.",
+   "palavras": 450
   },
   {
    "slug": "serralheriafacil",
@@ -13476,6 +15633,202 @@
    "print": null,
    "gancho": "Ocorrência com foto e linha do tempo: o 'eu avisei' vira registro.",
    "palavras": 641
+  },
+  {
+   "slug": "soldadorpro",
+   "pacote": "com.soldadorpro.app",
+   "nome": "Soldador Pro: Gestão",
+   "nomeCurto": "Soldador Pro",
+   "funcao": "Gestão",
+   "segmento": "gestao",
+   "segmentoNome": "Finanças e documentos",
+   "categoria": "PRODUCTIVITY",
+   "categoriaNome": {
+    "pt": "Produtividade",
+    "en": "Productivity",
+    "es": "Productividad"
+   },
+   "icone": "icons/com.soldadorpro.app.webp",
+   "play": "https://play.google.com/store/apps/details?id=com.soldadorpro.app",
+   "privacidade": "https://nespolidigital.github.io/privacy/soldadorpro.html",
+   "noAppsJson": true,
+   "titulo": "Soldador Pro: Gestão | App Android grátis — Nespoli Digital",
+   "metaDescricao": "App de gestão para soldadores e serralherias: orçamentos, ordens de serviço, estoque de materiais e financeiro no celular, sem internet — os dados ficam no…",
+   "intro": [
+    "App de gestão para soldadores e serralherias: orçamentos, ordens de serviço, estoque de materiais e financeiro no celular, sem internet — os dados ficam no aparelho. Foi o app-modelo das fichas da Nespoli Digital no Play Console."
+   ],
+   "publico": null,
+   "recursos": [
+    {
+     "t": "Orçamentos e OS",
+     "d": "orçamento com itens, desconto e Pix; ao aprovar, vira ordem de serviço numerada (sem duplicar com toque duplo), com parcelas e recebimento."
+    },
+    {
+     "t": "PDFs profissionais",
+     "d": "orçamento e OS em PDF para mandar ao cliente, com assinatura."
+    },
+    {
+     "t": "Calculadoras",
+     "d": "material, peso de aço e plano de corte (cutting) para aproveitar chapas e tubos."
+    },
+    {
+     "t": "Premium adiciona",
+     "d": "projetos com croquis, serviço de campo, agenda com lembretes, estoque com fornecedores e pedidos de compra (recebimento soma as linhas e devolve material ao excluir OS), equipe, relatórios completos e CSV, PDF com a logo da oficina."
+    },
+    {
+     "t": "Segurança",
+     "d": "PIN de acesso (com \"esqueci o PIN\" que apaga os dados), backup em arquivo com restauração em transação e exclusão de dados."
+    }
+   ],
+   "dores": [
+    {
+     "problema": "Quando o orçamento aprovado é redigitado para virar ordem de serviço, valores e itens divergem, e a execução começa sobre um documento diferente do que o cliente aprovou.",
+     "solucao": "No Soldador Pro, o orçamento aprovado vira ordem de serviço numerada com um toque, mantendo itens, parcelas e recebimento."
+    },
+    {
+     "problema": "O corte de chapas e tubos sem planejamento desperdiça material em praticamente todos os serviços de soldagem e serralheria.",
+     "solucao": "O plano de corte e as calculadoras de material e peso de aço do Soldador Pro são gratuitos e ilimitados, para planejar antes de cortar."
+    },
+    {
+     "problema": "Medidas anotadas em papel durante serviços de campo se perdem ou ficam ilegíveis, obrigando o soldador a voltar ao local para medir novamente.",
+     "solucao": "No Premium, o Soldador Pro oferece projetos com croquis e o modo de serviço de campo para organizar medidas e desenhos no local."
+    },
+    {
+     "problema": "Em galpões e obras sem internet, aplicativos que dependem de conexão simplesmente não funcionam, e o profissional volta ao papel.",
+     "solucao": "O Soldador Pro funciona totalmente sem internet, com dados no aparelho, backup em arquivo com restauração e proteção por PIN."
+    }
+   ],
+   "doresFonte": "pesquisa",
+   "gratis": [
+    "Até 3 orçamentos novos por mês",
+    "Até 3 OS novas por mês (inclui as geradas ao aprovar orçamento)",
+    "Sempre grátis: clientes sem limite, calculadoras e plano de corte, fotos e assinatura, PDFs (com a linha \"Feito com Soldador Pro\"), PIN, backup e exclusão de dados.",
+    "Anúncio discreto (banner) só em listas seguras — nunca em formulários, calculadoras ou no PDF."
+   ],
+   "premium": [
+    "Orçamentos e OS ilimitados",
+    "Projetos com croquis e serviço de campo",
+    "Agenda com lembretes",
+    "Estoque, fornecedores e pedidos de compra",
+    "Equipe e qualificações",
+    "Relatórios completos e exportação em CSV"
+   ],
+   "faq": [
+    {
+     "q": "O Soldador Pro é grátis?",
+     "a": "Sim. O Soldador Pro é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Até 3 orçamentos novos por mês; Até 3 OS novas por mês (inclui as geradas ao aprovar orçamento); Sempre grátis: clientes sem limite, calculadoras e plano de corte, fotos e assinatura, PDFs (com a linha \"Feito com Soldador Pro\"), PIN, backup e exclusão de dados.. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+    },
+    {
+     "q": "O que o Premium do Soldador Pro libera?",
+     "a": "Orçamentos e OS ilimitados; Projetos com croquis e serviço de campo; Agenda com lembretes; Estoque, fornecedores e pedidos de compra."
+    },
+    {
+     "q": "Onde baixo o Soldador Pro?",
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+    }
+   ],
+   "print": null,
+   "gancho": "Orçamento aprovado vira OS com um toque. Sem redigitar, sem divergir.",
+   "palavras": 561
+  },
+  {
+   "slug": "spicelevels",
+   "pacote": "com.spicelevels.app",
+   "nome": "Spice Levels: Social Game",
+   "nomeCurto": "Spice Levels",
+   "funcao": "Social Game",
+   "segmento": "gestao",
+   "segmentoNome": "Finanças e documentos",
+   "categoria": "GAME",
+   "categoriaNome": {
+    "pt": "Jogos",
+    "en": "Games",
+    "es": "Juegos"
+   },
+   "icone": "icons/com.spicelevels.app.webp",
+   "play": "https://play.google.com/store/apps/details?id=com.spicelevels.app",
+   "privacidade": "https://nespolidigital.github.io/privacy/spicelevels.html",
+   "noAppsJson": true,
+   "titulo": "Spice Levels: Social Game | App Android grátis — Nespoli Digital",
+   "metaDescricao": "Jogo romântico para casais adultos (18+, com verificação de idade ao abrir): duas pessoas se revezam em cartas de pergunta, desafio ou \"juntos\", em 3 níveis…",
+   "intro": [
+    "Jogo romântico para casais adultos (18+, com verificação de idade ao abrir): duas pessoas se revezam em cartas de pergunta, desafio ou \"juntos\", em 3 níveis que vão esquentando (Morno, Quente e Pegando fogo), com subida de nível só quando os dois topam. 251 cartas em 5 pacotes (Clássico, Diversão a dois, Conexão, Picante, Ousado), cartas próprias (com lista de termos explícitos bloqueados) e cronômetro em algumas cartas. Consentimento em primeiro lugar: toque sempre opcional, \"Pular\" e \"Mais leve\" em todas as cartas. Sem modo bebida. Tudo fica no aparelho, sem conta."
+   ],
+   "publico": null,
+   "recursos": [
+    {
+     "t": null,
+     "d": "Jogo romântico para casais adultos (18+, com verificação de idade ao abrir): duas pessoas se revezam em cartas de pergunta"
+    },
+    {
+     "t": null,
+     "d": "Desafio ou \"juntos\""
+    },
+    {
+     "t": null,
+     "d": "Em 3 níveis que vão esquentando (Morno, Quente e Pegando fogo)"
+    },
+    {
+     "t": null,
+     "d": "Subida de nível só quando os dois topam. 251 cartas em 5 pacotes (Clássico, Diversão a dois, Conexão, Picante, Ousado)"
+    },
+    {
+     "t": null,
+     "d": "\"Pular\" e \"Mais leve\" em todas as cartas. Sem modo bebida. Tudo fica no aparelho"
+    },
+    {
+     "t": null,
+     "d": "Sem conta"
+    }
+   ],
+   "dores": [
+    {
+     "problema": "Muitos casais querem sair da rotina, mas a iniciativa de propor algo novo gera constrangimento e acaba nunca acontecendo.",
+     "solucao": "No Spice Levels, cartas sorteadas de pergunta, desafio ou \"juntos\" conduzem o jogo, retirando o peso da iniciativa de qualquer um dos dois."
+    },
+    {
+     "problema": "Diferenças de ritmo entre os parceiros fazem jogos de casal avançarem rápido demais para um dos dois, encerrando a experiência.",
+     "solucao": "Os 3 níveis — Morno, Quente e Pegando fogo — só avançam quando ambos concordam com a subida."
+    },
+    {
+     "problema": "Sem mecanismos claros de recusa, cartas indesejadas geram pressão e desconforto em jogos para casais.",
+     "solucao": "Todas as cartas do Spice Levels têm as opções \"Pular\" e \"Mais leve\", e o toque é sempre opcional."
+    },
+    {
+     "problema": "Jogos de casal com conteúdo e dados em nuvem levantam uma preocupação legítima de privacidade.",
+     "solucao": "O Spice Levels funciona inteiramente no aparelho, sem conta, com 251 cartas em 5 pacotes de temas diferentes."
+    }
+   ],
+   "doresFonte": "pesquisa",
+   "gratis": [
+    "Pacotes Clássico e Diversão a dois, só no nível 1 (39 de 251 cartas)",
+    "Até 10 cartas próprias",
+    "Todas as opções da partida e backup",
+    "Com anúncios (banner AdMob nas telas de menu, exceto o Início)"
+   ],
+   "premium": [
+    "Pacotes Conexão, Picante e Ousado + níveis 2 e 3 em todos os pacotes",
+    "Cartas próprias ilimitadas",
+    "Sem anúncios",
+    "Preços só os da Google Play (sem valor fixo no app); compra validada pelo servidor spicelevels-server (Render)"
+   ],
+   "faq": [
+    {
+     "q": "O Spice Levels é grátis?",
+     "a": "Sim. O Spice Levels é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Pacotes Clássico e Diversão a dois, só no nível 1 (39 de 251 cartas); Até 10 cartas próprias; Todas as opções da partida e backup. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+    },
+    {
+     "q": "O que o Premium do Spice Levels libera?",
+     "a": "Pacotes Conexão, Picante e Ousado + níveis 2 e 3 em todos os pacotes; Cartas próprias ilimitadas; Sem anúncios; Preços só os da Google Play (sem valor fixo no app); compra validada pelo servidor spicelevels-server (Render)."
+    },
+    {
+     "q": "Onde baixo o Spice Levels?",
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+    }
+   ],
+   "print": null,
+   "gancho": "A carta propõe, vocês só jogam: sair da rotina sem o constrangimento de pedir.",
+   "palavras": 521
   },
   {
    "slug": "sporteo",
@@ -13805,6 +16158,107 @@
    "palavras": 493
   },
   {
+   "slug": "transporteescolarfacil",
+   "pacote": "com.transporteescolarfacil.app",
+   "nome": "Transporte Escolar Fácil",
+   "nomeCurto": "Transporte Escolar Fácil",
+   "funcao": "",
+   "segmento": "gestao",
+   "segmentoNome": "Finanças e documentos",
+   "categoria": "BUSINESS",
+   "categoriaNome": {
+    "pt": "Negócios",
+    "en": "Business",
+    "es": "Negocios"
+   },
+   "icone": "icons/com.transporteescolarfacil.app.webp",
+   "play": "https://play.google.com/store/apps/details?id=com.transporteescolarfacil.app",
+   "privacidade": "https://nespolidigital.github.io/privacy/transporteescolarfacil.html",
+   "noAppsJson": true,
+   "titulo": "Transporte Escolar Fácil | App Android grátis — Nespoli Digital",
+   "metaDescricao": "App de gestão offline para o transportador escolar autônomo (vans e ônibus escolares). Organiza alunos, rotas, chamada a bordo, avisos aos pais e cobranças…",
+   "intro": [
+    "App de gestão offline para o transportador escolar autônomo (vans e ônibus escolares). Organiza alunos, rotas, chamada a bordo, avisos aos pais e cobranças direto no celular — os dados ficam no aparelho."
+   ],
+   "publico": "Tios e tias de van escolar que controlam alunos e mensalidades no caderno ou no WhatsApp: chamada no papel que se perde, pai que não sabe se a criança embarcou, mensalidade sem controle de quem pagou, documento da van vencendo sem aviso, rematrícula feita na correria.",
+   "recursos": [
+    {
+     "t": "Alunos e responsáveis",
+     "d": ", com escolas, séries e endereços."
+    },
+    {
+     "t": "Rotas",
+     "d": "por turno com a ordem das paradas."
+    },
+    {
+     "t": "Chamada a bordo",
+     "d": "(embarque/desembarque) e avisos aos pais."
+    },
+    {
+     "t": "Cobranças",
+     "d": "com Pix e recibo, ocorrências e emergência."
+    },
+    {
+     "t": "Veículo",
+     "d": "documentos, abastecimento e manutenção."
+    },
+    {
+     "t": "Backup com senha",
+     "d": "e exclusão dos dados."
+    }
+   ],
+   "dores": [
+    {
+     "problema": "Pais de alunos ligam e mandam mensagens diariamente para confirmar o embarque dos filhos, interrompendo o transportador durante o trajeto.",
+     "solucao": "O Transporte Escolar Fácil faz a chamada a bordo, com embarque e desembarque registrados, e organiza os avisos aos pais."
+    },
+    {
+     "problema": "Rotas de transporte escolar mudam com frequência — alunos novos, endereços novos — e a ordem das paradas improvisada gera atrasos e crianças esperando.",
+     "solucao": "As rotas por turno do Transporte Escolar Fácil definem a ordem das paradas a partir dos alunos, escolas e endereços cadastrados."
+    },
+    {
+     "problema": "Mensalidades de dezenas de famílias controladas informalmente fazem pagamentos e atrasos escaparem do controle do transportador.",
+     "solucao": "As cobranças do Transporte Escolar Fácil são feitas com Pix e recibo, organizadas por aluno."
+    },
+    {
+     "problema": "Ocorrências durante o trajeto sem registro deixam o transportador sem documentação diante de qualquer questionamento dos pais ou da escola.",
+     "solucao": "O Transporte Escolar Fácil registra ocorrências e informações de emergência vinculadas ao cadastro de cada aluno."
+    }
+   ],
+   "doresFonte": "pesquisa",
+   "gratis": [
+    "Até 4 alunos ativos (pausados e arquivados não contam)",
+    "Até 2 rotas e 1 veículo",
+    "Sempre grátis: chamada a bordo, avisos aos pais e emergência, ocorrências, cobranças com Pix e recibo, documentos do veículo, abastecimento e manutenção, backup com senha e exclusão dos dados.",
+    "Anúncio discreto (banner) só em Ajuda, Vitrine e Relatórios (agregado) — nunca nas telas com dados das crianças, na tela inicial ou em Ajustes/Premium."
+   ],
+   "premium": [
+    "Alunos, rotas e veículos sem limite",
+    "Equipe e escalas (monitora e motorista reserva)",
+    "Contratos e termos com assinatura na tela",
+    "Relatórios completos e planilha CSV",
+    "Vitrine com cartões para divulgar o serviço",
+    "Fechamento do ano letivo e rematrícula"
+   ],
+   "faq": [
+    {
+     "q": "O Transporte Escolar Fácil é grátis?",
+     "a": "Sim. O Transporte Escolar Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Até 4 alunos ativos (pausados e arquivados não contam); Até 2 rotas e 1 veículo; Sempre grátis: chamada a bordo, avisos aos pais e emergência, ocorrências, cobranças com Pix e recibo, documentos do veículo, abastecimento e manutenção, backup com senha e exclusão dos dados.. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+    },
+    {
+     "q": "O que o Premium do Transporte Escolar Fácil libera?",
+     "a": "Alunos, rotas e veículos sem limite; Equipe e escalas (monitora e motorista reserva); Contratos e termos com assinatura na tela; Relatórios completos e planilha CSV."
+    },
+    {
+     "q": "Onde baixo o Transporte Escolar Fácil?",
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+    }
+   ],
+   "print": null,
+   "gancho": "Chamada a bordo + aviso aos pais: segurança da criança e telefone em paz.",
+   "palavras": 533
+  },
+  {
    "slug": "fitmap",
    "pacote": "com.fitmap.app",
    "nome": "Treino Fácil: Academia e Casa",
@@ -13907,6 +16361,106 @@
    "print": null,
    "gancho": "Ficha de treino montada antes de sair de casa: academia sem improviso.",
    "palavras": 508
+  },
+  {
+   "slug": "vetfacil",
+   "pacote": "com.vetfacil.app",
+   "nome": "Vet Fácil: Gestão",
+   "nomeCurto": "Vet Fácil",
+   "funcao": "Gestão",
+   "segmento": "gestao",
+   "segmentoNome": "Finanças e documentos",
+   "categoria": "PRODUCTIVITY",
+   "categoriaNome": {
+    "pt": "Produtividade",
+    "en": "Productivity",
+    "es": "Productividad"
+   },
+   "icone": "icons/com.vetfacil.app.webp",
+   "play": "https://play.google.com/store/apps/details?id=com.vetfacil.app",
+   "privacidade": "https://nespolidigital.github.io/privacy/vetfacil.html",
+   "noAppsJson": true,
+   "titulo": "Vet Fácil: Gestão | App Android grátis — Nespoli Digital",
+   "metaDescricao": "App de gestão veterinária offline para clínicas, pet shops com consultório e veterinários autônomos. Prontuário, agenda, doses, internação, estoque e…",
+   "intro": [
+    "App de gestão veterinária offline para clínicas, pet shops com consultório e veterinários autônomos. Prontuário, agenda, doses, internação, estoque e financeiro no celular, sem internet — os dados ficam no aparelho."
+   ],
+   "publico": null,
+   "recursos": [
+    {
+     "t": "Pacientes e tutores",
+     "d": "cadastro com foto, peso (com histórico e aviso de peso desatualizado), alergias e prontuário completo."
+    },
+    {
+     "t": "Consultas, vacinas e exames",
+     "d": "registro clínico, reforços de vacina com lembretes (recalls) e devolução de dose ao estoque ao excluir uma vacina."
+    },
+    {
+     "t": "Calculadora de dose",
+     "d": "dose exata por peso e concentração, volume em mL ou comprimidos (com dose efetiva e desvio), texto pronto para a receita em pt-BR."
+    },
+    {
+     "t": "Documentos em PDF",
+     "d": "receitas, atestados, termos e cartão QR do paciente, compartilhados pelo aparelho."
+    },
+    {
+     "t": "Premium adiciona",
+     "d": "internação com diárias, cirurgias, hotel, banho e tosa, pacotes de sessões, estoque com lotes e estorno, equipe e comissões, financeiro completo com relatórios e CSV, QR Code Pix e PDF com a logo da clínica."
+    },
+    {
+     "t": "Segurança",
+     "d": "bloqueio por PIN (trava ao sair do app), backup em arquivo com senha e restauração com Desfazer, exclusão de dados em cascata (LGPD)."
+    }
+   ],
+   "dores": [
+    {
+     "problema": "O cálculo de doses de medicamentos por peso é uma das operações mais críticas da clínica veterinária: feito às pressas e de cabeça, um erro pode ser fatal para o paciente.",
+     "solucao": "A calculadora de dose do Vet Fácil calcula a dose exata por peso e concentração, em mililitros ou comprimidos, com dose efetiva e desvio, e gera o texto pronto para a receita."
+    },
+    {
+     "problema": "Reforços de vacina vencidos sem lembrete deixam animais desprotegidos e fazem a clínica perder consultas que já estavam praticamente garantidas.",
+     "solucao": "O Vet Fácil envia lembretes de reforços de vacina (recalls) e devolve automaticamente a dose ao estoque quando uma vacina é excluída."
+    },
+    {
+     "problema": "Dosar um animal com base em um peso antigo pode subdosar ou superdosar o tratamento, porque o peso de cães e gatos muda com o tempo.",
+     "solucao": "O cadastro do Vet Fácil mantém histórico de peso com aviso de peso desatualizado, além de alergias e prontuário completo."
+    },
+    {
+     "problema": "Clínicas com internet instável não podem depender de sistemas online para acessar prontuários durante o atendimento.",
+     "solucao": "O Vet Fácil é totalmente offline, com dados no aparelho, bloqueio por PIN e backup em arquivo com senha."
+    }
+   ],
+   "doresFonte": "pesquisa",
+   "gratis": [
+    "Até 5 pacientes ativos",
+    "Até 10 consultas novas por mês",
+    "Sempre grátis: tutores, prontuário, vacinas, exames, calculadora de dose, receitas/atestados/termos em PDF (com a linha \"Feito com Vet Fácil\"), PIN, backup e exclusão de dados.",
+    "Anúncio discreto (banner) só nas listas de Pacientes e Agenda — nunca no atendimento, prontuário, formulários ou calculadoras."
+   ],
+   "premium": [
+    "Pacientes e consultas ilimitados",
+    "Internação, cirurgias, hotel e banho e tosa",
+    "Pacotes, estoque com lotes/validade/estorno, equipe e comissões",
+    "Financeiro completo, relatórios e planilhas CSV",
+    "Lembretes de reforço de vacina, PDF com a logo da clínica e sem a linha do app, QR Code Pix"
+   ],
+   "faq": [
+    {
+     "q": "O Vet Fácil é grátis?",
+     "a": "Sim. O Vet Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Até 5 pacientes ativos; Até 10 consultas novas por mês; Sempre grátis: tutores, prontuário, vacinas, exames, calculadora de dose, receitas/atestados/termos em PDF (com a linha \"Feito com Vet Fácil\"), PIN, backup e exclusão de dados.. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+    },
+    {
+     "q": "O que o Premium do Vet Fácil libera?",
+     "a": "Pacientes e consultas ilimitados; Internação, cirurgias, hotel e banho e tosa; Pacotes, estoque com lotes/validade/estorno, equipe e comissões; Financeiro completo, relatórios e planilhas CSV."
+    },
+    {
+     "q": "Onde baixo o Vet Fácil?",
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+    }
+   ],
+   "print": null,
+   "gancho": "Dose calculada por peso e concentração, com o texto da receita pronto. Segurança em segundos.",
+   "palavras": 592
   },
   {
    "slug": "vexio",
@@ -14220,390 +16774,6 @@
    "print": null,
    "gancho": "Vistoria com foto numerada por item: a entrada bem feita defende a saída.",
    "palavras": 561
-  },
-  {
-   "slug": "challengecards",
-   "pacote": "com.challengecards.app",
-   "nome": "Challenge Cards: Social Game",
-   "nomeCurto": "Challenge Cards",
-   "funcao": "Social Game",
-   "segmento": null,
-   "segmentoNome": "Jogos",
-   "categoria": "GAME",
-   "categoriaNome": {
-    "pt": "Jogos",
-    "en": "Games",
-    "es": "Juegos"
-   },
-   "icone": null,
-   "play": "https://play.google.com/store/apps/details?id=com.challengecards.app",
-   "privacidade": "https://nespolidigital.github.io/privacy/challengecards.html",
-   "noAppsJson": false,
-   "titulo": "Challenge Cards: Social Game | App Android grátis — Nespoli Digital",
-   "metaDescricao": "baralho digital de verdades, desafios e ações para festas entre adultos (18+): 240 cartas em 4 pacotes (Clássico, Festa, Profundo e Picante) e 3 níveis de…",
-   "intro": [
-    "baralho digital de verdades, desafios e ações para festas entre adultos (18+): 240 cartas em 4 pacotes (Clássico, Festa, Profundo e Picante) e 3 níveis de intensidade (Aquecimento, Diversão e Ousado), cartas próprias criadas pelo usuário, modo bebida (goles opcionais), cronômetro, jogadores nomeados e backup em arquivo. Offline, sem conta: dados só no aparelho. Em 3 idiomas (pt/en/es).",
-    "Baralho digital de verdades, desafios e ações para animar festas e encontros entre adultos (18+): basta juntar a galera, passar o celular e deixar as cartas comandarem a rodada."
-   ],
-   "publico": "grupos de amigos em festas e encontros (18+).",
-   "recursos": [
-    {
-     "t": null,
-     "d": "Baralho digital de verdades"
-    },
-    {
-     "t": null,
-     "d": "Cartas próprias criadas pelo usuário"
-    },
-    {
-     "t": null,
-     "d": "Modo bebida (goles opcionais)"
-    },
-    {
-     "t": null,
-     "d": "Cronômetro"
-    },
-    {
-     "t": null,
-     "d": "Jogadores nomeados e backup em arquivo. Offline"
-    },
-    {
-     "t": null,
-     "d": "Sem conta: dados só no aparelho. Em 3 idiomas (pt/en/es)"
-    }
-   ],
-   "dores": [
-    {
-     "problema": "O verdade ou desafio tradicional se esgota rápido porque os grupos repetem sempre as mesmas perguntas e desafios improvisados.",
-     "solucao": "O Challenge Cards traz 240 cartas de verdades, desafios e ações em 4 pacotes temáticos."
-    },
-    {
-     "problema": "Jogos de festa de intensidade fixa não acompanham a evolução natural da noite, que começa leve e pode esquentar.",
-     "solucao": "Os 3 níveis de intensidade — Aquecimento, Diversão e Ousado — permitem ajustar a partida ao momento do grupo."
-    },
-    {
-     "problema": "Desafios sem limite de tempo quebram o ritmo da brincadeira e fazem o grupo perder o interesse.",
-     "solucao": "O Challenge Cards tem cronômetro nas cartas e jogadores nomeados por turno."
-    },
-    {
-     "problema": "Em jogos de festa, o desrespeito aos limites individuais é o que mais rápido estraga a experiência de alguém.",
-     "solucao": "As opções da partida do Challenge Cards permitem jogar sem contato físico, adaptando o jogo ao grupo."
-    }
-   ],
-   "doresFonte": "pesquisa",
-   "gratis": [
-    "Pacotes Clássico e Festa no nível 1 (45 cartas)",
-    "Até 10 cartas próprias",
-    "Modo bebida, todas as opções da partida (sem contato físico, cronômetro etc.) e backup",
-    "Com anúncios (banner em Minhas cartas, Ajustes, Sobre e Privacidade; nunca na tela inicial nem na partida)"
-   ],
-   "premium": [
-    "Assinatura challengecards_premium (planos básicos monthly e yearly, sem teste grátis)",
-    "Preços do app: R$ 3,99/mês e R$ 39,99/ano: (conferir os base plans ativos na subida)",
-    "Pacotes Profundo e Picante completos",
-    "Níveis 2 e 3: em todos os pacotes (240 cartas)",
-    "Cartas próprias ilimitadas",
-    "Sem anúncios"
-   ],
-   "faq": [
-    {
-     "q": "O Challenge Cards é grátis?",
-     "a": "Sim. O Challenge Cards é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Pacotes Clássico e Festa no nível 1 (45 cartas); Até 10 cartas próprias; Modo bebida, todas as opções da partida (sem contato físico, cronômetro etc.) e backup. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
-    },
-    {
-     "q": "O que o Premium do Challenge Cards libera?",
-     "a": "Assinatura challengecards_premium (planos básicos monthly e yearly, sem teste grátis); Preços do app: R$ 3,99/mês e R$ 39,99/ano: (conferir os base plans ativos na subida); Pacotes Profundo e Picante completos; Níveis 2 e 3: em todos os pacotes (240 cartas)."
-    },
-    {
-     "q": "Onde baixo o Challenge Cards?",
-     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
-    }
-   ],
-   "print": null,
-   "gancho": "240 cartas depois, 'as mesmas perguntas de sempre' acabaram.",
-   "palavras": 497
-  },
-  {
-   "slug": "penaltyroulette",
-   "pacote": "com.penaltyroulette.app",
-   "nome": "Penalty Roulette",
-   "nomeCurto": "Penalty Roulette",
-   "funcao": "",
-   "segmento": null,
-   "segmentoNome": "Jogos",
-   "categoria": "GAME",
-   "categoriaNome": {
-    "pt": "Jogos",
-    "en": "Games",
-    "es": "Juegos"
-   },
-   "icone": null,
-   "play": "https://play.google.com/store/apps/details?id=com.penaltyroulette.app",
-   "privacidade": "https://nespolidigital.github.io/privacy/penaltyroulette.html",
-   "noAppsJson": false,
-   "titulo": "Penalty Roulette | App Android grátis — Nespoli Digital",
-   "metaDescricao": "Jogo de festa para adultos (18+): uma roleta sorteia um jogador e um castigo/desafio engraçado; quem não cumpre, bebe (se o grupo ativar o modo bebida). Tem…",
-   "intro": [
-    "Jogo de festa para adultos (18+): uma roleta sorteia um jogador e um castigo/desafio engraçado; quem não cumpre, bebe (se o grupo ativar o modo bebida). Tem ainda a roda do grupo, com os castigos que o próprio grupo cria. Tudo só entre amigos presentes — nada é feito em público nem com desconhecidos, e qualquer um pode pular a vez."
-   ],
-   "publico": "Grupos de amigos em festa/churrasco que querem animar a noite sem repetir o verdade ou desafio de sempre: a roleta decide quem paga o castigo, o nível de intensidade é do grupo e a roda do grupo deixa a brincadeira com a cara da galera — com regras claras de consentimento e opção de pular.",
-   "recursos": [
-    {
-     "t": "245 castigos",
-     "d": "em 5 pacotes (Clássico, Entre amigos, No rolê, Picante e Sem filtro) × 3 níveis de intensidade (Leve, Animado e Pesado)."
-    },
-    {
-     "t": "Roda do grupo",
-     "d": "castigos próprios do grupo entram na roleta."
-    },
-    {
-     "t": "Modo bebida opcional",
-     "d": "quem não cumpre o castigo bebe (goles definidos pelo grupo)."
-    },
-    {
-     "t": null,
-     "d": "2 a 12 jogadores, verificação de idade 18+ ao abrir, regras de consentimento na tela."
-    },
-    {
-     "t": null,
-     "d": "Tema claro/escuro, som e vibração."
-    }
-   ],
-   "dores": [
-    {
-     "problema": "Em brincadeiras de castigo, a escolha manual de quem paga a prenda gera acusações de perseguição e desentendimento.",
-     "solucao": "No Penalty Roulette, a roleta sorteia o jogador e o castigo ou desafio, eliminando qualquer discussão sobre a escolha."
-    },
-    {
-     "problema": "Castigos prontos de fábrica raramente têm a graça das piadas internas de cada grupo de amigos.",
-     "solucao": "A roda do grupo do Penalty Roulette permite criar os próprios castigos, que entram no sorteio da roleta."
-    },
-    {
-     "problema": "Sem uma consequência combinada, os participantes simplesmente recusam os castigos e o jogo perde o sentido.",
-     "solucao": "Quem não cumpre o castigo bebe — apenas se o grupo ativar o modo bebida, que é opcional."
-    },
-    {
-     "problema": "Forçar um participante a cumprir algo que ele não aceita é a forma mais rápida de estragar uma festa.",
-     "solucao": "No Penalty Roulette, qualquer um pode pular a vez, e tudo acontece apenas entre os amigos presentes."
-    }
-   ],
-   "doresFonte": "pesquisa",
-   "gratis": [
-    "Pacotes Clássico e Entre amigos no nível Leve (50 castigos)",
-    "Até 4 castigos próprios na roda do grupo",
-    "Modo bebida e todas as opções da partida",
-    "Banner de anúncio só nas telas internas (Roda do grupo, Ajustes e Sobre — nunca na tela inicial nem na partida)"
-   ],
-   "premium": [
-    "Todos os 5 pacotes e todos os níveis (245 castigos)",
-    "Castigos próprios ilimitados",
-    "Sem anúncios"
-   ],
-   "faq": [
-    {
-     "q": "O Penalty Roulette é grátis?",
-     "a": "Sim. O Penalty Roulette é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Pacotes Clássico e Entre amigos no nível Leve (50 castigos); Até 4 castigos próprios na roda do grupo; Modo bebida e todas as opções da partida. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
-    },
-    {
-     "q": "O que o Premium do Penalty Roulette libera?",
-     "a": "Todos os 5 pacotes e todos os níveis (245 castigos); Castigos próprios ilimitados; Sem anúncios."
-    },
-    {
-     "q": "Onde baixo o Penalty Roulette?",
-     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
-    }
-   ],
-   "print": null,
-   "gancho": "A roleta decide: castigo sorteado não tem complô.",
-   "palavras": 504
-  },
-  {
-   "slug": "dareparty",
-   "pacote": "com.dareparty.app",
-   "nome": "Dare Party",
-   "nomeCurto": "Dare Party",
-   "funcao": "",
-   "segmento": null,
-   "segmentoNome": "Jogos",
-   "categoria": "GAME",
-   "categoriaNome": {
-    "pt": "Jogos",
-    "en": "Games",
-    "es": "Juegos"
-   },
-   "icone": null,
-   "play": "https://play.google.com/store/apps/details?id=com.dareparty.app",
-   "privacidade": "https://nespolidigital.github.io/privacy/dareparty.html",
-   "noAppsJson": false,
-   "titulo": "Dare Party | App Android grátis — Nespoli Digital",
-   "metaDescricao": "Jogo de festa verdade ou desafio para adultos (18+): jogadores em turnos (2 a 12), cada um escolhe Verdade ou Desafio e tira uma carta. Consentimento em…",
-   "intro": [
-    "Jogo de festa verdade ou desafio para adultos (18+): jogadores em turnos (2 a 12), cada um escolhe Verdade ou Desafio e tira uma carta. Consentimento em primeiro lugar: todo mundo pode pular e toque físico é sempre opcional."
-   ],
-   "publico": "Grupos de amigos, casais e festas que querem animar o encontro sem depender de jogos em inglês, cartas repetidas ou apps com conteúdo sem consentimento: quebrar o gelo, variar as perguntas e ter desafio na medida (do leve ao ousado).",
-   "recursos": [
-    {
-     "t": "268 cartas",
-     "d": "em 5 pacotes (Clássico, Festa, Casais, Picante e Selvagem) × 3 níveis de intensidade (Aquecimento, Diversão, Ousado), em verdade e desafio."
-    },
-    {
-     "t": "Cartas próprias",
-     "d": "o usuário cria as dele, com nível e pacote."
-    },
-    {
-     "t": "Partida configurável",
-     "d": "jogadores, pacotes, níveis, modo bebida (goles opcionais), cronômetro em alguns desafios, equilíbrio de escolhas, \"manter leve\" e \"sem contato\"."
-    },
-    {
-     "t": "Backup",
-     "d": "em arquivo .json (cartas próprias, ajustes e configuração da partida) e restauração validada."
-    },
-    {
-     "t": null,
-     "d": "Tema claro/escuro, som com volume e vibração, tela ligada durante a partida."
-    }
-   ],
-   "dores": [
-    {
-     "problema": "Verdade ou desafio improvisado se esgota rapidamente porque o grupo fica sem ideias de perguntas e desafios.",
-     "solucao": "No Dare Party, de 2 a 12 jogadores em turnos escolhem Verdade ou Desafio e tiram cartas prontas a cada rodada."
-    },
-    {
-     "problema": "A pressão social é o maior problema dos jogos de desafios: participantes aceitam o que não querem para não parecerem sem graça.",
-     "solucao": "O Dare Party coloca o consentimento em primeiro lugar: qualquer jogador pode pular, e o toque físico é sempre opcional."
-    },
-    {
-     "problema": "Grupos de tamanhos muito diferentes — de um casal a uma festa com doze pessoas — raramente são atendidos pelo mesmo jogo.",
-     "solucao": "As partidas do Dare Party aceitam de 2 a 12 jogadores em turnos."
-    },
-    {
-     "problema": "Jogos de festa que exigem cadastro e conexão afastam justamente o uso espontâneo para o qual foram feitos.",
-     "solucao": "O Dare Party funciona no aparelho, sem burocracia para começar a partida."
-    }
-   ],
-   "doresFonte": "pesquisa",
-   "gratis": [
-    "Pacotes Clássico e Festa no nível 1 (40 cartas)",
-    "Até 10 cartas próprias",
-    "Modo bebida, cronômetro, todas as opções da partida e backup",
-    "Banner de anúncio nas telas internas (nunca na tela inicial nem na partida)"
-   ],
-   "premium": [
-    "Todos os pacotes (inclui Casais, Picante e Selvagem) e todos os níveis",
-    "Cartas próprias ilimitadas",
-    "Sem anúncios"
-   ],
-   "faq": [
-    {
-     "q": "O Dare Party é grátis?",
-     "a": "Sim. O Dare Party é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Pacotes Clássico e Festa no nível 1 (40 cartas); Até 10 cartas próprias; Modo bebida, cronômetro, todas as opções da partida e backup. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
-    },
-    {
-     "q": "O que o Premium do Dare Party libera?",
-     "a": "Todos os pacotes (inclui Casais, Picante e Selvagem) e todos os níveis; Cartas próprias ilimitadas; Sem anúncios."
-    },
-    {
-     "q": "Onde baixo o Dare Party?",
-     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
-    }
-   ],
-   "print": null,
-   "gancho": "Carta pronta a cada turno: a criatividade do grupo pode descansar.",
-   "palavras": 476
-  },
-  {
-   "slug": "nightquests",
-   "pacote": "com.nightquests.app",
-   "nome": "Night Quests",
-   "nomeCurto": "Night Quests",
-   "funcao": "",
-   "segmento": null,
-   "segmentoNome": "Jogos",
-   "categoria": "GAME",
-   "categoriaNome": {
-    "pt": "Jogos",
-    "en": "Games",
-    "es": "Juegos"
-   },
-   "icone": null,
-   "play": "https://play.google.com/store/apps/details?id=com.nightquests.app",
-   "privacidade": "https://nespolidigital.github.io/privacy/nightquests.html",
-   "noAppsJson": false,
-   "titulo": "Night Quests | App Android grátis — Nespoli Digital",
-   "metaDescricao": "Jogo de festa de missões secretas para adultos (18+): cada convidado (3 a 12) recebe uma missão escondida, diferente da dos outros — o celular passa de mão em…",
-   "intro": [
-    "Jogo de festa de missões secretas para adultos (18+): cada convidado (3 a 12) recebe uma missão escondida, diferente da dos outros — o celular passa de mão em mão e só a própria pessoa vê a sua. Durante a festa, cada um tenta cumprir a missão sem ser pego; no fim da noite o grupo adivinha, revela e vê quem foi a estrela da noite. Só entre amigos do grupo, e qualquer um pode pular a sua missão."
-   ],
-   "publico": "Grupos de amigos em festa que querem um jogo diferente do verdade ou desafio: missões secretas que acontecem durante a festa inteira, com suspense de quem está cumprindo missão e revelação no fim da noite — sem repetir as mesmas brincadeiras de sempre e com regras de consentimento claras.",
-   "recursos": [
-    {
-     "t": "255 missões",
-     "d": "em 5 pacotes (Clássico, Festa, Casais, Picante e Selvagem) × 3 níveis de intensidade."
-    },
-    {
-     "t": "Missões próprias",
-     "d": "o usuário cria as dele, com nível e pacote."
-    },
-    {
-     "t": "Partida configurável",
-     "d": "convidados, pacotes, níveis, modo bebida (goles opcionais) e regras de segurança (só com o grupo, nunca em público)."
-    },
-    {
-     "t": "Backup",
-     "d": "em arquivo .json (missões próprias, ajustes e configuração) e restauração validada."
-    },
-    {
-     "t": null,
-     "d": "Tema claro/escuro, som com volume e vibração, tela ligada na entrega das missões e durante a noite."
-    }
-   ],
-   "dores": [
-    {
-     "problema": "Muitas festas acontecem sem interação real entre os convidados, com grupos isolados em seus cantos durante toda a noite.",
-     "solucao": "O Night Quests distribui missões secretas para 3 a 12 convidados, que tentam cumpri-las durante a festa sem serem descobertos."
-    },
-    {
-     "problema": "Jogos de festa tradicionais interrompem o evento, exigindo que todos parem para participar de uma rodada.",
-     "solucao": "As missões do Night Quests acontecem enquanto a festa rola: o celular passa de mão em mão e cada pessoa vê apenas a própria missão."
-    },
-    {
-     "problema": "Sem um elemento de mistério, as brincadeiras de grupo perdem o suspense que mantém todos atentos uns aos outros.",
-     "solucao": "No fim da noite, o grupo adivinha e revela as missões de todos, elegendo a estrela da noite."
-    },
-    {
-     "problema": "Missões impostas sem saída geram desconforto e podem travar a brincadeira.",
-     "solucao": "No Night Quests, qualquer participante pode pular a própria missão, e tudo acontece apenas entre os amigos presentes."
-    }
-   ],
-   "doresFonte": "pesquisa",
-   "gratis": [
-    "Pacotes Clássico e Festa no nível 1 (41 missões)",
-    "Até 10 missões próprias",
-    "Modo bebida, todas as opções da partida e backup",
-    "Banner de anúncio nas telas internas (nunca na tela inicial nem na partida)"
-   ],
-   "premium": [
-    "Todos os pacotes (inclui Casais, Picante e Selvagem) e todos os níveis (1, 2 e 3)",
-    "Missões próprias ilimitadas",
-    "Sem anúncios"
-   ],
-   "faq": [
-    {
-     "q": "O Night Quests é grátis?",
-     "a": "Sim. O Night Quests é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Pacotes Clássico e Festa no nível 1 (41 missões); Até 10 missões próprias; Modo bebida, todas as opções da partida e backup. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
-    },
-    {
-     "q": "O que o Premium do Night Quests libera?",
-     "a": "Todos os pacotes (inclui Casais, Picante e Selvagem) e todos os níveis (1, 2 e 3); Missões próprias ilimitadas; Sem anúncios."
-    },
-    {
-     "q": "Onde baixo o Night Quests?",
-     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
-    }
-   ],
-   "print": null,
-   "gancho": "Missão secreta pra cada convidado: a festa inteira vira um jogo.",
-   "palavras": 527
   }
  ]
 }
