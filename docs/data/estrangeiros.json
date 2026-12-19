@@ -1,0 +1,459 @@
+{
+ "atualizado": "2026-12-19",
+ "total": 30,
+ "apps": [
+  {
+   "slug": "bellaroute",
+   "nome": "BellaRoute",
+   "pacote": "com.bellaroute.app",
+   "idioma": "Français",
+   "paises": [
+    "França",
+    "Itália",
+    "Espanha"
+   ],
+   "resumo": "Agenda de tournée, fiches clientes et paiements pour la beauté à domicile",
+   "icone": "icons-intl/bellaroute.webp",
+   "area": "europa",
+   "fonte": "entrega+sobre"
+  },
+  {
+   "slug": "carpetday",
+   "nome": "CarpetDay",
+   "pacote": "com.carpetday.app",
+   "idioma": "English",
+   "paises": [
+    "EUA",
+    "Canadá",
+    "Reino Unido",
+    "Austrália",
+    "Nova Zelândia"
+   ],
+   "resumo": "Carpet cleaning jobs, 1-minute quotes, home records & repeat-client reminders",
+   "icone": "icons-intl/carpetday.webp",
+   "area": "inglesa",
+   "fonte": "entrega+sobre"
+  },
+  {
+   "slug": "casalistalimpeza",
+   "nome": "CasaLista Limpeza",
+   "pacote": "com.casalistalimpeza.app",
+   "idioma": "Español",
+   "paises": [
+    "Espanha",
+    "Portugal",
+    "França"
+   ],
+   "resumo": "Organiza limpiezas de viviendas turísticas y hogares: inmuebles, agenda, checklist, cobros e informes.",
+   "icone": "icons-intl/casalistalimpeza.webp",
+   "area": "europa",
+   "fonte": "entrega+sobre"
+  },
+  {
+   "slug": "casaturnoconcierge",
+   "nome": "CasaTurno Concierge",
+   "pacote": "com.casaturnoconcierge.app",
+   "idioma": "Français",
+   "paises": [
+    "França",
+    "Espanha",
+    "Portugal",
+    "Itália"
+   ],
+   "resumo": "Rotations, check-lists photo, relevés propriétaires et conformité pour conciergeries, dans votre poche.",
+   "icone": "icons-intl/casaturnoconcierge.webp",
+   "area": "europa",
+   "fonte": "entrega+sobre"
+  },
+  {
+   "slug": "certiramonage",
+   "nome": "CertiRamonage",
+   "pacote": "com.certiramonage.app",
+   "idioma": "Français",
+   "paises": [
+    "França"
+   ],
+   "resumo": "Ramonage : tournées, échéances, certificats PDF et factures pour ramoneurs",
+   "icone": "icons-intl/certiramonage.webp",
+   "area": "europa",
+   "fonte": "entrega+sobre"
+  },
+  {
+   "slug": "detailday",
+   "nome": "DetailDay",
+   "pacote": "com.detailday.app",
+   "idioma": "English",
+   "paises": [
+    "EUA",
+    "Austrália",
+    "Canadá",
+    "Reino Unido",
+    "Nova Zelândia",
+    "Irlanda"
+   ],
+   "resumo": "Bookings, deposits and repeat clients for mobile car detailers.",
+   "icone": "icons-intl/detailday.webp",
+   "area": "inglesa",
+   "fonte": "entrega+sobre"
+  },
+  {
+   "slug": "fixlista",
+   "nome": "FixLista",
+   "pacote": "com.fixlista.app",
+   "idioma": "Deutsch",
+   "paises": [
+    "Alemanha",
+    "Holanda"
+   ],
+   "resumo": "Aufträge, Termine, Angebote & Rechnungen für Handwerker — offline, ohne Papierkram",
+   "icone": "icons-intl/fixlista.webp",
+   "area": "europa",
+   "fonte": "entrega+sobre"
+  },
+  {
+   "slug": "freshbinroute",
+   "nome": "FreshBin Route",
+   "pacote": "com.freshbinroute.app",
+   "idioma": "English",
+   "paises": [
+    "EUA",
+    "Reino Unido",
+    "Austrália"
+   ],
+   "resumo": "Subscribers by collection day, routes, proof photos and billing for bin cleaners.",
+   "icone": "icons-intl/freshbinroute.webp",
+   "area": "inglesa",
+   "fonte": "entrega+sobre"
+  },
+  {
+   "slug": "glansroute",
+   "nome": "GlansRoute",
+   "pacote": "com.glansroute.app",
+   "idioma": "Nederlands",
+   "paises": [
+    "Holanda"
+   ],
+   "resumo": "Vaste glazenwasser-rondes plannen, afvinken en betalingen bijhouden — offline",
+   "icone": "icons-intl/glansroute.webp",
+   "area": "europa",
+   "fonte": "entrega+sobre"
+  },
+  {
+   "slug": "glanzova",
+   "nome": "Glanzova",
+   "pacote": "com.glanzova.app",
+   "idioma": "Deutsch",
+   "paises": [
+    "Alemanha"
+   ],
+   "resumo": "Mobile Fahrzeugaufbereitung & Reifenwechsel",
+   "icone": "icons-intl/glanzova.webp",
+   "area": "europa",
+   "fonte": "entrega+sobre"
+  },
+  {
+   "slug": "handymanledger",
+   "nome": "Handyman Ledger",
+   "pacote": "com.handymanledger.app",
+   "idioma": "English",
+   "paises": [
+    "EUA",
+    "Canadá",
+    "Reino Unido",
+    "Austrália",
+    "Nova Zelândia",
+    "Irlanda"
+   ],
+   "resumo": "Flat-rate price book, quotes, punch lists and job profit for solo handymen.",
+   "icone": "icons-intl/handymanledger.webp",
+   "area": "inglesa",
+   "fonte": "entrega+sobre"
+  },
+  {
+   "slug": "ladego",
+   "nome": "Ladego",
+   "pacote": "com.ladego.app",
+   "idioma": "Deutsch",
+   "paises": [
+    "Alemanha",
+    "Polônia"
+   ],
+   "resumo": "Umzug, Transport & Entrümpelung: Aufträge kalkulieren, dokumentieren, abrechnen.",
+   "icone": "icons-intl/ladego.webp",
+   "area": "europa",
+   "fonte": "entrega+sobre"
+  },
+  {
+   "slug": "leashlog",
+   "nome": "LeashLog",
+   "pacote": "com.leashlog.app",
+   "idioma": "English",
+   "paises": [
+    "EUA",
+    "Reino Unido",
+    "Canadá",
+    "Austrália",
+    "Irlanda",
+    "Nova Zelândia"
+   ],
+   "resumo": "Dog walking & pet sitting: recurring schedule, visit log, packages, payments",
+   "icone": "icons-intl/leashlog.webp",
+   "area": "inglesa",
+   "fonte": "entrega+sobre"
+  },
+  {
+   "slug": "loadprice",
+   "nome": "LoadPrice",
+   "pacote": "com.loadprice.app",
+   "idioma": "English",
+   "paises": [
+    "EUA",
+    "Canadá",
+    "Austrália",
+    "Reino Unido"
+   ],
+   "resumo": "Junk removal estimates: load pricing, dump fees, schedule & profit per job",
+   "icone": "icons-intl/loadprice.webp",
+   "area": "inglesa",
+   "fonte": "entrega+sobre"
+  },
+  {
+   "slug": "maidday",
+   "nome": "MaidDay",
+   "pacote": "com.maidday.app",
+   "idioma": "English + Español",
+   "paises": [
+    "EUA",
+    "Canadá",
+    "Reino Unido",
+    "Austrália",
+    "Irlanda",
+    "Nova Zelândia"
+   ],
+   "resumo": "Recurring cleaning schedule, house records, prepaid packages and payments for independent house cleaners.",
+   "icone": "icons-intl/maidday.webp",
+   "area": "inglesa",
+   "fonte": "entrega+sobre"
+  },
+  {
+   "slug": "measurefitkitchen",
+   "nome": "MeasureFit Kitchen",
+   "pacote": "com.measurefitkitchen.app",
+   "idioma": "Deutsch",
+   "paises": [
+    "Alemanha"
+   ],
+   "resumo": "Küchen- & Maßmöbel-Projekte: Aufmaß, Angebote, Etappen, Zahlungen, Abnahme.",
+   "icone": "icons-intl/measurefitkitchen.webp",
+   "area": "europa",
+   "fonte": "entrega+sobre"
+  },
+  {
+   "slug": "mowday",
+   "nome": "MowDay",
+   "pacote": "com.mowday.app",
+   "idioma": "English",
+   "paises": [
+    "EUA",
+    "Canadá",
+    "Reino Unido",
+    "Austrália",
+    "Nova Zelândia"
+   ],
+   "resumo": "Lawn care routes, client records, monthly billing & PDF invoices for pros",
+   "icone": "icons-intl/mowday.webp",
+   "area": "inglesa",
+   "fonte": "entrega+sobre"
+  },
+  {
+   "slug": "pestova",
+   "nome": "Pestova",
+   "pacote": "com.pestova.app",
+   "idioma": "Français",
+   "paises": [
+    "França",
+    "Alemanha",
+    "Espanha"
+   ],
+   "resumo": "Visites 3D, fiches clients, planning, rapports HACCP et paiements — hors-ligne",
+   "icone": "icons-intl/pestova.webp",
+   "area": "europa",
+   "fonte": "entrega+sobre"
+  },
+  {
+   "slug": "plowday",
+   "nome": "PlowDay",
+   "pacote": "com.plowday.app",
+   "idioma": "English",
+   "paises": [
+    "Canadá",
+    "EUA"
+   ],
+   "resumo": "Snow removal log: contracts, storm routes, proof photos, salt & season billing",
+   "icone": "icons-intl/plowday.webp",
+   "area": "inglesa",
+   "fonte": "entrega+sobre"
+  },
+  {
+   "slug": "pooldaypro",
+   "nome": "PoolDay Pro",
+   "pacote": "com.pooldaypro.app",
+   "idioma": "English",
+   "paises": [
+    "EUA",
+    "Austrália",
+    "Canadá",
+    "Nova Zelândia"
+   ],
+   "resumo": "Pool route, chemical log, dosage, photo proof & billing for solo pool techs",
+   "icone": "icons-intl/pooldaypro.webp",
+   "area": "inglesa",
+   "fonte": "entrega+sobre"
+  },
+  {
+   "slug": "pressureproquotes",
+   "nome": "PressurePro Quotes",
+   "pacote": "com.pressureproquotes.app",
+   "idioma": "English",
+   "paises": [
+    "EUA",
+    "Austrália",
+    "Reino Unido"
+   ],
+   "resumo": "Pressure washing quotes by surface & area, schedule, before/after, job profit",
+   "icone": "icons-intl/pressureproquotes.webp",
+   "area": "inglesa",
+   "fonte": "entrega+sobre"
+  },
+  {
+   "slug": "roundday",
+   "nome": "RoundDay",
+   "pacote": "com.roundday.app",
+   "idioma": "English",
+   "paises": [
+    "Reino Unido",
+    "Irlanda"
+   ],
+   "resumo": "Window cleaning rounds: 4/6/8-week cycles, day lists, balances & overdue alerts",
+   "icone": "icons-intl/roundday.webp",
+   "area": "inglesa",
+   "fonte": "entrega+sobre"
+  },
+  {
+   "slug": "sprayroute",
+   "nome": "SprayRoute",
+   "pacote": "com.sprayroute.app",
+   "idioma": "English",
+   "paises": [
+    "EUA",
+    "Austrália"
+   ],
+   "resumo": "Pest control routes, application logs and service reports for solo techs.",
+   "icone": "icons-intl/sprayroute.webp",
+   "area": "inglesa",
+   "fonte": "entrega+sobre"
+  },
+  {
+   "slug": "sweepbook",
+   "nome": "SweepBook",
+   "pacote": "com.sweepbook.app",
+   "idioma": "English",
+   "paises": [
+    "EUA",
+    "Reino Unido",
+    "Irlanda",
+    "Canadá"
+   ],
+   "resumo": "Schedule, flue records, annual rebooking and payments for chimney sweeps.",
+   "icone": "icons-intl/sweepbook.webp",
+   "area": "inglesa",
+   "fonte": "entrega+sobre"
+  },
+  {
+   "slug": "thermowart",
+   "nome": "ThermoWart",
+   "pacote": "com.thermowart.app",
+   "idioma": "Français",
+   "paises": [
+    "França",
+    "Alemanha"
+   ],
+   "resumo": "Entretiens de chaudière : attestations, relances à 11 mois, contrats et factures pour chauffagistes.",
+   "icone": "icons-intl/thermowart.webp",
+   "area": "europa",
+   "fonte": "entrega+sobre"
+  },
+  {
+   "slug": "vangroom",
+   "nome": "VanGroom",
+   "pacote": "com.vangroom.app",
+   "idioma": "English",
+   "paises": [
+    "EUA",
+    "Canadá",
+    "Reino Unido",
+    "Austrália"
+   ],
+   "resumo": "Mobile dog grooming schedule, pet records, packages, payments & rebooking",
+   "icone": "icons-intl/vangroom.webp",
+   "area": "inglesa",
+   "fonte": "entrega+sobre"
+  },
+  {
+   "slug": "verdeaquapro",
+   "nome": "VerdeAqua Pro",
+   "pacote": "com.verdeaquapro.app",
+   "idioma": "Español",
+   "paises": [
+    "Espanha",
+    "Portugal",
+    "França"
+   ],
+   "resumo": "Ruta de jardín y piscina: visitas, lecturas, partes con foto para el propietario y cobros en un solo lugar.",
+   "icone": "icons-intl/verdeaquapro.webp",
+   "area": "europa",
+   "fonte": "entrega+sobre"
+  },
+  {
+   "slug": "vitavisitpro",
+   "nome": "VitaVisit Pro",
+   "pacote": "com.vitavisitpro.app",
+   "idioma": "Deutsch",
+   "paises": [
+    "Alemanha"
+   ],
+   "resumo": "Physiotherapie & Betreuung zu Hause",
+   "icone": "icons-intl/vitavisitpro.webp",
+   "area": "europa",
+   "fonte": "entrega+sobre"
+  },
+  {
+   "slug": "wartplan",
+   "nome": "WartPlan",
+   "pacote": "com.wartplan.app",
+   "idioma": "Deutsch",
+   "paises": [
+    "Alemanha",
+    "Áustria"
+   ],
+   "resumo": "Wartung für Wärmepumpe, Solar & Klima",
+   "icone": "icons-intl/wartplan.webp",
+   "area": "europa",
+   "fonte": "entrega+sobre"
+  },
+  {
+   "slug": "wuffplan",
+   "nome": "WuffPlan",
+   "pacote": "com.wuffplan.app",
+   "idioma": "Deutsch",
+   "paises": [
+    "Alemanha",
+    "Áustria"
+   ],
+   "resumo": "Gassi, Betreuung & Hundefriseur",
+   "icone": "icons-intl/wuffplan.webp",
+   "area": "europa",
+   "fonte": "entrega+sobre"
+  }
+ ]
+}
