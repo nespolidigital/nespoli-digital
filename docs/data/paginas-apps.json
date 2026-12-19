@@ -101,7 +101,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/adegafacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Janela de consumo: cada vinho aberto no seu melhor momento.",
    "palavras": 578
   },
@@ -187,7 +191,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/adestrafacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Post de apresentação do Adestra Fácil: gestão — o que ele faz e para quem é.",
    "palavras": 352
   },
@@ -286,7 +294,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/plannio-app.webp",
+    "w": 420,
+    "h": 841
+   },
    "gancho": "Blocos coloridos pro dia inteiro: planejar é mais que anotar compromisso.",
    "palavras": 465
   },
@@ -367,7 +379,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/alfaiatariafacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Post de apresentação do Alfaiataria Fácil — o que ele faz e para quem é.",
    "palavras": 465
   },
@@ -474,7 +490,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/aluguepro-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Cobrança automática com Pix e recibo: o trabalho da imobiliária, no seu celular.",
    "palavras": 544
   },
@@ -576,7 +596,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/apiarium-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Linha do tempo da colmeia: a vistoria de hoje conversa com a do mês passado.",
    "palavras": 452
   },
@@ -675,7 +699,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/aquarium-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Semáforo e gráfico dos parâmetros: a água conta a história antes do peixe sofrer.",
    "palavras": 409
   },
@@ -785,7 +813,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/armazena-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Alerta de estoque baixo: a falta aparece no celular antes de aparecer na prateleira.",
    "palavras": 501
   },
@@ -896,7 +928,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/artesanatofacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Ficha técnica com horas de trabalho: artesanato tem preço de produto, não de favor.",
    "palavras": 486
   },
@@ -1003,7 +1039,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/assistenciatecnicafacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Senha de cliente em papelzinho é risco de verdade. Guarde protegida na OS.",
    "palavras": 498
   },
@@ -1096,7 +1136,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/ateliefacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Medida da cliente salva na ficha: ela volta, você já sabe tudo.",
    "palavras": 425
   },
@@ -1208,7 +1252,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/autoeletricafacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Teste de bateria registrado encerra o 'você trocou à toa'.",
    "palavras": 476
   },
@@ -1318,7 +1366,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/aviarium-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Consanguinidade se calcula, não se descobre no ninho.",
    "palavras": 582
   },
@@ -1429,7 +1481,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/azulejistapro-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Sobrar caixa de piso é dinheiro jogado fora. Calcule por ambiente, com os descontos certos.",
    "palavras": 507
   },
@@ -1532,7 +1588,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/babafacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Relatório do dia pros pais: o cuidado contado com detalhe, não de cabeça.",
    "palavras": 559
   },
@@ -1635,7 +1695,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/balcao-app.webp",
+    "w": 420,
+    "h": 747
+   },
    "gancho": "Caixa por turno com sangria registrada: a diferença aparece na hora, com nome e motivo.",
    "palavras": 544
   },
@@ -1735,7 +1799,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/bandflow-app.webp",
+    "w": 420,
+    "h": 815
+   },
    "gancho": "Agenda de shows e ensaios num lugar só: ninguém mais 'não viu' a data.",
    "palavras": 443
   },
@@ -1842,7 +1910,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/eznotes-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Pasta, etiqueta, cor e busca: nota boa é nota que se acha.",
    "palavras": 511
   },
@@ -1944,7 +2016,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/borrachariafacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Fiado bom é fiado registrado. Caderno que some leva seu dinheiro junto.",
    "palavras": 493
   },
@@ -2041,7 +2117,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/bottlespinner-app.webp",
+    "w": 420,
+    "h": 747
+   },
    "gancho": "A festa esfriou? Gira a garrafa: quem a garrafa apontar, joga.",
    "palavras": 504
   },
@@ -2108,7 +2188,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/brechofacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Post de apresentação do Brechó Fácil: gestão de brechó — o que ele faz e para quem é.",
    "palavras": 192
   },
@@ -2205,7 +2289,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/buffetfacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Contrato assinado com aditivo: mudança de festa se registra, não se discute.",
    "palavras": 700
   },
@@ -2300,7 +2388,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/caderneta-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "A caderneta de papel teve seu tempo. O fiado merece backup.",
    "palavras": 449
   },
@@ -2394,7 +2486,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/calheirofacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Medir telhado duas vezes custa tempo; medir errado custa material.",
    "palavras": 352
   },
@@ -2578,7 +2674,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/cardapify-app.webp",
+    "w": 420,
+    "h": 841
+   },
    "gancho": "Post de apresentação do Cardapify: monte refeiçôes — o que ele faz e para quem é.",
    "palavras": 329
   },
@@ -2649,7 +2749,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/investmap-app.webp",
+    "w": 420,
+    "h": 842
+   },
    "gancho": "Sua carteira inteira num lugar só — importa da B3 e enxergue o todo.",
    "palavras": 270
   },
@@ -2759,7 +2863,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/casaemdia-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Manutenção preventiva com lembrete: a casa avisa antes de quebrar.",
    "palavras": 452
   },
@@ -2867,7 +2975,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/casorio-app.webp",
+    "w": 420,
+    "h": 747
+   },
    "gancho": "Contratado, pago e resta pagar por categoria: o orçamento do casamento sem susto no fim.",
    "palavras": 478
   },
@@ -2969,7 +3081,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/challengecards-app.webp",
+    "w": 420,
+    "h": 747
+   },
    "gancho": "240 cartas depois, 'as mesmas perguntas de sempre' acabaram.",
    "palavras": 497
   },
@@ -3066,7 +3182,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/challengedice-app.webp",
+    "w": 420,
+    "h": 747
+   },
    "gancho": "Quem decide é o dado: ninguém pode reclamar de perseguição.",
    "palavras": 455
   },
@@ -3171,7 +3291,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/chaveirofacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Abertura sem termo assinado é risco que nenhum chaveiro deveria correr.",
    "palavras": 700
   },
@@ -3279,7 +3403,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/chemora-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Quase 300 lições em 6 níveis: Química em trilha, não em decoreba solta.",
    "palavras": 491
   },
@@ -3385,7 +3513,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/vaultnest-app.webp",
+    "w": 420,
+    "h": 747
+   },
    "gancho": "Uma senha-mestra, todas as outras únicas: cofre offline com criptografia forte.",
    "palavras": 661
   },
@@ -3600,7 +3732,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/clinus-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Agenda e prontuário no celular: o consultório vai com você pra cada local de atendimento.",
    "palavras": 546
   },
@@ -3706,7 +3842,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/contabilidadefacil-app.webp",
+    "w": 420,
+    "h": 747
+   },
    "gancho": "Obrigação fiscal não se controla de memória. Calendário gerado por regra, cliente a cliente.",
    "palavras": 633
   },
@@ -3800,7 +3940,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/contratofacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Contrato não é luxo de empresa grande. Monte no celular, em minutos.",
    "palavras": 415
   },
@@ -3910,7 +4054,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/dinlab-app.webp",
+    "w": 420,
+    "h": 836
+   },
    "gancho": "Fatura pelo ciclo real do seu cartão: o susto do fechamento acaba.",
    "palavras": 572
   },
@@ -3987,7 +4135,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/cosplaymanager-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Post de apresentação do Cosplay Manager — o que ele faz e para quem é.",
    "palavras": 392
   },
@@ -4191,7 +4343,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/curriculofacil-app.webp",
+    "w": 420,
+    "h": 747
+   },
    "gancho": "Currículo profissional montado no celular, em etapas guiadas: sem computador, sem designer.",
    "palavras": 432
   },
@@ -4293,7 +4449,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/collectio-app.webp",
+    "w": 420,
+    "h": 747
+   },
    "gancho": "Item com foto, valor e estado: sua coleção catalogada, não memorizada.",
    "palavras": 457
   },
@@ -4395,7 +4555,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/portfy-app.webp",
+    "w": 420,
+    "h": 838
+   },
    "gancho": "Portfólio exportável em página e PDF: seus melhores trabalhos num link só.",
    "palavras": 489
   },
@@ -4488,7 +4652,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/pergamin-app.webp",
+    "w": 420,
+    "h": 747
+   },
    "gancho": "Ficha de papel morre; ficha digital evolui com o personagem.",
    "palavras": 321
   },
@@ -4578,7 +4746,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/mercadofacil-app.webp",
+    "w": 420,
+    "h": 848
+   },
    "gancho": "Lista com preço e quantidade: o item principal não fica mais pra trás.",
    "palavras": 456
   },
@@ -4671,7 +4843,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/orcamix-app.webp",
+    "w": 420,
+    "h": 747
+   },
    "gancho": "Orçamento em PDF com sua logo: o cliente enxerga empresa, não bico.",
    "palavras": 405
   },
@@ -4772,7 +4948,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/cronogramafacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Cronograma que não se atualiza é só um desenho bonito da obra que não existe.",
    "palavras": 360
   },
@@ -4863,7 +5043,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/cuidadorfacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Post de apresentação do Cuidador Fácil Gestão e Rotina — o que ele faz e para quem é.",
    "palavras": 322
   },
@@ -4945,7 +5129,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/fraldinha-app.webp",
+    "w": 420,
+    "h": 747
+   },
    "gancho": "Post de apresentação do Cuidados do seu Bebê — o que ele faz e para quem é.",
    "palavras": 192
   },
@@ -5040,7 +5228,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/dareparty-app.webp",
+    "w": 420,
+    "h": 747
+   },
    "gancho": "Carta pronta a cada turno: a criatividade do grupo pode descansar.",
    "palavras": 501
   },
@@ -5149,7 +5341,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/decorafacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Post \"dor e solução\": Retrabalho que toma o dia inteiro — Obra desorganizada gera improviso no canteiro, e o arquiteto passa o dia…",
    "palavras": 675
   },
@@ -5250,7 +5446,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/dedetizadorafacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Certificado em PDF direto da OS: sem retrabalho e sem erro de digitação.",
    "palavras": 511
   },
@@ -5343,7 +5543,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/dens-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Odontograma digital no prontuário: a boca do paciente com histórico de verdade.",
    "palavras": 429
   },
@@ -5450,7 +5654,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/depilacaopro-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Anamnese com alerta e termo assinado: a segurança da cliente começa antes da cera.",
    "palavras": 674
   },
@@ -5559,7 +5767,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/desentulhafacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Dias na rua por caçamba: nenhuma caçamba some do seu radar.",
    "palavras": 593
   },
@@ -5663,7 +5875,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/orvalho-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Devocional do dia pronto + plano de leitura: direção pra não desistir na primeira semana.",
    "palavras": 491
   },
@@ -5752,7 +5968,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/diariodeobras-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "RDO de memória é RDO furado. Registre no canteiro, na hora.",
    "palavras": 331
   },
@@ -5847,7 +6067,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/vittali-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Consulta boa começa com histórico de verdade, não com 'mais ou menos'.",
    "palavras": 480
   },
@@ -5955,7 +6179,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/diariomei-app.webp",
+    "w": 420,
+    "h": 842
+   },
    "gancho": "DAS esquecido é multa boba. Lembrete em dia, boleto em dia.",
    "palavras": 486
   },
@@ -6056,7 +6284,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/eletricafacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Eletricista profissional não dimensiona de cabeça: calcula pela NBR 5410.",
    "palavras": 486
   },
@@ -6167,7 +6399,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/empreitafacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Empreitada boa é a que separa mão de obra de material ANTES de fechar.",
    "palavras": 566
   },
@@ -6278,7 +6514,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/encanadorpro-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Vazamento não espera. Chamado de urgência organizado é serviço ganho.",
    "palavras": 568
   },
@@ -6496,7 +6736,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/enxovalfacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Desejado × possuído por categoria: o enxoval completo sem o supérfluo.",
    "palavras": 441
   },
@@ -6591,7 +6835,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/estampariapro-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Custo = insumo + mão de obra: personalizado com margem conhecida.",
    "palavras": 340
   },
@@ -6700,7 +6948,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/tattoohub-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Termo assinado na tela, com PDF e hash: papel nunca mais.",
    "palavras": 605
   },
@@ -6808,7 +7060,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/excursaofacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Inscrição e pagamento por passageiro: ninguém aparece no embarque sem assento.",
    "palavras": 562
   },
@@ -6903,7 +7159,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/feirafacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Venda rápida que funciona sem internet: feita pra velocidade da feira.",
    "palavras": 533
   },
@@ -6996,7 +7256,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/festiva-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Calculadora de quantidades + lista sincronizada: nem o dobro, nem a falta.",
    "palavras": 582
   },
@@ -7093,7 +7357,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/fisioterapiapro-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Evolução com gráfico: o paciente enxerga o progresso e não abandona o tratamento.",
    "palavras": 302
   },
@@ -7204,7 +7472,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/foodtruckpro-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "O lanche que mais vende pode ser o que mais dá prejuízo. Ficha técnica responde.",
    "palavras": 497
   },
@@ -7302,7 +7574,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/formflow-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Checklist preenchido no local: o relatório nasce na visita, não na memória.",
    "palavras": 478
   },
@@ -7408,7 +7684,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/lente-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Funil de trabalhos completo: nenhum orçamento morre esquecido.",
    "palavras": 536
   },
@@ -7514,7 +7794,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/freelancerfacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Cronômetro de projeto: hora trabalhada é hora registrada — e cobrada.",
    "palavras": 480
   },
@@ -7580,7 +7864,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/fretecerto-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Cotação com custo e lucro na tela: frete não se chuta, se calcula.",
    "palavras": 256
   },
@@ -7686,7 +7974,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/garantiarapido-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Garantia profissional tem prazo, cobertura e número. O resto é conversa.",
    "palavras": 641
   },
@@ -7786,7 +8078,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/gessofacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Lista de material de drywall feita na medida, não na adivinhação.",
    "palavras": 551
   },
@@ -7879,7 +8175,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/guinchopro-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Vistoria no recolhimento: o guincheiro se protege antes de ligar o motor.",
    "palavras": 402
   },
@@ -8095,7 +8395,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/instruapro-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Chamada marcando só as faltas: a aula começa em segundos, não em dez minutos.",
    "palavras": 623
   },
@@ -8183,7 +8487,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/izimovel-app.webp",
+    "w": 420,
+    "h": 839
+   },
    "gancho": "Seu imóvel está parado e você nem sabe. Veja quais anúncios estão encalhados na sua carteira.",
    "palavras": 530
   },
@@ -8286,7 +8594,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/jardineiropro-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Contrato de jardinagem vive de visita em dia. Deixe o app gerar sua rota.",
    "palavras": 575
   },
@@ -8393,7 +8705,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/lavajatofacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Fila de pátio no grito é carro atrasado e cliente irritado. Organize por OS.",
    "palavras": 681
   },
@@ -8486,7 +8802,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/lavanderiafacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Post de apresentação do Lavanderia Fácil — o que ele faz e para quem é.",
    "palavras": 335
   },
@@ -8575,7 +8895,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/limpclean-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Post de apresentação do LimpClean: gestão de limpeza — o que ele faz e para quem é.",
    "palavras": 295
   },
@@ -8679,7 +9003,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/listademateriais-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "A lista certa acaba com o turismo na loja de material.",
    "palavras": 542
   },
@@ -8746,7 +9074,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/luminna-app.webp",
+    "w": 420,
+    "h": 885
+   },
    "gancho": "Produto vencido na cliente é o tipo de erro que acaba com uma reputação.",
    "palavras": 298
   },
@@ -8839,7 +9171,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/luthierpro-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Foto por OS na entrada: o arranhão antigo não vira sua conta.",
    "palavras": 441
   },
@@ -8935,7 +9271,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/magistrum-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Chamada em segundos, com um toque por aluno: o diário de classe sem papel.",
    "palavras": 674
   },
@@ -9148,7 +9488,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/manutencaofacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Aparelho esquecido com alerta: prateleira não é depósito de cliente sumido.",
    "palavras": 446
   },
@@ -9260,7 +9604,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/marcenariafacil-app.webp",
+    "w": 420,
+    "h": 747
+   },
    "gancho": "Quanto de chapa você jogou fora esse mês? Otimize o corte antes de cortar.",
    "palavras": 500
   },
@@ -9367,7 +9715,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/maridodealuguel-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Foto do problema já é meio orçamento. Não deixe ela se perder no WhatsApp.",
    "palavras": 483
   },
@@ -9460,7 +9812,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/marmorariafacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Chapa de granito não perdoa corte no impulso. Planeje peça por peça.",
    "palavras": 308
   },
@@ -9570,7 +9926,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/massagempro-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Conflito de horário se resolve na agenda, não na porta do espaço.",
    "palavras": 638
   },
@@ -9780,7 +10140,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/garagify-app.webp",
+    "w": 420,
+    "h": 747
+   },
    "gancho": "Consumo médio e custo por km medidos: seu carro com números, não com achismo.",
    "palavras": 451
   },
@@ -9889,7 +10253,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/meudiario-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Diário sem conta e com cifra AES-GCM: escrever sem plateia.",
    "palavras": 537
   },
@@ -10081,7 +10449,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/petluv-app.webp",
+    "w": 420,
+    "h": 843
+   },
    "gancho": "Post de apresentação do Meu Pet: remédios e vacinas — o que ele faz e para quem é.",
    "palavras": 317
   },
@@ -10190,7 +10562,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/meutemplo-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Cadastro de membros com foto, status e aniversário: a secretaria da igreja no celular.",
    "palavras": 511
   },
@@ -10295,7 +10671,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/capello-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Agenda com aviso de conflito pra até 4 profissionais: a cadeira certa, na hora certa.",
    "palavras": 467
   },
@@ -10404,7 +10784,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/minhacafeteria-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Margem por item do cardápio: o campeão de venda pode ser o vilão do caixa — confira.",
    "palavras": 415
   },
@@ -10511,7 +10895,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/minhalanchonete-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Comanda perdida é prejuízo certo. Comanda no app fecha a conta.",
    "palavras": 634
   },
@@ -10618,7 +11006,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/desiderium-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Lista de presentes compartilhável por link e QR: ganhar o que você quer sem constrangimento.",
    "palavras": 500
   },
@@ -10727,7 +11119,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/minhapadaria-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Sobra registrada + produção com previsão: pão francês se faz na medida da venda.",
    "palavras": 523
   },
@@ -11027,7 +11423,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/minhapizzaria-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "A regra de preço do meio a meio é da casa — e o app aplica sozinho.",
    "palavras": 516
   },
@@ -11136,7 +11536,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/minhasorveteria-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Venda por quilo com tara automática: o pote do cliente sem conta de cabeça.",
    "palavras": 519
   },
@@ -11237,7 +11641,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/minhasdividas-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "O primeiro passo pra sair da dívida é encarar o número total. Você sabe o seu?",
    "palavras": 475
   },
@@ -11336,7 +11744,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/montadordemoveispro-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Vistoria com foto e avaria registrada: o defeito de fábrica não é sua culpa.",
    "palavras": 467
   },
@@ -11540,7 +11952,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/gigflow-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Modo Palco com fonte grande e rolagem automática: a setlist trabalha enquanto você toca.",
    "palavras": 417
   },
@@ -11635,7 +12051,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/nightquests-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Missão secreta pra cada convidado: a festa inteira vira um jogo.",
    "palavras": 562
   },
@@ -11744,7 +12164,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/nightflow-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Comanda digital por mesa com divisão: a noite fecha sem comanda perdida.",
    "palavras": 487
   },
@@ -11847,7 +12271,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/numerus-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Trilha em 5 níveis: volte ao fundamento que faltou e avance sem buraco.",
    "palavras": 666
   },
@@ -12050,7 +12478,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/obrafacil-app.webp",
+    "w": 420,
+    "h": 843
+   },
    "gancho": "Orçamento de obra no caderno é prejuízo esperando acontecer. Veja como emitir em PDF profissional direto do celular.",
    "palavras": 419
   },
@@ -12130,7 +12562,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/mecanicar-app.webp",
+    "w": 420,
+    "h": 747
+   },
    "gancho": "Post de apresentação do Oficina Mecânica Fácil: gestão — o que ele faz e para quem é.",
    "palavras": 336
   },
@@ -12238,7 +12674,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/optometristapro-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Receita tem validade. Quem programa o retorno, mantém o paciente.",
    "palavras": 649
   },
@@ -12348,7 +12788,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/pautta-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Tempo por tópico + cronômetro: a reunião anda no ritmo da pauta.",
    "palavras": 506
   },
@@ -12452,7 +12896,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/viattio-app.webp",
+    "w": 420,
+    "h": 747
+   },
    "gancho": "A viagem inteira num app só — e offline, porque avião e estrada não têm Wi-Fi.",
    "palavras": 462
   },
@@ -12553,7 +13001,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/pasta-app.webp",
+    "w": 420,
+    "h": 747
+   },
    "gancho": "Documento de negócio se guarda em cofre digital, não em gaveta.",
    "palavras": 602
   },
@@ -12650,7 +13102,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/pecuariafacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "GMD calculado a cada pesagem: lote que não ganha peso aparece na hora.",
    "palavras": 286
   },
@@ -12963,7 +13419,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/penaltyroulette-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "A roleta decide: castigo sorteado não tem complô.",
    "palavras": 504
   },
@@ -13059,7 +13519,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/peritopro-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Diligência e prazo processual por caso: nenhum prazo escapa.",
    "palavras": 479
   },
@@ -13167,7 +13631,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/personalorganizerfacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Um app pro dia inteiro: a tela Hoje mostra só o que importa.",
    "palavras": 527
   },
@@ -13273,7 +13741,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/personaltrainerpro-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "PAR-Q antes do primeiro treino: saúde do aluno e proteção do personal.",
    "palavras": 818
   },
@@ -13493,7 +13965,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/pintorpro-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Tinta se calcula pelo rendimento da lata, não pelo chute. Faça a conta por cômodo.",
    "palavras": 528
   },
@@ -13574,7 +14050,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/piscineiropro-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Post de apresentação do Piscineiro Pro — o que ele faz e para quem é.",
    "palavras": 286
   },
@@ -13667,7 +14147,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/planejamentoestrategico-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Post de apresentação do Planejamento Estratégico Fácil — o que ele faz e para quem é.",
    "palavras": 300
   },
@@ -13761,7 +14245,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/pointfingers-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Frase pronta atrás de frase pronta: o 'eu nunca' não seca mais.",
    "palavras": 417
   },
@@ -13865,7 +14353,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/pomarium-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Lembrete de rega por planta: cada espécie no seu ritmo, não no seu esquecimento.",
    "palavras": 585
   },
@@ -13960,7 +14452,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/potatoonfire-app.webp",
+    "w": 420,
+    "h": 918
+   },
    "gancho": "Pavio aleatório no próprio celular: ninguém fica de fora controlando a música.",
    "palavras": 468
   },
@@ -14061,7 +14557,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/preludium-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Teste de nivelamento: seu estudo começa exatamente de onde você está.",
    "palavras": 547
   },
@@ -14162,7 +14662,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/prestahub-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Orçamento com medição e assinatura do cliente: preço com base, acordo com prova.",
    "palavras": 446
   },
@@ -14247,7 +14751,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/procuracaofacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Post de apresentação do Procuração Fácil: gerar pdf — o que ele faz e para quem é.",
    "palavras": 371
   },
@@ -14351,7 +14859,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/promissoriafacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Dinheiro emprestado sem documento é presente disfarçado. Formalize em minutos.",
    "palavras": 465
   },
@@ -14571,7 +15083,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/quantar-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Curso completo de Física, do básico ao avançado: base se constrói em trilha, não em vídeo solto.",
    "palavras": 492
   },
@@ -14674,7 +15190,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/receptarium-app.webp",
+    "w": 420,
+    "h": 747
+   },
    "gancho": "Caderno de receitas com foto: a receita da avó salva pra sempre.",
    "palavras": 489
   },
@@ -14783,7 +15303,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/reciborapido-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Recibo na hora do pagamento, em PDF, sem talão e sem desculpa.",
    "palavras": 631
   },
@@ -14887,7 +15411,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/reciclapro-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Pesagem registrada na hora: compra, caixa e estoque fechando juntos.",
    "palavras": 446
   },
@@ -14990,7 +15518,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/refrigeracaofacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "PMOC atrasado não é só multa: é contrato perdido. Controle cada visita.",
    "palavras": 760
   },
@@ -15099,7 +15631,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/restaurantefacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Cardápio da semana pronto pra enviar: o cliente recebe bonito, todo dia.",
    "palavras": 494
   },
@@ -15416,7 +15952,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/segurancapro-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Ronda com leitura de QR no ponto: a prova da ronda é o registro, não a palavra.",
    "palavras": 450
   },
@@ -15522,7 +16062,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/serralheriafacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Retalho organizado é material de graça pro próximo serviço.",
    "palavras": 571
   },
@@ -15630,7 +16174,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/sindicofacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Ocorrência com foto e linha do tempo: o 'eu avisei' vira registro.",
    "palavras": 641
   },
@@ -15727,7 +16275,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/soldadorpro-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Orçamento aprovado vira OS com um toque. Sem redigitar, sem divergir.",
    "palavras": 561
   },
@@ -15826,7 +16378,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/spicelevels-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "A carta propõe, vocês só jogam: sair da rotina sem o constrangimento de pedir.",
    "palavras": 521
   },
@@ -15937,7 +16493,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/sporteo-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Lista de presença sem o caos do grupo: quem vai, está na lista.",
    "palavras": 441
   },
@@ -16041,7 +16601,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/tabcraft-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Suas tablaturas num editor só, offline: o ensaio não espera download.",
    "palavras": 512
   },
@@ -16153,7 +16717,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/tapecariafacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Tecido se compra pela OS, não pelo olho.",
    "palavras": 493
   },
@@ -16254,7 +16822,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/transporteescolarfacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Chamada a bordo + aviso aos pais: segurança da criança e telefone em paz.",
    "palavras": 533
   },
@@ -16358,7 +16930,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/fitmap-app.webp",
+    "w": 420,
+    "h": 840
+   },
    "gancho": "Ficha de treino montada antes de sair de casa: academia sem improviso.",
    "palavras": 508
   },
@@ -16458,7 +17034,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/vetfacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Dose calculada por peso e concentração, com o texto da receita pronto. Segurança em segundos.",
    "palavras": 592
   },
@@ -16559,7 +17139,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/vexio-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Status por projeto: orçamento, captação, edição, revisão, entregue, pago. Sem confusão.",
    "palavras": 407
   },
@@ -16669,7 +17253,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/vidracariafacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Em vidraçaria, medir duas vezes não é ditado: é sobrevivência.",
    "palavras": 681
   },
@@ -16771,7 +17359,11 @@
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
-   "print": null,
+   "print": {
+    "src": "prints/vistoriafacil-app.webp",
+    "w": 420,
+    "h": 910
+   },
    "gancho": "Vistoria com foto numerada por item: a entrada bem feita defende a saída.",
    "palavras": 561
   }
