@@ -10049,7 +10049,16 @@
     "h": 910
    },
    "gancho": "Conflito de horário se resolve na agenda, não na porta do espaço.",
-   "palavras": 638
+   "palavras": 638,
+   "ebook": {
+    "titulo": "Guia Prático de Organização para Massoterapeutas — Vol. 1",
+    "descricao": "Guia prático em PDF pro massagista autônomo parar de perder cliente em agenda furada, pacote sem controle e cliente que some: agenda sem conflito de sala e horário, ficha da cliente com anamnese e termos assinados, pacotes com baixa e saldo visíveis, atendimento em domicílio com check-in de segurança, reativação de clientes sumidas e a conta completa do preço da sessão. Método completo com passo a passo manual — e quem compra ainda ganha 14 dias de Premium grátis no Massagem Pro: Gestão.",
+    "preco": "R$ 9,99",
+    "capa": "ebooks/massagempro-guia.webp",
+    "capaW": 480,
+    "capaH": 679,
+    "checkout": "https://pay.hotmart.com/G109090043R"
+   }
   },
   {
    "slug": "mestredeobraspro",
