@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18",
+ "atualizado": "2026-12-20",
  "total": 166,
  "paginas": [
   {
@@ -1045,7 +1045,16 @@
     "h": 910
    },
    "gancho": "Senha de cliente em papelzinho é risco de verdade. Guarde protegida na OS.",
-   "palavras": 498
+   "palavras": 498,
+   "ebook": {
+    "titulo": "Guia Prático de Organização para Assistências Técnicas — Vol. 1",
+    "descricao": "Guia prático em PDF pro dono de assistência técnica parar de perder dinheiro em senha de cliente em papelzinho, aparelho esquecido na prateleira, garantia confundida e peça sem baixa: OS organizada, checklist com foto na entrada, garantias acompanhadas e estoque ligado a cada conserto. Método completo com passo a passo manual — e quem compra ainda ganha 14 dias de Premium grátis no Assistência Técnica Fácil.",
+    "preco": "R$ 9,99",
+    "capa": "ebooks/assistenciatecnicafacil-guia.webp",
+    "capaW": 480,
+    "capaH": 679,
+    "checkout": "https://pay.hotmart.com/Y109079532D"
+   }
   },
   {
    "slug": "ateliefacil",
@@ -2194,7 +2203,16 @@
     "h": 910
    },
    "gancho": "Post de apresentação do Brechó Fácil: gestão de brechó — o que ele faz e para quem é.",
-   "palavras": 192
+   "palavras": 192,
+   "ebook": {
+    "titulo": "Guia Prático de Organização para Brechós — Vol. 1",
+    "descricao": "Guia prático em PDF pra dono de brechó parar de perder dinheiro em peça que some na arara, repasse errado e lote comprado sem conta: peça única com foto e etiqueta, consignação controlada peça por peça com acerto em documento, custo por peça do lote, escada de remarcação pra peça parada, lives e reservas com regra e fechamento do mês separando o que vendeu, repassou e sobrou. Método completo com passo a passo manual — e quem compra ainda ganha 14 dias de Premium grátis no Brechó Fácil.",
+    "preco": "R$ 9,99",
+    "capa": "ebooks/brechofacil-guia.webp",
+    "capaW": 480,
+    "capaH": 679,
+    "checkout": "https://pay.hotmart.com/W109079566F"
+   }
   },
   {
    "slug": "buffetfacil",
@@ -2492,7 +2510,16 @@
     "h": 910
    },
    "gancho": "Medir telhado duas vezes custa tempo; medir errado custa material.",
-   "palavras": 352
+   "palavras": 352,
+   "ebook": {
+    "titulo": "Guia Prático de Organização para Calheiros e Instaladores de Calhas — Vol. 1",
+    "descricao": "Guia prático em PDF pro calheiro parar de perder dinheiro em medição no olho, peça errada na dobra e parcela sem controle: croqui e medição por imóvel, lista de corte e dobra organizada, obras com pagamentos e garantias acompanhados, manutenção agendada e portfólio de antes e depois. Método completo com passo a passo manual — e quem compra ainda ganha 14 dias de Premium grátis no Calheiro Fácil.",
+    "preco": "R$ 9,99",
+    "capa": "ebooks/calheirofacil-guia.webp",
+    "capaW": 480,
+    "capaH": 679,
+    "checkout": "https://pay.hotmart.com/N109079576T"
+   }
   },
   {
    "slug": "caminhoneirofacil",
@@ -2981,7 +3008,16 @@
     "h": 747
    },
    "gancho": "Contratado, pago e resta pagar por categoria: o orçamento do casamento sem susto no fim.",
-   "palavras": 478
+   "palavras": 478,
+   "ebook": {
+    "titulo": "Guia Prático de Organização para Casamentos — Vol. 1",
+    "descricao": "Guia prático em PDF pro casal organizar o casamento sem estourar o orçamento nem perder o controle: orçamento por categoria com contratado, pago e resta pagar, fornecedores com sinal e parcelas registrados, lista de convidados única com RSVP, checklist em fases com roteiro do dia e modelos de mensagem prontos. Método completo com passo a passo manual — e quem compra ainda ganha 14 dias de Premium grátis no Casório.",
+    "preco": "R$ 9,99",
+    "capa": "ebooks/casorio-guia.webp",
+    "capaW": 480,
+    "capaH": 679,
+    "checkout": "https://pay.hotmart.com/I109079504W"
+   }
   },
   {
    "slug": "challengecards",
@@ -4259,7 +4295,16 @@
     "h": 910
    },
    "gancho": "Catálogo em PDF com foto e preço: o cliente escolhe sem você mandar 30 fotos.",
-   "palavras": 527
+   "palavras": 527,
+   "ebook": {
+    "titulo": "Guia Prático de Catálogos para Vender pelo WhatsApp — Vol. 1",
+    "descricao": "Guia prático em PDF pra quem vende pelo WhatsApp e pelo Instagram parar de perder venda com foto solta, tabela errada e pedido perdido na conversa: catálogo único com foto e preço, preços de varejo e revenda separados, pedidos com itens, pagamento e status, estoque com baixa automática e temas de catálogo reutilizáveis. Método completo com passo a passo manual — e quem compra ainda ganha 14 dias de Premium grátis no Crie Catálogos Fácil.",
+    "preco": "R$ 9,99",
+    "capa": "ebooks/criecatalogosfacil-guia.webp",
+    "capaW": 480,
+    "capaH": 679,
+    "checkout": "https://pay.hotmart.com/L109079524I"
+   }
   },
   {
    "slug": "curriculofacil",
@@ -4667,7 +4712,16 @@
     "h": 747
    },
    "gancho": "Ficha de papel morre; ficha digital evolui com o personagem.",
-   "palavras": 321
+   "palavras": 321,
+   "ebook": {
+    "titulo": "Guia Prático de Organização para Mestres e Jogadores de RPG — Vol. 1",
+    "descricao": "Guia prático em PDF pra mestres e jogadores de RPG pararem de perder ficha, sessão e o fio da campanha: ficha digital sempre atualizada, rolador de dados integrado, campanha registrada por sessão com decisões e pendências, modelos de ficha compartilháveis pra qualquer sistema e ficha em PDF pra quem joga no papel. Método completo com passo a passo manual — e quem compra ainda ganha 14 dias de Premium grátis no Pergamin.",
+    "preco": "R$ 9,99",
+    "capa": "ebooks/pergamin-guia.webp",
+    "capaW": 480,
+    "capaH": 679,
+    "checkout": "https://pay.hotmart.com/L109079543M"
+   }
   },
   {
    "slug": "mercadofacil",
@@ -9872,7 +9926,16 @@
     "h": 910
    },
    "gancho": "Chapa de granito não perdoa corte no impulso. Planeje peça por peça.",
-   "palavras": 308
+   "palavras": 308,
+   "ebook": {
+    "titulo": "Guia Prático de Organização para Marmorarias — Vol. 1",
+    "descricao": "Guia prático em PDF pra marmoraria parar de perder dinheiro em chapa desperdiçada, retalho esquecido e projeto sem lucro conhecido: plano de corte de chapas, estoque de retalhos sob controle, orçamentos com aprovação registrada, custos e lucro por projeto e portfólio de instalações à mão. Método completo com passo a passo manual — e quem compra ainda ganha 14 dias de Premium grátis no Marmoraria Fácil.",
+    "preco": "R$ 9,99",
+    "capa": "ebooks/marmorariafacil-guia.webp",
+    "capaW": 480,
+    "capaH": 679,
+    "checkout": "https://pay.hotmart.com/J109079476F"
+   }
   },
   {
    "slug": "massagempro",
@@ -11701,7 +11764,16 @@
     "h": 910
    },
    "gancho": "O primeiro passo pra sair da dívida é encarar o número total. Você sabe o seu?",
-   "palavras": 475
+   "palavras": 475,
+   "ebook": {
+    "titulo": "Guia Prático de Organização para Quem Quer Sair das Dívidas — Vol. 1",
+    "descricao": "Guia prático em PDF pra quem está endividado enxergar o tamanho real da dívida e montar um plano de saída: mapa completo das dívidas, ordem de pagamento Avalanche ou Bola de Neve com data prevista, calendário de vencimentos sem multa por esquecimento, controle com privacidade e PIN e acompanhamento de cada acordo negociado até a última parcela. Método completo com passo a passo manual — e quem compra ainda ganha 14 dias de Premium grátis no Minhas Dívidas.",
+    "preco": "R$ 9,99",
+    "capa": "ebooks/minhasdividas-guia.webp",
+    "capaW": 480,
+    "capaH": 679,
+    "checkout": "https://pay.hotmart.com/F109079481L"
+   }
   },
   {
    "slug": "montadordemoveispro",
@@ -13390,7 +13462,16 @@
     "h": 910
    },
    "gancho": "Papel no canteiro molha, rasga e some. Seu orçamento merece morar no celular.",
-   "palavras": 463
+   "palavras": 463,
+   "ebook": {
+    "titulo": "Guia Prático de Organização para Pedreiros — Vol. 1",
+    "descricao": "Guia prático em PDF pro pedreiro parar de perder dinheiro em orçamento que some no canteiro, acerto sem prova, material calculado de cabeça e foto de obra perdida na galeria: orçamento digital por etapa, medição e recebimento registrados, calculadoras de material, diário de fotos por obra e equipe sob controle. Método completo com passo a passo manual — e quem compra ainda ganha 14 dias de Premium grátis no Pedreiro Pro.",
+    "preco": "R$ 9,99",
+    "capa": "ebooks/pedreiropro-guia.webp",
+    "capaW": 480,
+    "capaH": 679,
+    "checkout": "https://pay.hotmart.com/O109079553B"
+   }
   },
   {
    "slug": "penaltyroulette",
@@ -14928,7 +15009,16 @@
     "h": 910
    },
    "gancho": "Dinheiro emprestado sem documento é presente disfarçado. Formalize em minutos.",
-   "palavras": 465
+   "palavras": 465,
+   "ebook": {
+    "titulo": "Guia Prático de Organização para Quem Vende a Prazo — Vol. 1",
+    "descricao": "Guia prático em PDF pra comerciante e autônomo parar de perder dinheiro no fiado: promissória, confissão de dívida e mútuo formalizados do jeito certo, controle de parcelas com multa e juros, cobrança por WhatsApp sem constrangimento, documento sem erro de valor por extenso e renegociação registrada em aditivo. Método completo com passo a passo manual — e quem compra ainda ganha 14 dias de Premium grátis no Promissória Fácil.",
+    "preco": "R$ 9,99",
+    "capa": "ebooks/promissoriafacil-guia.webp",
+    "capaW": 480,
+    "capaH": 679,
+    "checkout": "https://pay.hotmart.com/L109079510G"
+   }
   },
   {
    "slug": "psicologopro",
