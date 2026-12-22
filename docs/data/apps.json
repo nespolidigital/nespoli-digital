@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-18",
-  "total": 166,
+  "atualizado": "2026-12-22",
+  "total": 181,
   "segmentos": {
     "construcao": {
       "pt": "Construção e reformas",
@@ -2543,6 +2543,231 @@
       "icone": "icons/com.vistoriafacil.app.webp",
       "play": "https://play.google.com/store/apps/details?id=com.vistoriafacil.app",
       "privacidade": "https://nespolidigital.github.io/privacy/vistoriafacil.html"
+    },
+    {
+      "id": "com.carpinteiropro.app",
+      "nome": "Carpinteiro Pro",
+      "pasta": "CarpinteiroPro",
+      "segmento": "construcao",
+      "categoria": "PRODUCTIVITY",
+      "categoriaNome": {
+        "pt": "Produtividade",
+        "en": "Productivity",
+        "es": "Productividad"
+      },
+      "icone": "icons/com.carpinteiropro.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.carpinteiropro.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/carpinteiropro.html"
+    },
+    {
+      "id": "com.arenafacil.app",
+      "nome": "Arena Fácil",
+      "pasta": "ArenaFacil",
+      "segmento": "servicos",
+      "categoria": "PRODUCTIVITY",
+      "categoriaNome": {
+        "pt": "Produtividade",
+        "en": "Productivity",
+        "es": "Productividad"
+      },
+      "icone": "icons/com.arenafacil.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.arenafacil.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/arenafacil.html"
+    },
+    {
+      "id": "com.oficinademotosfacil.app",
+      "nome": "Oficina de Motos Fácil",
+      "pasta": "OficinadeMotosFacil",
+      "segmento": "veiculos",
+      "categoria": "PRODUCTIVITY",
+      "categoriaNome": {
+        "pt": "Produtividade",
+        "en": "Productivity",
+        "es": "Productividad"
+      },
+      "icone": "icons/com.oficinademotosfacil.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.oficinademotosfacil.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/oficinademotosfacil.html"
+    },
+    {
+      "id": "com.funilariafacil.app",
+      "nome": "Funilaria Fácil",
+      "pasta": "FunilariaFacil",
+      "segmento": "veiculos",
+      "categoria": "PRODUCTIVITY",
+      "categoriaNome": {
+        "pt": "Produtividade",
+        "en": "Productivity",
+        "es": "Productividad"
+      },
+      "icone": "icons/com.funilariafacil.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.funilariafacil.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/funilariafacil.html"
+    },
+    {
+      "id": "com.cartadeapresentacao.app",
+      "nome": "Carta de Apresentação",
+      "pasta": "CartadeApresentacao",
+      "segmento": "gestao",
+      "categoria": "PRODUCTIVITY",
+      "categoriaNome": {
+        "pt": "Produtividade",
+        "en": "Productivity",
+        "es": "Productividad"
+      },
+      "icone": "icons/com.cartadeapresentacao.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.cartadeapresentacao.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/cartadeapresentacao.html"
+    },
+    {
+      "id": "com.declaracaoderenda.app",
+      "nome": "Declaração de Renda",
+      "pasta": "DeclaracaodeRenda",
+      "segmento": "gestao",
+      "categoria": "FINANCE",
+      "categoriaNome": {
+        "pt": "Finanças",
+        "en": "Finance",
+        "es": "Finanzas"
+      },
+      "icone": "icons/com.declaracaoderenda.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.declaracaoderenda.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/declaracaoderenda.html"
+    },
+    {
+      "id": "com.meusdevedores.app",
+      "nome": "Meus Devedores",
+      "pasta": "MeusDevedores",
+      "segmento": "gestao",
+      "categoria": "FINANCE",
+      "categoriaNome": {
+        "pt": "Finanças",
+        "en": "Finance",
+        "es": "Finanzas"
+      },
+      "icone": "icons/com.meusdevedores.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.meusdevedores.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/meusdevedores.html"
+    },
+    {
+      "id": "com.checklistfacil.app",
+      "nome": "Checklist Fácil",
+      "pasta": "ChecklistFacil",
+      "segmento": "servicos",
+      "categoria": "PRODUCTIVITY",
+      "categoriaNome": {
+        "pt": "Produtividade",
+        "en": "Productivity",
+        "es": "Productividad"
+      },
+      "icone": "icons/com.checklistfacil.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.checklistfacil.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/checklistfacil.html"
+    },
+    {
+      "id": "com.minhadoceria.app",
+      "nome": "Minha Doceria",
+      "pasta": "MinhaDoceria",
+      "segmento": "alimentacao",
+      "categoria": "PRODUCTIVITY",
+      "categoriaNome": {
+        "pt": "Produtividade",
+        "en": "Productivity",
+        "es": "Productividad"
+      },
+      "icone": "icons/com.minhadoceria.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.minhadoceria.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/minhadoceria.html"
+    },
+    {
+      "id": "com.achadoseperdidos.app",
+      "nome": "Achados e Perdidos",
+      "pasta": "AchadosePerdidos",
+      "segmento": "servicos",
+      "categoria": "PRODUCTIVITY",
+      "categoriaNome": {
+        "pt": "Produtividade",
+        "en": "Productivity",
+        "es": "Productividad"
+      },
+      "icone": "icons/com.achadoseperdidos.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.achadoseperdidos.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/achadoseperdidos.html"
+    },
+    {
+      "id": "com.salgadosfacil.app",
+      "nome": "Salgados Fácil",
+      "pasta": "SalgadosFacil",
+      "segmento": "alimentacao",
+      "categoria": "BUSINESS",
+      "categoriaNome": {
+        "pt": "Negócios",
+        "en": "Business",
+        "es": "Negocios"
+      },
+      "icone": "icons/com.salgadosfacil.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.salgadosfacil.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/salgadosfacil.html"
+    },
+    {
+      "id": "com.alugafacilpro.app",
+      "nome": "Aluga Fácil Pro",
+      "pasta": "AlugaFacilPro",
+      "segmento": "gestao",
+      "categoria": "PRODUCTIVITY",
+      "categoriaNome": {
+        "pt": "Produtividade",
+        "en": "Productivity",
+        "es": "Productividad"
+      },
+      "icone": "icons/com.alugafacilpro.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.alugafacilpro.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/alugafacilpro.html"
+    },
+    {
+      "id": "com.metasfacil.app",
+      "nome": "Metas Fácil",
+      "pasta": "MetasFacil",
+      "segmento": "vida",
+      "categoria": "PRODUCTIVITY",
+      "categoriaNome": {
+        "pt": "Produtividade",
+        "en": "Productivity",
+        "es": "Productividad"
+      },
+      "icone": "icons/com.metasfacil.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.metasfacil.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/metasfacil.html"
+    },
+    {
+      "id": "com.propostafacil.app",
+      "nome": "Proposta Fácil",
+      "pasta": "PropostaFacil",
+      "segmento": "comercio",
+      "categoria": "PRODUCTIVITY",
+      "categoriaNome": {
+        "pt": "Produtividade",
+        "en": "Productivity",
+        "es": "Productividad"
+      },
+      "icone": "icons/com.propostafacil.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.propostafacil.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/propostafacil.html"
+    },
+    {
+      "id": "com.enfermeiropro.app",
+      "nome": "Enfermeiro Pro",
+      "pasta": "EnfermeiroPro",
+      "segmento": "beleza",
+      "categoria": "PRODUCTIVITY",
+      "categoriaNome": {
+        "pt": "Produtividade",
+        "en": "Productivity",
+        "es": "Productividad"
+      },
+      "icone": "icons/com.enfermeiropro.app.webp",
+      "play": "https://play.google.com/store/apps/details?id=com.enfermeiropro.app",
+      "privacidade": "https://nespolidigital.github.io/privacy/enfermeiropro.html"
     }
   ]
 }
