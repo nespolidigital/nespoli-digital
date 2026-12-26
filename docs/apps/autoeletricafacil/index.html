@@ -43,9 +43,12 @@
       var b = document.getElementById('burger'), n = document.getElementById('nav');
       if (b && n) b.addEventListener('click', function () { var open = document.body.classList.toggle('menu-open'); b.setAttribute('aria-expanded', open); });
       var t = document.querySelector('.topbar');
-      addEventListener('scroll', function () { if (t) t.classList.toggle('scrolled', scrollY > 8); }, { passive: true });
+      var ts = function () { if (t) t.classList.toggle('scrolled', scrollY > 8); };
+      addEventListener('scroll', ts, { passive: true });
+      addEventListener('load', ts);
+      ts();
     </script><script data-goatcounter="https://nespolidigital.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BdUL2LjQ.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-CbohVtqJ.css">
       <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Auto Elétrica Fácil: Gestão","operatingSystem":"Android","applicationCategory":"BusinessApplication","url":"https://nespolidigital.com/apps/autoeletricafacil/","downloadUrl":"https://play.google.com/store/apps/details?id=com.autoeletricafacil.app","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"author":{"@type":"Organization","name":"Nespoli Digital","url":"https://nespolidigital.com/"}}</script>
   </head>
   <body class="page-app">

@@ -9711,16 +9711,17 @@
    "gancho": "Quanto de chapa você jogou fora esse mês? Otimize o corte antes de cortar.",
    "palavras": 500,
    "desktop": {
-    "url": "https://github.com/nespolidigital/downloads/releases/download/v1.0.10/MarcenariaFacil-Computador-Portatil-1.0.10.exe",
+    "url": "https://github.com/nespolidigital/downloads/releases/download/marcenariafacil-v1.0.11/MarcenariaFacil-Computador-Portatil-1.0.11.exe",
     "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
     "avisoFigura": {
-      "src": "prints/marcenariafacil-pc-aviso-download.webp",
-      "alt": "Painel de downloads do navegador com o aviso do arquivo do Marcenaria Fácil para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
-      "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
-      "w": 376,
-      "h": 546
+     "src": "prints/marcenariafacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso do arquivo do Marcenaria Fácil para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
     },
-    "tamanho": "107 MB",
+    "notaHtml": "Já baixou a versão anterior (1.0.10)? Baixe esta nova versão e importe o backup de novo — a anterior tinha um defeito que fazia o programa voltar vazio ao reabrir.",
+    "tamanho": "82 MB",
     "prints": [
      {
       "src": "prints/marcenariafacil-pc-1.webp",
@@ -16292,7 +16293,52 @@
     "h": 910
    },
    "gancho": "Retalho organizado é material de graça pro próximo serviço.",
-   "palavras": 571
+   "palavras": 571,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/serralheriafacil-v1.0.13/SerralheriaFacil-Computador-Portatil-1.0.13.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/serralheriafacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso do arquivo do Serralheria Fácil para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: no celular, abra <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
+    "tamanho": "82 MB",
+    "prints": [
+     {
+      "src": "prints/serralheriafacil-pc-1.webp",
+      "alt": "Tela inicial do Serralheria Fácil para computador, pedindo a importação do backup do assinante",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/serralheriafacil-pc-2.webp",
+      "alt": "Tela inicial do programa de computador, a Bancada do Serralheiro, com o resumo operacional do dia",
+      "legenda": "Bancada do Serralheiro: orçamentos pendentes, produção e estoque num relance"
+     },
+     {
+      "src": "prints/serralheriafacil-pc-3.webp",
+      "alt": "Lista de obras e fabricação no programa de computador, com a etapa e o valor de cada obra",
+      "legenda": "Obras e fabricação, com a etapa e o valor de cada uma"
+     },
+     {
+      "src": "prints/serralheriafacil-pc-4.webp",
+      "alt": "Orçamento no programa de computador, com a composição de custos, a margem e o preço para o cliente",
+      "legenda": "Orçamentos: custos, margem e preço sugerido pro cliente"
+     },
+     {
+      "src": "prints/serralheriafacil-pc-5.webp",
+      "alt": "Ordem de serviço no programa de computador, com a linha do tempo das 8 etapas da obra",
+      "legenda": "Ordem de serviço: as 8 etapas da obra, da medição à entrega"
+     },
+     {
+      "src": "prints/serralheriafacil-pc-6.webp",
+      "alt": "Controle de estoque no programa de computador, com alerta de itens abaixo do mínimo e planos de corte",
+      "legenda": "Estoque: saldos, alertas de mínimo e planos de corte"
+     }
+    ]
+   }
   },
   {
    "slug": "sindicofacil",
