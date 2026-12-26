@@ -1196,7 +1196,52 @@
     "h": 910
    },
    "gancho": "Medida da cliente salva na ficha: ela volta, você já sabe tudo.",
-   "palavras": 425
+   "palavras": 425,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/ateliefacil-v1.0.9/AtelieFacil-Computador-Portatil-1.0.9.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/ateliefacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: no celular, abra <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
+    "tamanho": "83 MB",
+    "prints": [
+     {
+      "src": "prints/ateliefacil-pc-1.webp",
+      "alt": "Tela inicial do Ateliê Fácil para computador, pedindo a importação do backup do assinante",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/ateliefacil-pc-2.webp",
+      "alt": "Visão geral do ateliê no programa de computador, com ordens abertas, entregas de hoje e da semana, atrasadas, prontas não retiradas e provas marcadas",
+      "legenda": "Visão geral: ordens, entregas e provas do ateliê"
+     },
+     {
+      "src": "prints/ateliefacil-pc-3.webp",
+      "alt": "Ordens de serviço no programa de computador, com filtros por situação e por ofício (costura, sapataria e alfaiataria), entrega, saldo e etiqueta",
+      "legenda": "Ordens de serviço por situação e por ofício"
+     },
+     {
+      "src": "prints/ateliefacil-pc-4.webp",
+      "alt": "Clientes no programa de computador, com pessoa física e empresa de uniforme, telefone e peças de cada um",
+      "legenda": "Clientes: pessoa física e empresas de uniforme"
+     },
+     {
+      "src": "prints/ateliefacil-pc-5.webp",
+      "alt": "Estoque de insumos no programa de computador, com tecidos, aviamentos e materiais de sapataria, quantidades, mínimos e alertas de baixa",
+      "legenda": "Estoque de insumos: tecidos, aviamentos e alertas de baixa"
+     },
+     {
+      "src": "prints/ateliefacil-pc-6.webp",
+      "alt": "Pedido sob medida no programa de computador, com as etapas de planejamento, corte, prova e acabamento, preço total, custo de material e pagamentos lançados",
+      "legenda": "Sob medida: etapas, preço, custo de material e pagamentos"
+     }
+    ]
+   }
   },
   {
    "slug": "autoeletricafacil",
@@ -2257,6 +2302,51 @@
     "capaW": 480,
     "capaH": 679,
     "checkout": "https://pay.hotmart.com/W109079566F"
+   },
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/brechofacil-v1.0.10/BrechoFacil-Computador-Portatil-1.0.10.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/brechofacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: no celular, abra <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
+    "tamanho": "83 MB",
+    "prints": [
+     {
+      "src": "prints/brechofacil-pc-1.webp",
+      "alt": "Tela inicial do Brechó Fácil para computador, pedindo a importação do backup do assinante",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/brechofacil-pc-2.webp",
+      "alt": "Resumo do brechó no programa de computador, com peças disponíveis, vendidas na semana, faturamento de hoje e do mês e reservas vencendo",
+      "legenda": "Resumo do brechó: acervo, vendas e faturamento"
+     },
+     {
+      "src": "prints/brechofacil-pc-3.webp",
+      "alt": "Peças do acervo no programa de computador, com foto, código, tamanho, medidas, preço e situação de cada peça",
+      "legenda": "Peças: foto, código, medidas, preço e situação"
+     },
+     {
+      "src": "prints/brechofacil-pc-4.webp",
+      "alt": "Tela de venda no programa de computador, com a peça pelo código, o carrinho, o cliente e as formas de pagamento",
+      "legenda": "Vender: peça pelo código e pagamento em várias formas"
+     },
+     {
+      "src": "prints/brechofacil-pc-5.webp",
+      "alt": "Clientes no programa de computador, com o total comprado, o vale de crédito e os filtros de ranking VIP e aniversariantes",
+      "legenda": "Clientes: compras, vale de crédito e ranking VIP"
+     },
+     {
+      "src": "prints/brechofacil-pc-6.webp",
+      "alt": "Caixa do dia no programa de computador, com o saldo esperado na gaveta, os recebimentos por forma de pagamento e os movimentos do turno",
+      "legenda": "Caixa do dia: esperado na gaveta e recebimentos por pagamento"
+     }
+    ]
    }
   },
   {
@@ -9402,7 +9492,52 @@
     "h": 910
    },
    "gancho": "Foto por OS na entrada: o arranhão antigo não vira sua conta.",
-   "palavras": 441
+   "palavras": 441,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/luthierpro-v1.0.6/LuthierPro-Computador-Portatil-1.0.6.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/luthierpro-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: no celular, abra <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
+    "tamanho": "83 MB",
+    "prints": [
+     {
+      "src": "prints/luthierpro-pc-1.webp",
+      "alt": "Tela inicial do LuthierPro para computador, pedindo a importação do backup do assinante",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/luthierpro-pc-2.webp",
+      "alt": "Tela inicial do programa de computador, com os instrumentos na bancada, os prontos para retirar, as entregas de hoje e o valor a receber das ordens",
+      "legenda": "Resumo da oficina: bancada, entregas e a receber"
+     },
+     {
+      "src": "prints/luthierpro-pc-3.webp",
+      "alt": "Ordens de serviço no programa de computador, com a situação de cada ordem, o instrumento, o cliente, a data de entrega e os valores",
+      "legenda": "Ordens de serviço: instrumento, cliente, entrega e valores"
+     },
+     {
+      "src": "prints/luthierpro-pc-4.webp",
+      "alt": "Clientes e instrumentos no programa de computador, com telefone, quantidade de instrumentos e ordens abertas de cada cliente",
+      "legenda": "Clientes e seus instrumentos, com as ordens abertas"
+     },
+     {
+      "src": "prints/luthierpro-pc-5.webp",
+      "alt": "Financeiro no programa de computador, com o recebido, as despesas e o resultado do mês e os valores a receber de ordens e encomendas",
+      "legenda": "Financeiro do mês: recebido, despesas e resultado"
+     },
+     {
+      "src": "prints/luthierpro-pc-6.webp",
+      "alt": "Agenda de entregas no programa de computador, com os prazos das ordens de serviço agrupados por dia",
+      "legenda": "Agenda de entregas: os prazos das ordens, dia a dia"
+     }
+    ]
+   }
   },
   {
    "slug": "magistrum",
@@ -12051,6 +12186,51 @@
     "capaW": 480,
     "capaH": 679,
     "checkout": "https://pay.hotmart.com/F109079481L"
+   },
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/minhasdividas-v1.0.7/MinhasDividas-Computador-Portatil-1.0.7.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/minhasdividas-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: no celular, abra <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
+    "tamanho": "81 MB",
+    "prints": [
+     {
+      "src": "prints/minhasdividas-pc-1.webp",
+      "alt": "Tela inicial do Minhas Dívidas para computador, pedindo a importação do backup do assinante",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/minhasdividas-pc-2.webp",
+      "alt": "Tela inicial do programa de computador, com o total devido, o percentual já pago, a previsão de quitação pelo método Avalanche e a dívida foco do mês",
+      "legenda": "Resumo: total devido, quanto já foi pago e quando você fica livre"
+     },
+     {
+      "src": "prints/minhasdividas-pc-3.webp",
+      "alt": "Lista de dívidas no programa de computador, com saldo, juros ao mês, parcela e vencimento de cada uma",
+      "legenda": "Dívidas: saldo, juros e vencimento de cada uma"
+     },
+     {
+      "src": "prints/minhasdividas-pc-4.webp",
+      "alt": "Plano de quitação no programa de computador, comparando as estratégias Avalanche e Bola de neve, com os juros até quitar e a simulação de um valor extra por mês",
+      "legenda": "Plano de quitação: Avalanche x Bola de neve e o efeito do extra mensal"
+     },
+     {
+      "src": "prints/minhasdividas-pc-5.webp",
+      "alt": "Calendário de vencimentos no programa de computador, com as parcelas do mês, o que já foi pago e o que falta pagar",
+      "legenda": "Calendário: vencimentos do mês, pago e falta pagar"
+     },
+     {
+      "src": "prints/minhasdividas-pc-6.webp",
+      "alt": "Relatórios no programa de computador, com saldo em aberto, já pago, juros até quitar, exportação em PDF e planilha e o gráfico de evolução do saldo",
+      "legenda": "Relatórios: evolução do saldo e exportação em PDF"
+     }
+    ]
    }
   },
   {
