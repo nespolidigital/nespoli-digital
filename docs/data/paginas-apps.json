@@ -9713,6 +9713,13 @@
    "desktop": {
     "url": "https://github.com/nespolidigital/downloads/releases/download/v1.0.10/MarcenariaFacil-Computador-Portatil-1.0.10.exe",
     "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+      "src": "prints/marcenariafacil-pc-aviso-download.webp",
+      "alt": "Painel de downloads do navegador com o aviso do arquivo do Marcenaria Fácil para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+      "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+      "w": 376,
+      "h": 546
+    },
     "tamanho": "107 MB",
     "prints": [
      {
