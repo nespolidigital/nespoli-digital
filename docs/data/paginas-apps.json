@@ -11253,7 +11253,52 @@
     "h": 910
    },
    "gancho": "Cálculo automático pela tabela: o valor é o da tabela, não o de quem atende.",
-   "palavras": 840
+   "palavras": 840,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/meuestacionamento-v1.0.4/MeuEstacionamento-Computador-Portatil-1.0.4.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/meuestacionamento-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: no celular, abra <strong>Mais &gt; Ajustes &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 8 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
+    "tamanho": "82 MB",
+    "prints": [
+     {
+      "src": "prints/meuestacionamento-pc-1.webp",
+      "alt": "Tela inicial do Meu Estacionamento para computador, pedindo a importação do backup do assinante, gerado no celular em Mais, Ajustes, Backup, em arquivo .json",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/meuestacionamento-pc-2.webp",
+      "alt": "Guarita no programa de computador, com o operador e o turno aberto, os botões de entrada e saída de veículos, os mensalistas de hoje, os alertas do pátio, a ocupação atual e as últimas entradas",
+      "legenda": "Guarita: entrada e saída, ocupação e alertas do dia"
+     },
+     {
+      "src": "prints/meuestacionamento-pc-3.webp",
+      "alt": "Pátio e vagas no programa de computador, com o mapa das vagas por setor e a situação de cada uma (livre, ocupada, reservada, bloqueada, perto de estourar e estourada) e o detalhe do veículo selecionado, com permanência e valor estimado",
+      "legenda": "Pátio: mapa de vagas com a situação de cada uma"
+     },
+     {
+      "src": "prints/meuestacionamento-pc-4.webp",
+      "alt": "Mensalistas no programa de computador, com contratos, vencimentos, inadimplentes, faixas de atraso, fila de cobrança, total em aberto e o extrato de cada cliente em PDF ou WhatsApp",
+      "legenda": "Mensalistas: contratos, vencimentos e cobrança"
+     },
+     {
+      "src": "prints/meuestacionamento-pc-5.webp",
+      "alt": "Caixa e turnos no programa de computador, com o dinheiro esperado na gaveta, os recebimentos por forma de pagamento (dinheiro, Pix, débito e crédito), as movimentações da gaveta e o fechamento com passagem de turno",
+      "legenda": "Caixa: gaveta, recebimentos e fechamento do turno"
+     },
+     {
+      "src": "prints/meuestacionamento-pc-6.webp",
+      "alt": "Relatórios no programa de computador, com ocupação, rotatividade, tempo médio de permanência, ticket médio do rotativo e horários de pico, com exportação em PDF e CSV",
+      "legenda": "Relatórios: ocupação, rotatividade e ticket médio"
+     }
+    ]
+   }
   },
   {
    "slug": "petluv",
