@@ -3674,7 +3674,52 @@
     "h": 910
    },
    "gancho": "Preço de bolo não é chute: é custo + mão de obra + despesa + margem. A conta existe.",
-   "palavras": 624
+   "palavras": 624,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/confeitariafacil-v1.0.13/ConfeitariaFacil-Computador-Portatil-1.0.13.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/confeitariafacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: no celular, abra <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
+    "tamanho": "82 MB",
+    "prints": [
+     {
+      "src": "prints/confeitariafacil-pc-1.webp",
+      "alt": "Tela inicial do Confeitaria Fácil para computador, pedindo a importação do backup do assinante",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/confeitariafacil-pc-2.webp",
+      "alt": "Tela inicial do programa de computador, com o resumo da bancada: entregas de hoje, próximas encomendas, valores a receber e alertas de estoque",
+      "legenda": "Resumo da bancada: entregas, encomendas, a receber e estoque num relance"
+     },
+     {
+      "src": "prints/confeitariafacil-pc-3.webp",
+      "alt": "Lista de encomendas no programa de computador, com status, itens, valores e saldos de cada encomenda",
+      "legenda": "Encomendas: status, valores e o que falta receber de cada uma"
+     },
+     {
+      "src": "prints/confeitariafacil-pc-4.webp",
+      "alt": "Fichas técnicas e receitas no programa de computador, com rendimento, custo total e custo por fatia ou unidade",
+      "legenda": "Receitas com custo total e custo por fatia ou unidade"
+     },
+     {
+      "src": "prints/confeitariafacil-pc-5.webp",
+      "alt": "Ficha técnica de uma receita no programa de computador, com o custo de cada ingrediente, modo cozinha e ficha em PDF",
+      "legenda": "Ficha técnica: custo por ingrediente, modo cozinha e PDF"
+     },
+     {
+      "src": "prints/confeitariafacil-pc-6.webp",
+      "alt": "Ingredientes e embalagens no programa de computador, com custo real aproveitado e alertas de estoque baixo",
+      "legenda": "Ingredientes e embalagens: custo real e alertas de estoque"
+     }
+    ]
+   }
   },
   {
    "slug": "clinus",
@@ -9873,7 +9918,52 @@
     "h": 910
    },
    "gancho": "Foto do problema já é meio orçamento. Não deixe ela se perder no WhatsApp.",
-   "palavras": 483
+   "palavras": 483,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/maridodealuguel-v1.0.11/MaridodeAluguel-Computador-Portatil-1.0.11.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/maridodealuguel-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: no celular, abra <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
+    "tamanho": "82 MB",
+    "prints": [
+     {
+      "src": "prints/maridodealuguel-pc-1.webp",
+      "alt": "Tela inicial do Marido de Aluguel para computador, pedindo a importação do backup do assinante",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/maridodealuguel-pc-2.webp",
+      "alt": "Tela inicial do programa de computador, com o resumo do dia: visitas, valores a receber, faturamento do mês e meta mensal",
+      "legenda": "Resumo do dia: visitas, a receber, faturamento e meta do mês"
+     },
+     {
+      "src": "prints/maridodealuguel-pc-3.webp",
+      "alt": "Agenda e rota no programa de computador, com as visitas do dia, horários e o botão de rota no mapa",
+      "legenda": "Agenda e rota: as visitas do dia na ordem, com rota no mapa"
+     },
+     {
+      "src": "prints/maridodealuguel-pc-4.webp",
+      "alt": "Lista de clientes no programa de computador, com tipo, endereço e atalho de WhatsApp",
+      "legenda": "Clientes: residências, condomínios e empresas, com WhatsApp"
+     },
+     {
+      "src": "prints/maridodealuguel-pc-5.webp",
+      "alt": "Orçamentos no programa de computador, com status, valores e margem real de cada orçamento",
+      "legenda": "Orçamentos: status, valores e margem real"
+     },
+     {
+      "src": "prints/maridodealuguel-pc-6.webp",
+      "alt": "Catálogo de serviços no programa de computador, com preço, tempo estimado e materiais de cada serviço",
+      "legenda": "Catálogo de serviços: preço, tempo e materiais de cada um"
+     }
+    ]
+   }
   },
   {
    "slug": "marmorariafacil",
