@@ -1054,6 +1054,51 @@
     "capaW": 480,
     "capaH": 679,
     "checkout": "https://pay.hotmart.com/Y109079532D"
+   },
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/assistenciatecnicafacil-v1.0.7/AssistenciaTecnicaFacil-Computador-Portatil-1.0.7.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/assistenciatecnicafacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: no celular, abra <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
+    "tamanho": "81 MB",
+    "prints": [
+     {
+      "src": "prints/assistenciatecnicafacil-pc-1.webp",
+      "alt": "Tela inicial do Assistência Técnica Fácil para computador, pedindo a importação do backup do assinante",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/assistenciatecnicafacil-pc-2.webp",
+      "alt": "Tela inicial do programa de computador, com as ordens por situação, alertas de aparelho não retirado e de peças no mínimo e as ordens em andamento",
+      "legenda": "Resumo da assistência: ordens por situação e alertas do dia"
+     },
+     {
+      "src": "prints/assistenciatecnicafacil-pc-3.webp",
+      "alt": "Ordens de serviço no programa de computador, com filtros por situação, aparelho, defeito, cliente, técnico e valor",
+      "legenda": "Ordens de serviço: filtro por situação, aparelho e técnico"
+     },
+     {
+      "src": "prints/assistenciatecnicafacil-pc-4.webp",
+      "alt": "Bancada no programa de computador, com os aparelhos para analisar, em reparo e aguardando peça, e as ações de orçamento e análise",
+      "legenda": "Bancada: aparelhos para analisar, em reparo e aguardando peça"
+     },
+     {
+      "src": "prints/assistenciatecnicafacil-pc-5.webp",
+      "alt": "Estoque de peças no programa de computador, com quantidade, estoque mínimo, preço de venda, margem e valor total em estoque",
+      "legenda": "Estoque de peças: quantidade, mínimo, preço e margem"
+     },
+     {
+      "src": "prints/assistenciatecnicafacil-pc-6.webp",
+      "alt": "Financeiro no programa de computador, com entradas, saídas e saldo do mês e o relatório mensal em PDF",
+      "legenda": "Financeiro do mês, com relatório em PDF"
+     }
+    ]
    }
   },
   {
@@ -10114,6 +10159,51 @@
     "capaW": 480,
     "capaH": 679,
     "checkout": "https://pay.hotmart.com/J109079476F"
+   },
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/marmorariafacil-v1.0.11/MarmorariaFacil-Computador-Portatil-1.0.11.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/marmorariafacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: no celular, abra <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
+    "tamanho": "84 MB",
+    "prints": [
+     {
+      "src": "prints/marmorariafacil-pc-1.webp",
+      "alt": "Tela inicial do Marmoraria Fácil para computador, pedindo a importação do backup do assinante",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/marmorariafacil-pc-2.webp",
+      "alt": "Resumo operacional no programa de computador, com obras em andamento, medições da semana, orçamentos aguardando, peças em produção, valores a receber e chapas disponíveis",
+      "legenda": "Resumo operacional: obras, produção, a receber e chapas"
+     },
+     {
+      "src": "prints/marmorariafacil-pc-3.webp",
+      "alt": "Lista de obras no programa de computador, com a situação de cada obra, o ambiente e o cliente",
+      "legenda": "Obras: situação, ambiente e cliente de cada uma"
+     },
+     {
+      "src": "prints/marmorariafacil-pc-4.webp",
+      "alt": "Orçamento de uma obra no programa de computador, com valor, margem, validade e os botões de envio por WhatsApp e PDFs de orçamento e contrato",
+      "legenda": "Orçamento da obra: valor, margem e PDFs pro cliente"
+     },
+     {
+      "src": "prints/marmorariafacil-pc-5.webp",
+      "alt": "Catálogo de pedras no programa de computador, com tipo, cor, espessura e preço por metro quadrado de cada material",
+      "legenda": "Catálogo de pedras: tipo, cor e preço por m²"
+     },
+     {
+      "src": "prints/marmorariafacil-pc-6.webp",
+      "alt": "Clientes no programa de computador, com tipo de cliente, telefone e número de obras de cada um",
+      "legenda": "Clientes: tipo, telefone e obras de cada um"
+     }
+    ]
    }
   },
   {
