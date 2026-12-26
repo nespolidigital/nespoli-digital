@@ -2654,6 +2654,51 @@
     "capaW": 480,
     "capaH": 679,
     "checkout": "https://pay.hotmart.com/N109079576T"
+   },
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/calheirofacil-v1.0.7/CalheiroFacil-Computador-Portatil-1.0.7.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/calheirofacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: no celular, abra <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
+    "tamanho": "83 MB",
+    "prints": [
+     {
+      "src": "prints/calheirofacil-pc-1.webp",
+      "alt": "Tela inicial do Calheiro Fácil para computador, pedindo a importação do backup do assinante",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/calheirofacil-pc-2.webp",
+      "alt": "Resumo no programa de computador, com os compromissos de hoje, as obras em andamento, os orçamentos aguardando, o valor a receber e os avisos de garantia e estoque",
+      "legenda": "Resumo: compromissos, obras, a receber e avisos"
+     },
+     {
+      "src": "prints/calheirofacil-pc-3.webp",
+      "alt": "Obras no programa de computador, com a situação de cada obra, o cliente, o endereço e o valor, além dos pagamentos e garantias",
+      "legenda": "Obras, pagamentos e garantias num lugar só"
+     },
+     {
+      "src": "prints/calheirofacil-pc-4.webp",
+      "alt": "Clientes no programa de computador, com o tipo de cliente, os imóveis e o WhatsApp de cada um",
+      "legenda": "Clientes por tipo, com imóveis e WhatsApp"
+     },
+     {
+      "src": "prints/calheirofacil-pc-5.webp",
+      "alt": "Estoque e compras no programa de computador, com chapas e materiais, quantidades, mínimos, custos e alertas de estoque baixo",
+      "legenda": "Estoque: chapas, mínimos e lista de compras"
+     },
+     {
+      "src": "prints/calheirofacil-pc-6.webp",
+      "alt": "Orçamentos no programa de computador, com a situação de cada um (rascunho, enviado, aprovado), o valor e a margem",
+      "legenda": "Orçamentos: situação, valor e margem de cada um"
+     }
+    ]
    }
   },
   {
@@ -3152,6 +3197,51 @@
     "capaW": 480,
     "capaH": 679,
     "checkout": "https://pay.hotmart.com/I109079504W"
+   },
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/casorio-v1.0.10/Casorio-Computador-Portatil-1.0.10.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/casorio-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: no celular, abra <strong>Mais &gt; Dados &gt; Fazer backup</strong>, crie uma senha, leve o arquivo .zip ao computador e abra o programa com a mesma senha.",
+    "tamanho": "81 MB",
+    "prints": [
+     {
+      "src": "prints/casorio-pc-1.webp",
+      "alt": "Tela inicial do Casório para computador, pedindo a importação do backup do assinante, gerado em Mais, Dados, no celular, em arquivo .zip",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/casorio-pc-2.webp",
+      "alt": "Tela inicial do programa de computador, com a contagem regressiva para o casamento e o orçamento contra a realidade: planejado, contratado, já pago e resta pagar",
+      "legenda": "Contagem regressiva e o orçamento contra a realidade"
+     },
+     {
+      "src": "prints/casorio-pc-3.webp",
+      "alt": "Orçamento do casamento no programa de computador, com o total, o planejado, o contratado e o pago por categoria",
+      "legenda": "Orçamento: planejado x contratado x pago, por categoria"
+     },
+     {
+      "src": "prints/casorio-pc-4.webp",
+      "alt": "Fornecedores no programa de computador, com o valor combinado, o sinal e as parcelas com vencimento de cada contrato",
+      "legenda": "Fornecedores: contratos, parcelas e vencimentos"
+     },
+     {
+      "src": "prints/casorio-pc-5.webp",
+      "alt": "Convidados no programa de computador, com confirmados, sem resposta, acompanhantes, restrições alimentares, mesas e presentes",
+      "legenda": "Convidados: confirmações, acompanhantes e restrições"
+     },
+     {
+      "src": "prints/casorio-pc-6.webp",
+      "alt": "Roteiro do grande dia no programa de computador, com o cronograma hora a hora e a geração do PDF do roteiro",
+      "legenda": "Roteiro do dia: cronograma hora a hora, em PDF"
+     }
+    ]
    }
   },
   {
@@ -7318,7 +7408,52 @@
     "h": 910
    },
    "gancho": "Inscrição e pagamento por passageiro: ninguém aparece no embarque sem assento.",
-   "palavras": 562
+   "palavras": 562,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/excursaofacil-v1.0.9/ExcursaoFacil-Computador-Portatil-1.0.9.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/excursaofacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: no celular, abra <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
+    "tamanho": "82 MB",
+    "prints": [
+     {
+      "src": "prints/excursaofacil-pc-1.webp",
+      "alt": "Tela inicial do Excursão Fácil para computador, pedindo a importação do backup do assinante",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/excursaofacil-pc-2.webp",
+      "alt": "Tela inicial do programa de computador, com as próximas saídas, as vagas livres, as pessoas cadastradas e o alerta de parcela atrasada para cobrar",
+      "legenda": "Próximas saídas, vagas livres e cobranças em aberto"
+     },
+     {
+      "src": "prints/excursaofacil-pc-3.webp",
+      "alt": "Excursões no programa de computador, com a situação de cada uma e as vagas confirmadas, reservadas e livres",
+      "legenda": "Excursões: situação e vagas de cada saída"
+     },
+     {
+      "src": "prints/excursaofacil-pc-4.webp",
+      "alt": "Inscrições de uma excursão no programa de computador, com passageiros confirmados, reservados, lista de espera e pontos de embarque",
+      "legenda": "Passageiros: inscrições, espera e pontos de embarque"
+     },
+     {
+      "src": "prints/excursaofacil-pc-5.webp",
+      "alt": "Custos de uma excursão no programa de computador, com o ponto de equilíbrio, o custo por pessoa e o lucro previsto",
+      "legenda": "Custos: ponto de equilíbrio e lucro previsto da excursão"
+     },
+     {
+      "src": "prints/excursaofacil-pc-6.webp",
+      "alt": "Pagamentos no programa de computador, com o previsto, o recebido, o que falta receber e o atrasado, com cobrança em lote",
+      "legenda": "Pagamentos: recebido, a receber e atrasados"
+     }
+    ]
+   }
   },
   {
    "slug": "feirafacil",
@@ -10462,6 +10597,51 @@
     "capaW": 480,
     "capaH": 679,
     "checkout": "https://pay.hotmart.com/G109090043R"
+   },
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/massagempro-v1.0.6/MassagemPro-Computador-Portatil-1.0.6.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/massagempro-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: no celular, abra <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
+    "tamanho": "83 MB",
+    "prints": [
+     {
+      "src": "prints/massagempro-pc-1.webp",
+      "alt": "Tela inicial do Massagem Pro para computador, pedindo a importação do backup do assinante",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/massagempro-pc-2.webp",
+      "alt": "Resumo do dia no programa de computador, com os atendimentos de hoje, os retornos a chamar, as faltas do mês, os pacotes vencendo e o caixa do dia",
+      "legenda": "Resumo do dia: atendimentos, retornos e caixa"
+     },
+     {
+      "src": "prints/massagempro-pc-3.webp",
+      "alt": "Agenda no programa de computador, com os horários por profissional e por sala e os alertas da anamnese de cada cliente",
+      "legenda": "Agenda por profissional e sala, com alertas da anamnese"
+     },
+     {
+      "src": "prints/massagempro-pc-4.webp",
+      "alt": "Clientes no programa de computador, com telefone, idade e o atalho de WhatsApp de cada uma",
+      "legenda": "Clientes: telefone e WhatsApp de cada uma"
+     },
+     {
+      "src": "prints/massagempro-pc-5.webp",
+      "alt": "Caixa do dia no programa de computador, com as entradas por forma de pagamento, o dinheiro esperado na gaveta e o resultado líquido",
+      "legenda": "Caixa do dia: entradas por pagamento e resultado líquido"
+     },
+     {
+      "src": "prints/massagempro-pc-6.webp",
+      "alt": "Serviços no programa de computador, com a duração, o preço e o intervalo de retorno de cada serviço",
+      "legenda": "Serviços: duração, preço e retorno sugerido"
+     }
+    ]
    }
   },
   {
@@ -13929,6 +14109,51 @@
     "capaW": 480,
     "capaH": 679,
     "checkout": "https://pay.hotmart.com/O109079553B"
+   },
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/pedreiropro-v1.0.10/PedreiroPro-Computador-Portatil-1.0.10.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/pedreiropro-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: no celular, abra <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
+    "tamanho": "82 MB",
+    "prints": [
+     {
+      "src": "prints/pedreiropro-pc-1.webp",
+      "alt": "Tela inicial do Pedreiro Pro para computador, pedindo a importação do backup do assinante",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/pedreiropro-pc-2.webp",
+      "alt": "Tela inicial do programa de computador, com as obras em andamento, os orçamentos em aberto, o valor a receber e a agenda dos próximos 7 dias",
+      "legenda": "Resumo: obras, orçamentos, a receber e agenda da semana"
+     },
+     {
+      "src": "prints/pedreiropro-pc-3.webp",
+      "alt": "Obras no programa de computador, com a situação, o tipo, o endereço e o valor de cada obra",
+      "legenda": "Obras: situação, endereço e valor de cada uma"
+     },
+     {
+      "src": "prints/pedreiropro-pc-4.webp",
+      "alt": "Clientes no programa de computador, com o tipo de cliente, as obras e o telefone de cada um",
+      "legenda": "Clientes por tipo, com obras e telefone"
+     },
+     {
+      "src": "prints/pedreiropro-pc-5.webp",
+      "alt": "Cálculos de material no programa de computador, com calculadoras de alvenaria, reboco, concreto, piso e mais, com traços editáveis",
+      "legenda": "Cálculos de material: alvenaria, concreto, piso e mais"
+     },
+     {
+      "src": "prints/pedreiropro-pc-6.webp",
+      "alt": "Detalhe de uma obra no programa de computador, com situação, cliente, valor, prazos, documentos em PDF, diário, cronograma e medições",
+      "legenda": "A obra por dentro: documentos, diário e cronograma"
+     }
+    ]
    }
   },
   {
