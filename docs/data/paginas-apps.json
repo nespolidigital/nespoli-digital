@@ -9712,7 +9712,7 @@
    "palavras": 500,
    "desktop": {
     "url": "https://github.com/nespolidigital/downloads/releases/download/v1.0.10/MarcenariaFacil-Computador-Portatil-1.0.10.exe",
-    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. Clique em <strong>Manter</strong> para concluir o download e, ao abrir o programa, em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
     "tamanho": "107 MB",
     "prints": [
      {
