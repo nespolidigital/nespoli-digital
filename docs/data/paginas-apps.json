@@ -4574,6 +4574,51 @@
     "capaW": 480,
     "capaH": 679,
     "checkout": "https://pay.hotmart.com/L109079524I"
+   },
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/criecatalogosfacil-v1.0.9/CrieCatalogosFacil-Computador-Portatil-1.0.9.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/criecatalogosfacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: no celular, abra <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
+    "tamanho": "82 MB",
+    "prints": [
+     {
+      "src": "prints/criecatalogosfacil-pc-1.webp",
+      "alt": "Tela inicial do Crie Catálogos Fácil para computador, pedindo a importação do backup do assinante",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/criecatalogosfacil-pc-2.webp",
+      "alt": "Início no programa de computador, com o resumo do catálogo da loja, as ações rápidas e os atalhos de organização",
+      "legenda": "Início: resumo do catálogo e ações rápidas"
+     },
+     {
+      "src": "prints/criecatalogosfacil-pc-3.webp",
+      "alt": "Produtos no programa de computador, com foto, preço, parcelas e a situação de cada produto",
+      "legenda": "Produtos com foto, preço e disponibilidade"
+     },
+     {
+      "src": "prints/criecatalogosfacil-pc-4.webp",
+      "alt": "Catálogos no programa de computador, com os catálogos salvos, a montagem de PDFs, a tabela de preços e as etiquetas",
+      "legenda": "Catálogos em PDF, tabela de preços e etiquetas"
+     },
+     {
+      "src": "prints/criecatalogosfacil-pc-5.webp",
+      "alt": "Pedidos no programa de computador, com a situação de cada pedido, o cliente, o valor e o saldo a receber",
+      "legenda": "Pedidos: situação, valores e saldo a receber"
+     },
+     {
+      "src": "prints/criecatalogosfacil-pc-6.webp",
+      "alt": "Clientes no programa de computador, com varejo e atacado, total comprado, saldo em aberto e os botões de WhatsApp e de envio de catálogo",
+      "legenda": "Clientes: WhatsApp e catálogo personalizado pra cada um"
+     }
+    ]
    }
   },
   {
@@ -4991,6 +5036,51 @@
     "capaW": 480,
     "capaH": 679,
     "checkout": "https://pay.hotmart.com/L109079543M"
+   },
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/pergamin-v1.0.11/Pergamin-Computador-Portatil-1.0.11.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/pergamin-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: no celular, abra <strong>Ajustes &gt; Dados e backup &gt; Exportar Backup Completo</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
+    "tamanho": "82 MB",
+    "prints": [
+     {
+      "src": "prints/pergamin-pc-1.webp",
+      "alt": "Tela inicial do Pergamin para computador, pedindo a importação do backup do assinante",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/pergamin-pc-2.webp",
+      "alt": "Fichas no programa de computador, com as fichas de personagem salvas, o sistema e o nível de cada uma",
+      "legenda": "Suas fichas de personagem, salvas e organizadas"
+     },
+     {
+      "src": "prints/pergamin-pc-3.webp",
+      "alt": "Campanhas no programa de computador, com a campanha em andamento, os personagens e as missões",
+      "legenda": "Campanhas: personagens e missões"
+     },
+     {
+      "src": "prints/pergamin-pc-4.webp",
+      "alt": "Modelos no programa de computador, com as estruturas de ficha de vários sistemas de RPG",
+      "legenda": "Modelos de ficha pra vários sistemas"
+     },
+     {
+      "src": "prints/pergamin-pc-5.webp",
+      "alt": "Mestre no programa de computador, com as ferramentas do mestre para gerar NPCs, encontros, lugares e itens",
+      "legenda": "Ferramentas do Mestre: NPCs, encontros e itens"
+     },
+     {
+      "src": "prints/pergamin-pc-6.webp",
+      "alt": "Ficha de personagem em jogo no programa de computador, com pontos de vida, recursos e espaços de magia",
+      "legenda": "Ficha em jogo: vida, recursos e magias"
+     }
+    ]
    }
   },
   {
@@ -5680,7 +5770,52 @@
     "h": 910
    },
    "gancho": "Post \"dor e solução\": Retrabalho que toma o dia inteiro — Obra desorganizada gera improviso no canteiro, e o arquiteto passa o dia…",
-   "palavras": 675
+   "palavras": 675,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/decorafacil-v1.0.4/DecoraFacil-Computador-Portatil-1.0.4.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/decorafacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: no celular, abra <strong>Mais &gt; Ajustes &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
+    "tamanho": "83 MB",
+    "prints": [
+     {
+      "src": "prints/decorafacil-pc-1.webp",
+      "alt": "Tela inicial do Decora Fácil para computador, pedindo a importação do backup do assinante",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/decorafacil-pc-2.webp",
+      "alt": "Início no programa de computador, com os eventos da semana, o valor a receber, as entradas do mês, os avisos e os lembretes de recontratação",
+      "legenda": "Início: eventos, a receber e lembretes"
+     },
+     {
+      "src": "prints/decorafacil-pc-3.webp",
+      "alt": "Eventos no programa de computador, com a situação de cada festa (orçamento, reservado, confirmado, concluído), a data e o valor",
+      "legenda": "Eventos: situação, data e valor de cada festa"
+     },
+     {
+      "src": "prints/decorafacil-pc-4.webp",
+      "alt": "Agenda no programa de computador, com o calendário do mês e os compromissos de montagem e retirada",
+      "legenda": "Agenda do mês, com montagens e retiradas"
+     },
+     {
+      "src": "prints/decorafacil-pc-5.webp",
+      "alt": "Acervo no programa de computador, com as peças para locação, a disponibilidade de cada uma e o valor, com filtro por categoria e cor",
+      "legenda": "Acervo: peças, disponibilidade e valores"
+     },
+     {
+      "src": "prints/decorafacil-pc-6.webp",
+      "alt": "Financeiro no programa de computador, com as entradas, as saídas e o saldo do mês, lançamento a lançamento",
+      "legenda": "Financeiro: entradas, saídas e saldo do mês"
+     }
+    ]
+   }
   },
   {
    "slug": "dedetizadorafacil",
@@ -9879,7 +10014,52 @@
     "h": 910
    },
    "gancho": "Manutenção de unha tem data. Quem lembra a cliente, mantém a agenda cheia.",
-   "palavras": 507
+   "palavras": 507,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/manicurepro-v1.0.7/ManicurePro-Computador-Portatil-1.0.7.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/manicurepro-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: no celular, abra <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
+    "tamanho": "83 MB",
+    "prints": [
+     {
+      "src": "prints/manicurepro-pc-1.webp",
+      "alt": "Tela inicial do Manicure Pro para computador, pedindo a importação do backup do assinante",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/manicurepro-pc-2.webp",
+      "alt": "Agenda no programa de computador, com os atendimentos do dia, as clientes na hora de voltar, a aniversariante do dia e o valor a receber",
+      "legenda": "Agenda do dia, com horários livres e encaixes"
+     },
+     {
+      "src": "prints/manicurepro-pc-3.webp",
+      "alt": "Clientes no programa de computador, com a última visita e a data de retorno de cada cliente",
+      "legenda": "Clientes: última visita e retorno marcado"
+     },
+     {
+      "src": "prints/manicurepro-pc-4.webp",
+      "alt": "Serviços no programa de computador, com preço, duração, retorno e custo de cada serviço, e a calculadora de preço",
+      "legenda": "Serviços com preço, duração e custo"
+     },
+     {
+      "src": "prints/manicurepro-pc-5.webp",
+      "alt": "Financeiro no programa de computador, com faturamento, recebido, a receber, lucro, custos, comissões e ticket médio do mês",
+      "legenda": "Financeiro do mês: lucro, comissões e meta"
+     },
+     {
+      "src": "prints/manicurepro-pc-6.webp",
+      "alt": "Esmaltes e estoque no programa de computador, com a cor, a marca e a quantidade de cada esmalte, além de materiais e compras",
+      "legenda": "Estoque de esmaltes, cor a cor"
+     }
+    ]
+   }
   },
   {
    "slug": "manutencaofacil",
@@ -14352,7 +14532,52 @@
     "h": 910
    },
    "gancho": "Diligência e prazo processual por caso: nenhum prazo escapa.",
-   "palavras": 479
+   "palavras": 479,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/peritopro-v1.0.10/PeritoPro-Computador-Portatil-1.0.10.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/peritopro-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: no celular, abra <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
+    "tamanho": "83 MB",
+    "prints": [
+     {
+      "src": "prints/peritopro-pc-1.webp",
+      "alt": "Tela inicial do Perito Pro para computador, pedindo a importação do backup do assinante",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/peritopro-pc-2.webp",
+      "alt": "Início no programa de computador, com os casos em andamento, o valor a receber em honorários, os prazos e as próximas diligências",
+      "legenda": "Início: casos, honorários a receber e prazos"
+     },
+     {
+      "src": "prints/peritopro-pc-3.webp",
+      "alt": "Casos no programa de computador, com a situação e o prazo de cada perícia",
+      "legenda": "Casos em andamento, com o prazo de cada um"
+     },
+     {
+      "src": "prints/peritopro-pc-4.webp",
+      "alt": "Detalhe de um caso no programa de computador, com resumo, diligências, evidências, quesitos, prazos, honorários e laudo",
+      "legenda": "O caso completo: do resumo ao laudo"
+     },
+     {
+      "src": "prints/peritopro-pc-5.webp",
+      "alt": "Agenda no programa de computador, com as diligências agendadas e os vencimentos de prazos",
+      "legenda": "Agenda de diligências e vencimentos"
+     },
+     {
+      "src": "prints/peritopro-pc-6.webp",
+      "alt": "Relatório do mês no programa de computador, com recebidos, depósitos em juízo, despesas, valores a receber e os casos por situação",
+      "legenda": "Relatório do mês: o fechamento da perícia"
+     }
+    ]
+   }
   },
   {
    "slug": "personalorganizerfacil",
@@ -15701,6 +15926,51 @@
     "capaW": 480,
     "capaH": 679,
     "checkout": "https://pay.hotmart.com/L109079510G"
+   },
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/promissoriafacil-v1.0.12/PromissoriaFacil-Computador-Portatil-1.0.12.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/promissoriafacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: no celular, abra <strong>Mais &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .zip ao computador e abra o programa com a mesma senha.",
+    "tamanho": "82 MB",
+    "prints": [
+     {
+      "src": "prints/promissoriafacil-pc-1.webp",
+      "alt": "Tela inicial do Promissória Fácil para computador, pedindo a importação do backup do assinante",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/promissoriafacil-pc-2.webp",
+      "alt": "Início no programa de computador, com o total a receber, os vencimentos prioritários e os documentos recentes",
+      "legenda": "Início: a receber e vencimentos em destaque"
+     },
+     {
+      "src": "prints/promissoriafacil-pc-3.webp",
+      "alt": "Controle de Dívidas no programa de computador, com as dívidas a receber e a pagar, a situação de cada uma e o percentual já pago",
+      "legenda": "Dívidas: situação e quanto já foi pago"
+     },
+     {
+      "src": "prints/promissoriafacil-pc-4.webp",
+      "alt": "Pessoas no programa de computador, com o valor a receber ou devido de cada pessoa cadastrada",
+      "legenda": "Pessoas: quem deve e quanto, num lugar só"
+     },
+     {
+      "src": "prints/promissoriafacil-pc-5.webp",
+      "alt": "Calendário de Prazos no programa de computador, com os vencimentos e compromissos em ordem cronológica",
+      "legenda": "Calendário de prazos, em ordem de vencimento"
+     },
+     {
+      "src": "prints/promissoriafacil-pc-6.webp",
+      "alt": "Relatórios e Extratos no programa de computador, com o relatório do mês, a visão geral da carteira a receber e as faixas de atraso",
+      "legenda": "Relatórios: carteira e faixas de atraso"
+     }
+    ]
    }
   },
   {
