@@ -8846,7 +8846,52 @@
     "h": 910
    },
    "gancho": "Fila de pátio no grito é carro atrasado e cliente irritado. Organize por OS.",
-   "palavras": 681
+   "palavras": 681,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/lavajatofacil-v1.0.10/LavaJatoFacil-Computador-Portatil-1.0.10.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/lavajatofacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: no celular, abra <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
+    "tamanho": "82 MB",
+    "prints": [
+     {
+      "src": "prints/lavajatofacil-pc-1.webp",
+      "alt": "Tela inicial do Lava Jato Fácil para computador, pedindo a importação do backup do assinante",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/lavajatofacil-pc-2.webp",
+      "alt": "Painel do dia no programa de computador, com os carros no pátio por etapa, o recebido de hoje e os carros entregues",
+      "legenda": "Painel do dia: o pátio por etapa e o recebido de hoje"
+     },
+     {
+      "src": "prints/lavajatofacil-pc-3.webp",
+      "alt": "Fila do pátio no programa de computador, com cada veículo, o serviço, a etapa atual e as ações de avançar e entregar",
+      "legenda": "Fila do pátio: cada carro na sua etapa, até a entrega"
+     },
+     {
+      "src": "prints/lavajatofacil-pc-4.webp",
+      "alt": "Clientes e veículos no programa de computador, com nome, telefone, placa e a data da última lavagem",
+      "legenda": "Clientes e veículos: placa, telefone e última lavagem"
+     },
+     {
+      "src": "prints/lavajatofacil-pc-5.webp",
+      "alt": "Caixa no programa de computador, com as entradas do turno por forma de pagamento, o esperado na gaveta e o fechamento",
+      "legenda": "Caixa do turno: entradas por pagamento e esperado na gaveta"
+     },
+     {
+      "src": "prints/lavajatofacil-pc-6.webp",
+      "alt": "Relatórios no programa de computador, com faturamento, ticket médio, carros entregues e o fechamento do mês em PDF",
+      "legenda": "Relatórios: faturamento, ticket médio e fechamento do mês em PDF"
+     }
+    ]
+   }
   },
   {
    "slug": "lavanderiafacil",
@@ -15722,7 +15767,52 @@
     "h": 910
    },
    "gancho": "Pesagem registrada na hora: compra, caixa e estoque fechando juntos.",
-   "palavras": 446
+   "palavras": 446,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/reciclapro-v1.0.10/ReciclaPro-Computador-Portatil-1.0.10.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/reciclapro-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: no celular, abra <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
+    "tamanho": "82 MB",
+    "prints": [
+     {
+      "src": "prints/reciclapro-pc-1.webp",
+      "alt": "Tela inicial do Recicla Pro para computador, pedindo a importação do backup do assinante",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/reciclapro-pc-2.webp",
+      "alt": "Tela inicial do programa de computador, com compras e vendas de hoje, estoque, caixa, valores a pagar e a receber e alertas de estoque mínimo",
+      "legenda": "Resumo do dia: compras, vendas, estoque e caixa num relance"
+     },
+     {
+      "src": "prints/reciclapro-pc-3.webp",
+      "alt": "Lista de compras no programa de computador, com fornecedor, materiais, pesos, valores e forma de pagamento",
+      "legenda": "Compras: fornecedor, materiais, pesos e valores"
+     },
+     {
+      "src": "prints/reciclapro-pc-4.webp",
+      "alt": "Detalhe de uma compra no programa de computador, com os materiais pesados, o total e as opções de recibo em PDF, WhatsApp e impressão térmica",
+      "legenda": "Recibo da compra em PDF, no WhatsApp ou na impressora térmica"
+     },
+     {
+      "src": "prints/reciclapro-pc-5.webp",
+      "alt": "Lista de vendas no programa de computador, com comprador, peso, valor e situação do recebimento",
+      "legenda": "Vendas: comprador, peso, valor e o que falta receber"
+     },
+     {
+      "src": "prints/reciclapro-pc-6.webp",
+      "alt": "Estoque no programa de computador, com saldo em quilos por material, valor do estoque e alertas de material abaixo do mínimo",
+      "legenda": "Estoque por material, com valor total e alertas de mínimo"
+     }
+    ]
+   }
   },
   {
    "slug": "refrigeracaofacil",
