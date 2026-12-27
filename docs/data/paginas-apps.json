@@ -16729,7 +16729,52 @@
     "h": 910
    },
    "gancho": "PMOC atrasado não é só multa: é contrato perdido. Controle cada visita.",
-   "palavras": 760
+   "palavras": 760,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/refrigeracaofacil-v1.0.8/RefrigeracaoFacil-Computador-Portatil-1.0.8.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/refrigeracaofacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: 1) No celular, abra o Refrigeração Fácil e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Refrigeração Fácil no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "82 MB",
+    "prints": [
+     {
+      "src": "prints/refrigeracaofacil-pc-1.webp",
+      "alt": "Tela inicial do Refrigeração Fácil para computador, pedindo a importação do backup do assinante, gerado no celular em Ajustes, Backup, em arquivo .json",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/refrigeracaofacil-pc-2.webp",
+      "alt": "Painel inicial do Refrigeração Fácil no programa de computador, com a fila de chamados abertos ordenada por urgência e o resumo da operação: chamados abertos, visitas de hoje e da semana, orçamentos aguardando, retornos de limpeza, valores a receber e estoque baixo",
+      "legenda": "Início: chamados abertos por urgência e o resumo da operação num relance"
+     },
+     {
+      "src": "prints/refrigeracaofacil-pc-3.webp",
+      "alt": "Ordens de Serviço no programa de computador, com a situação de cada chamado (chamado, aprovado, em execução, concluído e pago), o serviço, o valor, a data e o filtro só de urgentes",
+      "legenda": "Ordens de serviço: todos os chamados com situação, valor e data"
+     },
+     {
+      "src": "prints/refrigeracaofacil-pc-4.webp",
+      "alt": "Clientes no programa de computador, com o cadastro de cada cliente, o tipo (residencial, comercial, clínica e condomínio), telefone, locais e aparelhos atendidos, e o botão para chamar no WhatsApp",
+      "legenda": "Clientes: cadastro completo com locais, aparelhos e WhatsApp"
+     },
+     {
+      "src": "prints/refrigeracaofacil-pc-5.webp",
+      "alt": "Estoque da Van e Materiais no programa de computador, com capacitor, fluidos refrigerantes R-32 e R-410A e isolante térmico, quantidades, estoque mínimo, valores, entradas e saídas, e alerta de estoque baixo",
+      "legenda": "Estoque: materiais da van com mínimo, entradas e saídas"
+     },
+     {
+      "src": "prints/refrigeracaofacil-pc-6.webp",
+      "alt": "Orçamentos no programa de computador, com o valor de cada orçamento e a margem real, nos status rascunho e enviado",
+      "legenda": "Orçamentos: valores e margem real de cada proposta"
+     }
+    ]
+   }
   },
   {
    "slug": "restaurantefacil",
