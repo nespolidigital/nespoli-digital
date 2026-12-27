@@ -5965,9 +5965,9 @@
    "privacidade": "https://nespolidigital.github.io/privacy/dedetizadorafacil.html",
    "noAppsJson": true,
    "titulo": "Dedetizadora Fácil | App Android grátis — Nespoli Digital",
-   "metaDescricao": "gestão para empresas de controle de pragas/dedetização — clientes e locais, ordens de serviço com vistoria, orçamento, execução com fotos e assinatura…",
+   "metaDescricao": "Gestão para empresas de controle de pragas e dedetização: clientes e locais, ordens de serviço com vistoria, orçamento, execução com fotos e assinatura…",
    "intro": [
-    "gestão para empresas de controle de pragas/dedetização — clientes e locais, ordens de serviço com vistoria, orçamento, execução com fotos e assinatura, pagamentos, contratos com visitas programadas, monitoramento de pontos de isca com QR, certificados de execução em PDF, estoque de produtos com lotes e validade, documentos/licenças, segurança/EPI e relatórios."
+    "Gestão para empresas de controle de pragas e dedetização: clientes e locais, ordens de serviço com vistoria, orçamento, execução com fotos e assinatura, pagamentos, contratos com visitas programadas, monitoramento de pontos de isca com QR, certificados de execução em PDF, estoque de produtos com lotes e validade, documentos, licenças, EPI e relatórios."
    ],
    "publico": null,
    "recursos": [
@@ -5997,11 +5997,11 @@
     },
     {
      "t": null,
-     "d": "Contratos, orçamentos e pagamentos"
+     "d": "Contratos com mensalidade automática, orçamentos e a lista de quem falta pagar"
     },
     {
      "t": null,
-     "d": "Tudo funciona sem internet e sem conta; dados ficam só no aparelho, com backup em arquivo"
+     "d": "Tudo funciona sem internet e sem conta; dados ficam só no aparelho, com backup protegido por senha"
     }
    ],
    "dores": [
@@ -6024,19 +6024,31 @@
    ],
    "doresFonte": "pesquisa",
    "gratis": [
-    "8 clientes, 5 OS novas por mês (OS de contrato e reforços de garantia não contam), 5 pontos de monitoramento por local, 3 fotos por OS, 1 contrato ativo e 1 pessoa na equipe (já reduzidos nas rodadas de 16–17/12/2026; quem já passou do limite não perde nada, só não cria novos)."
+    "4 clientes",
+    "2 OS novas por mês (OS de contrato e reforços de garantia não contam)",
+    "1 contrato ativo",
+    "3 pontos de monitoramento por local",
+    "2 fotos por OS",
+    "1 pessoa na equipe",
+    "Sempre grátis: PDFs da OS, do certificado e do orçamento"
    ],
    "premium": [
-    "produto dedetizadorafacil_premium na Google Play, base plans monthly/yearly. Libera os limites e até 60 fotos por OS."
+    "Ordens de serviço, clientes, contratos, pontos de monitoramento e equipe sem limite",
+    "Até 60 fotos por OS",
+    "PDFs com as cores da sua empresa",
+    "Relatório de monitoramento em PDF",
+    "Relatório financeiro e planilha",
+    "Rota sugerida do dia",
+    "Versão para computador (Windows)"
    ],
    "faq": [
     {
      "q": "O Dedetizadora Fácil é grátis?",
-     "a": "Sim. O Dedetizadora Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: 8 clientes, 5 OS novas por mês (OS de contrato e reforços de garantia não contam), 5 pontos de monitoramento por local, 3 fotos por OS, 1 contrato ativo e 1 pessoa na equipe (já reduzidos nas rodadas de 16–17/12/2026; quem já passou do limite não perde nada, só não cria novos).. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. O Dedetizadora Fácil é grátis para baixar e usar no Android. No plano grátis, os limites são: 4 clientes; 2 OS novas por mês (OS de contrato e reforços de garantia não contam); 1 contrato ativo; 3 pontos de monitoramento por local; 2 fotos por OS; 1 pessoa na equipe. Sempre grátis: PDFs da OS, do certificado e do orçamento. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
     },
     {
      "q": "O que o Premium do Dedetizadora Fácil libera?",
-     "a": "produto dedetizadorafacil_premium na Google Play, base plans monthly/yearly. Libera os limites e até 60 fotos por OS.."
+     "a": "Ordens de serviço, clientes, contratos, pontos de monitoramento e equipe sem limite; Até 60 fotos por OS; PDFs com as cores da sua empresa; Relatório de monitoramento em PDF; Relatório financeiro e planilha; Rota sugerida do dia; Versão para computador (Windows)."
     },
     {
      "q": "Onde baixo o Dedetizadora Fácil?",
@@ -6049,7 +6061,52 @@
     "h": 910
    },
    "gancho": "Certificado em PDF direto da OS: sem retrabalho e sem erro de digitação.",
-   "palavras": 511
+   "palavras": 511,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/dedetizadorafacil-v1.0.5/DedetizadoraFacil-Computador-Portatil-1.0.5.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/dedetizadorafacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: 1) No celular, abra o Dedetizadora Fácil e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Dedetizadora Fácil no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "83 MB",
+    "prints": [
+     {
+      "src": "prints/dedetizadorafacil-pc-1.webp",
+      "alt": "Tela inicial do Dedetizadora Fácil para computador, pedindo a importação do backup do assinante, gerado no celular em arquivo .json",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/dedetizadorafacil-pc-2.webp",
+      "alt": "Início no programa de computador do Dedetizadora Fácil, com os serviços do dia, os orçamentos aguardando, a receita mensal e o que falta receber",
+      "legenda": "Início: o resumo da operação num relance"
+     },
+     {
+      "src": "prints/dedetizadorafacil-pc-3.webp",
+      "alt": "Ordens de serviço no programa de computador do Dedetizadora Fácil, com o cliente, o local, a data, a situação e o valor de cada uma",
+      "legenda": "Ordens: serviços por cliente, data e situação"
+     },
+     {
+      "src": "prints/dedetizadorafacil-pc-4.webp",
+      "alt": "Clientes no programa de computador do Dedetizadora Fácil, com o tipo de cada cliente, os locais e o botão do WhatsApp",
+      "legenda": "Clientes: cadastro com locais e contato rápido"
+     },
+     {
+      "src": "prints/dedetizadorafacil-pc-5.webp",
+      "alt": "Produtos no programa de computador do Dedetizadora Fácil, com o princípio ativo, os lotes, a validade e o aviso de estoque baixo",
+      "legenda": "Produtos: lotes, validade e estoque"
+     },
+     {
+      "src": "prints/dedetizadorafacil-pc-6.webp",
+      "alt": "A receber no programa de computador do Dedetizadora Fácil, com o total, o atrasado e os botões para cobrar e dar baixa",
+      "legenda": "A receber: quem deve, cobrança e baixa"
+     }
+    ]
+   }
   },
   {
    "slug": "dens",
@@ -17261,15 +17318,15 @@
    "intro": [
     "App de gestão para revendedoras e revendedores de venda direta (catálogo: cosméticos, lingerie, etc.). Organiza pedidos por ciclo, fiado e clientes no celular, mesmo sem internet — os dados ficam no aparelho."
    ],
-   "publico": "Revendedoras que controlam tudo em caderno e grupo de WhatsApp: pedido de cliente esquecido, fiado sem controle de parcelas, não saber quanto falta pro pedido mínimo, caixa que chega faltando item e ninguém conferiu.",
+   "publico": "Revendedoras que controlam tudo em caderno e grupo de WhatsApp: pedido de cliente esquecido, fiado sem controle de parcelas, não saber quanto falta para o pedido mínimo, caixa que chega faltando item e ninguém conferiu.",
    "recursos": [
     {
      "t": "Pedidos por ciclo",
-     "d": "cadastra as marcas revende (desconto e pedido mínimo), abre o ciclo com datas, anota o pedido de cada cliente pelo código do catálogo (com desconto e brinde), consolida por código e mostra quanto falta pro pedido mínimo. Lista compartilhável ou PDF pra fazer o pedido da marca."
+     "d": "cadastre as marcas que você revende, com desconto e pedido mínimo, abra o ciclo com as datas, anote o pedido de cada cliente pelo código do catálogo (com desconto e brinde) e veja quanto falta para o pedido mínimo. A lista sai pronta para compartilhar ou em PDF."
     },
     {
      "t": "Conferência e entrega",
-     "d": "confere a caixa quando chega (o que faltou sai do pedido da cliente), separa por cliente e avisa a entrega pelo WhatsApp."
+     "d": "confira a caixa quando chegar (o que faltou sai do pedido da cliente), separe por cliente e avise a entrega pelo WhatsApp."
     },
     {
      "t": "Fiado sem confusão",
@@ -17281,7 +17338,7 @@
     },
     {
      "t": "Backup",
-     "d": "em arquivo e exclusão de dados pelo app."
+     "d": "em arquivo protegido por senha, e exclusão de dados pelo app."
     }
    ],
    "dores": [
@@ -17304,26 +17361,31 @@
    ],
    "doresFonte": "pesquisa",
    "gratis": [
-    "Até 10 clientes",
-    "Sempre grátis: pedidos, consolidação, conferência da caixa, separação por cliente com aviso no WhatsApp, fiado com parcelas e cobrança, recibo e pedido em PDF (com a linha \"Feito com Revenda Fácil\"), backup e exclusão.",
-    "Anúncio discreto (banner) nas telas de pedidos, clientes e relatórios — nunca no Início."
+    "Até 5 clientes",
+    "1 marca",
+    "1 ciclo em andamento por marca",
+    "Sempre grátis: pedidos, conferência da caixa, separação por cliente, fiado com parcelas e cobrança, recibo e pedido em PDF e backup"
    ],
    "premium": [
     "Clientes e marcas sem limite e vários ciclos ao mesmo tempo",
-    "QR Code Pix: com o valor da cobrança",
-    "Pronta-entrega: com lotes, validade e venda pelo que vence antes",
-    "Lucro por cliente, ciclo e marca: e metas por ciclo",
-    "Relatórios completos e em PDF",
-    "Lembretes de fechamento, parcelas, aniversários e validade"
+    "QR Code Pix com o valor da cobrança",
+    "Pronta-entrega com lotes e validade: sai primeiro o que vence antes",
+    "Lucro por cliente, ciclo e marca, e metas por ciclo",
+    "Relatórios completos, em PDF e em planilha",
+    "Catálogo em PDF com fotos e preços",
+    "Importação da lista de produtos",
+    "Lembretes de fechamento, parcelas, aniversários e validade",
+    "Versão para computador (Windows)",
+    "Sem anúncios"
    ],
    "faq": [
     {
      "q": "O Revenda Fácil é grátis?",
-     "a": "Sim. O Revenda Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Até 10 clientes; Sempre grátis: pedidos, consolidação, conferência da caixa, separação por cliente com aviso no WhatsApp, fiado com parcelas e cobrança, recibo e pedido em PDF (com a linha \"Feito com Revenda Fácil\"), backup e exclusão.; Anúncio discreto (banner) nas telas de pedidos, clientes e relatórios — nunca no Início.. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. O Revenda Fácil é grátis para baixar e usar no Android. No plano grátis, os limites são: Até 5 clientes; 1 marca; 1 ciclo em andamento por marca. Sempre grátis: pedidos, conferência da caixa, separação por cliente, fiado com parcelas e cobrança, recibo e pedido em PDF e backup. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
     },
     {
      "q": "O que o Premium do Revenda Fácil libera?",
-     "a": "Clientes e marcas sem limite e vários ciclos ao mesmo tempo; QR Code Pix: com o valor da cobrança; Pronta-entrega: com lotes, validade e venda pelo que vence antes; Lucro por cliente, ciclo e marca: e metas por ciclo."
+     "a": "Clientes e marcas sem limite e vários ciclos ao mesmo tempo; QR Code Pix com o valor da cobrança; Pronta-entrega com lotes e validade: sai primeiro o que vence antes; Lucro por cliente, ciclo e marca, e metas por ciclo; Relatórios completos, em PDF e em planilha; Catálogo em PDF com fotos e preços; Importação da lista de produtos; Lembretes de fechamento, parcelas, aniversários e validade; Versão para computador (Windows); Sem anúncios."
     },
     {
      "q": "Onde baixo o Revenda Fácil?",
@@ -17336,7 +17398,52 @@
     "h": 910
    },
    "gancho": "Consolidação por código + quanto falta pro mínimo: o pedido do ciclo sem soma manual.",
-   "palavras": 658
+   "palavras": 658,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/revendafacil-v1.0.2/RevendaFacil-Computador-Portatil-1.0.2.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/revendafacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: 1) No celular, abra o Revenda Fácil e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Revenda Fácil no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "82 MB",
+    "prints": [
+     {
+      "src": "prints/revendafacil-pc-1.webp",
+      "alt": "Tela inicial do Revenda Fácil para computador, pedindo a importação do backup do assinante, gerado no celular em arquivo .json",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/revendafacil-pc-2.webp",
+      "alt": "Início no programa de computador do Revenda Fácil, com os ciclos em andamento, a meta e o que falta receber",
+      "legenda": "Início: os ciclos em andamento num relance"
+     },
+     {
+      "src": "prints/revendafacil-pc-3.webp",
+      "alt": "Pedidos no programa de computador do Revenda Fácil, com o pedido de cada cliente no ciclo e o valor",
+      "legenda": "Pedidos: o pedido de cada cliente no ciclo"
+     },
+     {
+      "src": "prints/revendafacil-pc-4.webp",
+      "alt": "Fiado no programa de computador do Revenda Fácil, com as parcelas, os vencimentos e quem está em atraso",
+      "legenda": "Fiado: parcelas, vencimentos e atrasos"
+     },
+     {
+      "src": "prints/revendafacil-pc-5.webp",
+      "alt": "Catálogo no programa de computador do Revenda Fácil, com os produtos, o código e o preço de cada um",
+      "legenda": "Catálogo: produtos com código e preço"
+     },
+     {
+      "src": "prints/revendafacil-pc-6.webp",
+      "alt": "Relatórios no programa de computador do Revenda Fácil, com as vendas, o lucro e os números do período",
+      "legenda": "Relatórios: vendas e lucro do período"
+     }
+    ]
+   }
   },
   {
    "slug": "sapatariafacil",
