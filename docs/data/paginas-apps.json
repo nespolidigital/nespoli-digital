@@ -18518,7 +18518,52 @@
     "h": 910
    },
    "gancho": "Em vidraçaria, medir duas vezes não é ditado: é sobrevivência.",
-   "palavras": 681
+   "palavras": 681,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/vidracariafacil-v1.0.9/VidracariaFacil-Computador-Portatil-1.0.9.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/vidracariafacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: 1) No celular, abra o Vidraçaria Fácil e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Vidraçaria Fácil no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "82 MB",
+    "prints": [
+     {
+      "src": "prints/vidracariafacil-pc-1.webp",
+      "alt": "Tela inicial do Vidraçaria Fácil para computador, pedindo a importação do backup do assinante, gerado no celular em Ajustes, Backup, em arquivo .json",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/vidracariafacil-pc-2.webp",
+      "alt": "Painel de Gestão da Vidraçaria no programa de computador, com orçamentos pendentes, ordens de serviço em andamento, instalações da semana, saldo a receber, módulos de gestão e as obras recentes",
+      "legenda": "Painel de gestão: orçamentos, OS, instalações e saldo a receber num relance"
+     },
+     {
+      "src": "prints/vidracariafacil-pc-3.webp",
+      "alt": "Obras no programa de computador, com o acompanhamento de cada obra da medição à instalação e a situação de cada uma (medição, orçamento, em aprovação, produção, pronta para instalar, instalada e finalizada)",
+      "legenda": "Obras: da medição à instalação, com a situação de cada uma"
+     },
+     {
+      "src": "prints/vidracariafacil-pc-4.webp",
+      "alt": "Orçamento comercial no programa de computador, com as peças de vidro e suas medidas de corte, as ferragens e acessórios, as condições comerciais e o total, com envio por WhatsApp e geração de PDF",
+      "legenda": "Orçamentos: peças, ferragens e total, prontos pra enviar em PDF ou WhatsApp"
+     },
+     {
+      "src": "prints/vidracariafacil-pc-5.webp",
+      "alt": "Plano de Corte Inteligente no programa de computador, com otimização guilhotina 2D, reaproveitamento de retalhos do estoque, as peças na fila e o aproveitamento da chapa",
+      "legenda": "Plano de corte: aproveitamento da chapa e reaproveitamento das sobras"
+     },
+     {
+      "src": "prints/vidracariafacil-pc-6.webp",
+      "alt": "Relatório Financeiro e Lucratividade no programa de computador, com receita bruta, custos totais, lucro líquido estimado, valores a receber e a lucratividade por tipo de produto, com exportação em CSV e PDF do mês",
+      "legenda": "Relatórios: faturamento, custos e lucro por tipo de produto"
+     }
+    ]
+   }
   },
   {
    "slug": "vistoriafacil",
