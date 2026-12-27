@@ -8392,7 +8392,52 @@
     "h": 910
    },
    "gancho": "Cotação com custo e lucro na tela: frete não se chuta, se calcula.",
-   "palavras": 256
+   "palavras": 256,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/fretecerto-v1.0.8/FreteCerto-Computador-Portatil-1.0.8.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/fretecerto-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: 1) No celular, abra o Frete Certo e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .zip gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Frete Certo no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "82 MB",
+    "prints": [
+     {
+      "src": "prints/fretecerto-pc-1.webp",
+      "alt": "Tela inicial do Frete Certo para computador, pedindo a importação do backup do assinante, gerado no celular em arquivo .zip",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/fretecerto-pc-2.webp",
+      "alt": "Tela Hoje do Frete Certo no programa de computador, com a cotação rápida, o alerta de cotação sem resposta, o frete do dia com horário, cliente, endereços e valor, os próximos fretes e o resumo do mês com o total faturado",
+      "legenda": "Hoje: fretes do dia, próximos e o faturado do mês num relance"
+     },
+     {
+      "src": "prints/fretecerto-pc-3.webp",
+      "alt": "Cotar frete no programa de computador, com o tipo de serviço (carreto, mudança, entrega e viagem), o cliente, os endereços de origem e destino, a distância de ida e a opção de volta vazia",
+      "legenda": "Cotação: preço, custo e lucro calculados em poucos toques"
+     },
+     {
+      "src": "prints/fretecerto-pc-4.webp",
+      "alt": "Fretes no programa de computador, com os fretes agendados, em andamento e encerrados, o cliente, os endereços de coleta e entrega, a data, o horário e o valor de cada um",
+      "legenda": "Fretes: agenda completa com rotas, datas e valores"
+     },
+     {
+      "src": "prints/fretecerto-pc-5.webp",
+      "alt": "Financeiro no programa de computador, com o lucro do mês, o total faturado, os gastos com combustível e despesas, os valores a receber por cliente e o lucro por frete",
+      "legenda": "Financeiro: lucro, gastos e valores a receber do mês"
+     },
+     {
+      "src": "prints/fretecerto-pc-6.webp",
+      "alt": "Clientes no programa de computador, com o cadastro de cada cliente, telefone, endereço e o selo de cliente recorrente, e os botões para ligar e chamar no WhatsApp",
+      "legenda": "Clientes: cadastro com recorrentes, telefone e WhatsApp"
+     }
+    ]
+   }
   },
   {
    "slug": "garantiarapido",
@@ -8502,7 +8547,52 @@
     "h": 910
    },
    "gancho": "Garantia profissional tem prazo, cobertura e número. O resto é conversa.",
-   "palavras": 641
+   "palavras": 641,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/garantiarapido-v1.0.8/GarantiaRapido-Computador-Portatil-1.0.8.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/garantiarapido-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: 1) No celular, abra o Garantia Rápido e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Garantia Rápido no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "82 MB",
+    "prints": [
+     {
+      "src": "prints/garantiarapido-pc-1.webp",
+      "alt": "Tela inicial do Garantia Rápido para computador, pedindo a importação do backup do assinante, gerado no celular em Ajustes, Backup, em arquivo .json",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/garantiarapido-pc-2.webp",
+      "alt": "Painel inicial do Garantia Rápido no programa de computador, com atalhos para novo termo, repetir o último termo e verificar termo, e o resumo: emitidos no mês, vigentes, vencendo, vencidas e acionamentos abertos",
+      "legenda": "Início: atalhos rápidos e o resumo das garantias num relance"
+     },
+     {
+      "src": "prints/garantiarapido-pc-3.webp",
+      "alt": "Termos de garantia no programa de computador, com a lista de termos por cliente e serviço, o status de cada um (vigente, vencendo e vencido), o início e o término da garantia, e a busca por cliente, item, série ou número",
+      "legenda": "Termos: todas as garantias com status e prazos de vigência"
+     },
+     {
+      "src": "prints/garantiarapido-pc-4.webp",
+      "alt": "Termo de garantia aberto no programa de computador, com os dados do emissor e do cliente, os itens e prazos cobertos, e as ações de gerar PDF, compartilhar, coletar assinatura, abrir novo acionamento e prorrogar",
+      "legenda": "Termo: documento completo, com itens cobertos e coleta de assinatura"
+     },
+     {
+      "src": "prints/garantiarapido-pc-5.webp",
+      "alt": "Clientes no programa de computador, com o cadastro de cada cliente, telefone e endereço, e os botões para ver o histórico e chamar no WhatsApp",
+      "legenda": "Clientes: cadastro completo com histórico e WhatsApp"
+     },
+     {
+      "src": "prints/garantiarapido-pc-6.webp",
+      "alt": "Indicadores no programa de computador, com termos emitidos, vigentes e vencendo, taxa de acionamento, tempo médio de resolução, custo em garantias e as taxas de acionamento por segmento e por tipo",
+      "legenda": "Indicadores: emissões, acionamentos e custos das garantias"
+     }
+    ]
+   }
   },
   {
    "slug": "gessofacil",
@@ -11836,7 +11926,52 @@
     "h": 910
    },
    "gancho": "Comanda perdida é prejuízo certo. Comanda no app fecha a conta.",
-   "palavras": 634
+   "palavras": 634,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/minhalanchonete-v1.0.4/MinhaLanchonete-Computador-Portatil-1.0.4.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/minhalanchonete-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: 1) No celular, abra o Minha Lanchonete e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Minha Lanchonete no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "82 MB",
+    "prints": [
+     {
+      "src": "prints/minhalanchonete-pc-1.webp",
+      "alt": "Tela inicial do Minha Lanchonete para computador, pedindo a importação do backup do assinante, gerado no celular em arquivo .json",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/minhalanchonete-pc-2.webp",
+      "alt": "Tela de vendas do Minha Lanchonete no programa de computador, com os canais balcão, mesa, retirada e delivery, a busca no cardápio e a grade de itens por categoria (combos, lanches, porções, bebidas e sobremesas), com os preços",
+      "legenda": "Vender: cardápio completo para lançar o pedido em segundos"
+     },
+     {
+      "src": "prints/minhalanchonete-pc-3.webp",
+      "alt": "Pedidos no programa de computador, com os pedidos do dia por canal (delivery, mesa, balcão e retirada), os itens, os valores e o status de cada um: novo, preparando, pronto, saiu para entrega e entregue",
+      "legenda": "Pedidos: todos os canais com status e valores do dia"
+     },
+     {
+      "src": "prints/minhalanchonete-pc-4.webp",
+      "alt": "Cozinha no programa de computador, com os cartões de preparo de cada pedido, o tempo de espera, os itens a preparar e as ações de começar preparo, marcar pronto e marcar entregue",
+      "legenda": "Cozinha: fila de preparo com tempos e itens de cada pedido"
+     },
+     {
+      "src": "prints/minhalanchonete-pc-5.webp",
+      "alt": "Caixa no programa de computador, com o caixa aberto do turno, o total recebido, o fundo de troco, suprimentos e sangrias, o recebido por forma de pagamento (dinheiro, Pix, débito, crédito e vale) e os caixas anteriores",
+      "legenda": "Caixa: movimento do turno por forma de pagamento"
+     },
+     {
+      "src": "prints/minhalanchonete-pc-6.webp",
+      "alt": "Relatórios no programa de computador, com o faturamento, o número de pedidos, o ticket médio e os cancelados dos últimos 7 dias, o gráfico de vendas por dia e os totais por forma de pagamento e por atendimento",
+      "legenda": "Relatórios: faturamento, ticket médio e vendas por dia"
+     }
+    ]
+   }
   },
   {
    "slug": "desiderium",
