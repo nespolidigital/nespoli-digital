@@ -21,12 +21,12 @@
    "privacidade": "https://nespolidigital.github.io/privacy/adegafacil.html",
    "noAppsJson": true,
    "titulo": "Adega Fácil: Gestão de Adega | App Android grátis — Nespoli Digital",
-   "metaDescricao": "adega e coleção de bebidas (18+): rótulos e garrafas, mapa da adega, consumo e degustações, janela de consumo, listas de desejos, eventos, harmonização…",
+   "metaDescricao": "Controle de adega e coleção de bebidas (18+): rótulos, mapa da adega, degustações, janela de consumo, eventos, etiquetas QR e gestão comercial.",
    "intro": [
-    "adega e coleção de bebidas (18+): rótulos e garrafas, mapa da adega, consumo e degustações, janela de consumo, listas de desejos, eventos, harmonização, etiquetas QR e gestão comercial para estabelecimentos (preços, vendas, compras, perdas, inventário e carta de vinhos). Offline, sem conta: dados só no aparelho, com PIN.",
-    "Organiza coleção de vinhos e estoque de garrafas de adegas, bares e restaurantes, com catálogo, mapa visual da adega, ficha de degustação e harmonização, gestão comercial e carta de vinhos. Para colecionadores e donos e funcionários de adegas, bares e restaurantes (18+)."
+    "Controle de adega e coleção de bebidas (18+): rótulos e garrafas, mapa da adega, consumo e degustações, janela de consumo, listas de desejos, eventos, harmonização, etiquetas QR e gestão comercial para estabelecimentos (preços, vendas, compras, perdas, inventário e carta de vinhos). Funciona sem internet e sem conta: os dados ficam só no aparelho, com PIN.",
+    "Feito para colecionadores e para donos e funcionários de adegas, bares e restaurantes (18+)."
    ],
-   "publico": "colecionadores de vinho/bebidas e estabelecimentos (lojas, restaurantes, bares).",
+   "publico": "Colecionadores de vinhos e bebidas, lojas, restaurantes e bares.",
    "recursos": [
     {
      "t": null,
@@ -73,28 +73,29 @@
    ],
    "doresFonte": "pesquisa",
    "gratis": [
-    "25 rótulos: (garrafas de cada rótulo sem limite)",
-    "1 adega: , com até 2 módulos no mapa",
-    "2 fotos: por rótulo",
-    "Estoque, consumo, degustação, listas, eventos, etiqueta QR individual e PDF com a linha \"Feito com Adega Fácil\"",
-    "Com anúncios (banner nas listas; nunca na tela inicial)"
+    "Até 7 rótulos, com garrafas de cada rótulo sem limite",
+    "1 adega, com 1 módulo no mapa",
+    "2 fotos por rótulo",
+    "Sempre grátis: estoque, consumo, degustação, listas, eventos, etiqueta QR individual, PDFs com a linha do app e backup"
    ],
    "premium": [
-    "Assinatura adegafacil_premium (planos básicos monthly e yearly, sem teste grátis)",
-    "Preços próprios do app: R$ 4,99/mês e R$ 49,99/ano: (conferir os base plans ativos na subida)",
     "Rótulos, adegas, módulos e fotos sem limite",
-    "Valor da coleção e valorização, relatório para seguro",
-    "Folha de etiquetas QR em lote, importar planilhas (CSV)",
-    "Gestão comercial completa e relatórios comerciais"
+    "Valor da coleção e valorização, com relatório para seguro",
+    "Folha de etiquetas QR em lote e importação de planilhas",
+    "Gestão comercial completa: preços, vendas, compras, perdas, inventário e carta de vinhos",
+    "Relatórios comerciais",
+    "PDFs sem a linha do app",
+    "Versão para computador (Windows)",
+    "Telas sem o banner do Premium"
    ],
    "faq": [
     {
      "q": "O Adega Fácil é grátis?",
-     "a": "Sim. O Adega Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: 25 rótulos: (garrafas de cada rótulo sem limite); 1 adega: , com até 2 módulos no mapa; 2 fotos: por rótulo. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. O Adega Fácil é grátis para baixar e usar no Android. O plano grátis inclui: até 7 rótulos, com garrafas de cada rótulo sem limite; 1 adega, com 1 módulo no mapa; 2 fotos por rótulo. Sempre grátis: estoque, consumo, degustação, listas, eventos, etiqueta QR individual, PDFs com a linha do app e backup. Quem precisa de mais pode assinar o Premium pela Google Play."
     },
     {
      "q": "O que o Premium do Adega Fácil libera?",
-     "a": "Assinatura adegafacil_premium (planos básicos monthly e yearly, sem teste grátis); Preços próprios do app: R$ 4,99/mês e R$ 49,99/ano: (conferir os base plans ativos na subida); Rótulos, adegas, módulos e fotos sem limite; Valor da coleção e valorização, relatório para seguro."
+     "a": "Rótulos, adegas, módulos e fotos sem limite; Valor da coleção e valorização, com relatório para seguro; Folha de etiquetas QR em lote e importação de planilhas; Gestão comercial completa: preços, vendas, compras, perdas, inventário e carta de vinhos; Relatórios comerciais; PDFs sem a linha do app; Versão para computador (Windows); Telas sem o banner do Premium."
     },
     {
      "q": "Onde baixo o Adega Fácil?",
@@ -107,7 +108,52 @@
     "h": 910
    },
    "gancho": "Janela de consumo: cada vinho aberto no seu melhor momento.",
-   "palavras": 578
+   "palavras": 578,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/adegafacil-v1.0.4/AdegaFacil-Computador-Portatil-1.0.4.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/adegafacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: 1) No celular, abra o Adega Fácil e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Adega Fácil no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "82 MB",
+    "prints": [
+     {
+      "src": "prints/adegafacil-pc-1.webp",
+      "alt": "Tela inicial do Adega Fácil para computador, pedindo a importação do backup do assinante, gerado no celular em arquivo .json",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/adegafacil-pc-2.webp",
+      "alt": "Início no programa de computador do Adega Fácil, com o resumo da adega",
+      "legenda": "Início: a adega num relance"
+     },
+     {
+      "src": "prints/adegafacil-pc-3.webp",
+      "alt": "Garrafas no programa de computador do Adega Fácil, com os rótulos cadastrados e as fotos",
+      "legenda": "Garrafas: rótulos com foto e quantidade"
+     },
+     {
+      "src": "prints/adegafacil-pc-4.webp",
+      "alt": "Adega no programa de computador do Adega Fácil, com o mapa dos módulos e a posição das garrafas",
+      "legenda": "Adega: o mapa com a posição das garrafas"
+     },
+     {
+      "src": "prints/adegafacil-pc-5.webp",
+      "alt": "Consumo no programa de computador do Adega Fácil, com as garrafas abertas e o histórico",
+      "legenda": "Consumo: garrafas abertas e histórico"
+     },
+     {
+      "src": "prints/adegafacil-pc-6.webp",
+      "alt": "Vendas no programa de computador do Adega Fácil, com as vendas registradas",
+      "legenda": "Vendas: o movimento do estabelecimento"
+     }
+    ]
+   }
   },
   {
    "slug": "adestrafacil",
@@ -2558,9 +2604,9 @@
    "privacidade": "https://nespolidigital.github.io/privacy/caderneta.html",
    "noAppsJson": true,
    "titulo": "Caderneta: Controle de vendas | App Android grátis — Nespoli Digital",
-   "metaDescricao": "(descrição não encontrada)",
+   "metaDescricao": "Caderneta de fiado e controle de vendas: clientes, parcelas, recebimentos, caixa do dia, despesas, estoque, cobrança e recibo pelo WhatsApp.",
    "intro": [
-    "(descrição não encontrada)"
+    "Caderneta de fiado e controle de vendas para pequenos comércios: clientes, vendas à vista e fiadas com parcelas, recebimentos, caixa do dia, despesas, produtos e estoque, lembretes de cobrança e recibo pelo WhatsApp. Os dados ficam só no aparelho, com backup protegido por senha."
    ],
    "publico": null,
    "recursos": [
@@ -2570,7 +2616,11 @@
     },
     {
      "t": null,
-     "d": "Caixa do dia, despesas, produtos e estoque (cancelar venda devolve o estoque)"
+     "d": "Desconto e observação na venda, e taxa do cartão de 1x a 12x"
+    },
+    {
+     "t": null,
+     "d": "Caixa do dia, despesas, produtos e estoque (cancelar a venda devolve o estoque)"
     },
     {
      "t": null,
@@ -2578,11 +2628,7 @@
     },
     {
      "t": null,
-     "d": "Backup dos dados"
-    },
-    {
-     "t": null,
-     "d": "Anúncios AdMob (banner) só em Clientes, A cobrar e Vendas, em faixa própria com 12 dp de folga; nas demais telas aparece o banner próprio \"Seja Premium\""
+     "d": "Backup protegido por senha"
     }
    ],
    "dores": [
@@ -2605,28 +2651,29 @@
    ],
    "doresFonte": "pesquisa",
    "gratis": [
-    "25 clientes ativos: (era 50; quem já passou do limite não perde nada — só não cria cliente novo)",
-    "Vendas, fiado/parcelas, recebimentos, caixa, despesas, produtos/estoque, lembretes e backup sem limite"
+    "Até 5 clientes ativos",
+    "Sempre grátis: vendas, fiado e parcelas, recebimentos, caixa, despesas, produtos, estoque, lembretes e backup"
    ],
    "premium": [
-    "Clientes ilimitados",
-    "Relatórios completos (lucro, inadimplência e previsão de recebimentos)",
-    "Recibos e carnês em PDF com a logo, relatórios em PDF e planilhas CSV",
-    "QR Code Pix Copia e Cola com o valor certo da cobrança",
-    "Encomendas com agendamento de entrega/retirada",
-    "Sem anúncios"
+    "Clientes sem limite",
+    "Relatórios completos: lucro, inadimplência e previsão de recebimentos",
+    "Recibos e carnês em PDF com a sua logo, e planilhas",
+    "QR Code Pix com o valor certo da cobrança",
+    "Encomendas com entrega ou retirada agendada",
+    "Versão para computador (Windows)",
+    "Telas sem o banner do Premium"
    ],
    "faq": [
     {
-     "q": "O Caderneta é grátis?",
-     "a": "Sim. O Caderneta é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: 25 clientes ativos: (era 50; quem já passou do limite não perde nada — só não cria cliente novo); Vendas, fiado/parcelas, recebimentos, caixa, despesas, produtos/estoque, lembretes e backup sem limite. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "q": "A Caderneta é grátis?",
+     "a": "Sim. A Caderneta é grátis para baixar e usar no Android. O plano grátis inclui: até 5 clientes ativos. Sempre grátis: vendas, fiado e parcelas, recebimentos, caixa, despesas, produtos, estoque, lembretes e backup. Quem precisa de mais pode assinar o Premium pela Google Play."
     },
     {
-     "q": "O que o Premium do Caderneta libera?",
-     "a": "Clientes ilimitados; Relatórios completos (lucro, inadimplência e previsão de recebimentos); Recibos e carnês em PDF com a logo, relatórios em PDF e planilhas CSV; QR Code Pix Copia e Cola com o valor certo da cobrança."
+     "q": "O que o Premium da Caderneta libera?",
+     "a": "Clientes sem limite; Relatórios completos: lucro, inadimplência e previsão de recebimentos; Recibos e carnês em PDF com a sua logo, e planilhas; QR Code Pix com o valor certo da cobrança; Encomendas com entrega ou retirada agendada; Versão para computador (Windows); Telas sem o banner do Premium."
     },
     {
-     "q": "Onde baixo o Caderneta?",
+     "q": "Onde baixo a Caderneta?",
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     }
    ],
@@ -2636,7 +2683,52 @@
     "h": 910
    },
    "gancho": "A caderneta de papel teve seu tempo. O fiado merece backup.",
-   "palavras": 449
+   "palavras": 449,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/caderneta-v1.0.5/Caderneta-Computador-Portatil-1.0.5.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/caderneta-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: 1) No celular, abra a Caderneta e toque em <strong>Mais &gt; Backup e restauração &gt; Exportar Backup Protegido</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .zip gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Caderneta no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "82 MB",
+    "prints": [
+     {
+      "src": "prints/caderneta-pc-1.webp",
+      "alt": "Tela inicial da Caderneta para computador, pedindo a importação do backup do assinante, gerado no celular em arquivo .zip",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/caderneta-pc-2.webp",
+      "alt": "Início no programa de computador da Caderneta, com as vendas do dia e o que falta receber",
+      "legenda": "Início: vendas do dia e a receber"
+     },
+     {
+      "src": "prints/caderneta-pc-3.webp",
+      "alt": "Clientes no programa de computador da Caderneta, com o saldo de cada cliente",
+      "legenda": "Clientes: quem deve e quanto"
+     },
+     {
+      "src": "prints/caderneta-pc-4.webp",
+      "alt": "Ficha do cliente no programa de computador da Caderneta, com as compras, as parcelas e os pagamentos",
+      "legenda": "Ficha: compras, parcelas e pagamentos"
+     },
+     {
+      "src": "prints/caderneta-pc-5.webp",
+      "alt": "A cobrar no programa de computador da Caderneta, com as parcelas vencidas e as próximas",
+      "legenda": "A cobrar: vencidas e próximas"
+     },
+     {
+      "src": "prints/caderneta-pc-6.webp",
+      "alt": "Relatórios no programa de computador da Caderneta, com as vendas e o lucro do período",
+      "legenda": "Relatórios: vendas e lucro"
+     }
+    ]
+   }
   },
   {
    "slug": "calheirofacil",
@@ -7991,11 +8083,11 @@
    "privacidade": "https://nespolidigital.github.io/privacy/fisioterapiapro.html",
    "noAppsJson": true,
    "titulo": "Fisioterapia Pro: Gestão | App Android grátis — Nespoli Digital",
-   "metaDescricao": "gestão de consultório de fisioterapia: pacientes, avaliação completa (dor EVA, goniometria, força, testes especiais, fotos de postura), plano de tratamento…",
+   "metaDescricao": "Gestão de consultório de fisioterapia: pacientes, avaliação completa, evolução SOAP com gráficos, exercícios em PDF, agenda, pacotes, convênios e financeiro.",
    "intro": [
-    "gestão de consultório de fisioterapia: pacientes, avaliação completa (dor EVA, goniometria, força, testes especiais, fotos de postura), plano de tratamento, evolução SOAP com gráficos, banco de exercícios e programa domiciliar em PDF, agenda com recorrência, pacotes de sessões, faltas, convênios com guias, financeiro com Pix e documentos em PDF."
+    "Gestão de consultório de fisioterapia: pacientes, avaliação completa (dor EVA, goniometria, força, testes especiais e fotos de postura), plano de tratamento, evolução SOAP com gráficos, banco de exercícios e programa domiciliar em PDF, agenda com recorrência, pacotes de sessões, faltas, convênios com guias, financeiro com Pix e documentos em PDF."
    ],
-   "publico": "fisioterapeutas autônomos e clínicas pequenas.",
+   "publico": "Fisioterapeutas autônomos e clínicas pequenas.",
    "recursos": [
     {
      "t": null,
@@ -8049,16 +8141,33 @@
     }
    ],
    "doresFonte": "pesquisa",
-   "gratis": [],
-   "premium": [],
+   "gratis": [
+    "Até 4 pacientes",
+    "Até 2 exercícios próprios, além de todos os do banco do app",
+    "1 convênio, com guias e glosas",
+    "Sempre grátis: avaliação, plano de tratamento, evolução com gráficos, agenda, pacotes, financeiro, documentos em PDF e backup"
+   ],
+   "premium": [
+    "Pacientes, exercícios próprios e convênios sem limite",
+    "Equipe: outros fisioterapeutas com agenda separada",
+    "Relatórios do consultório e planilha",
+    "PDFs com o seu logotipo e sem a linha do app",
+    "QR Code Pix no recibo em PDF",
+    "Versão para computador (Windows)",
+    "Telas sem o banner do Premium"
+   ],
    "faq": [
     {
      "q": "O Fisioterapia Pro é grátis?",
-     "a": "Sim. O Fisioterapia Pro é grátis para baixar e usar no Android."
+     "a": "Sim. O Fisioterapia Pro é grátis para baixar e usar no Android. O plano grátis inclui: até 4 pacientes; até 2 exercícios próprios, além de todos os do banco do app; 1 convênio, com guias e glosas. Sempre grátis: avaliação, plano de tratamento, evolução com gráficos, agenda, pacotes, financeiro, documentos em PDF e backup. Quem precisa de mais pode assinar o Premium pela Google Play."
     },
     {
      "q": "Para quem é o Fisioterapia Pro?",
-     "a": "fisioterapeutas autônomos e clínicas pequenas."
+     "a": "Fisioterapeutas autônomos e clínicas pequenas."
+    },
+    {
+     "q": "O que o Premium do Fisioterapia Pro libera?",
+     "a": "Pacientes, exercícios próprios e convênios sem limite; Equipe: outros fisioterapeutas com agenda separada; Relatórios do consultório e planilha; PDFs com o seu logotipo e sem a linha do app; QR Code Pix no recibo em PDF; Versão para computador (Windows); Telas sem o banner do Premium."
     },
     {
      "q": "Onde baixo o Fisioterapia Pro?",
@@ -8071,7 +8180,52 @@
     "h": 910
    },
    "gancho": "Evolução com gráfico: o paciente enxerga o progresso e não abandona o tratamento.",
-   "palavras": 302
+   "palavras": 302,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/fisioterapiapro-v1.0.4/FisioterapiaPro-Computador-Portatil-1.0.4.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/fisioterapiapro-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: 1) No celular, abra o Fisioterapia Pro e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Fisioterapia Pro no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "81 MB",
+    "prints": [
+     {
+      "src": "prints/fisioterapiapro-pc-1.webp",
+      "alt": "Tela inicial do Fisioterapia Pro para computador, pedindo a importação do backup do assinante, gerado no celular em arquivo .json",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/fisioterapiapro-pc-2.webp",
+      "alt": "Início no programa de computador do Fisioterapia Pro, com os atendimentos do dia e os avisos do consultório",
+      "legenda": "Início: os atendimentos do dia"
+     },
+     {
+      "src": "prints/fisioterapiapro-pc-3.webp",
+      "alt": "Ficha do paciente no programa de computador do Fisioterapia Pro, com a avaliação, o plano de tratamento e as evoluções",
+      "legenda": "Paciente: avaliação, plano e evoluções"
+     },
+     {
+      "src": "prints/fisioterapiapro-pc-4.webp",
+      "alt": "Agenda no programa de computador do Fisioterapia Pro, com os horários e os pacientes marcados",
+      "legenda": "Agenda: horários e pacientes"
+     },
+     {
+      "src": "prints/fisioterapiapro-pc-5.webp",
+      "alt": "Financeiro no programa de computador do Fisioterapia Pro, com o recebido, o que falta receber e as despesas",
+      "legenda": "Financeiro: recebido, a receber e despesas"
+     },
+     {
+      "src": "prints/fisioterapiapro-pc-6.webp",
+      "alt": "Relatórios no programa de computador do Fisioterapia Pro, com os números do consultório no período",
+      "legenda": "Relatórios: os números do consultório"
+     }
+    ]
+   }
   },
   {
    "slug": "foodtruckpro",
@@ -13909,15 +14063,15 @@
    "privacidade": "https://nespolidigital.github.io/privacy/mecanicar.html",
    "noAppsJson": true,
    "titulo": "Oficina Mecânica Fácil: Gestão | App Android grátis — Nespoli Digital",
-   "metaDescricao": "gestão de oficina mecânica — orçamentos e ordens de serviço, pátio de veículos por etapa, clientes e veículos, checklist de entrada com fotos de antes/depois e…",
+   "metaDescricao": "Gestão de oficina mecânica: orçamentos, ordens de serviço, pátio por etapa, clientes e veículos, checklist com fotos, agenda, peças, caixa do mês e PDFs.",
    "intro": [
-    "gestão de oficina mecânica — orçamentos e ordens de serviço, pátio de veículos por etapa, clientes e veículos, checklist de entrada com fotos de antes/depois e assinatura do cliente, agenda de manutenções/retornos, estoque de peças, PDFs (orçamento, OS, recibo, ficha do veículo) e backup."
+    "Gestão de oficina mecânica: orçamentos e ordens de serviço, pátio de veículos por etapa, clientes e veículos, checklist de entrada com fotos de antes e depois, agenda de manutenções e retornos, estoque de peças, caixa do mês, PDFs (orçamento, OS, recibo e ficha do veículo) e backup com senha."
    ],
    "publico": null,
    "recursos": [
     {
      "t": null,
-     "d": "Gestão de oficina mecânica — orçamentos e ordens de serviço"
+     "d": "Orçamentos e ordens de serviço"
     },
     {
      "t": null,
@@ -13929,37 +14083,45 @@
     },
     {
      "t": null,
-     "d": "Checklist de entrada com fotos de antes/depois e assinatura do cliente"
+     "d": "Checklist de entrada com fotos de antes e depois (assinatura do cliente na tela no Premium)"
     },
     {
      "t": null,
-     "d": "Agenda de manutenções/retornos"
+     "d": "Agenda de manutenções e retornos"
     },
     {
      "t": null,
-     "d": "Estoque de peças"
+     "d": "Estoque de peças com custo, fornecedor e aviso de estoque baixo"
     },
     {
      "t": null,
-     "d": "PDFs (orçamento, OS, recibo, ficha do veículo) e backup"
+     "d": "PDFs de orçamento, OS e recibo, e backup com senha"
     }
    ],
    "dores": [],
    "doresFonte": null,
    "gratis": [
-    "até 3 orçamentos/OS novos por mês (aditivos não contam; documento excluído continua contando no mês) e 2 fotos de antes e depois por OS. Clientes, veículos, checklist, pátio, agenda, estoque e backup sempre liberados. Quem já passou do limite não perde nada."
+    "Até 2 orçamentos ou ordens de serviço novos por mês (aditivos não contam)",
+    "2 fotos de antes e depois por OS",
+    "Sempre grátis: clientes, veículos, checklist, pátio, agenda, estoque de peças e backup"
    ],
    "premium": [
-    "(produto mecanicar_premium, base plans monthly/yearly — R$ 7,99/mês e R$ 79,99/ano no Console): sem anúncios, documentos e fotos sem os limites do grátis, assinatura do cliente na tela, ficha do veículo em PDF completa e PDFs sem o rodapé do app."
+    "Orçamentos, ordens de serviço e fotos sem limite",
+    "Caixa do mês: despesas, contas a receber e comissão de cada mecânico",
+    "Assinatura do cliente na tela",
+    "Ficha do veículo em PDF, com o histórico completo",
+    "PDFs sem o rodapé do app",
+    "Versão para computador (Windows)",
+    "Telas sem o banner do Premium"
    ],
    "faq": [
     {
      "q": "O Oficina Mecânica Fácil é grátis?",
-     "a": "Sim. O Oficina Mecânica Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: até 3 orçamentos/OS novos por mês (aditivos não contam; documento excluído continua contando no mês) e 2 fotos de antes e depois por OS. Clientes, veículos, checklist, pátio, agenda, estoque e backup sempre liberados. Quem já passou do limite não perde nada.. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. O Oficina Mecânica Fácil é grátis para baixar e usar no Android. O plano grátis inclui: até 2 orçamentos ou ordens de serviço novos por mês (aditivos não contam); 2 fotos de antes e depois por OS. Sempre grátis: clientes, veículos, checklist, pátio, agenda, estoque de peças e backup. Quem precisa de mais pode assinar o Premium pela Google Play."
     },
     {
      "q": "O que o Premium do Oficina Mecânica Fácil libera?",
-     "a": "(produto mecanicar_premium, base plans monthly/yearly — R$ 7,99/mês e R$ 79,99/ano no Console): sem anúncios, documentos e fotos sem os limites do grátis, assinatura do cliente na tela, ficha do veículo em PDF completa e PDFs sem o rodapé do app.."
+     "a": "Orçamentos, ordens de serviço e fotos sem limite; Caixa do mês: despesas, contas a receber e comissão de cada mecânico; Assinatura do cliente na tela; Ficha do veículo em PDF, com o histórico completo; PDFs sem o rodapé do app; Versão para computador (Windows); Telas sem o banner do Premium."
     },
     {
      "q": "Onde baixo o Oficina Mecânica Fácil?",
@@ -13972,7 +14134,52 @@
     "h": 747
    },
    "gancho": "Post de apresentação do Oficina Mecânica Fácil: gestão — o que ele faz e para quem é.",
-   "palavras": 336
+   "palavras": 336,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/mecanicar-v1.0.4/OficinaMecanicaFacil-Computador-Portatil-1.0.4.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/mecanicar-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: 1) No celular, abra o Oficina Mecânica Fácil e toque em <strong>Mais &gt; Backup &amp; .ZIP &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .zip gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Oficina Mecânica Fácil no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "82 MB",
+    "prints": [
+     {
+      "src": "prints/mecanicar-pc-1.webp",
+      "alt": "Tela inicial do Oficina Mecânica Fácil para computador, pedindo a importação do backup do assinante, gerado no celular em arquivo .zip",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/mecanicar-pc-2.webp",
+      "alt": "Início no programa de computador do Oficina Mecânica Fácil, com o resumo da oficina no dia",
+      "legenda": "Início: o dia da oficina num relance"
+     },
+     {
+      "src": "prints/mecanicar-pc-3.webp",
+      "alt": "Pátio no programa de computador do Oficina Mecânica Fácil, com os veículos em cada etapa do serviço",
+      "legenda": "Pátio: cada veículo na sua etapa"
+     },
+     {
+      "src": "prints/mecanicar-pc-4.webp",
+      "alt": "Agenda no programa de computador do Oficina Mecânica Fácil, com as manutenções e os retornos marcados",
+      "legenda": "Agenda: manutenções e retornos"
+     },
+     {
+      "src": "prints/mecanicar-pc-5.webp",
+      "alt": "Clientes no programa de computador do Oficina Mecânica Fácil, com os clientes e os veículos de cada um",
+      "legenda": "Clientes: cadastro com os veículos"
+     },
+     {
+      "src": "prints/mecanicar-pc-6.webp",
+      "alt": "Mais no programa de computador do Oficina Mecânica Fácil, com peças, caixa do mês, backup e ajustes",
+      "legenda": "Mais: peças, caixa do mês e ajustes"
+     }
+    ]
+   }
   },
   {
    "slug": "optometristapro",
@@ -14327,43 +14534,39 @@
    "privacidade": "https://nespolidigital.github.io/privacy/pasta.html",
    "noAppsJson": true,
    "titulo": "Pasta: IR, Caixa e Recibos | App Android grátis — Nespoli Digital",
-   "metaDescricao": "cofre digital e caixa do negócio — documentos guardados com anexos, contas e lançamentos de caixa, relatórios, obrigações, recibos e orçamentos, com bloqueio…",
+   "metaDescricao": "Cofre digital e caixa do negócio: documentos com anexos, contas a pagar e receber, relatórios, obrigações do MEI, recibos e orçamentos, com bloqueio por PIN.",
    "intro": [
-    "cofre digital e caixa do negócio — documentos guardados com anexos, contas e lançamentos de caixa, relatórios, obrigações, recibos e orçamentos, com bloqueio por PIN. Dados só no aparelho; assinatura validada por servidor próprio (pasta-server no Render). Backup com senha e restauração na aba Mais."
+    "Cofre digital e caixa do negócio: documentos guardados com anexos, contas e lançamentos de caixa, relatórios, obrigações, recibos e orçamentos, com bloqueio por PIN. Os dados ficam só no aparelho, com backup protegido por senha."
    ],
    "publico": null,
    "recursos": [
     {
-     "t": null,
-     "d": "Lançamento rápido: registre entradas e saídas em poucos toques, com teclado numérico grande; categorias para saber para onde vai o dinheiro; anexo de fotos e PDFs de comprovantes"
+     "t": "Lançamento rápido",
+     "d": "Registre entradas e saídas em poucos toques, com teclado numérico grande; categorias para saber para onde vai o dinheiro; anexo de fotos e PDFs de comprovantes."
     },
     {
-     "t": null,
-     "d": "Fluxo de caixa: saldo e totais do mês; lista de lançamentos de qualquer mês; relatórios por período e comparativos (Premium)"
+     "t": "Fluxo de caixa",
+     "d": "Saldo e totais do mês; lista de lançamentos de qualquer mês; relatórios por período e comparativos (Premium)."
     },
     {
-     "t": null,
-     "d": "Contas a pagar e receber: controle do que você deve e do que tem para receber; cadastro de clientes e fornecedores; mensagem pronta no WhatsApp para lembrar o cliente"
+     "t": "Contas a pagar e receber",
+     "d": "Controle do que você deve e do que tem para receber; cadastro de clientes e fornecedores; mensagem pronta no WhatsApp para lembrar o cliente."
     },
     {
-     "t": null,
-     "d": "Limite do MEI e obrigações: acompanhe quanto já faturou no ano em relação ao limite; lista de obrigações do negócio; lembretes no celular para não perder prazos"
+     "t": "Limite do MEI e obrigações",
+     "d": "Acompanhe quanto já faturou no ano em relação ao limite; lista de obrigações do negócio; lembretes no celular para não perder prazos."
     },
     {
-     "t": null,
-     "d": "Orçamentos e recibos: orçamentos e recibos em PDF com os dados do seu negócio; textos padrão reutilizáveis; registro das notas emitidas"
+     "t": "Orçamentos e recibos",
+     "d": "Orçamentos e recibos em PDF com os dados do seu negócio; textos padrão reutilizáveis; registro das notas emitidas."
     },
     {
-     "t": null,
-     "d": "Cofre de documentos: guarde CNPJ, contratos, alvarás e outros documentos importantes; até 30 documentos no plano grátis"
+     "t": "Cofre de documentos",
+     "d": "Guarde CNPJ, contratos, alvarás e outros documentos importantes."
     },
     {
-     "t": null,
-     "d": "Privacidade e segurança: sem cadastro e sem login; dados só no seu celular; bloqueio por PIN ou biometria; backup em arquivo para guardar onde preferir ou passar para outro aparelho"
-    },
-    {
-     "t": null,
-     "d": "Pasta Premium: lançar entradas e saídas é sempre grátis; o Premium tira os anúncios, mostra totais de todos os meses, relatórios por período, exportação em PDF e planilha e documentos sem limite no cofre (assinatura pela Google Play, cancelável quando quiser)"
+     "t": "Privacidade e segurança",
+     "d": "Sem cadastro e sem login; dados só no seu celular; bloqueio por PIN ou biometria; backup com senha para guardar onde preferir ou passar para outro aparelho."
     }
    ],
    "dores": [
@@ -14386,19 +14589,26 @@
    ],
    "doresFonte": "pesquisa",
    "gratis": [
-    "até 15 documentos no cofre; totais do caixa do mês atual + 1 anterior (relatório de períodos e exportações são Premium). Lançar entradas e saídas é sempre livre; quem passou do limite não perde nada."
+    "Até 7 documentos no cofre",
+    "Totais do caixa do mês atual e do anterior",
+    "Sempre grátis: lançar entradas e saídas, contas a pagar e receber, recibos, orçamentos e backup"
    ],
    "premium": [
-    "produto pasta_premium, base plans monthly (R$ 7,99/mês) e yearly (R$ 79,99/ano) — preços sempre da Google Play."
+    "Documentos sem limite no cofre",
+    "Totais do caixa de todos os meses",
+    "Relatórios por período e comparativos",
+    "Exportação em PDF e planilha",
+    "Versão para computador (Windows)",
+    "Telas sem o banner do Premium"
    ],
    "faq": [
     {
      "q": "O Pasta é grátis?",
-     "a": "Sim. O Pasta é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: até 15 documentos no cofre; totais do caixa do mês atual + 1 anterior (relatório de períodos e exportações são Premium). Lançar entradas e saídas é sempre livre; quem passou do limite não perde nada.. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. O Pasta é grátis para baixar e usar no Android. O plano grátis inclui: até 7 documentos no cofre; totais do caixa do mês atual e do anterior. Sempre grátis: lançar entradas e saídas, contas a pagar e receber, recibos, orçamentos e backup. Quem precisa de mais pode assinar o Premium pela Google Play."
     },
     {
      "q": "O que o Premium do Pasta libera?",
-     "a": "produto pasta_premium, base plans monthly (R$ 7,99/mês) e yearly (R$ 79,99/ano) — preços sempre da Google Play.."
+     "a": "Documentos sem limite no cofre; Totais do caixa de todos os meses; Relatórios por período e comparativos; Exportação em PDF e planilha; Versão para computador (Windows); Telas sem o banner do Premium."
     },
     {
      "q": "Onde baixo o Pasta?",
@@ -14411,7 +14621,52 @@
     "h": 747
    },
    "gancho": "Documento de negócio se guarda em cofre digital, não em gaveta.",
-   "palavras": 602
+   "palavras": 602,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/pasta-v1.0.5/Pasta-Computador-Portatil-1.0.5.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/pasta-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: 1) No celular, abra o Pasta e toque em <strong>Mais &gt; Backup e restauração &gt; Gerar backup</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .pasta gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Pasta no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "82 MB",
+    "prints": [
+     {
+      "src": "prints/pasta-pc-1.webp",
+      "alt": "Tela inicial do Pasta para computador, pedindo a importação do backup do assinante, gerado no celular em arquivo .pasta",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/pasta-pc-2.webp",
+      "alt": "Início no programa de computador do Pasta, com o resumo do negócio",
+      "legenda": "Início: o resumo do negócio"
+     },
+     {
+      "src": "prints/pasta-pc-3.webp",
+      "alt": "Caixa no programa de computador do Pasta, com as entradas, as saídas e o saldo do mês",
+      "legenda": "Caixa: entradas, saídas e saldo do mês"
+     },
+     {
+      "src": "prints/pasta-pc-4.webp",
+      "alt": "Contas no programa de computador do Pasta, com o que há para pagar e para receber",
+      "legenda": "Contas: a pagar e a receber"
+     },
+     {
+      "src": "prints/pasta-pc-5.webp",
+      "alt": "Documentos no programa de computador do Pasta, com os documentos guardados no cofre",
+      "legenda": "Documentos: o cofre do negócio"
+     },
+     {
+      "src": "prints/pasta-pc-6.webp",
+      "alt": "Orçamentos no programa de computador do Pasta, com os orçamentos e a situação de cada um",
+      "legenda": "Orçamentos: cada proposta e sua situação"
+     }
+    ]
+   }
   },
   {
    "slug": "pecuariafacil",
@@ -16443,19 +16698,19 @@
    "privacidade": "https://nespolidigital.github.io/privacy/psicologopro.html",
    "noAppsJson": true,
    "titulo": "Psicólogo Pro: Gestão | App Android grátis — Nespoli Digital",
-   "metaDescricao": "App de gestão para psicólogos: agenda, prontuário criptografado com PIN, pacientes, convênios, lista de espera, documentos em PDF, financeiro e backup com…",
+   "metaDescricao": "App de gestão para psicólogos: agenda, prontuário criptografado com PIN, pacientes, convênios, documentos em PDF, financeiro e backup com senha.",
    "intro": [
-    "App de gestão para psicólogos: agenda, prontuário criptografado com PIN, pacientes, convênios, lista de espera, documentos em PDF, financeiro e backup com senha — funciona sem internet."
+    "App de gestão para psicólogos: agenda, prontuário criptografado com PIN, pacientes, convênios, lista de espera, documentos em PDF, financeiro e backup com senha. Funciona sem internet."
    ],
    "publico": "Psicólogos que controlam o consultório em planilhas e papel: prontuário sem sigilo, agenda confusa, esquecer retorno de paciente, documentos refeitos do zero e financeiro misturado.",
    "recursos": [
     {
      "t": "Agenda",
-     "d": "sessões semanais e quinzenais, faltas e remarcações, lembretes."
+     "d": "Sessões semanais e quinzenais, faltas, remarcações e lembretes."
     },
     {
      "t": "Prontuário",
-     "d": "criptografado com PIN, anamnese e plano terapêutico; tela de privacidade (conteúdo oculto em capturas/recentes)."
+     "d": "Criptografado com PIN, com anamnese e plano terapêutico; o conteúdo não aparece em capturas nem nos aplicativos recentes."
     },
     {
      "t": "Escalas",
@@ -16463,19 +16718,19 @@
     },
     {
      "t": "Documentos em PDF",
-     "d": "declaração, atestado, relatório, laudo e recibo."
+     "d": "Declaração, atestado, relatório, laudo e recibo."
     },
     {
      "t": "Pacientes, convênios e lista de espera",
-     "d": "com limites no plano grátis."
+     "d": "Cadastro completo, com guias, glosas e repasses."
     },
     {
      "t": "Financeiro e pacotes",
-     "d": ", Pix copia e cola (QR Code no recibo é Premium)."
+     "d": "Mensalidades, pacotes de sessões e Pix copia e cola."
     },
     {
      "t": "Backup com senha",
-     "d": "e exclusão de dados."
+     "d": "Leve seus dados para outro aparelho ou exclua tudo quando quiser."
     }
    ],
    "dores": [
@@ -16498,27 +16753,28 @@
    ],
    "doresFonte": "pesquisa",
    "gratis": [
-    "Até 10 pacientes",
-    "Até 1 convênio",
-    "Até 3 pessoas na lista de espera",
-    "Anúncio discreto (banner AdMob) só em Pacientes, Agenda e Financeiro — nunca no Início. No Início e em Mais, banner próprio \"Seja Premium\"."
+    "Até 4 pacientes",
+    "1 convênio",
+    "1 pessoa na lista de espera",
+    "Sempre grátis: agenda, prontuário, escalas, contratos, financeiro, pacotes, documentos em PDF e backup"
    ],
    "premium": [
     "Pacientes, convênios e lista de espera sem limite",
-    "PDFs com logotipo, cor e assinatura do profissional, sem a linha \"Feito com Psicólogo Pro\"",
+    "PDFs com o seu logotipo, a sua cor e a sua assinatura, sem a linha do app",
     "QR Code Pix no recibo em PDF",
     "Relatórios do consultório e planilha para o contador",
-    "Anexos na evolução",
-    "Sem anúncios"
+    "Anexos (imagens e PDFs) na evolução",
+    "Versão para computador (Windows)",
+    "Telas sem o banner do Premium"
    ],
    "faq": [
     {
      "q": "O Psicólogo Pro é grátis?",
-     "a": "Sim. O Psicólogo Pro é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Até 10 pacientes; Até 1 convênio; Até 3 pessoas na lista de espera. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. O Psicólogo Pro é grátis para baixar e usar no Android. O plano grátis inclui: até 4 pacientes; 1 convênio; 1 pessoa na lista de espera. Sempre grátis: agenda, prontuário, escalas, contratos, financeiro, pacotes, documentos em PDF e backup. Quem precisa de mais pode assinar o Premium pela Google Play."
     },
     {
      "q": "O que o Premium do Psicólogo Pro libera?",
-     "a": "Pacientes, convênios e lista de espera sem limite; PDFs com logotipo, cor e assinatura do profissional, sem a linha \"Feito com Psicólogo Pro\"; QR Code Pix no recibo em PDF; Relatórios do consultório e planilha para o contador."
+     "a": "Pacientes, convênios e lista de espera sem limite; PDFs com o seu logotipo, a sua cor e a sua assinatura, sem a linha do app; QR Code Pix no recibo em PDF; Relatórios do consultório e planilha para o contador; Anexos (imagens e PDFs) na evolução; Versão para computador (Windows); Telas sem o banner do Premium."
     },
     {
      "q": "Onde baixo o Psicólogo Pro?",
@@ -16531,7 +16787,52 @@
     "h": 910
    },
    "gancho": "Prontuário de psicologia se guarda criptografado, com PIN — não em caderno.",
-   "palavras": 484
+   "palavras": 484,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/psicologopro-v1.0.5/PsicologoPro-Computador-Portatil-1.0.5.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/psicologopro-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: 1) No celular, abra o Psicólogo Pro e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Psicólogo Pro no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "83 MB",
+    "prints": [
+     {
+      "src": "prints/psicologopro-pc-1.webp",
+      "alt": "Tela inicial do Psicólogo Pro para computador, pedindo a importação do backup do assinante, gerado no celular em arquivo .json",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/psicologopro-pc-2.webp",
+      "alt": "Início no programa de computador do Psicólogo Pro, com as sessões do dia e os avisos do consultório",
+      "legenda": "Início: as sessões do dia"
+     },
+     {
+      "src": "prints/psicologopro-pc-3.webp",
+      "alt": "Ficha do paciente no programa de computador do Psicólogo Pro, com as sessões e o prontuário",
+      "legenda": "Paciente: sessões e prontuário"
+     },
+     {
+      "src": "prints/psicologopro-pc-4.webp",
+      "alt": "Agenda no programa de computador do Psicólogo Pro, com as sessões marcadas",
+      "legenda": "Agenda: as sessões marcadas"
+     },
+     {
+      "src": "prints/psicologopro-pc-5.webp",
+      "alt": "Financeiro no programa de computador do Psicólogo Pro, com o recebido, o que falta receber e as despesas",
+      "legenda": "Financeiro: recebido e a receber"
+     },
+     {
+      "src": "prints/psicologopro-pc-6.webp",
+      "alt": "Relatórios no programa de computador do Psicólogo Pro, com os números do consultório no período",
+      "legenda": "Relatórios: os números do consultório"
+     }
+    ]
+   }
   },
   {
    "slug": "quantar",
