@@ -1822,7 +1822,7 @@
     "Produtos ilimitados",
     "Vários operadores de caixa, cada um com seu PIN",
     "Sem anúncios",
-    "Preços: os da Google Play (mensal/anual do produto balcao_premium) — exibidos no app a partir da loja."
+    "Preços: os da Google Play, mensal ou anual, mostrados no app."
    ],
    "faq": [
     {
@@ -3592,10 +3592,6 @@
     {
      "t": null,
      "d": "QR Code Pix e relatórios. Os dados ficam guardados no aparelho"
-    },
-    {
-     "t": null,
-     "d": "Premium ativa no servidor próprio (Render)"
     }
    ],
    "dores": [
@@ -9297,10 +9293,6 @@
     {
      "t": null,
      "d": "Relatório financeiro e fechamento de pagamentos da equipe. Os dados ficam guardados no aparelho"
-    },
-    {
-     "t": null,
-     "d": "Premium ativa no servidor próprio (Render)"
     }
    ],
    "dores": [
