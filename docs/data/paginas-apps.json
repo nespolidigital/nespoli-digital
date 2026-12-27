@@ -1665,8 +1665,7 @@
    "gratis": [
     "Até 2 famílias ativas",
     "Até 2 crianças cadastradas",
-    "Quem já tem mais não perde nada: continua abrindo e editando; só não cadastra outra criança nem ativa outra família sem o Premium",
-    "Anúncios: banner AdMob só nas telas principais de consulta (Famílias e Agenda), em faixa reservada; banner próprio \"Seja Premium\" em Hoje, Dinheiro e Mais"
+    "Quem já tem mais não perde nada: continua abrindo e editando; só não cadastra outra criança nem ativa outra família sem o Premium"
    ],
    "premium": [
     "Famílias e crianças ilimitadas",
@@ -1693,7 +1692,52 @@
     "h": 910
    },
    "gancho": "Relatório do dia pros pais: o cuidado contado com detalhe, não de cabeça.",
-   "palavras": 559
+   "palavras": 559,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/babafacil-v1.0.8/BabaFacil-Computador-Portatil-1.0.8.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/babafacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: 1) No celular, abra o Babá Fácil e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Babá Fácil no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "83 MB",
+    "prints": [
+     {
+      "src": "prints/babafacil-pc-1.webp",
+      "alt": "Tela inicial do Babá Fácil para computador, pedindo a importação do backup do assinante, gerado no celular em arquivo .json",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/babafacil-pc-2.webp",
+      "alt": "Hoje no programa de computador do Babá Fácil, com o botão Cheguei, o atendimento em andamento, os registros de refeição, soneca e fralda e a linha do tempo do dia",
+      "legenda": "Hoje: o atendimento do dia e a linha do tempo da criança"
+     },
+     {
+      "src": "prints/babafacil-pc-3.webp",
+      "alt": "Famílias no programa de computador do Babá Fácil, com cada família, o valor combinado, os responsáveis e as crianças com alergias",
+      "legenda": "Famílias: combinados, responsáveis e crianças num só lugar"
+     },
+     {
+      "src": "prints/babafacil-pc-4.webp",
+      "alt": "Agenda no programa de computador do Babá Fácil, com os atendimentos da semana, o horário, a família e os botões para confirmar, lembrar e remarcar",
+      "legenda": "Agenda: semana organizada, com confirmação e lembrete"
+     },
+     {
+      "src": "prints/babafacil-pc-5.webp",
+      "alt": "Dinheiro no programa de computador do Babá Fácil, com o total a receber, o recebido no mês, as horas trabalhadas e as cobranças de cada família",
+      "legenda": "Dinheiro: a receber, recebido e cobranças do mês"
+     },
+     {
+      "src": "prints/babafacil-pc-6.webp",
+      "alt": "Cobrança no programa de computador do Babá Fácil, com o QR Code Pix, o Pix copia e cola, a mensagem de cobrança e a emissão do recibo em PDF",
+      "legenda": "Cobrança: Pix, mensagem pronta e recibo em PDF"
+     }
+    ]
+   }
   },
   {
    "slug": "balcao",
@@ -1767,7 +1811,7 @@
    "doresFonte": "pesquisa",
    "gratis": [
     "Vendas: sem limite",
-    "Produtos cadastrados: até 10",
+    "Produtos cadastrados: até 5",
     "Operadores de caixa: 1 (com PIN)",
     "Relatórios: hoje, turno atual e últimos 3 dias",
     "Caixa, fiado, fechamento de turno, backup, restauração e PIN são grátis para todos. Nada do que já foi cadastrado é bloqueado: os limites só valem para itens novos."
@@ -1783,7 +1827,7 @@
    "faq": [
     {
      "q": "O Balcão é grátis?",
-     "a": "Sim. O Balcão é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Vendas: sem limite; Produtos cadastrados: até 10; Operadores de caixa: 1 (com PIN). Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. O Balcão é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Vendas: sem limite; Produtos cadastrados: até 5; Operadores de caixa: 1 (com PIN). Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
     },
     {
      "q": "O que o Premium do Balcão libera?",
@@ -1800,7 +1844,52 @@
     "h": 747
    },
    "gancho": "Caixa por turno com sangria registrada: a diferença aparece na hora, com nome e motivo.",
-   "palavras": 544
+   "palavras": 544,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/balcao-v1.0.4/Balcao-Computador-Portatil-1.0.4.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/balcao-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: 1) No celular, abra o Balcão e toque em <strong>Mais &gt; Cópia de segurança &gt; Gerar arquivo de backup</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .balcao gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Balcão no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "81 MB",
+    "prints": [
+     {
+      "src": "prints/balcao-pc-1.webp",
+      "alt": "Tela inicial do Balcão para computador, pedindo a importação do backup do assinante, gerado no celular em arquivo .balcao",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/balcao-pc-2.webp",
+      "alt": "Vender por valor no programa de computador do Balcão, com o teclado grande para digitar o valor da venda e os atalhos de 5, 10, 20 e 50 reais",
+      "legenda": "Venda rápida: digite o valor e cobre"
+     },
+     {
+      "src": "prints/balcao-pc-3.webp",
+      "alt": "Vender com produtos no programa de computador do Balcão, com os produtos por categoria, o preço de cada um e o carrinho de venda",
+      "legenda": "Venda com produtos: toque no item e feche o carrinho"
+     },
+     {
+      "src": "prints/balcao-pc-4.webp",
+      "alt": "Caixa no programa de computador do Balcão, com o turno aberto, o dinheiro esperado na gaveta, a sangria, o suprimento e as vendas por forma de pagamento",
+      "legenda": "Caixa: turno, gaveta e vendas por forma de pagamento"
+     },
+     {
+      "src": "prints/balcao-pc-5.webp",
+      "alt": "Produtos no programa de computador do Balcão, com o preço, o custo, a margem, o estoque e o aviso de estoque baixo",
+      "legenda": "Produtos: preço, margem e estoque"
+     },
+     {
+      "src": "prints/balcao-pc-6.webp",
+      "alt": "Caderno de fiado no programa de computador do Balcão, com o total a receber, os clientes com débito, o limite e o botão de cobrança",
+      "legenda": "Fiado: quem deve, quanto e o limite de cada um"
+     }
+    ]
+   }
   },
   {
    "slug": "bandflow",
@@ -3529,23 +3618,22 @@
    ],
    "doresFonte": "pesquisa",
    "gratis": [
-    "15 orçamentos e ordens de serviço novos por mês (somados; excluir não devolve a vaga do mês)",
-    "25 clientes",
-    "15 produtos no estoque",
+    "2 orçamentos e ordens de serviço novos por mês (somados; excluir não devolve a vaga do mês)",
+    "4 clientes",
+    "5 produtos no estoque",
     "Quem já passou do limite não perde nada: o que já existe continua abrindo e sendo editado; só a criação de item novo acima do limite pede Premium. Backup e exclusão de dados são sempre grátis."
    ],
    "premium": [
-    "Produto Google Play: chaveirofacil_premium (base plans monthly e yearly; preços só da loja)",
-    "Inclui: orçamentos e OS sem limite por mês; clientes e produtos sem limite; PDFs com logotipo e assinatura, sem a linha \"Feito com Chaveiro Fácil\"; QR Code Pix com valor na tela e no PDF; relatórios com gráficos e PDF do período; texto do termo e mensagens personalizados; sem anúncios"
+    "Orçamentos e OS sem limite por mês; clientes e produtos sem limite; PDFs com logotipo e assinatura, sem a linha \"Feito com Chaveiro Fácil\"; QR Code Pix com valor na tela e no PDF; relatórios com gráficos e PDF do período; texto do termo e mensagens personalizados; sem anúncios"
    ],
    "faq": [
     {
      "q": "O Chaveiro Fácil é grátis?",
-     "a": "Sim. O Chaveiro Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: 15 orçamentos e ordens de serviço novos por mês (somados; excluir não devolve a vaga do mês); 25 clientes; 15 produtos no estoque. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. O Chaveiro Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: 2 orçamentos e ordens de serviço novos por mês (somados; excluir não devolve a vaga do mês); 4 clientes; 5 produtos no estoque. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
     },
     {
      "q": "O que o Premium do Chaveiro Fácil libera?",
-     "a": "Produto Google Play: chaveirofacil_premium (base plans monthly e yearly; preços só da loja); Inclui: orçamentos e OS sem limite por mês; clientes e produtos sem limite; PDFs com logotipo e assinatura, sem a linha \"Feito com Chaveiro Fácil\"; QR Code Pix com valor na tela e no PDF; relatórios com gráficos e PDF do período; texto do termo e mensagens personalizados; sem anúncios."
+     "a": "Orçamentos e OS sem limite por mês; clientes e produtos sem limite; PDFs com logotipo e assinatura, sem a linha \"Feito com Chaveiro Fácil\"; QR Code Pix com valor na tela e no PDF; relatórios com gráficos e PDF do período; texto do termo e mensagens personalizados; sem anúncios."
     },
     {
      "q": "Onde baixo o Chaveiro Fácil?",
@@ -3558,7 +3646,52 @@
     "h": 910
    },
    "gancho": "Abertura sem termo assinado é risco que nenhum chaveiro deveria correr.",
-   "palavras": 700
+   "palavras": 700,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/chaveirofacil-v1.0.5/ChaveiroFacil-Computador-Portatil-1.0.5.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/chaveirofacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: 1) No celular, abra o Chaveiro Fácil e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Chaveiro Fácil no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "83 MB",
+    "prints": [
+     {
+      "src": "prints/chaveirofacil-pc-1.webp",
+      "alt": "Tela inicial do Chaveiro Fácil para computador, pedindo a importação do backup do assinante, gerado no celular em arquivo .json",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/chaveirofacil-pc-2.webp",
+      "alt": "Início no programa de computador do Chaveiro Fácil, com os serviços do dia, o recebido, os próximos atendimentos, o estoque baixo e os atalhos de emergência e orçamento",
+      "legenda": "Início: atendimentos do dia, atalhos e estoque baixo"
+     },
+     {
+      "src": "prints/chaveirofacil-pc-3.webp",
+      "alt": "Serviços no programa de computador do Chaveiro Fácil, com as ordens de serviço e os orçamentos, o cliente, o endereço, a situação e o valor",
+      "legenda": "Serviços: orçamentos e ordens de serviço por situação"
+     },
+     {
+      "src": "prints/chaveirofacil-pc-4.webp",
+      "alt": "Agenda no programa de computador do Chaveiro Fácil, com os atendimentos marcados do dia, o horário, o cliente e o endereço",
+      "legenda": "Agenda: atendimentos do dia e da semana"
+     },
+     {
+      "src": "prints/chaveirofacil-pc-5.webp",
+      "alt": "Caixa no programa de computador do Chaveiro Fácil, com as entradas, as saídas, o saldo do mês e cada lançamento por forma de pagamento",
+      "legenda": "Caixa: entradas, saídas e saldo do mês"
+     },
+     {
+      "src": "prints/chaveirofacil-pc-6.webp",
+      "alt": "Relatórios no programa de computador do Chaveiro Fácil, com as entradas e saídas do período, o ticket médio, o gráfico e os serviços que mais faturaram",
+      "legenda": "Relatórios: gráficos e serviços que mais faturam"
+     }
+    ]
+   }
   },
   {
    "slug": "chemora",
@@ -9198,8 +9331,7 @@
     "Quem já passou do limite não perde nada: o que já existe continua abrindo e sendo editado; só a criação de item novo acima do limite pede Premium. Backup e exclusão de dados são sempre grátis."
    ],
    "premium": [
-    "Produto Google Play: jardineiropro_premium (base plans monthly e yearly; preços só da loja)",
-    "Inclui: clientes, contratos e orçamentos sem limite; fotos por visita ampliadas e equipe sem limite; PDFs sem a linha \"Feito com Jardineiro Pro\"; relatório financeiro com CSV; custos e lucro por contrato e jardim; fechamento de pagamentos da equipe; sem anúncios"
+    "Clientes, contratos e orçamentos sem limite; fotos por visita ampliadas e equipe sem limite; PDFs sem a linha \"Feito com Jardineiro Pro\"; relatório financeiro com CSV; custos e lucro por contrato e jardim; fechamento de pagamentos da equipe; sem anúncios"
    ],
    "faq": [
     {
@@ -9208,7 +9340,7 @@
     },
     {
      "q": "O que o Premium do Jardineiro Pro libera?",
-     "a": "Produto Google Play: jardineiropro_premium (base plans monthly e yearly; preços só da loja); Inclui: clientes, contratos e orçamentos sem limite; fotos por visita ampliadas e equipe sem limite; PDFs sem a linha \"Feito com Jardineiro Pro\"; relatório financeiro com CSV; custos e lucro por contrato e jardim; fechamento de pagamentos da equipe; sem anúncios."
+     "a": "Clientes, contratos e orçamentos sem limite; fotos por visita ampliadas e equipe sem limite; PDFs sem a linha \"Feito com Jardineiro Pro\"; relatório financeiro com CSV; custos e lucro por contrato e jardim; fechamento de pagamentos da equipe; sem anúncios."
     },
     {
      "q": "Onde baixo o Jardineiro Pro?",
@@ -9221,7 +9353,52 @@
     "h": 910
    },
    "gancho": "Contrato de jardinagem vive de visita em dia. Deixe o app gerar sua rota.",
-   "palavras": 575
+   "palavras": 575,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/jardineiropro-v1.0.5/JardineiroPro-Computador-Portatil-1.0.5.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/jardineiropro-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: 1) No celular, abra o Jardineiro Pro e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Jardineiro Pro no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "82 MB",
+    "prints": [
+     {
+      "src": "prints/jardineiropro-pc-1.webp",
+      "alt": "Tela inicial do Jardineiro Pro para computador, pedindo a importação do backup do assinante, gerado no celular em arquivo .json",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/jardineiropro-pc-2.webp",
+      "alt": "Início no programa de computador do Jardineiro Pro, com a rota de hoje, a agenda, os orçamentos, os contratos, o que falta receber e as ferramentas",
+      "legenda": "Início: o resumo do negócio e todas as ferramentas"
+     },
+     {
+      "src": "prints/jardineiropro-pc-3.webp",
+      "alt": "Orçamentos no programa de computador do Jardineiro Pro, com cada orçamento, o cliente, o jardim, a situação e o valor",
+      "legenda": "Orçamentos: pendentes e aprovados, com o valor de cada um"
+     },
+     {
+      "src": "prints/jardineiropro-pc-4.webp",
+      "alt": "Contratos de manutenção no programa de computador do Jardineiro Pro, com a frequência das visitas, a renovação, os serviços e o valor mensal",
+      "legenda": "Contratos: manutenção mensal com visitas e renovação"
+     },
+     {
+      "src": "prints/jardineiropro-pc-5.webp",
+      "alt": "Rota do dia no programa de computador do Jardineiro Pro, com as visitas em ordem, o horário, o endereço e o botão para abrir a rota no mapa",
+      "legenda": "Rota: as visitas do dia em ordem, com horário e endereço"
+     },
+     {
+      "src": "prints/jardineiropro-pc-6.webp",
+      "alt": "Clientes no programa de computador do Jardineiro Pro, com os clientes por tipo, os mensalistas, o vencimento, os jardins e o botão do WhatsApp",
+      "legenda": "Clientes: mensalistas, jardins e contato rápido"
+     }
+    ]
+   }
   },
   {
    "slug": "lavajatofacil",
@@ -9576,7 +9753,52 @@
     "h": 910
    },
    "gancho": "Post de apresentação do LimpClean: gestão de limpeza — o que ele faz e para quem é.",
-   "palavras": 295
+   "palavras": 295,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/limpclean-v1.0.7/LimpClean-Computador-Portatil-1.0.7.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/limpclean-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: 1) No celular, abra o LimpClean e toque em <strong>Mais &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa LimpClean no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "83 MB",
+    "prints": [
+     {
+      "src": "prints/limpclean-pc-1.webp",
+      "alt": "Tela inicial do LimpClean para computador, pedindo a importação do backup do assinante, gerado no celular em arquivo .json",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/limpclean-pc-2.webp",
+      "alt": "Início no programa de computador do LimpClean, com as faxinas de hoje, os horários, os valores, o resumo da semana e a meta do mês",
+      "legenda": "Início: as faxinas do dia e a semana num relance"
+     },
+     {
+      "src": "prints/limpclean-pc-3.webp",
+      "alt": "Agenda no programa de computador do LimpClean, com as faxinas do dia, o horário, o serviço, o valor e o tempo livre entre elas",
+      "legenda": "Agenda: dia, semana e mês, com os intervalos livres"
+     },
+     {
+      "src": "prints/limpclean-pc-4.webp",
+      "alt": "Clientes no programa de computador do LimpClean, com o cadastro de cada cliente, o bairro, o telefone e o botão do WhatsApp",
+      "legenda": "Clientes: cadastro completo com WhatsApp"
+     },
+     {
+      "src": "prints/limpclean-pc-5.webp",
+      "alt": "Financeiro no programa de computador do LimpClean, com o recebido, o que falta receber, as despesas, o lucro e o ganho médio por hora",
+      "legenda": "Financeiro: recebido, despesas e lucro do mês"
+     },
+     {
+      "src": "prints/limpclean-pc-6.webp",
+      "alt": "Checklists no programa de computador do LimpClean, com os modelos por tipo de limpeza e as tarefas de cada cômodo",
+      "legenda": "Checklists: tarefas por cômodo para cada tipo de faxina"
+     }
+    ]
+   }
   },
   {
    "slug": "listademateriais",
