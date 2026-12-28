@@ -9390,20 +9390,20 @@
    "publico": "Corretores de imóveis autônomos e pequenas imobiliárias.",
    "recursos": [
     {
-     "t": null,
-     "d": "O corretor (app Android, com login) gerencia imóveis"
+     "t": "Imóveis",
+     "d": "cadastro com fotos e publicação no marketplace, com visualizações e cliques no WhatsApp"
     },
     {
-     "t": null,
-     "d": "Clientes"
+     "t": "Clientes",
+     "d": "proprietários, compradores e locatários, com documentos e imóveis vinculados"
     },
     {
-     "t": null,
-     "d": "Contratos"
+     "t": "Contratos",
+     "d": "modelos preenchidos com os dados do cliente e do imóvel, em PDF"
     },
     {
-     "t": null,
-     "d": "Avaliações e aluguéis. Dados na nuvem (Supabase) e assinatura via RevenueCat/Play Store"
+     "t": "Avaliações e aluguéis",
+     "d": "avaliação de imóvel em PDF, painel do mês, atrasos e repasse ao proprietário"
     }
    ],
    "dores": [
@@ -9426,26 +9426,34 @@
    ],
    "doresFonte": "pesquisa",
    "gratis": [
-    "Free: até 2 imóveis ativos: (era 3 — cortado pela metade na correção 1.2; vale no app e no banco, via trigger do Supabase)",
-    "Pro: imóveis ativos ilimitados"
+    "Até 2 imóveis ativos",
+    "Contato direto pelo WhatsApp",
+    "Marketplace público",
+    "Programa para computador (Windows)"
    ],
    "premium": [
-    "Assinatura Pro: mensal ou anual, vendida pela Play Store via RevenueCat (offering própria izimovel, entitlement izimovel_pro). Preços de referência cadastrados: R$ 29,99/mês e R$ 269,99/ano — a tela do app mostra sempre o preço exato vindo da loja.",
-    "Quem confirma o plano é o webhook do RevenueCat gravando brokers.plan_id no Supabase (o app não libera Pro por conta própria).",
-    "Restaurar compras disponível no modal de planos."
+    "Imóveis ativos sem limite",
+    "Clientes, contratos, avaliação de imóvel, fichas e gestão de aluguéis",
+    "Simulador de financiamento (SAC e Price)",
+    "Ranking dos mais vistos e aviso de imóvel parado",
+    "Assinatura mensal ou anual pela Google Play"
    ],
    "faq": [
     {
      "q": "O izImóvel é grátis?",
-     "a": "Sim. O izImóvel é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Free: até 2 imóveis ativos: (era 3 — cortado pela metade na correção 1.2; vale no app e no banco, via trigger do Supabase); Pro: imóveis ativos ilimitados. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. O izImóvel é grátis para baixar e usar, no Android e no computador. No plano grátis dá para manter até 2 imóveis ativos. Quem precisa de mais pode assinar o Pro, que libera os recursos completos."
     },
     {
      "q": "O que o Premium do izImóvel libera?",
-     "a": "Assinatura Pro: mensal ou anual, vendida pela Play Store via RevenueCat (offering própria izimovel, entitlement izimovel_pro). Preços de referência cadastrados: R$ 29,99/mês e R$ 269,99/ano — a tela do app mostra sempre o preço exato vindo da loja.; Quem confirma o plano é o webhook do RevenueCat gravando brokers.plan_id no Supabase (o app não libera Pro por conta própria).; Restaurar compras disponível no modal de planos.."
+     "a": "Imóveis ativos sem limite, clientes, contratos, avaliação de imóvel, fichas, gestão de aluguéis, simulador de financiamento, ranking dos mais vistos e aviso de imóvel parado. A assinatura é mensal ou anual, pela Google Play."
     },
     {
      "q": "Onde baixo o izImóvel?",
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+    },
+    {
+     "q": "O izImóvel funciona no computador?",
+     "a": "Sim. Baixe nesta página o programa para Windows e entre com o mesmo e-mail e senha do app. Os dados são os mesmos do celular e não precisa de backup."
     }
    ],
    "print": {
@@ -9454,7 +9462,64 @@
     "h": 839
    },
    "gancho": "Seu imóvel está parado e você nem sabe. Veja quais anúncios estão encalhados na sua carteira.",
-   "palavras": 530
+   "palavras": 530,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/izimovel-v1.6.0/izImovel-Computador-Portatil-1.6.0.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital e usa a sua própria conta do app.",
+    "avisoFigura": {
+     "src": "prints/izimovel-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: 1) No computador, clique no botão de download desta página. 2) Abra o programa izImóvel. 3) Entre com o <strong>mesmo e-mail e senha do app</strong>. Pronto: seus dados aparecem no computador, e o que você muda em um aparece no outro. Quem ainda não tem conta pode criar pelo próprio programa.",
+    "tamanho": "81 MB",
+    "prints": [
+     {
+      "src": "prints/izimovel-pc-1.webp",
+      "alt": "Tela de entrada no programa de computador do izImóvel, com e-mail e senha da mesma conta do celular",
+      "legenda": "Entrar: o mesmo e-mail e senha do app",
+      "w": 1280,
+      "h": 831
+     },
+     {
+      "src": "prints/izimovel-pc-2.webp",
+      "alt": "Central do corretor no programa de computador do izImóvel, com os imóveis anunciados, os mais vistos e os atalhos de agenda, contratos, clientes e aluguéis",
+      "legenda": "Início: seus imóveis e todas as ferramentas",
+      "w": 1280,
+      "h": 831
+     },
+     {
+      "src": "prints/izimovel-pc-3.webp",
+      "alt": "Clientes no programa de computador do izImóvel, com proprietários, compradores e locatários, o telefone e os imóveis de cada um",
+      "legenda": "Clientes: proprietários, compradores e locatários",
+      "w": 1280,
+      "h": 831
+     },
+     {
+      "src": "prints/izimovel-pc-4.webp",
+      "alt": "Gestão de aluguéis no programa de computador do izImóvel, com o valor a receber, pago, pendente e atrasado do mês e as locações ativas",
+      "legenda": "Aluguéis: o que entrou e o que está atrasado",
+      "w": 1280,
+      "h": 831
+     },
+     {
+      "src": "prints/izimovel-pc-5.webp",
+      "alt": "Painel do mês no programa de computador do izImóvel, com o total esperado, o já pago e o repasse aos proprietários",
+      "legenda": "Painel do mês: quanto repassar aos proprietários",
+      "w": 1280,
+      "h": 831
+     },
+     {
+      "src": "prints/izimovel-pc-6.webp",
+      "alt": "Perfil profissional no programa de computador do izImóvel, com o nome, o CRECI, o telefone e a região de atuação",
+      "legenda": "Perfil: seus dados nos anúncios",
+      "w": 1280,
+      "h": 831
+     }
+    ]
+   }
   },
   {
    "slug": "jardineiropro",
@@ -14029,11 +14094,15 @@
    "faq": [
     {
      "q": "O Obra Fácil é grátis?",
-     "a": "Sim. O Obra Fácil é grátis para baixar e usar no Android."
+     "a": "Sim. O Obra Fácil é grátis para baixar e usar, no Android e no computador. No plano grátis, cada módulo profissional pode ser usado 1 vez por mês. O Pro libera o uso sem limite."
     },
     {
      "q": "Onde baixo o Obra Fácil?",
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+    },
+    {
+     "q": "O Obra Fácil funciona no computador?",
+     "a": "Sim. Baixe nesta página o programa para Windows e entre com o mesmo e-mail e senha do app. Os dados são os mesmos do celular e não precisa de backup."
     }
    ],
    "print": {
@@ -14042,7 +14111,64 @@
     "h": 843
    },
    "gancho": "Orçamento de obra no caderno é prejuízo esperando acontecer. Veja como emitir em PDF profissional direto do celular.",
-   "palavras": 419
+   "palavras": 419,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/obrafacil-v1.0.5/ObraFacil-Computador-Portatil-1.0.5.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital e usa a sua própria conta do app.",
+    "avisoFigura": {
+     "src": "prints/obrafacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: 1) No computador, clique no botão de download desta página. 2) Abra o programa Obra Fácil. 3) Entre com o <strong>mesmo e-mail e senha do app</strong>. Pronto: seus dados aparecem no computador, e o que você muda em um aparece no outro. Quem ainda não tem conta pode criar pelo próprio programa.",
+    "tamanho": "83 MB",
+    "prints": [
+     {
+      "src": "prints/obrafacil-pc-1.webp",
+      "alt": "Tela de entrada no programa de computador do Obra Fácil, com e-mail e senha da mesma conta do celular",
+      "legenda": "Entrar: o mesmo e-mail e senha do app",
+      "w": 1280,
+      "h": 831
+     },
+     {
+      "src": "prints/obrafacil-pc-2.webp",
+      "alt": "Início no programa de computador do Obra Fácil, com o resumo da empresa e os módulos de clientes, agenda, portfólio, financeiro e obras",
+      "legenda": "Início: o resumo da empresa e todos os módulos",
+      "w": 1280,
+      "h": 831
+     },
+     {
+      "src": "prints/obrafacil-pc-3.webp",
+      "alt": "Clientes no programa de computador do Obra Fácil, com a lista de clientes, a busca e o botão de novo cliente",
+      "legenda": "Clientes: cadastro e obras de cada cliente",
+      "w": 1280,
+      "h": 831
+     },
+     {
+      "src": "prints/obrafacil-pc-4.webp",
+      "alt": "Financeiro no programa de computador do Obra Fácil, com o total recebido, a receber, pago, a pagar, o saldo e o gráfico dos últimos meses",
+      "legenda": "Financeiro: recebido, pago e saldo num relance",
+      "w": 1280,
+      "h": 831
+     },
+     {
+      "src": "prints/obrafacil-pc-5.webp",
+      "alt": "Agenda no programa de computador do Obra Fácil, com o calendário do mês e os compromissos do dia",
+      "legenda": "Agenda: o mês inteiro e os compromissos do dia",
+      "w": 1280,
+      "h": 831
+     },
+     {
+      "src": "prints/obrafacil-pc-6.webp",
+      "alt": "Obras e serviços no programa de computador do Obra Fácil, com todas as obras, o endereço e o cliente de cada uma",
+      "legenda": "Obras: todas as obras num só lugar",
+      "w": 1280,
+      "h": 831
+     }
+    ]
+   }
   },
   {
    "slug": "mecanicar",

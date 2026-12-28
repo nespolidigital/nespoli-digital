@@ -114,10 +114,10 @@
             <p class="kicker">Recursos</p>
             <h2>O que o izImóvel faz</h2>
             <div class="feat-grid">
-              <div class="feat"><p>O corretor (app Android, com login) gerencia imóveis</p></div>
-              <div class="feat"><p>Clientes</p></div>
-              <div class="feat"><p>Contratos</p></div>
-              <div class="feat"><p>Avaliações e aluguéis. Dados na nuvem (Supabase) e assinatura via RevenueCat/Play Store</p></div>
+              <div class="feat"><h3>Imóveis</h3><p>cadastro com fotos e publicação no marketplace, com visualizações e cliques no WhatsApp</p></div>
+              <div class="feat"><h3>Clientes</h3><p>proprietários, compradores e locatários, com documentos e imóveis vinculados</p></div>
+              <div class="feat"><h3>Contratos</h3><p>modelos preenchidos com os dados do cliente e do imóvel, em PDF</p></div>
+              <div class="feat"><h3>Avaliações e aluguéis</h3><p>avaliação de imóvel em PDF, painel do mês, atrasos e repasse ao proprietário</p></div>
             </div>
           </section>
 
@@ -138,8 +138,8 @@
             <div class="cmp-wrap"><table class="cmp">
               <thead><tr><th scope="col">Plano grátis</th><th scope="col" class="cmp__prem-h">Premium</th></tr></thead>
               <tbody><tr>
-                <td><ul><li>Free: até 2 imóveis ativos: (era 3 — cortado pela metade na correção 1.2; vale no app e no banco, via trigger do Supabase)</li><li>Pro: imóveis ativos ilimitados</li></ul></td>
-                <td class="cmp__prem"><ul><li>Assinatura Pro: mensal ou anual, vendida pela Play Store via RevenueCat (offering própria izimovel, entitlement izimovel_pro). Preços de referência cadastrados: R$ 29,99/mês e R$ 269,99/ano — a tela do app mostra sempre o preço exato vindo da loja.</li><li>Quem confirma o plano é o webhook do RevenueCat gravando brokers.plan_id no Supabase (o app não libera Pro por conta própria).</li><li>Restaurar compras disponível no modal de planos.</li></ul></td>
+                <td><ul><li>Até 2 imóveis ativos</li><li>Contato direto pelo WhatsApp</li><li>Marketplace público</li><li>Programa para computador (Windows)</li></ul></td>
+                <td class="cmp__prem"><ul><li>Imóveis ativos sem limite</li><li>Clientes, contratos, avaliação de imóvel, fichas e gestão de aluguéis</li><li>Simulador de financiamento (SAC e Price)</li><li>Ranking dos mais vistos e aviso de imóvel parado</li><li>Assinatura mensal ou anual pela Google Play</li></ul></td>
               </tr></tbody>
               <tfoot><tr>
                 <td>Grátis para baixar e usar, sem cartão.</td>
@@ -163,15 +163,33 @@
             </div>
           </section>
 
-          
+          <section class="app-sec" id="computador">
+            <p class="kicker">Computador</p>
+            <h2>izImóvel no computador</h2>
+            <p>O izImóvel também tem versão para computador (Windows). É a <strong>mesma conta do celular</strong>: imóveis, clientes, contratos e aluguéis aparecem nos dois, sem backup e sem passar arquivo. Funciona no plano grátis e no Pro; a assinatura é feita no celular, pela Google Play, e vale nos dois.</p>
+            <p><a class="btn btn--primary" href="https://github.com/nespolidigital/downloads/releases/download/izimovel-v1.6.0/izImovel-Computador-Portatil-1.6.0.exe" data-goatcounter-click="desktop-izimovel">Baixar para computador</a></p>
+            <div style="background:rgba(127,127,127,.08);border:1px solid rgba(127,127,127,.25);border-radius:12px;padding:10px 14px;font-size:.92em;margin:12px 0"><p style="margin:0">Como usar: 1) No computador, clique no botão de download desta página. 2) Abra o programa izImóvel. 3) Entre com o <strong>mesmo e-mail e senha do app</strong>. Pronto: seus dados aparecem no computador, e o que você muda em um aparece no outro. Quem ainda não tem conta pode criar pelo próprio programa.</p></div>
+            <div style="background:rgba(127,127,127,.08);border:1px solid rgba(127,127,127,.25);border-radius:12px;padding:10px 14px;font-size:.92em"><p style="margin:0">Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital e usa a sua própria conta do app.</p><figure style="margin:12px 0 0"><img src="/prints/izimovel-pc-aviso-download.webp" alt="Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim" width="376" height="546" loading="lazy" style="display:block;width:100%;max-width:340px;height:auto;border-radius:8px;border:1px solid rgba(127,127,127,.25)" /><figcaption style="font-size:.88em;opacity:.8;margin-top:6px">No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.</figcaption></figure></div>
+            <p class="ebook__nota">Windows 10 ou 11 · Tamanho: 81 MB · Precisa de internet para entrar e sincronizar</p>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-top:18px">
+              <figure style="margin:0"><img src="/prints/izimovel-pc-1.webp" alt="Tela de entrada no programa de computador do izImóvel, com e-mail e senha da mesma conta do celular" width="1280" height="831" loading="lazy" style="width:100%;height:auto;border-radius:12px;border:1px solid rgba(127,127,127,.25)" /><figcaption style="font-size:.85em;opacity:.75;margin-top:6px">Entrar: o mesmo e-mail e senha do app</figcaption></figure>
+              <figure style="margin:0"><img src="/prints/izimovel-pc-2.webp" alt="Central do corretor no programa de computador do izImóvel, com os imóveis anunciados, os mais vistos e os atalhos de agenda, contratos, clientes e aluguéis" width="1280" height="831" loading="lazy" style="width:100%;height:auto;border-radius:12px;border:1px solid rgba(127,127,127,.25)" /><figcaption style="font-size:.85em;opacity:.75;margin-top:6px">Início: seus imóveis e todas as ferramentas</figcaption></figure>
+              <figure style="margin:0"><img src="/prints/izimovel-pc-3.webp" alt="Clientes no programa de computador do izImóvel, com proprietários, compradores e locatários, o telefone e os imóveis de cada um" width="1280" height="831" loading="lazy" style="width:100%;height:auto;border-radius:12px;border:1px solid rgba(127,127,127,.25)" /><figcaption style="font-size:.85em;opacity:.75;margin-top:6px">Clientes: proprietários, compradores e locatários</figcaption></figure>
+              <figure style="margin:0"><img src="/prints/izimovel-pc-4.webp" alt="Gestão de aluguéis no programa de computador do izImóvel, com o valor a receber, pago, pendente e atrasado do mês e as locações ativas" width="1280" height="831" loading="lazy" style="width:100%;height:auto;border-radius:12px;border:1px solid rgba(127,127,127,.25)" /><figcaption style="font-size:.85em;opacity:.75;margin-top:6px">Aluguéis: o que entrou e o que está atrasado</figcaption></figure>
+              <figure style="margin:0"><img src="/prints/izimovel-pc-5.webp" alt="Painel do mês no programa de computador do izImóvel, com o total esperado, o já pago e o repasse aos proprietários" width="1280" height="831" loading="lazy" style="width:100%;height:auto;border-radius:12px;border:1px solid rgba(127,127,127,.25)" /><figcaption style="font-size:.85em;opacity:.75;margin-top:6px">Painel do mês: quanto repassar aos proprietários</figcaption></figure>
+              <figure style="margin:0"><img src="/prints/izimovel-pc-6.webp" alt="Perfil profissional no programa de computador do izImóvel, com o nome, o CRECI, o telefone e a região de atuação" width="1280" height="831" loading="lazy" style="width:100%;height:auto;border-radius:12px;border:1px solid rgba(127,127,127,.25)" /><figcaption style="font-size:.85em;opacity:.75;margin-top:6px">Perfil: seus dados nos anúncios</figcaption></figure>
+            </div>
+            <p class="ebook__nota">Telas do programa rodando no computador, com dados de exemplo.</p>
+          </section>
 
           <section class="app-sec">
             <p class="kicker">Dúvidas</p>
             <h2>Perguntas frequentes</h2>
             <div class="faq">
-              <details><summary>O izImóvel é grátis?</summary><p>Sim. O izImóvel é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Free: até 2 imóveis ativos: (era 3 — cortado pela metade na correção 1.2; vale no app e no banco, via trigger do Supabase); Pro: imóveis ativos ilimitados. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app.</p></details>
-              <details><summary>O que o Premium do izImóvel libera?</summary><p>Assinatura Pro: mensal ou anual, vendida pela Play Store via RevenueCat (offering própria izimovel, entitlement izimovel_pro). Preços de referência cadastrados: R$ 29,99/mês e R$ 269,99/ano — a tela do app mostra sempre o preço exato vindo da loja.; Quem confirma o plano é o webhook do RevenueCat gravando brokers.plan_id no Supabase (o app não libera Pro por conta própria).; Restaurar compras disponível no modal de planos..</p></details>
+              <details><summary>O izImóvel é grátis?</summary><p>Sim. O izImóvel é grátis para baixar e usar, no Android e no computador. No plano grátis dá para manter até 2 imóveis ativos. Quem precisa de mais pode assinar o Pro, que libera os recursos completos.</p></details>
+              <details><summary>O que o Premium do izImóvel libera?</summary><p>Imóveis ativos sem limite, clientes, contratos, avaliação de imóvel, fichas, gestão de aluguéis, simulador de financiamento, ranking dos mais vistos e aviso de imóvel parado. A assinatura é mensal ou anual, pela Google Play.</p></details>
               <details><summary>Onde baixo o izImóvel?</summary><p>Na Google Play, para celulares Android. É só tocar no botão &quot;Baixar na Google Play&quot; desta página e instalar — o app é da Nespoli Digital.</p></details>
+              <details><summary>O izImóvel funciona no computador?</summary><p>Sim. Baixe nesta página o programa para Windows e entre com o mesmo e-mail e senha do app. Os dados são os mesmos do celular e não precisa de backup.</p></details>
             </div>
           </section>
 
