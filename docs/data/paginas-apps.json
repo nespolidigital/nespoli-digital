@@ -886,44 +886,44 @@
    "privacidade": "https://nespolidigital.github.io/privacy/artesanatofacil.html",
    "noAppsJson": true,
    "titulo": "Artesanato Fácil: Gestão | App Android grátis — Nespoli Digital",
-   "metaDescricao": "(descrição não encontrada)",
+   "metaDescricao": "Artesanato Fácil: custo dos materiais, preço certo com as suas horas, encomendas com sinal e prazo, vendas, feiras e catálogo em PDF. Android e computador.",
    "intro": [
-    "(descrição não encontrada)",
+    "O Artesanato Fácil organiza o seu ateliê: quanto custa cada peça, por quanto vender, o que está encomendado e quanto sobrou no mês.",
     "Gestão completa do ateliê: materiais com custo unitário e estoque, ficha técnica dos produtos (materiais, horas de trabalho, embalagem, outros custos) com preço sugerido por canal (margem, taxas e frete), encomendas com sinal, saldo, prazo, fotos e lembretes, venda rápida, modo feira e resultado por feira, consignação em lojas parceiras, clientes, catálogo em PDF e em imagem, orçamento e recibo em PDF, financeiro, relatórios e backup completo em arquivo. Sem cadastro: dados só no aparelho."
    ],
    "publico": "Artesãs e artesãos que vendem peças (crochê, costura, papelaria, resina etc.) e precisam precificar certo e organizar encomendas e vendas.",
    "recursos": [
     {
      "t": null,
-     "d": "Materiais com custo unitário e estoque"
+     "d": "Materiais com custo unitário, estoque e lista de compras"
     },
     {
      "t": null,
-     "d": "Ficha técnica dos produtos (materiais, horas de trabalho, embalagem, outros custos) com preço sugerido por canal (margem, taxas e frete)"
+     "d": "Ficha técnica com materiais, horas de trabalho e embalagem, e preço sugerido por canal"
     },
     {
      "t": null,
-     "d": "Encomendas com sinal"
+     "d": "Encomendas com sinal, saldo, prazo e fotos de referência"
     },
     {
      "t": null,
-     "d": "Saldo"
+     "d": "Venda rápida e modo feira, com o resultado de cada feira"
     },
     {
      "t": null,
-     "d": "Prazo"
+     "d": "Catálogo em PDF para mandar aos clientes"
     },
     {
      "t": null,
-     "d": "Fotos e lembretes"
+     "d": "Orçamento e recibo em PDF"
     },
     {
      "t": null,
-     "d": "Venda rápida"
+     "d": "Financeiro com vendas, custos e lucro"
     },
     {
      "t": null,
-     "d": "Modo feira e resultado por feira"
+     "d": "Lembretes de prazo no celular"
     }
    ],
    "dores": [
@@ -946,28 +946,29 @@
    ],
    "doresFonte": "pesquisa",
    "gratis": [
-    "10 produtos",
-    "20 materiais",
-    "25 clientes",
+    "4 produtos",
+    "7 materiais",
+    "4 clientes",
     "3 canais de venda",
-    "Quem já passou do limite não perde nada; só não cria itens novos."
+    "Quem já passou do limite não perde nada; só não cria itens novos"
    ],
    "premium": [
     "Produtos, materiais, clientes e canais sem limite",
     "Consignação em lojas parceiras, com acerto e comissão",
-    "Relatório completo: lucro por produto e por canal, ganho real por hora, PDF e planilha (CSV)",
+    "Relatório completo: lucro por produto e por canal e ganho real por hora, em PDF e planilha (CSV)",
     "Catálogo em imagem para Instagram e WhatsApp",
     "PDFs sem a linha \"Feito com Artesanato Fácil\"",
-    "Sem anúncios"
+    "Versão para computador (Windows)",
+    "Telas sem anúncios"
    ],
    "faq": [
     {
      "q": "O Artesanato Fácil é grátis?",
-     "a": "Sim. O Artesanato Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: 10 produtos; 20 materiais; 25 clientes. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. O Artesanato Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: 4 produtos; 7 materiais; 4 clientes; 3 canais de venda. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
     },
     {
      "q": "O que o Premium do Artesanato Fácil libera?",
-     "a": "Produtos, materiais, clientes e canais sem limite; Consignação em lojas parceiras, com acerto e comissão; Relatório completo: lucro por produto e por canal, ganho real por hora, PDF e planilha (CSV); Catálogo em imagem para Instagram e WhatsApp."
+     "a": "Produtos, materiais, clientes e canais sem limite; Consignação em lojas parceiras, com acerto e comissão; Relatório completo: lucro por produto e por canal e ganho real por hora, em PDF e planilha (CSV); Catálogo em imagem para Instagram e WhatsApp; PDFs sem a linha \"Feito com Artesanato Fácil\"; Versão para computador (Windows); Telas sem anúncios."
     },
     {
      "q": "Onde baixo o Artesanato Fácil?",
@@ -980,7 +981,52 @@
     "h": 910
    },
    "gancho": "Ficha técnica com horas de trabalho: artesanato tem preço de produto, não de favor.",
-   "palavras": 486
+   "palavras": 486,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/artesanatofacil-v1.0.4/ArtesanatoFacil-Computador-Portatil-1.0.4.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/artesanatofacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: 1) No celular, abra o Artesanato Fácil e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Artesanato Fácil no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "83 MB",
+    "prints": [
+     {
+      "src": "prints/artesanatofacil-pc-1.webp",
+      "alt": "Tela inicial do Artesanato Fácil para computador, pedindo a importação do backup do assinante, gerado no celular em arquivo .json",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/artesanatofacil-pc-2.webp",
+      "alt": "Início do programa de computador do Artesanato Fácil, com o resumo do dia",
+      "legenda": "Início: o resumo de tudo, em tela grande"
+     },
+     {
+      "src": "prints/artesanatofacil-pc-3.webp",
+      "alt": "Produtos no programa de computador do Artesanato Fácil, com a foto, a categoria, o preço, o ganho e as peças prontas de cada produto",
+      "legenda": "Produtos: fotos, preço e ganho de cada peça"
+     },
+     {
+      "src": "prints/artesanatofacil-pc-4.webp",
+      "alt": "Encomendas no programa de computador do Artesanato Fácil, com o cliente, a peça, o prazo, a situação, o valor e o saldo a receber",
+      "legenda": "Encomendas: prazo, situação e saldo a receber"
+     },
+     {
+      "src": "prints/artesanatofacil-pc-5.webp",
+      "alt": "Venda rápida no programa de computador do Artesanato Fácil, com o canal da venda e as peças com foto e preço para somar",
+      "legenda": "Venda rápida: escolha o canal e toque nas peças"
+     },
+     {
+      "src": "prints/artesanatofacil-pc-6.webp",
+      "alt": "Financeiro no programa de computador do Artesanato Fácil, com as vendas, os custos e o lucro do mês",
+      "legenda": "Financeiro: vendas, custos e lucro do mês"
+     }
+    ]
+   }
   },
   {
    "slug": "assistenciatecnicafacil",
@@ -2503,7 +2549,7 @@
    "privacidade": "https://nespolidigital.github.io/privacy/buffetfacil.html",
    "noAppsJson": true,
    "titulo": "Buffet Fácil: Gestão | App Android grátis — Nespoli Digital",
-   "metaDescricao": "Buffet Fácil organiza o seu buffet do primeiro contato ao dia da festa, direto no celular e sem internet. - Funil de clientes: contato, degustação, proposta…",
+   "metaDescricao": "Buffet Fácil: funil de clientes, orçamento por pessoa, contrato assinado na tela, pagamentos, convidados, cardápio e estoque. Android e computador.",
    "intro": [
     "Buffet Fácil organiza o seu buffet do primeiro contato ao dia da festa, direto no celular e sem internet. - Funil de clientes: contato, degustação, proposta, fechado ou perdido, com lembretes de retorno - Orçamento por pessoa: faixas de convidados do pacote, preço de criança (percentual ou fixo), adicionais, taxa de serviço e desconto, com opções A e B para comparar; aprovou, vira evento - Contrato com assinatura na tela, aditivos e regras de cancelamento do próprio buffet - Pagamentos: sinal, parcelas e saldo somando o total, recibo e cobrança pelo WhatsApp - Eventos com data, horário, montagem e desmontagem, aviso de conflito de agenda e reservas provisórias com validade - Convidados, confirmações, mesas e lugares; checklist por fase e cronograma do evento - Cardápio, pacotes, fichas técnicas com custo por porção e margem, estimativa de consumo por convidado e lista de compras - Estoque com baixa e devolução por evento, acervo de mesas e louças, equipe com escalas e fornecedores - PDFs: orçamento, contrato assinado, cardápio, cronograma, lista de compras, convidados e mesas, recibo e fechamento do evento - Lembretes no celular de eventos, degustações e pagamentos - Dados ficam só no aparelho; backup em arquivo quando quiser; não emite nota fiscal"
    ],
@@ -2550,27 +2596,29 @@
    ],
    "doresFonte": "pesquisa",
    "gratis": [
-    "4 eventos ativos: (realizados e cancelados não contam)",
+    "2 eventos ativos (realizados e cancelados não contam)",
+    "4 clientes",
+    "1 pacote",
+    "20 convidados e 2 fotos por evento",
     "PDFs com a linha \"Feito com Buffet Fácil\" no rodapé",
-    "Anúncios AdMob (banner adaptativo, não personalizados) só nas listas Eventos, Clientes, Cardápio e Agenda, em faixa própria com 12 dp de folga; banner \"Seja Premium\" nas demais telas",
     "Quem já passou de algum limite não perde nada: só não cria itens novos"
    ],
    "premium": [
     "Eventos, clientes, pacotes, convidados e fotos sem limite",
     "Aditivos de contrato com assinatura",
-    "PDFs personalizados (sua cor, sem a linha \"Feito com Buffet Fácil\")",
+    "PDFs com a sua cor, sem a linha \"Feito com Buffet Fácil\"",
     "Exportação de relatórios em planilha (CSV)",
-    "Sem anúncios",
-    "Planos: mensal (monthly) e anual (yearly); preços exibidos no app vêm só da Google Play"
+    "Versão para computador (Windows)",
+    "Telas sem anúncios"
    ],
    "faq": [
     {
      "q": "O Buffet Fácil é grátis?",
-     "a": "Sim. O Buffet Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: 4 eventos ativos: (realizados e cancelados não contam); PDFs com a linha \"Feito com Buffet Fácil\" no rodapé; Anúncios AdMob (banner adaptativo, não personalizados) só nas listas Eventos, Clientes, Cardápio e Agenda, em faixa própria com 12 dp de folga; banner \"Seja Premium\" nas demais telas. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. O Buffet Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: 2 eventos ativos (realizados e cancelados não contam); 4 clientes; 1 pacote; 20 convidados e 2 fotos por evento. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
     },
     {
      "q": "O que o Premium do Buffet Fácil libera?",
-     "a": "Eventos, clientes, pacotes, convidados e fotos sem limite; Aditivos de contrato com assinatura; PDFs personalizados (sua cor, sem a linha \"Feito com Buffet Fácil\"); Exportação de relatórios em planilha (CSV)."
+     "a": "Eventos, clientes, pacotes, convidados e fotos sem limite; Aditivos de contrato com assinatura; PDFs com a sua cor, sem a linha \"Feito com Buffet Fácil\"; Exportação de relatórios em planilha (CSV); Versão para computador (Windows); Telas sem anúncios."
     },
     {
      "q": "Onde baixo o Buffet Fácil?",
@@ -2583,7 +2631,52 @@
     "h": 910
    },
    "gancho": "Contrato assinado com aditivo: mudança de festa se registra, não se discute.",
-   "palavras": 700
+   "palavras": 700,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/buffetfacil-v1.0.4/BuffetFacil-Computador-Portatil-1.0.4.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/buffetfacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: 1) No celular, abra o Buffet Fácil e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Buffet Fácil no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "82 MB",
+    "prints": [
+     {
+      "src": "prints/buffetfacil-pc-1.webp",
+      "alt": "Tela inicial do Buffet Fácil para computador, pedindo a importação do backup do assinante, gerado no celular em arquivo .json",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/buffetfacil-pc-2.webp",
+      "alt": "Início do programa de computador do Buffet Fácil, com o resumo do dia",
+      "legenda": "Início: o resumo de tudo, em tela grande"
+     },
+     {
+      "src": "prints/buffetfacil-pc-3.webp",
+      "alt": "Eventos no programa de computador do Buffet Fácil, com a data, o horário, os convidados, o local, o pacote e a situação de cada festa",
+      "legenda": "Eventos: data, convidados, local e situação"
+     },
+     {
+      "src": "prints/buffetfacil-pc-4.webp",
+      "alt": "Orçamentos no programa de computador do Buffet Fácil, com as propostas, o cliente, os convidados, o valor e o botão de PDF",
+      "legenda": "Orçamentos: propostas, valores e PDF"
+     },
+     {
+      "src": "prints/buffetfacil-pc-5.webp",
+      "alt": "Cardápio e pacotes no programa de computador do Buffet Fácil, com os itens do cardápio, o custo e os pacotes",
+      "legenda": "Cardápio: itens, custos e pacotes"
+     },
+     {
+      "src": "prints/buffetfacil-pc-6.webp",
+      "alt": "Estoque no programa de computador do Buffet Fácil, com os insumos, a quantidade, a validade e o aviso de estoque baixo",
+      "legenda": "Estoque: quantidade, validade e estoque baixo"
+     }
+    ]
+   }
   },
   {
    "slug": "caderneta",
@@ -4405,16 +4498,20 @@
    "privacidade": "https://nespolidigital.github.io/privacy/contratofacil.html",
    "noAppsJson": true,
    "titulo": "Contrato Fácil: Gerar PDF | App Android grátis — Nespoli Digital",
-   "metaDescricao": "contratos completos no celular: partes, cláusulas próprias, perfis de emissor, aditivos/distratos/retificações, recibos, relatórios e PDF personalizável…",
+   "metaDescricao": "Contrato Fácil: 28 modelos editáveis, partes, cláusulas próprias, parcelas, assinatura na tela e contrato em PDF. Android e computador.",
    "intro": [
-    "contratos completos no celular: partes, cláusulas próprias, perfis de emissor, aditivos/distratos/retificações, recibos, relatórios e PDF personalizável (layouts, fontes, capa, rubrica e logotipo).",
+    "O Contrato Fácil monta contratos completos, com partes, cláusulas, parcelas e assinatura na tela, e gera o PDF pronto para usar.",
     "Permite criar contratos em poucos minutos a partir de 28 modelos editáveis — prestação de serviços, compra e venda, locação, empréstimo, parceria, confidencialidade, uso de imagem, comodato e quitação, entre outros — e gerar o documento em PDF pronto para assinar, direto no celular."
    ],
    "publico": null,
    "recursos": [
     {
      "t": null,
-     "d": "Partes"
+     "d": "28 modelos prontos e editáveis"
+    },
+    {
+     "t": null,
+     "d": "Cadastro das partes, pessoas e empresas"
     },
     {
      "t": null,
@@ -4422,19 +4519,23 @@
     },
     {
      "t": null,
-     "d": "Perfis de emissor"
+     "d": "Parcelas com vencimento e lembretes"
     },
     {
      "t": null,
-     "d": "Aditivos/distratos/retificações"
+     "d": "Assinatura na tela"
     },
     {
      "t": null,
-     "d": "Recibos"
+     "d": "Contrato em PDF"
     },
     {
      "t": null,
-     "d": "Relatórios e PDF personalizável (layouts, fontes, capa, rubrica e logotipo)"
+     "d": "Aditivos, distratos, retificações e recibos (Premium)"
+    },
+    {
+     "t": null,
+     "d": "Relatórios em PDF e planilha (Premium)"
     }
    ],
    "dores": [
@@ -4457,19 +4558,29 @@
    ],
    "doresFonte": "pesquisa",
    "gratis": [
-    "limites em src/config/plans.ts (contratos novos/mês, partes, cláusulas próprias)."
+    "2 contratos novos por mês",
+    "4 partes cadastradas",
+    "1 cláusula própria",
+    "1 perfil de emissor",
+    "O que já existe continua abrindo, sendo editado, assinado e virando PDF"
    ],
    "premium": [
-    "produto contratofacil_premium na Google Play, planos básicos monthly e yearly (preços exibidos vêm só da loja). Recursos Premium: vários perfis de emissor, PDF customizado, aditivos, recibos e relatórios em PDF/CSV, sem anúncios."
+    "Contratos, partes e cláusulas próprias sem limite",
+    "Vários perfis de emissor",
+    "PDF com o seu logotipo, layouts, capa e rubrica, sem a linha \"Feito com Contrato Fácil\"",
+    "Aditivos, distratos, retificações e recibos em PDF",
+    "Relatórios em PDF e planilhas (CSV)",
+    "Versão para computador (Windows)",
+    "Telas sem anúncios"
    ],
    "faq": [
     {
      "q": "O Contrato Fácil é grátis?",
-     "a": "Sim. O Contrato Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: limites em src/config/plans.ts (contratos novos/mês, partes, cláusulas próprias).. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. O Contrato Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: 2 contratos novos por mês; 4 partes cadastradas; 1 cláusula própria; 1 perfil de emissor. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
     },
     {
      "q": "O que o Premium do Contrato Fácil libera?",
-     "a": "produto contratofacil_premium na Google Play, planos básicos monthly e yearly (preços exibidos vêm só da loja). Recursos Premium: vários perfis de emissor, PDF customizado, aditivos, recibos e relatórios em PDF/CSV, sem anúncios.."
+     "a": "Contratos, partes e cláusulas próprias sem limite; Vários perfis de emissor; PDF com o seu logotipo, layouts, capa e rubrica, sem a linha \"Feito com Contrato Fácil\"; Aditivos, distratos, retificações e recibos em PDF; Relatórios em PDF e planilhas (CSV); Versão para computador (Windows); Telas sem anúncios."
     },
     {
      "q": "Onde baixo o Contrato Fácil?",
@@ -4482,7 +4593,52 @@
     "h": 910
    },
    "gancho": "Contrato não é luxo de empresa grande. Monte no celular, em minutos.",
-   "palavras": 415
+   "palavras": 415,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/contratofacil-v1.0.4/ContratoFacil-Computador-Portatil-1.0.4.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/contratofacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: 1) No celular, abra o Contrato Fácil e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Contrato Fácil no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "82 MB",
+    "prints": [
+     {
+      "src": "prints/contratofacil-pc-1.webp",
+      "alt": "Tela inicial do Contrato Fácil para computador, pedindo a importação do backup do assinante, gerado no celular em arquivo .json",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/contratofacil-pc-2.webp",
+      "alt": "Início do programa de computador do Contrato Fácil, com o resumo do dia",
+      "legenda": "Início: o resumo de tudo, em tela grande"
+     },
+     {
+      "src": "prints/contratofacil-pc-3.webp",
+      "alt": "Contratos no programa de computador do Contrato Fácil, com cada contrato, as partes, o valor, a situação e a busca com filtros",
+      "legenda": "Contratos: partes, valores e situação"
+     },
+     {
+      "src": "prints/contratofacil-pc-4.webp",
+      "alt": "Partes no programa de computador do Contrato Fácil, com o cadastro das pessoas e empresas usadas nos contratos",
+      "legenda": "Partes: pessoas e empresas prontas para usar"
+     },
+     {
+      "src": "prints/contratofacil-pc-5.webp",
+      "alt": "Modelos no programa de computador do Contrato Fácil, com os 28 modelos prontos por assunto e os modelos próprios",
+      "legenda": "Modelos: 28 prontos, todos editáveis"
+     },
+     {
+      "src": "prints/contratofacil-pc-6.webp",
+      "alt": "Contrato aberto no programa de computador do Contrato Fácil, com as cláusulas, as parcelas, os anexos e os botões de assinar e gerar PDF",
+      "legenda": "Contrato: cláusulas, parcelas, assinatura e PDF"
+     }
+    ]
+   }
   },
   {
    "slug": "dinlab",
@@ -5514,43 +5670,43 @@
    "privacidade": "https://nespolidigital.github.io/privacy/cronogramafacil.html",
    "noAppsJson": true,
    "titulo": "Cronograma Fácil | App Android grátis — Nespoli Digital",
-   "metaDescricao": "cronogramas de obras e projetos com etapas, tarefas, dependências, gráfico de Gantt, calendário de trabalho (dias úteis e feriados), marcos, pessoas, orçamento…",
+   "metaDescricao": "Cronograma Fácil: monte o cronograma da obra ou do projeto com etapas, tarefas, dependências, gráfico de Gantt e PDF. Android e computador.",
    "intro": [
-    "cronogramas de obras e projetos com etapas, tarefas, dependências, gráfico de Gantt, calendário de trabalho (dias úteis e feriados), marcos, pessoas, orçamento e exportação em PDF."
+    "O Cronograma Fácil monta o cronograma da sua obra ou do seu projeto: etapas, tarefas, dependências e prazos em dias úteis, com gráfico de Gantt e PDF para mostrar ao cliente."
    ],
    "publico": null,
    "recursos": [
     {
      "t": null,
-     "d": "Cronogramas de obras e projetos com etapas"
+     "d": "Etapas, tarefas e marcos do projeto"
     },
     {
      "t": null,
-     "d": "Tarefas"
+     "d": "Dependências: uma tarefa só começa quando a outra termina"
     },
     {
      "t": null,
-     "d": "Dependências"
+     "d": "Gráfico de Gantt com caminho crítico"
     },
     {
      "t": null,
-     "d": "Gráfico de Gantt"
+     "d": "Calendário de trabalho com dias úteis e feriados"
     },
     {
      "t": null,
-     "d": "Calendário de trabalho (dias úteis e feriados)"
+     "d": "Pessoas e tarefas de cada uma"
     },
     {
      "t": null,
-     "d": "Marcos"
+     "d": "Fotos e andamento de cada tarefa"
     },
     {
      "t": null,
-     "d": "Pessoas"
+     "d": "Cronograma em PDF para o cliente"
     },
     {
      "t": null,
-     "d": "Orçamento e exportação em PDF"
+     "d": "Lembretes no celular"
     }
    ],
    "dores": [
@@ -5573,19 +5729,28 @@
    ],
    "doresFonte": "pesquisa",
    "gratis": [
-    "limites em src/config/plans.ts (projetos ativos, tarefas por projeto, fotos por tarefa etc.)."
+    "1 projeto ativo",
+    "15 tarefas por projeto",
+    "3 fotos por tarefa",
+    "PDF em A4 com a linha \"Feito com Cronograma Fácil\""
    ],
    "premium": [
-    "produto cronogramafacil_premium na Google Play, planos básicos monthly e yearly (preços exibidos vêm só da loja). Libera os limites do grátis."
+    "Projetos e tarefas sem limite",
+    "30 fotos por tarefa",
+    "Orçamento do projeto, linha de base e modelos próprios",
+    "Importação de planilha (CSV)",
+    "PDF personalizado, também em A3, sem a linha \"Feito com Cronograma Fácil\"",
+    "Versão para computador (Windows)",
+    "Telas sem anúncios"
    ],
    "faq": [
     {
      "q": "O Cronograma Fácil é grátis?",
-     "a": "Sim. O Cronograma Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: limites em src/config/plans.ts (projetos ativos, tarefas por projeto, fotos por tarefa etc.).. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. O Cronograma Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: 1 projeto ativo; 15 tarefas por projeto; 3 fotos por tarefa; PDF em A4 com a linha \"Feito com Cronograma Fácil\". Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
     },
     {
      "q": "O que o Premium do Cronograma Fácil libera?",
-     "a": "produto cronogramafacil_premium na Google Play, planos básicos monthly e yearly (preços exibidos vêm só da loja). Libera os limites do grátis.."
+     "a": "Projetos e tarefas sem limite; 30 fotos por tarefa; Orçamento do projeto, linha de base e modelos próprios; Importação de planilha (CSV); PDF personalizado, também em A3, sem a linha \"Feito com Cronograma Fácil\"; Versão para computador (Windows); Telas sem anúncios."
     },
     {
      "q": "Onde baixo o Cronograma Fácil?",
@@ -5598,7 +5763,52 @@
     "h": 910
    },
    "gancho": "Cronograma que não se atualiza é só um desenho bonito da obra que não existe.",
-   "palavras": 360
+   "palavras": 360,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/cronogramafacil-v1.0.5/CronogramaFacil-Computador-Portatil-1.0.5.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/cronogramafacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: 1) No celular, abra o Cronograma Fácil e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Cronograma Fácil no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "82 MB",
+    "prints": [
+     {
+      "src": "prints/cronogramafacil-pc-1.webp",
+      "alt": "Tela inicial do Cronograma Fácil para computador, pedindo a importação do backup do assinante, gerado no celular em arquivo .json",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/cronogramafacil-pc-2.webp",
+      "alt": "Início do programa de computador do Cronograma Fácil, com o resumo do dia",
+      "legenda": "Início: o resumo de tudo, em tela grande"
+     },
+     {
+      "src": "prints/cronogramafacil-pc-3.webp",
+      "alt": "Cronograma no programa de computador do Cronograma Fácil, com as etapas, as tarefas, as datas, os responsáveis e o avanço da obra",
+      "legenda": "Cronograma: etapas, tarefas e avanço num só lugar"
+     },
+     {
+      "src": "prints/cronogramafacil-pc-4.webp",
+      "alt": "Calendário no programa de computador do Cronograma Fácil, com as tarefas e os marcos nos dias do mês",
+      "legenda": "Calendário: tarefas e marcos do mês"
+     },
+     {
+      "src": "prints/cronogramafacil-pc-5.webp",
+      "alt": "Pessoas no programa de computador do Cronograma Fácil, com cada pessoa da equipe e as tarefas concluídas e pendentes",
+      "legenda": "Pessoas: quem faz o quê e o que falta"
+     },
+     {
+      "src": "prints/cronogramafacil-pc-6.webp",
+      "alt": "Gráfico de Gantt no programa de computador do Cronograma Fácil, com as barras das tarefas, as dependências e o caminho crítico",
+      "legenda": "Gantt: barras, dependências e caminho crítico"
+     }
+    ]
+   }
   },
   {
    "slug": "cuidadorfacil",
@@ -16573,12 +16783,12 @@
    "privacidade": "https://nespolidigital.github.io/privacy/procuracaofacil.html",
    "noAppsJson": true,
    "titulo": "Procuração Fácil: Gerar PDF | App Android grátis — Nespoli Digital",
-   "metaDescricao": "app para montar procurações particulares a partir de modelos prontos: qualificação automática de outorgantes e outorgados (pessoa física e jurídica), poderes…",
+   "metaDescricao": "Procuração Fácil: modelos editáveis de procuração particular, dados preenchidos sozinhos, prazo de validade, revogação e PDF. Android e computador.",
    "intro": [
-    "app para montar procurações particulares a partir de modelos prontos: qualificação automática de outorgantes e outorgados (pessoa física e jurídica), poderes próprios, prazos de validade com lembretes, substabelecimento, revogação e retificação, e geração do documento em PDF.",
-    "App que ajuda pessoas físicas, despachantes, contadores, imobiliárias e pequenos escritórios a preencher modelos editáveis de procuração de forma guiada e gerar o PDF em A4, com campo de assinatura, direto no celular, sem internet e sem conta."
+    "O Procuração Fácil monta procurações particulares a partir de modelos prontos: preenche os dados das pessoas, organiza os poderes, controla a validade e gera o documento em PDF.",
+    "Ajuda pessoas físicas, despachantes, contadores, imobiliárias e pequenos escritórios a preencher modelos editáveis e gerar o PDF em A4, com campo de assinatura, sem internet e sem conta."
    ],
-   "publico": "pessoas e pequenos escritórios que precisam de procurações particulares sem ir ao cartório para cada documento.",
+   "publico": "Pessoas e pequenos escritórios que precisam preparar procurações particulares com frequência.",
    "recursos": [
     {
      "t": null,
@@ -16608,27 +16818,27 @@
    "dores": [],
    "doresFonte": null,
    "gratis": [
-    "2 documentos novos por mês: (documentos começados contam, mesmo se excluídos depois; revogações e retificações não contam)",
-    "Até 6 pessoas cadastradas",
-    "1 poder: próprio e 1 modelo próprio",
-    "O que já foi criado continua abrindo, sendo editado, finalizado e virando PDF; só itens novos acima do limite ficam bloqueados."
+    "2 documentos novos por mês (revogações e retificações não contam)",
+    "4 pessoas cadastradas",
+    "1 poder próprio e 1 modelo próprio",
+    "O que já foi criado continua abrindo, sendo editado e virando PDF"
    ],
    "premium": [
-    "Documentos, pessoas, poderes e modelos ilimitados",
-    "PDF com layout, fonte e cabeçalho próprios (nome, contato e logotipo), sem a linha \"Feito com Procuração Fácil\"",
+    "Documentos, pessoas, poderes e modelos sem limite",
+    "PDF com o seu nome, contato e logotipo, layout e fonte à escolha, sem a linha \"Feito com Procuração Fácil\"",
     "Vários perfis de emissor",
-    "Planilha dos documentos (CSV) e ficha da pessoa em PDF com histórico",
-    "Sem anúncios",
-    "Preços: os da Google Play (mensal/anual do produto procuracaofacil_premium) — exibidos no app a partir da loja."
+    "Ficha da pessoa em PDF e planilha dos documentos (CSV)",
+    "Versão para computador (Windows)",
+    "Telas sem anúncios"
    ],
    "faq": [
     {
      "q": "O Procuração Fácil é grátis?",
-     "a": "Sim. O Procuração Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: 2 documentos novos por mês: (documentos começados contam, mesmo se excluídos depois; revogações e retificações não contam); Até 6 pessoas cadastradas; 1 poder: próprio e 1 modelo próprio. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. O Procuração Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: 2 documentos novos por mês (revogações e retificações não contam); 4 pessoas cadastradas; 1 poder próprio e 1 modelo próprio; O que já foi criado continua abrindo, sendo editado e virando PDF. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
     },
     {
      "q": "O que o Premium do Procuração Fácil libera?",
-     "a": "Documentos, pessoas, poderes e modelos ilimitados; PDF com layout, fonte e cabeçalho próprios (nome, contato e logotipo), sem a linha \"Feito com Procuração Fácil\"; Vários perfis de emissor; Planilha dos documentos (CSV) e ficha da pessoa em PDF com histórico."
+     "a": "Documentos, pessoas, poderes e modelos sem limite; PDF com o seu nome, contato e logotipo, layout e fonte à escolha, sem a linha \"Feito com Procuração Fácil\"; Vários perfis de emissor; Ficha da pessoa em PDF e planilha dos documentos (CSV); Versão para computador (Windows); Telas sem anúncios."
     },
     {
      "q": "Onde baixo o Procuração Fácil?",
@@ -16641,7 +16851,52 @@
     "h": 910
    },
    "gancho": "Post de apresentação do Procuração Fácil: gerar pdf — o que ele faz e para quem é.",
-   "palavras": 371
+   "palavras": 371,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/procuracaofacil-v1.0.5/ProcuracaoFacil-Computador-Portatil-1.0.5.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/procuracaofacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: 1) No celular, abra o Procuração Fácil e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Procuração Fácil no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "82 MB",
+    "prints": [
+     {
+      "src": "prints/procuracaofacil-pc-1.webp",
+      "alt": "Tela inicial do Procuração Fácil para computador, pedindo a importação do backup do assinante, gerado no celular em arquivo .json",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/procuracaofacil-pc-2.webp",
+      "alt": "Início do programa de computador do Procuração Fácil, com o resumo do dia",
+      "legenda": "Início: o resumo de tudo, em tela grande"
+     },
+     {
+      "src": "prints/procuracaofacil-pc-3.webp",
+      "alt": "Documentos no programa de computador do Procuração Fácil, com cada procuração, as pessoas, a validade e a situação",
+      "legenda": "Documentos: procurações, validade e situação"
+     },
+     {
+      "src": "prints/procuracaofacil-pc-4.webp",
+      "alt": "Pessoas no programa de computador do Procuração Fácil, com o cadastro de quem dá e de quem recebe os poderes",
+      "legenda": "Pessoas: cadastro pronto para preencher o documento"
+     },
+     {
+      "src": "prints/procuracaofacil-pc-5.webp",
+      "alt": "Modelos no programa de computador do Procuração Fácil, com os modelos prontos por assunto",
+      "legenda": "Modelos: escolha o assunto e preencha"
+     },
+     {
+      "src": "prints/procuracaofacil-pc-6.webp",
+      "alt": "Documento aberto no programa de computador do Procuração Fácil, com o código de conferência, o checklist e os botões de PDF, renovação e revogação",
+      "legenda": "Documento: checklist, PDF, renovação e revogação"
+     }
+    ]
+   }
   },
   {
    "slug": "promissoriafacil",
