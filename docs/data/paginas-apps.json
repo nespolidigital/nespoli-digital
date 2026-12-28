@@ -6858,31 +6858,43 @@
    "privacidade": "https://nespolidigital.github.io/privacy/diariodeobras.html",
    "noAppsJson": true,
    "titulo": "Diário de Obras | App Android grátis — Nespoli Digital",
-   "metaDescricao": "diário de obras (RDO) para quem toca obra todo dia: registros diários com ocorrências, pendências, retificações, fotos com proporção correta no PDF, backup…",
+   "metaDescricao": "Diário de Obras: RDO completo com clima, efetivo, serviços, fotos, ocorrências, assinaturas e PDF. Funciona sem internet. Android e computador.",
    "intro": [
-    "diário de obras (RDO) para quem toca obra todo dia: registros diários com ocorrências, pendências, retificações, fotos com proporção correta no PDF, backup .zip em partes e exportações."
+    "O Diário de Obras faz o relatório diário de obra (RDO) de quem toca obra todo dia: clima, efetivo, equipamentos, serviços, fotos, ocorrências e assinaturas, com o PDF pronto para enviar ao cliente."
    ],
    "publico": null,
    "recursos": [
     {
      "t": null,
-     "d": "Registros diários com ocorrências"
+     "d": "RDO do dia com clima, efetivo, equipamentos, serviços e materiais"
     },
     {
      "t": null,
-     "d": "Pendências"
+     "d": "Fotos com legenda no relatório"
     },
     {
      "t": null,
-     "d": "Retificações"
+     "d": "Ocorrências e pendências com prazo e responsável"
     },
     {
      "t": null,
-     "d": "Fotos com proporção correta no PDF"
+     "d": "Assinatura na tela e retificação de RDO fechado"
     },
     {
      "t": null,
-     "d": "Backup .zip em partes e exportações"
+     "d": "PDF do RDO com código QR de verificação"
+    },
+    {
+     "t": null,
+     "d": "Avanço físico por etapa: planejado × realizado"
+    },
+    {
+     "t": null,
+     "d": "Segurança: conversas de segurança (DDS) e checklists"
+    },
+    {
+     "t": null,
+     "d": "Backup em arquivo, protegido por senha"
     }
    ],
    "dores": [
@@ -6900,24 +6912,35 @@
     },
     {
      "problema": "Meses de registros de obra concentrados em um único celular representam um risco: a perda do aparelho apaga o histórico inteiro das obras.",
-     "solucao": "O Diário de Obras faz backup em arquivo .zip, inclusive em partes, para os registros serem guardados onde o profissional quiser."
+     "solucao": "O Diário de Obras faz backup em arquivo, protegido por senha, para os registros serem guardados onde o profissional quiser."
     }
    ],
    "doresFonte": "pesquisa",
    "gratis": [
-    "limites em src/config/plans.ts."
+    "1 obra ativa por vez",
+    "2 fotos por RDO",
+    "1 assinatura por RDO",
+    "PDF do RDO com a linha \"Feito com Diário de Obras\" no rodapé",
+    "O que você já tem acima do limite continua abrindo, sendo editado e exportado"
    ],
    "premium": [
-    "produto diariodeobras_premium na Google Play, planos básicos monthly e yearly (preços exibidos vêm só da loja)."
+    "Obras ativas sem limite",
+    "Fotos e assinaturas sem limite em cada RDO",
+    "PDF sem a linha \"Feito com Diário de Obras\", com cabeçalho, rodapé e cor à escolha",
+    "Relatórios consolidados da obra em PDF",
+    "Exportação completa da obra e planilhas (CSV)",
+    "Modelos de RDO próprios e troca de RDOs entre aparelhos por arquivo",
+    "Versão para computador (Windows)",
+    "Telas sem anúncios"
    ],
    "faq": [
     {
      "q": "O Diário de Obras é grátis?",
-     "a": "Sim. O Diário de Obras é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: limites em src/config/plans.ts.. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. O Diário de Obras é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: 1 obra ativa por vez; 2 fotos por RDO; 1 assinatura por RDO; PDF do RDO com a linha \"Feito com Diário de Obras\" no rodapé. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
     },
     {
      "q": "O que o Premium do Diário de Obras libera?",
-     "a": "produto diariodeobras_premium na Google Play, planos básicos monthly e yearly (preços exibidos vêm só da loja).."
+     "a": "Obras ativas sem limite; Fotos e assinaturas sem limite em cada RDO; PDF sem a linha \"Feito com Diário de Obras\", com cabeçalho, rodapé e cor à escolha; Relatórios consolidados da obra em PDF; Exportação completa da obra e planilhas (CSV); Modelos de RDO próprios e troca de RDOs entre aparelhos por arquivo; Versão para computador (Windows); Telas sem anúncios."
     },
     {
      "q": "Onde baixo o Diário de Obras?",
@@ -6930,7 +6953,52 @@
     "h": 910
    },
    "gancho": "RDO de memória é RDO furado. Registre no canteiro, na hora.",
-   "palavras": 331
+   "palavras": 331,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/diariodeobras-v1.0.4/DiarioDeObras-Computador-Portatil-1.0.4.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/diariodeobras-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: 1) No celular, abra o Diário de Obras e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .zip gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Diário de Obras no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "82 MB",
+    "prints": [
+     {
+      "src": "prints/diariodeobras-pc-1.webp",
+      "alt": "Tela inicial do Diário de Obras para computador, pedindo a importação do backup do assinante, gerado no celular em arquivo .zip",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/diariodeobras-pc-2.webp",
+      "alt": "Início do programa de computador do Diário de Obras, com o resumo do dia",
+      "legenda": "Início: o resumo de tudo, em tela grande"
+     },
+     {
+      "src": "prints/diariodeobras-pc-3.webp",
+      "alt": "Obras no programa de computador do Diário de Obras, com cada obra, o cliente, o prazo e a situação",
+      "legenda": "Obras: cliente, prazo e situação de cada uma"
+     },
+     {
+      "src": "prints/diariodeobras-pc-4.webp",
+      "alt": "Painel da obra no programa de computador do Diário de Obras, com o dia de obra, o prazo restante, o avanço físico e os dias perdidos",
+      "legenda": "Painel: prazo, avanço físico e dias perdidos"
+     },
+     {
+      "src": "prints/diariodeobras-pc-5.webp",
+      "alt": "Ocorrências no programa de computador do Diário de Obras, com cada ocorrência, a gravidade, o responsável e a situação",
+      "legenda": "Ocorrências: gravidade, responsável e situação"
+     },
+     {
+      "src": "prints/diariodeobras-pc-6.webp",
+      "alt": "Avanço físico no programa de computador do Diário de Obras, com a curva do planejado e do realizado e o avanço de cada etapa",
+      "legenda": "Avanço físico: planejado × realizado"
+     }
+    ]
+   }
   },
   {
    "slug": "vittali",
@@ -16086,58 +16154,74 @@
    "privacidade": "https://nespolidigital.github.io/privacy/piscineiropro.html",
    "noAppsJson": true,
    "titulo": "Piscineiro Pro | App Android grátis — Nespoli Digital",
-   "metaDescricao": "app de gestão para piscineiros e empresas de limpeza/manutenção de piscinas: clientes e piscinas, contratos de manutenção com visitas recorrentes, registro de…",
+   "metaDescricao": "Piscineiro Pro: rota do dia, visitas com fotos e análise da água, dosagem, contratos, mensalidades, orçamentos e estoque. Android e computador.",
    "intro": [
-    "app de gestão para piscineiros e empresas de limpeza/manutenção de piscinas: clientes e piscinas, contratos de manutenção com visitas recorrentes, registro de visita com fotos e medições, produtos/estoque, mensalidades e recebimentos.",
-    "Organiza o trabalho de piscineiros autônomos e empresas de manutenção de piscinas, da rota do dia ao relatório da visita: visitas, análise da água e dosagem de produtos, planejamento de rotas e cobrança."
+    "O Piscineiro Pro organiza o trabalho de quem cuida de piscinas: clientes, piscinas, rota do dia, visitas com fotos e análise da água, contratos, mensalidades e estoque de produtos.",
+    "Da rota da manhã ao relatório entregue ao cliente, fica tudo num lugar só, sem internet e com os dados guardados no seu aparelho."
    ],
-   "publico": "piscineiros autônomos e pequenas empresas do ramo.",
+   "publico": "Piscineiros autônomos e pequenas empresas do ramo.",
    "recursos": [
     {
      "t": null,
-     "d": "App de gestão para piscineiros e empresas de limpeza/manutenção de piscinas: clientes e piscinas"
+     "d": "Clientes e piscinas, com medidas, volume e equipamentos"
     },
     {
      "t": null,
-     "d": "Contratos de manutenção com visitas recorrentes"
+     "d": "Rota do dia e reagendamento por chuva"
     },
     {
      "t": null,
-     "d": "Registro de visita com fotos e medições"
+     "d": "Diário da visita com checklist, fotos, produtos e assinatura"
     },
     {
      "t": null,
-     "d": "Produtos/estoque"
+     "d": "Análise da água e cálculo de dosagem"
     },
     {
      "t": null,
-     "d": "Mensalidades e recebimentos"
+     "d": "Contratos com visitas e mensalidades recorrentes"
+    },
+    {
+     "t": null,
+     "d": "Orçamentos, cobranças e recibos"
+    },
+    {
+     "t": null,
+     "d": "Estoque de produtos com aviso de estoque baixo"
+    },
+    {
+     "t": null,
+     "d": "Relatórios da visita e da água em PDF"
     }
    ],
    "dores": [],
    "doresFonte": null,
    "gratis": [
-    "Até 6 piscinas cadastradas",
-    "Até 2 contratos de manutenção ativos ou pausados",
-    "2 fotos: por visita",
-    "Equipe de 1 pessoa",
-    "O que já foi cadastrado continua abrindo e sendo editado mesmo acima do limite; só itens novos ficam bloqueados."
+    "3 piscinas",
+    "1 contrato de manutenção ativo ou pausado",
+    "2 fotos por visita",
+    "1 pessoa na equipe",
+    "Quem já passou do limite não perde nada: só não cria itens novos"
    ],
    "premium": [
-    "Piscinas, contratos e equipe ilimitados",
-    "30 fotos: por visita",
-    "Relatórios e recursos completos de gestão",
-    "Sem anúncios",
-    "Preços: os da Google Play (mensal/anual do produto piscineiropro_premium) — exibidos no app a partir da loja."
+    "Piscinas, contratos e equipe sem limite",
+    "Até 30 fotos por visita",
+    "PDFs sem a linha \"Feito com Piscineiro Pro\"",
+    "Relatório financeiro com planilha (CSV)",
+    "Custo e lucro por piscina e contrato",
+    "Kit do dia e lista de compras",
+    "Fechamento de pagamentos da equipe",
+    "Versão para computador (Windows)",
+    "Telas sem anúncios"
    ],
    "faq": [
     {
      "q": "O Piscineiro Pro é grátis?",
-     "a": "Sim. O Piscineiro Pro é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Até 6 piscinas cadastradas; Até 2 contratos de manutenção ativos ou pausados; 2 fotos: por visita. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. O Piscineiro Pro é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: 3 piscinas; 1 contrato de manutenção ativo ou pausado; 2 fotos por visita; 1 pessoa na equipe. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
     },
     {
      "q": "O que o Premium do Piscineiro Pro libera?",
-     "a": "Piscinas, contratos e equipe ilimitados; 30 fotos: por visita; Relatórios e recursos completos de gestão; Sem anúncios."
+     "a": "Piscinas, contratos e equipe sem limite; Até 30 fotos por visita; PDFs sem a linha \"Feito com Piscineiro Pro\"; Relatório financeiro com planilha (CSV); Custo e lucro por piscina e contrato; Kit do dia e lista de compras; Fechamento de pagamentos da equipe; Versão para computador (Windows); Telas sem anúncios."
     },
     {
      "q": "Onde baixo o Piscineiro Pro?",
@@ -16150,7 +16234,52 @@
     "h": 910
    },
    "gancho": "Post de apresentação do Piscineiro Pro — o que ele faz e para quem é.",
-   "palavras": 286
+   "palavras": 286,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/piscineiropro-v1.0.4/PiscineiroPro-Computador-Portatil-1.0.4.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/piscineiropro-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: 1) No celular, abra o Piscineiro Pro e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Piscineiro Pro no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "82 MB",
+    "prints": [
+     {
+      "src": "prints/piscineiropro-pc-1.webp",
+      "alt": "Tela inicial do Piscineiro Pro para computador, pedindo a importação do backup do assinante, gerado no celular em arquivo .json",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/piscineiropro-pc-2.webp",
+      "alt": "Início do programa de computador do Piscineiro Pro, com o resumo do dia",
+      "legenda": "Início: o resumo de tudo, em tela grande"
+     },
+     {
+      "src": "prints/piscineiropro-pc-3.webp",
+      "alt": "Rota do dia no programa de computador do Piscineiro Pro, com as visitas em ordem, o horário, o endereço e os botões de iniciar e concluir",
+      "legenda": "Rota do dia: visitas em ordem, horário e endereço"
+     },
+     {
+      "src": "prints/piscineiropro-pc-4.webp",
+      "alt": "Contratos no programa de computador do Piscineiro Pro, com cada contrato de manutenção, a frequência e o valor mensal",
+      "legenda": "Contratos: frequência e valor mensal de cada piscina"
+     },
+     {
+      "src": "prints/piscineiropro-pc-5.webp",
+      "alt": "Pagamentos no programa de computador do Piscineiro Pro, com o que está a vencer, atrasado e pago",
+      "legenda": "Pagamentos: a vencer, atrasados e pagos"
+     },
+     {
+      "src": "prints/piscineiropro-pc-6.webp",
+      "alt": "Relatórios financeiros no programa de computador do Piscineiro Pro, com o recebido, o faturado, a inadimplência e o gráfico dos últimos meses",
+      "legenda": "Relatórios: recebido, inadimplência e gráfico"
+     }
+    ]
+   }
   },
   {
    "slug": "planejamentoestrategico",
