@@ -18531,43 +18531,43 @@
    "privacidade": "https://nespolidigital.github.io/privacy/sindicofacil.html",
    "noAppsJson": true,
    "titulo": "Síndico Fácil: Gestão | App Android grátis — Nespoli Digital",
-   "metaDescricao": "O Síndico Fácil organiza o dia a dia do condomínio no seu celular, sem login e sem servidor: os dados ficam só no seu aparelho e o app funciona sem internet. -…",
+   "metaDescricao": "Síndico Fácil: ocorrências com fotos, notificações, comunicados, reservas, assembleias e prestação de contas do condomínio. Android e computador.",
    "intro": [
-    "O Síndico Fácil organiza o dia a dia do condomínio no seu celular, sem login e sem servidor: os dados ficam só no seu aparelho e o app funciona sem internet. - Ocorrências com data, hora, fotos, unidades envolvidas, linha do tempo e aviso de reincidência - Notificações formais a partir da ocorrência, com prazo de manifestação, envio e confirmação de recebimento - Comunicados com modelos editáveis, imagem para WhatsApp e mural semanal - Condomínios, unidades (cadastro em lote), moradores, veículos e contatos úteis - Zeladoria e portaria: chamados, equipe, livro da portaria e encomendas - Manutenções de equipamentos, laudos, prestadores, contratos e orçamentos - Vistorias, assembleias (pauta, presença, votações e ata), reservas de áreas comuns e enquetes - Documentos do condomínio com validade - Prestação de contas simples (receitas, despesas, orçamento anual) e controle de inadimplência - Relatórios em PDF e planilhas CSV, enviados pelo compartilhar do Android - Agenda com prazos e lembretes no aparelho - Privacidade: bloqueio por PIN e tela de proteção; modo \"Relatórios sem dados pessoais\"; backup criptografado com senha (AES-256); lembretes sem nomes ou dados pessoais no texto - Plano grátis: todos os módulos para 1 condomínio, com até 60 unidades, 20 ocorrências, 5 notificações formais e 10 comunicados novos por mês; Premium (mensal ou anual) libera vários condomínios, tira os limites e os anúncios e traz o relatório consolidado - Aviso: é uma ferramenta de organização e registro; não presta assessoria jurídica nem contábil e não garante a validade legal de multas, notificações, quóruns ou cobranças - Desenvolvido por Nespoli Digital — nespolidigital@gmail.com"
+    "O Síndico Fácil organiza o dia a dia do condomínio: ocorrências com fotos, notificações, comunicados, reservas, assembleias, manutenções e prestação de contas. Funciona sem internet, e os dados ficam só no seu aparelho."
    ],
    "publico": null,
    "recursos": [
     {
      "t": null,
-     "d": "Gestão de condomínio no celular"
+     "d": "Ocorrências com fotos e linha do tempo"
     },
     {
      "t": null,
-     "d": "Sem login e sem servidor (dados só no aparelho, funciona sem internet): ocorrências com fotos e linha do tempo"
+     "d": "Notificações formais com prazo e confirmação de recebimento"
     },
     {
      "t": null,
-     "d": "Notificações formais"
+     "d": "Comunicados prontos para o WhatsApp e mural semanal"
     },
     {
      "t": null,
-     "d": "Comunicados e mural semanal"
+     "d": "Unidades, moradores e veículos"
     },
     {
      "t": null,
-     "d": "Unidades/moradores/veículos"
+     "d": "Zeladoria, livro da portaria e encomendas"
     },
     {
      "t": null,
-     "d": "Zeladoria e portaria"
+     "d": "Manutenções, prestadores e vistorias"
     },
     {
      "t": null,
-     "d": "Manutenções"
+     "d": "Assembleias, reservas e enquetes"
     },
     {
      "t": null,
-     "d": "Vistorias"
+     "d": "Prestação de contas, inadimplência e relatórios em PDF"
     }
    ],
    "dores": [
@@ -18598,18 +18598,21 @@
     "3 fotos por ocorrência"
    ],
    "premium": [
-    "Assinatura sindicofacil_premium (Google Play): mensal R$ 7,99 / anual R$ 79,99",
-    "Libera vários condomínios, remove os limites mensais e os anúncios e traz o relatório consolidado",
-    "Compra com oferta exata (offerToken); ativação conferida pelo servidor próprio (sindicofacil-server)"
+    "Vários condomínios, com troca rápida",
+    "Unidades, ocorrências, notificações, comunicados e fotos sem limite",
+    "Relatório consolidado de todos os condomínios",
+    "PDFs sem a linha \"Feito com Síndico Fácil\"",
+    "Versão para computador (Windows)",
+    "Telas sem anúncios"
    ],
    "faq": [
     {
      "q": "O Síndico Fácil é grátis?",
-     "a": "Sim. O Síndico Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: 1 condomínio; 30 unidades por condomínio; 10 ocorrências novas por mês. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. O Síndico Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: 1 condomínio; 30 unidades por condomínio; 10 ocorrências novas por mês; 3 notificações formais por mês. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
     },
     {
      "q": "O que o Premium do Síndico Fácil libera?",
-     "a": "Assinatura sindicofacil_premium (Google Play): mensal R$ 7,99 / anual R$ 79,99; Libera vários condomínios, remove os limites mensais e os anúncios e traz o relatório consolidado; Compra com oferta exata (offerToken); ativação conferida pelo servidor próprio (sindicofacil-server)."
+     "a": "Vários condomínios, com troca rápida; Unidades, ocorrências, notificações, comunicados e fotos sem limite; Relatório consolidado de todos os condomínios; PDFs sem a linha \"Feito com Síndico Fácil\"; Versão para computador (Windows); Telas sem anúncios."
     },
     {
      "q": "Onde baixo o Síndico Fácil?",
@@ -18622,7 +18625,52 @@
     "h": 910
    },
    "gancho": "Ocorrência com foto e linha do tempo: o 'eu avisei' vira registro.",
-   "palavras": 641
+   "palavras": 641,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/sindicofacil-v1.0.4/SindicoFacil-Computador-Portatil-1.0.4.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/sindicofacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: 1) No celular, abra o Síndico Fácil e toque em <strong>Ajustes &gt; Backup &gt; Gerar backup criptografado</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .sindicofacil gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Síndico Fácil no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "82 MB",
+    "prints": [
+     {
+      "src": "prints/sindicofacil-pc-1.webp",
+      "alt": "Tela inicial do Síndico Fácil para computador, pedindo a importação do backup do assinante, gerado no celular em arquivo .sindicofacil",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/sindicofacil-pc-2.webp",
+      "alt": "Início do programa de computador do Síndico Fácil, com o resumo do dia",
+      "legenda": "Início: o resumo de tudo, em tela grande"
+     },
+     {
+      "src": "prints/sindicofacil-pc-3.webp",
+      "alt": "Ocorrências no programa de computador do Síndico Fácil, com cada registro, a unidade, a gravidade, a situação e os filtros",
+      "legenda": "Ocorrências: gravidade, situação e filtros"
+     },
+     {
+      "src": "prints/sindicofacil-pc-4.webp",
+      "alt": "Prestação de contas no programa de computador do Síndico Fácil, com as receitas, as despesas, as contas a pagar e o saldo do mês",
+      "legenda": "Prestação de contas: receitas, despesas e saldo"
+     },
+     {
+      "src": "prints/sindicofacil-pc-5.webp",
+      "alt": "Inadimplência no programa de computador do Síndico Fácil, com as taxas em aberto, os acordos parcelados e o valor atualizado",
+      "legenda": "Inadimplência: em aberto, acordos e valor atualizado"
+     },
+     {
+      "src": "prints/sindicofacil-pc-6.webp",
+      "alt": "Reservas no programa de computador do Síndico Fácil, com as reservas das áreas comuns, o horário e a caução",
+      "legenda": "Reservas das áreas comuns"
+     }
+    ]
+   }
   },
   {
    "slug": "soldadorpro",
