@@ -9464,7 +9464,7 @@
    "gancho": "Seu imóvel está parado e você nem sabe. Veja quais anúncios estão encalhados na sua carteira.",
    "palavras": 530,
    "desktop": {
-    "url": "https://github.com/nespolidigital/downloads/releases/download/izimovel-v1.6.0/izImovel-Computador-Portatil-1.6.0.exe",
+    "url": "https://github.com/nespolidigital/downloads/releases/download/izimovel-v1.7.0/izImovel-Computador-Portatil-1.7.0.exe",
     "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital e usa a sua própria conta do app.",
     "avisoFigura": {
      "src": "prints/izimovel-pc-aviso-download.webp",
