@@ -16917,7 +16917,7 @@
    "privacidade": "https://nespolidigital.github.io/privacy/promissoriafacil.html",
    "noAppsJson": true,
    "titulo": "Promissória Fácil: Gerador PDF | App Android grátis — Nespoli Digital",
-   "metaDescricao": "Para quem emprestou dinheiro, vendeu parcelado ou fez um acordo de pagamento: gera nota promissória, confissão de dívida e outros documentos em PDF com valor…",
+   "metaDescricao": "Promissória Fácil: nota promissória, confissão de dívida e recibo em PDF, com parcelas, multa, juros e cobrança no WhatsApp. Android e computador.",
    "intro": [
     "Para quem emprestou dinheiro, vendeu parcelado ou fez um acordo de pagamento: gera nota promissória, confissão de dívida e outros documentos em PDF com valor por extenso e assinatura na tela, e acompanha cada parcela e pagamento direto do celular."
    ],
@@ -16925,35 +16925,35 @@
    "recursos": [
     {
      "t": null,
-     "d": "Notas promissórias (inclusive em série)"
+     "d": "Nota promissória única ou em série, com valor por extenso"
     },
     {
      "t": null,
-     "d": "Confissões de dívida"
+     "d": "Confissão de dívida, contrato de mútuo e termo aditivo"
     },
     {
      "t": null,
-     "d": "Mútuos e aditivos"
+     "d": "Parcelas com situação, pagamentos parciais e estorno"
     },
     {
      "t": null,
-     "d": "Parcelas"
+     "d": "Cálculo de multa e juros por atraso"
     },
     {
      "t": null,
-     "d": "Multa e juros"
+     "d": "Recibo de pagamento e termo de quitação em PDF"
     },
     {
      "t": null,
-     "d": "Recibos de pagamento e termos de quitação em PDF"
+     "d": "Assinatura desenhada na tela"
     },
     {
      "t": null,
-     "d": "Cobrança por WhatsApp e lembretes de vencimento. Os dados ficam guardados no aparelho"
+     "d": "Cobrança pelo WhatsApp com Pix copia e cola"
     },
     {
      "t": null,
-     "d": "Premium ativa no servidor próprio (Render)"
+     "d": "Lembretes de vencimento; os dados ficam só no seu aparelho"
     }
    ],
    "dores": [
@@ -16978,20 +16978,25 @@
    "gratis": [
     "3 documentos no total",
     "3 dívidas em aberto ao mesmo tempo",
-    "Quem já passou do limite não perde nada: documentos já emitidos continuam abrindo, sendo compartilhados e reimpressos; registrar pagamento e dar quitação nunca é bloqueado. Backup e exclusão de dados são sempre grátis."
+    "Recibos e termos de quitação não contam no limite",
+    "O que já existe continua abrindo, sendo compartilhado e recebendo pagamentos"
    ],
    "premium": [
-    "Produto Google Play: promissoriafacil_premium (base plans monthly e yearly; preços só da loja)",
-    "Inclui: documentos ilimitados; dívidas ilimitadas; sem anúncios; PDFs sem a linha \"Feito com o app\""
+    "Documentos e dívidas sem limite",
+    "Relatório do mês em PDF",
+    "Cobrança programada, com a mensagem pronta para o WhatsApp",
+    "PDFs sem a linha \"Feito com o app\"",
+    "Versão para computador (Windows)",
+    "Telas sem anúncios"
    ],
    "faq": [
     {
      "q": "O Promissória Fácil é grátis?",
-     "a": "Sim. O Promissória Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: 3 documentos no total; 3 dívidas em aberto ao mesmo tempo; Quem já passou do limite não perde nada: documentos já emitidos continuam abrindo, sendo compartilhados e reimpressos; registrar pagamento e dar quitação nunca é bloqueado. Backup e exclusão de dados são sempre grátis.. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. O Promissória Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: 3 documentos no total; 3 dívidas em aberto ao mesmo tempo; Recibos e termos de quitação não contam no limite; O que já existe continua abrindo, sendo compartilhado e recebendo pagamentos. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
     },
     {
      "q": "O que o Premium do Promissória Fácil libera?",
-     "a": "Produto Google Play: promissoriafacil_premium (base plans monthly e yearly; preços só da loja); Inclui: documentos ilimitados; dívidas ilimitadas; sem anúncios; PDFs sem a linha \"Feito com o app\"."
+     "a": "Documentos e dívidas sem limite; Relatório do mês em PDF; Cobrança programada, com a mensagem pronta para o WhatsApp; PDFs sem a linha \"Feito com o app\"; Versão para computador (Windows); Telas sem anúncios."
     },
     {
      "q": "Onde baixo o Promissória Fácil?",
@@ -17015,7 +17020,7 @@
     "checkout": "https://pay.hotmart.com/L109079510G"
    },
    "desktop": {
-    "url": "https://github.com/nespolidigital/downloads/releases/download/promissoriafacil-v1.0.12/PromissoriaFacil-Computador-Portatil-1.0.12.exe",
+    "url": "https://github.com/nespolidigital/downloads/releases/download/promissoriafacil-v1.0.13/PromissoriaFacil-Computador-Portatil-1.0.13.exe",
     "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
     "avisoFigura": {
      "src": "prints/promissoriafacil-pc-aviso-download.webp",
@@ -17024,38 +17029,38 @@
      "w": 376,
      "h": 546
     },
-    "notaHtml": "Como usar: no celular, abra <strong>Mais &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .zip ao computador e abra o programa com a mesma senha.",
+    "notaHtml": "Como usar: 1) No celular, abra o Promissória Fácil e toque em <strong>Mais &gt; Backup &gt; Criar backup (.zip)</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .zip gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Promissória Fácil no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
     "tamanho": "82 MB",
     "prints": [
      {
       "src": "prints/promissoriafacil-pc-1.webp",
-      "alt": "Tela inicial do Promissória Fácil para computador, pedindo a importação do backup do assinante",
+      "alt": "Tela inicial do Promissória Fácil para computador, pedindo a importação do backup do assinante, gerado no celular em arquivo .zip",
       "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
      },
      {
       "src": "prints/promissoriafacil-pc-2.webp",
-      "alt": "Início no programa de computador, com o total a receber, os vencimentos prioritários e os documentos recentes",
-      "legenda": "Início: a receber e vencimentos em destaque"
+      "alt": "Início do programa de computador do Promissória Fácil, com o resumo do dia",
+      "legenda": "Início: o resumo de tudo, em tela grande"
      },
      {
       "src": "prints/promissoriafacil-pc-3.webp",
-      "alt": "Controle de Dívidas no programa de computador, com as dívidas a receber e a pagar, a situação de cada uma e o percentual já pago",
+      "alt": "Dívidas no programa de computador do Promissória Fácil, com as dívidas a receber e a pagar, a situação de cada uma e o percentual já pago",
       "legenda": "Dívidas: situação e quanto já foi pago"
      },
      {
       "src": "prints/promissoriafacil-pc-4.webp",
-      "alt": "Pessoas no programa de computador, com o valor a receber ou devido de cada pessoa cadastrada",
+      "alt": "Pessoas no programa de computador do Promissória Fácil, com o valor a receber ou devido de cada pessoa cadastrada",
       "legenda": "Pessoas: quem deve e quanto, num lugar só"
      },
      {
       "src": "prints/promissoriafacil-pc-5.webp",
-      "alt": "Calendário de Prazos no programa de computador, com os vencimentos e compromissos em ordem cronológica",
+      "alt": "Calendário de prazos no programa de computador do Promissória Fácil, com os vencimentos em ordem de data",
       "legenda": "Calendário de prazos, em ordem de vencimento"
      },
      {
       "src": "prints/promissoriafacil-pc-6.webp",
-      "alt": "Relatórios e Extratos no programa de computador, com o relatório do mês, a visão geral da carteira a receber e as faixas de atraso",
-      "legenda": "Relatórios: carteira e faixas de atraso"
+      "alt": "Relatórios no programa de computador do Promissória Fácil, com o relatório do mês, o total a receber e as faixas de atraso",
+      "legenda": "Relatórios: total a receber e faixas de atraso"
      }
     ]
    }
