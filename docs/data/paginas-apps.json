@@ -4215,7 +4215,7 @@
    "gancho": "Preço de bolo não é chute: é custo + mão de obra + despesa + margem. A conta existe.",
    "palavras": 624,
    "desktop": {
-    "url": "https://github.com/nespolidigital/downloads/releases/download/confeitariafacil-v1.0.13/ConfeitariaFacil-Computador-Portatil-1.0.13.exe",
+    "url": "https://github.com/nespolidigital/downloads/releases/download/confeitariafacil-v1.0.14/ConfeitariaFacil-Computador-Portatil-1.0.14.exe",
     "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
     "avisoFigura": {
      "src": "prints/confeitariafacil-pc-aviso-download.webp",
@@ -4258,6 +4258,384 @@
       "legenda": "Ingredientes e embalagens: custo real e alertas de estoque"
      }
     ]
+   },
+   "intl": {
+    "en": {
+     "nome": "CakeEasy: Bakery Management",
+     "nomeCurto": "CakeEasy",
+     "funcao": "Bakery Management",
+     "titulo": "CakeEasy: Bakery Management | Free Android app — Nespoli Digital",
+     "metaDescricao": "Cake orders, recipe costing, pricing and shopping lists for home bakers. Orders, customers, stock and reports on your phone — and on your computer with Premium: US$ 14.99/month or US$ 149.99/year.",
+     "privacidade": "https://nespolidigital.github.io/privacy/confeitariafacil.html#en",
+     "icone": "icons-intl/confeitariafacil-en.webp",
+     "print": {
+      "src": "prints/confeitariafacil-en-app.webp",
+      "w": 420,
+      "h": 910
+     },
+     "intro": [
+      "Take cake orders, know what each recipe costs and price with confidence.",
+      "CakeEasy helps home bakers, cake decorators and small bakeries keep orders, recipes and money in one place. There is no account to create, and your data stays on your phone."
+     ],
+     "publico": "Home bakers and small bakeries who work by order and control everything in notebooks and messaging apps: forgotten orders, not knowing the real cost of a cake, wrong prices, lost deposits and running out of ingredients on production day.",
+     "recursos": [
+      {
+       "t": "Orders",
+       "d": "full order records with items, deposit, payments, status and production; repeat orders and turning the party calculator into an order."
+      },
+      {
+       "t": "Recipes and costing",
+       "d": "ingredients with cup and metric measures converted, cost per recipe and per unit, kitchen mode and recipe scaling to another pan size or number of servings."
+      },
+      {
+       "t": "Pricing",
+       "d": "cost + labor + fixed expenses + margin, with commercial rounding."
+      },
+      {
+       "t": "Stock and shopping list",
+       "d": "automatic stock-out from production, low-stock and expiration alerts, and a shopping list generated from your orders, for the next 7 days or any period on Premium."
+      },
+      {
+       "t": "Customers, menu and portfolio",
+       "d": "customer records with birthdays and dietary restrictions, products with photos and linked costing sheets, menu and recipe cards in PDF."
+      },
+      {
+       "t": "Reports and tools",
+       "d": "financial report, monthly PDF report with the margin of each product, CSV export, party calculator, production schedule and oven timer."
+      },
+      {
+       "t": "Backup",
+       "d": "of your data in a file, with export and sharing — the same backup opens the Windows program for Premium subscribers."
+      }
+     ],
+     "dores": [
+      {
+       "problema": "Pricing is the weakest point for anyone who bakes for a living: without adding ingredients, labor, fixed expenses and margin, the price becomes a guess that often means working almost for free.",
+       "solucao": "CakeEasy pricing calculates the price from the costing sheet, labor, fixed expenses and the margin you want, with commercial rounding."
+      },
+      {
+       "problema": "Recipes kept only in your memory cannot be scaled, delegated or reproduced consistently, which limits the growth of any bakery.",
+       "solucao": "CakeEasy organizes recipes with full costing sheets, converted measures, cost per recipe and per unit, kitchen mode and quantity scaling."
+      },
+      {
+       "problema": "Orders written in notebooks and messages get lost, and the failure is only discovered in the delivery week — when there is no time left to fix it.",
+       "solucao": "CakeEasy orders have items, deposit, payments, status and production tracking, together with the production schedule."
+      },
+      {
+       "problema": "Without stock-out linked to production, a missing ingredient is only noticed in the middle of a recipe, stopping the work and forcing emergency purchases.",
+       "solucao": "CakeEasy stock goes down automatically with production, flags shortages and generates the shopping list from your orders."
+      }
+     ],
+     "gratis": [
+      "Up to 6 recipes with full costing (sample recipes don't count)",
+      "Up to 5 new orders per month, with deposit and balance due",
+      "Up to 20 customers, with birthdays and dietary restrictions",
+      "Up to 2 photos per item",
+      "Shopping list for the next 7 days",
+      "PDF quotes, receipts, order agreements, recipe cards and menu"
+     ],
+     "premium": [
+      "Unlimited recipes, orders, customers and photos",
+      "Shopping list for any period",
+      "PDFs with your bakery logo and without the app's name",
+      "Financial report and spreadsheet export (CSV)",
+      "Monthly PDF report with the margin of each product",
+      "Bulk price updates with margin simulation",
+      "Low stock and expiration alerts",
+      "No ads"
+     ],
+     "precoPremium": "Premium: US$ 14.99/month or US$ 149.99/year",
+     "faq": [
+      {
+       "q": "Is CakeEasy free?",
+       "a": "Yes. CakeEasy is free to download and use on Android. On the free plan, the current limits are: up to 6 recipes with full costing (sample recipes don't count); up to 5 new orders per month; up to 20 customers. If you need more, Premium unlocks the app's full features."
+      },
+      {
+       "q": "What does CakeEasy Premium unlock?",
+       "a": "Unlimited recipes, orders, customers and photos; shopping list for any period; PDFs with your bakery logo and without the app's name; financial report and CSV export; monthly PDF report with the margin of each product; bulk price updates with margin simulation; low stock and expiration alerts; and no ads. Premium costs US$ 14.99/month or US$ 149.99/year."
+      },
+      {
+       "q": "Where do I download CakeEasy?",
+       "a": "On Google Play, for Android phones. Just tap the \"Get it on Google Play\" button on this page and install it — the app is by Nespoli Digital."
+      },
+      {
+       "q": "Can I use CakeEasy on my computer?",
+       "a": "Yes. Premium subscribers can use the Windows program from this page: make a backup in the app and open it on your computer, with the same data."
+      }
+     ],
+     "printsCelular": [
+      {
+       "src": "prints/confeitariafacil-en-cel-1.webp",
+       "alt": "CakeEasy home screen with the workbench summary"
+      },
+      {
+       "src": "prints/confeitariafacil-en-cel-2.webp",
+       "alt": "CakeEasy orders list"
+      },
+      {
+       "src": "prints/confeitariafacil-en-cel-3.webp",
+       "alt": "CakeEasy order details"
+      },
+      {
+       "src": "prints/confeitariafacil-en-cel-4.webp",
+       "alt": "CakeEasy recipe costing sheet"
+      },
+      {
+       "src": "prints/confeitariafacil-en-cel-5.webp",
+       "alt": "CakeEasy ingredients screen"
+      },
+      {
+       "src": "prints/confeitariafacil-en-cel-6.webp",
+       "alt": "CakeEasy party calculator"
+      },
+      {
+       "src": "prints/confeitariafacil-en-cel-7.webp",
+       "alt": "CakeEasy PDF quote"
+      },
+      {
+       "src": "prints/confeitariafacil-en-cel-8.webp",
+       "alt": "CakeEasy shopping list"
+      }
+     ],
+     "desktop": {
+      "url": "https://github.com/nespolidigital/downloads/releases/download/confeitariafacil-v1.0.14/ConfeitariaFacil-Computador-Portatil-1.0.14.exe",
+      "tamanho": "82 MB",
+      "notaHtml": "How to use it: on your phone, open <strong>Settings &gt; Backup &gt; Back up now</strong>, create a password (at least 6 characters), take the .json file to your computer and open the program with the same password.",
+      "avisoHtml": "When you download it, your browser may show a security warning — that's normal for new programs that don't have a digital signature yet. In the downloads panel, click the <strong>arrow next to the file</strong> and choose <strong>Keep anyway</strong>. When opening the program, click <strong>More info → Run anyway</strong>. The program is from Nespoli Digital, works offline and your data stays only on your computer.",
+      "prints": [
+       {
+        "src": "prints/confeitariafacil-pc-en-1.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "CakeEasy for Windows start screen, asking for the subscriber's backup import",
+        "legenda": "Start screen: the program opens with the backup generated on the subscriber's phone"
+       },
+       {
+        "src": "prints/confeitariafacil-pc-en-2.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Home screen of the Windows program, with today's deliveries, next orders, amounts to receive and stock alerts",
+        "legenda": "Workbench summary: deliveries, orders, receivables and stock at a glance"
+       },
+       {
+        "src": "prints/confeitariafacil-pc-en-3.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Order list in the Windows program, with status, items, amounts and balance of each order",
+        "legenda": "Orders: status, amounts and what is left to receive on each one"
+       },
+       {
+        "src": "prints/confeitariafacil-pc-en-4.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Recipes and costing sheets in the Windows program, with yield, total cost and cost per slice or unit",
+        "legenda": "Recipes with total cost and cost per slice or unit"
+       },
+       {
+        "src": "prints/confeitariafacil-pc-en-5.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "A recipe costing sheet in the Windows program, with the cost of each ingredient, kitchen mode and PDF sheet",
+        "legenda": "Costing sheet: cost per ingredient, kitchen mode and PDF"
+       },
+       {
+        "src": "prints/confeitariafacil-pc-en-6.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Ingredients and packaging in the Windows program, with real used cost and low-stock alerts",
+        "legenda": "Ingredients and packaging: real cost and low-stock alerts"
+       }
+      ]
+     }
+    },
+    "es": {
+     "nome": "Pastelería Fácil: Gestión",
+     "nomeCurto": "Pastelería Fácil",
+     "funcao": "Gestión de pastelería",
+     "titulo": "Pastelería Fácil: Gestión | App Android gratis — Nespoli Digital",
+     "metaDescricao": "Pedidos, recetas con costos, precios y lista de compras para reposteros. Pedidos, clientes, inventario e informes en el teléfono — y en la computadora con Premium: € 14,99/mes o € 149,99/año. En América Latina, el precio se convierte a la moneda local.",
+     "privacidade": "https://nespolidigital.github.io/privacy/confeitariafacil.html#es",
+     "icone": "icons-intl/confeitariafacil-es.webp",
+     "print": {
+      "src": "prints/confeitariafacil-es-app.webp",
+      "w": 420,
+      "h": 910
+     },
+     "intro": [
+      "Recibe pedidos, conoce el costo de cada receta y pon precios con seguridad.",
+      "Pastelería Fácil ayuda a reposteros y pastelerías pequeñas a tener pedidos, recetas y dinero en un solo lugar. No hace falta crear una cuenta y tus datos se quedan en tu teléfono."
+     ],
+     "publico": "Reposteros que trabajan por pedido y controlan todo en cuadernos y mensajes: olvidar un pedido, no saber el costo real del pastel, equivocarse en el precio, perder el anticipo acordado y quedarse sin un ingrediente el día de la producción.",
+     "recursos": [
+      {
+       "t": "Pedidos",
+       "d": "registro completo con elementos, anticipo, pagos, estado y producción; repetir pedidos y convertir la calculadora de fiesta en un pedido."
+      },
+      {
+       "t": "Recetas y ficha técnica",
+       "d": "ingredientes con medidas caseras convertidas, costo por receta y por porción, modo cocina y escala de recetas a otro molde o número de porciones."
+      },
+      {
+       "t": "Precios",
+       "d": "costo + mano de obra + gastos fijos + margen, con redondeo comercial."
+      },
+      {
+       "t": "Inventario y lista de compras",
+       "d": "baja automática por la producción, avisos de inventario bajo y de caducidad, y lista de compras generada desde los pedidos, de los próximos 7 días o de cualquier período con Premium."
+      },
+      {
+       "t": "Clientes, menú y portafolio",
+       "d": "registro de clientes con cumpleaños y restricciones alimentarias, productos con foto y ficha técnica vinculada, menú y fichas de recetas en PDF."
+      },
+      {
+       "t": "Informes y herramientas",
+       "d": "informe financiero, informe mensual en PDF con el margen de cada producto, exportación CSV, calculadora de fiesta, agenda de producción y temporizador de horno."
+      },
+      {
+       "t": "Copia de seguridad",
+       "d": "de tus datos en un archivo, con exportación y uso compartido — la misma copia abre el programa de Windows para los suscriptores Premium."
+      }
+     ],
+     "dores": [
+      {
+       "problema": "Poner precios es el punto más débil de quien trabaja en pastelería: sin sumar ingredientes, mano de obra, gastos fijos y margen, el precio se vuelve una adivinanza que muchas veces significa trabajar casi gratis.",
+       "solucao": "La precificación de Pastelería Fácil calcula el precio desde el costo de la ficha técnica, la mano de obra, los gastos fijos y el margen deseado, con redondeo comercial."
+      },
+      {
+       "problema": "Las recetas guardadas solo en la memoria no se pueden escalar, delegar ni reproducir con constancia, y eso limita el crecimiento de cualquier pastelería.",
+       "solucao": "Pastelería Fácil organiza las recetas con ficha técnica, medidas caseras convertidas, costo por receta y por porción, modo cocina y escalado de cantidades."
+      },
+      {
+       "problema": "Los pedidos anotados en cuadernos y mensajes se pierden, y el problema se descubre en la semana de la entrega, cuando ya no hay tiempo de corregirlo.",
+       "solucao": "Los pedidos de Pastelería Fácil tienen elementos, anticipo, pagos, estado y seguimiento de producción, junto con la agenda de producción."
+      },
+      {
+       "problema": "Sin baja de inventario vinculada a la producción, la falta de un ingrediente se nota en mitad de la receta, interrumpe el trabajo y obliga a compras de emergencia.",
+       "solucao": "El inventario de Pastelería Fácil baja automáticamente con la producción, señala las faltas y genera la lista de compras desde los pedidos."
+      }
+     ],
+     "gratis": [
+      "Hasta 6 recetas con su costo completo (las recetas de ejemplo no cuentan)",
+      "Hasta 5 pedidos nuevos al mes, con anticipo y saldo",
+      "Hasta 20 clientes, con cumpleaños y restricciones alimentarias",
+      "Hasta 2 fotos por elemento",
+      "Lista de compras de los próximos 7 días",
+      "Presupuestos, recibos, contratos de pedido, fichas técnicas y menú en PDF"
+     ],
+     "premium": [
+      "Recetas, pedidos, clientes y fotos sin límite",
+      "Lista de compras para cualquier período",
+      "PDF con el logotipo de tu pastelería y sin el nombre de la app",
+      "Informe financiero y exportación a hoja de cálculo (CSV)",
+      "Informe mensual en PDF con el margen de cada producto",
+      "Actualización de precios en lote con simulación de margen",
+      "Avisos de inventario bajo y de caducidad",
+      "Sin anuncios"
+     ],
+     "precoPremium": "Premium: € 14,99/mes o € 149,99/año. En América Latina, el precio se convierte a la moneda local de cada país (el plan anual es 10 veces el mensual local).",
+     "faq": [
+      {
+       "q": "¿Pastelería Fácil es gratis?",
+       "a": "Sí. Pastelería Fácil es gratis para descargar y usar en Android. En el plan gratis, los límites actuales son: hasta 6 recetas con su costo completo (las de ejemplo no cuentan); hasta 5 pedidos nuevos al mes; hasta 20 clientes. Si necesitas más, el Premium libera los recursos completos de la app."
+      },
+      {
+       "q": "¿Qué libera el Premium de Pastelería Fácil?",
+       "a": "Recetas, pedidos, clientes y fotos sin límite; lista de compras para cualquier período; PDF con el logotipo de tu pastelería y sin el nombre de la app; informe financiero y exportación CSV; informe mensual en PDF con el margen de cada producto; actualización de precios en lote con simulación de margen; avisos de inventario bajo y de caducidad; y sin anuncios. El Premium cuesta € 14,99/mes o € 149,99/año (en América Latina, el precio se convierte a la moneda local)."
+      },
+      {
+       "q": "¿Dónde descargo Pastelería Fácil?",
+       "a": "En Google Play, para teléfonos Android. Solo toca el botón \"Descargar en Google Play\" de esta página e instálala: la app es de Nespoli Digital."
+      },
+      {
+       "q": "¿Puedo usar Pastelería Fácil en la computadora?",
+       "a": "Sí. Los suscriptores Premium pueden usar el programa para Windows de esta página: haz una copia de seguridad en la app y ábrela en la computadora, con los mismos datos."
+      }
+     ],
+     "printsCelular": [
+      {
+       "src": "prints/confeitariafacil-es-cel-1.webp",
+       "alt": "Pantalla principal de Pastelería Fácil con el resumen del trabajo"
+      },
+      {
+       "src": "prints/confeitariafacil-es-cel-2.webp",
+       "alt": "Lista de pedidos de Pastelería Fácil"
+      },
+      {
+       "src": "prints/confeitariafacil-es-cel-3.webp",
+       "alt": "Detalle de un pedido en Pastelería Fácil"
+      },
+      {
+       "src": "prints/confeitariafacil-es-cel-4.webp",
+       "alt": "Ficha técnica con costos en Pastelería Fácil"
+      },
+      {
+       "src": "prints/confeitariafacil-es-cel-5.webp",
+       "alt": "Pantalla de ingredientes de Pastelería Fácil"
+      },
+      {
+       "src": "prints/confeitariafacil-es-cel-6.webp",
+       "alt": "Calculadora de fiesta de Pastelería Fácil"
+      },
+      {
+       "src": "prints/confeitariafacil-es-cel-7.webp",
+       "alt": "Presupuesto en PDF de Pastelería Fácil"
+      },
+      {
+       "src": "prints/confeitariafacil-es-cel-8.webp",
+       "alt": "Lista de compras de Pastelería Fácil"
+      }
+     ],
+     "desktop": {
+      "url": "https://github.com/nespolidigital/downloads/releases/download/confeitariafacil-v1.0.14/ConfeitariaFacil-Computador-Portatil-1.0.14.exe",
+      "tamanho": "82 MB",
+      "notaHtml": "Cómo usarlo: en el teléfono, abre <strong>Ajustes &gt; Copia de seguridad &gt; Hacer copia ahora</strong>, crea una contraseña (mínimo 6 caracteres), lleva el archivo .json a la computadora y abre el programa con la misma contraseña.",
+      "avisoHtml": "Al descargarlo, el navegador puede mostrar un aviso de seguridad: es normal en programas nuevos, todavía sin firma digital. En el panel de descargas, haz clic en la <strong>flechita junto al archivo</strong> y elige <strong>Conservar de todos modos</strong>. Al abrir el programa, haz clic en <strong>Más información → Ejecutar de todos modos</strong>. El programa es de Nespoli Digital, funciona sin internet y tus datos se quedan solo en tu computadora.",
+      "prints": [
+       {
+        "src": "prints/confeitariafacil-pc-es-1.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Pantalla inicial de Pastelería Fácil para Windows, pidiendo importar la copia de seguridad del suscriptor",
+        "legenda": "Pantalla inicial: el programa se abre con la copia generada en el teléfono del suscriptor"
+       },
+       {
+        "src": "prints/confeitariafacil-pc-es-2.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Pantalla principal del programa de Windows, con entregas de hoy, próximos pedidos, valores por cobrar y avisos de inventario",
+        "legenda": "Resumen del trabajo: entregas, pedidos, por cobrar e inventario de un vistazo"
+       },
+       {
+        "src": "prints/confeitariafacil-pc-es-3.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Lista de pedidos en el programa de Windows, con estado, elementos, valores y saldos de cada pedido",
+        "legenda": "Pedidos: estado, valores y lo que falta cobrar de cada uno"
+       },
+       {
+        "src": "prints/confeitariafacil-pc-es-4.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Recetas y fichas técnicas en el programa de Windows, con rendimiento, costo total y costo por porción o unidad",
+        "legenda": "Recetas con costo total y costo por porción o unidad"
+       },
+       {
+        "src": "prints/confeitariafacil-pc-es-5.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Ficha técnica de una receta en el programa de Windows, con el costo de cada ingrediente, modo cocina y ficha en PDF",
+        "legenda": "Ficha técnica: costo por ingrediente, modo cocina y PDF"
+       },
+       {
+        "src": "prints/confeitariafacil-pc-es-6.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Ingredientes y empaques en el programa de Windows, con costo real aprovechado y avisos de inventario bajo",
+        "legenda": "Ingredientes y empaques: costo real y avisos de inventario"
+       }
+      ]
+     }
+    }
    }
   },
   {
