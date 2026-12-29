@@ -4122,6 +4122,7 @@
    "icone": "icons/com.confeitariafacil.app.webp",
    "play": "https://play.google.com/store/apps/details?id=com.confeitariafacil.app",
    "privacidade": "https://nespolidigital.github.io/privacy/confeitariafacil.html",
+   "termos": "https://nespolidigital.github.io/privacy/confeitariafacil-termos.html",
    "noAppsJson": true,
    "titulo": "Confeitaria Fácil | App Android grátis — Nespoli Digital",
    "metaDescricao": "App de gestão para confeiteiras e confeitarias: encomendas, receitas com ficha técnica, custos e precificação, estoque, agenda de produção e lista de compras —…",
@@ -4267,6 +4268,7 @@
      "titulo": "CakeEasy: Bakery Management | Free Android app — Nespoli Digital",
      "metaDescricao": "Cake orders, recipe costing, pricing and shopping lists for home bakers. Orders, customers, stock and reports on your phone — and on your computer with Premium: US$ 14.99/month or US$ 149.99/year.",
      "privacidade": "https://nespolidigital.github.io/privacy/confeitariafacil.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/confeitariafacil-termos.html#en",
      "icone": "icons-intl/confeitariafacil-en.webp",
      "print": {
       "src": "prints/confeitariafacil-en-app.webp",
@@ -4455,6 +4457,7 @@
      "titulo": "Pastelería Fácil: Gestión | App Android gratis — Nespoli Digital",
      "metaDescricao": "Pedidos, recetas con costos, precios y lista de compras para reposteros. Pedidos, clientes, inventario e informes en el teléfono — y en la computadora con Premium: € 14,99/mes o € 149,99/año. En América Latina, el precio se convierte a la moneda local.",
      "privacidade": "https://nespolidigital.github.io/privacy/confeitariafacil.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/confeitariafacil-termos.html#es",
      "icone": "icons-intl/confeitariafacil-es.webp",
      "print": {
       "src": "prints/confeitariafacil-es-app.webp",
@@ -11602,6 +11605,7 @@
    "icone": "icons/com.maridodealuguel.app.webp",
    "play": "https://play.google.com/store/apps/details?id=com.maridodealuguel.app",
    "privacidade": "https://nespolidigital.github.io/privacy/maridodealuguel.html",
+   "termos": "https://nespolidigital.github.io/privacy/maridodealuguel-termos.html",
    "noAppsJson": true,
    "titulo": "Marido de Aluguel: Gestão | App Android grátis — Nespoli Digital",
    "metaDescricao": "App de gestão para profissionais de pequenos reparos, manutenção e serviços gerais. Organize clientes, orçamentos, agenda e pagamentos e gere documentos…",
@@ -11748,6 +11752,7 @@
      "titulo": "HandyEasy: Handyman Manager | Free Android app — Nespoli Digital",
      "metaDescricao": "Quotes, jobs, schedule, payments and PDF receipts for handyman businesses. Clients, jobs and money on your phone — and on your computer with Premium: US$ 14.99/month or US$ 149.99/year.",
      "privacidade": "https://nespolidigital.github.io/privacy/maridodealuguel.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/maridodealuguel-termos.html#en",
      "icone": "icons-intl/maridodealuguel-en.webp",
      "print": {
       "src": "prints/maridodealuguel-en-app.webp",
@@ -11951,6 +11956,7 @@
      "titulo": "Manitas Fácil: Gestión y Citas | App Android gratis — Nespoli Digital",
      "metaDescricao": "Presupuestos, visitas, agenda y cobros para manitas y técnicos de reparación. Clientes, trabajos y dinero en el teléfono — y en la computadora con Premium: € 14,99/mes o € 149,99/año. En América Latina, el precio se convierte a la moneda local.",
      "privacidade": "https://nespolidigital.github.io/privacy/maridodealuguel.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/maridodealuguel-termos.html#es",
      "icone": "icons-intl/maridodealuguel-es.webp",
      "print": {
       "src": "prints/maridodealuguel-es-app.webp",
@@ -19294,6 +19300,7 @@
    "icone": "icons/com.serralheriafacil.app.webp",
    "play": "https://play.google.com/store/apps/details?id=com.serralheriafacil.app",
    "privacidade": "https://nespolidigital.github.io/privacy/serralheriafacil.html",
+   "termos": "https://nespolidigital.github.io/privacy/serralheriafacil-termos.html",
    "noAppsJson": true,
    "titulo": "Serralheria Fácil | App Android grátis — Nespoli Digital",
    "metaDescricao": "App de gestão para serralheiros e serralherias: obras, orçamentos, ordens de serviço, plano de corte de perfis e chapas, peso de perfis, estoque e relatórios —…",
@@ -19439,6 +19446,7 @@
      "titulo": "WeldEasy: Metalwork Management | Free Android app — Nespoli Digital",
      "metaDescricao": "Quotes, cut plans, steel weight and work orders for welders and fab shops. Jobs, quotes, stock and reports on your phone — and on your computer with Premium: US$ 14.99/month or US$ 149.99/year.",
      "privacidade": "https://nespolidigital.github.io/privacy/serralheriafacil.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/serralheriafacil-termos.html#en",
      "icone": "icons-intl/serralheriafacil-en.webp",
      "print": {
       "src": "prints/serralheriafacil-en-app.webp",
@@ -19627,6 +19635,7 @@
      "titulo": "Herrería Fácil: Gestión Taller | App Android gratis — Nespoli Digital",
      "metaDescricao": "Presupuestos, plan de corte, peso de perfiles y órdenes de trabajo para herreros. Obras, clientes, inventario e informes en el teléfono — y en la computadora con Premium: € 14,99/mes o € 149,99/año. En América Latina, el precio se convierte a la moneda local.",
      "privacidade": "https://nespolidigital.github.io/privacy/serralheriafacil.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/serralheriafacil-termos.html#es",
      "icone": "icons-intl/serralheriafacil-es.webp",
      "print": {
       "src": "prints/serralheriafacil-es-app.webp",
