@@ -10353,6 +10353,7 @@
    "icone": "icons/com.lavajatofacil.app.webp",
    "play": "https://play.google.com/store/apps/details?id=com.lavajatofacil.app",
    "privacidade": "https://nespolidigital.github.io/privacy/lavajatofacil.html",
+   "termos": "https://nespolidigital.github.io/privacy/lavajatofacil-termos.html",
    "noAppsJson": true,
    "titulo": "Lava Jato Fácil: Gestão | App Android grátis — Nespoli Digital",
    "metaDescricao": "- Play Store: https://play.google.com/store/apps/details?id=com.lavajatofacil.app App de gestão para lava jatos e estéticas automotivas; abre a ordem de…",
@@ -10447,7 +10448,7 @@
    "gancho": "Fila de pátio no grito é carro atrasado e cliente irritado. Organize por OS.",
    "palavras": 681,
    "desktop": {
-    "url": "https://github.com/nespolidigital/downloads/releases/download/lavajatofacil-v1.0.10/LavaJatoFacil-Computador-Portatil-1.0.10.exe",
+    "url": "https://github.com/nespolidigital/downloads/releases/download/lavajatofacil-v1.0.11/LavaJatoFacil-Computador-Portatil-1.0.11.exe",
     "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
     "avisoFigura": {
      "src": "prints/lavajatofacil-pc-aviso-download.webp",
@@ -10490,6 +10491,420 @@
       "legenda": "Relatórios: faturamento, ticket médio e fechamento do mês em PDF"
      }
     ]
+   },
+   "intl": {
+    "en": {
+     "nome": "WashEasy: Car Wash Manager",
+     "nomeCurto": "WashEasy",
+     "funcao": "Car Wash Manager",
+     "titulo": "WashEasy: Car Wash Manager | Free Android app — Nespoli Digital",
+     "metaDescricao": "Car wash queue, work orders, bookings, packages, crew pay and cash drawer for car washes, hand washes and detailing shops. Run the lot from your phone — and on your computer with Premium: US$ 14.99/month or US$ 149.99/year.",
+     "privacidade": "https://nespolidigital.github.io/privacy/lavajatofacil.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/lavajatofacil-termos.html#en",
+     "icone": "icons-intl/lavajatofacil-en.webp",
+     "print": {
+      "src": "prints/lavajatofacil-en-app.webp",
+      "w": 420,
+      "h": 910
+     },
+     "intro": [
+      "Check the car in, move it down the line, get paid. All from your phone.",
+      "WashEasy helps car washes, hand washes and detailing shops run the lot, the crew and the cash drawer. There is no account to create, and your data stays on your phone."
+     ],
+     "publico": "Car washes, hand washes and detailing shops that still run the lot informally: queues that get out of order at peak hours, damage claims with no check-in inspection to settle them, cash drawers that never match at shift change, and wash packages and fleet accounts tracked in notebooks.",
+     "recursos": [
+      {
+       "t": "Lot queue and work orders",
+       "d": "waiting, washing, drying and ready; prices by vehicle size, from motorcycles to vans, and bookings by bay with a ready-made confirmation message."
+      },
+      {
+       "t": "Check-in inspection",
+       "d": "damage map, fuel level, signature and photos — 3 per inspection on the free plan, unlimited on Premium."
+      },
+      {
+       "t": "Documents",
+       "d": "work order as PDF with a QR code, plus 58 mm and 80 mm thermal receipt text."
+      },
+      {
+       "t": "Cash drawer by shift",
+       "d": "cash in, cash out and expenses, with a shift summary ready to send when you close the drawer (Premium)."
+      },
+      {
+       "t": "Packages and fleets",
+       "d": "prepaid wash packages with balance and expiration date, fleet accounts with a discount and a monthly statement, and a loyalty stamp card free for everyone."
+      },
+      {
+       "t": "Crew and commissions",
+       "d": "employee commissions with pay advances and a PDF statement."
+      },
+      {
+       "t": "Reports and inventory",
+       "d": "reports by period, service, vehicle size, peak hour and customer, month-end report in PDF and spreadsheets (CSV) (Premium); product inventory in gallons and ounces, or in liters; password-protected backup — the same backup opens the Windows program."
+      }
+     ],
+     "dores": [
+      {
+       "problema": "At peak hours, car washes that run the lot queue informally deliver cars out of order and keep customers waiting far beyond what is reasonable.",
+       "solucao": "WashEasy's work orders with a lot queue organize the flow, from the vehicle's check-in to its delivery."
+      },
+      {
+       "problema": "Blaming the wash for scratches and damage is one of the most common complaints in the business, and without a check-in inspection the customer's word counts more than the car wash's.",
+       "solucao": "The check-in inspection with photos in WashEasy records the vehicle's condition on arrival — 3 photos per inspection on the free plan and unlimited on Premium."
+      },
+      {
+       "problema": "With several operators and shift changes, the cash drawer rarely closes without disagreements about what was received and what went on account.",
+       "solucao": "WashEasy's cash drawer by shift closes each period's work orders, separating the shift's receipts."
+      },
+      {
+       "problema": "Wash packages and fleet accounts tracked in notebooks let customers use more washes than they bought, without the shop noticing.",
+       "solucao": "Packages and fleet accounts are registered per customer in WashEasy, with usage tracked in the work orders."
+      }
+     ],
+     "gratis": [
+      "8 work orders per day (deleting one does not give the slot back)",
+      "25 customers, 2 active employees and 1 package template",
+      "Lot queue: waiting, washing, drying and ready",
+      "Check-in inspection with a damage map, fuel level, signature and 3 photos",
+      "Prices by vehicle size, from motorcycles to vans",
+      "Bookings by bay, with a ready-made confirmation message",
+      "Loyalty stamp card, free for everyone",
+      "Work order as PDF with a QR code, plus 58 mm and 80 mm thermal receipt text",
+      "Cash drawer by shift, with cash in, cash out and expenses",
+      "Password-protected backup"
+     ],
+     "premium": [
+      "Unlimited work orders, customers and inspection photos",
+      "Unlimited employees and package templates",
+      "PDFs with your logo and without the app's name",
+      "Reports by period, service, vehicle size, peak hour and customer",
+      "Month-end report in PDF, compared with the previous month",
+      "Shift summary ready to send when you close the drawer",
+      "Spreadsheets (CSV)"
+     ],
+     "precoPremium": "Premium: US$ 14.99/month or US$ 149.99/year",
+     "faq": [
+      {
+       "q": "Is WashEasy free?",
+       "a": "Yes. WashEasy is free to download and use on Android. On the free plan, the current limits are: up to 8 work orders per day (deleting one does not give the slot back), 25 customers, 2 active employees and 1 package template. If you need more, Premium unlocks the app's full features."
+      },
+      {
+       "q": "What does WashEasy Premium unlock?",
+       "a": "Unlimited work orders, customers and inspection photos; unlimited employees and package templates; PDFs with your logo and without the app's name; reports by period, service, vehicle size, peak hour and customer; month-end report in PDF; shift summary ready to send; and spreadsheets (CSV). Premium costs US$ 14.99/month or US$ 149.99/year."
+      },
+      {
+       "q": "Where do I download WashEasy?",
+       "a": "On Google Play, for Android phones. Just tap the \"Get it on Google Play\" button on this page and install it — the app is by Nespoli Digital."
+      },
+      {
+       "q": "Can I use WashEasy on my computer?",
+       "a": "Yes. Premium subscribers can use the Windows program from this page: make a backup in the app and open it on your computer, with the same data."
+      }
+     ],
+     "printsCelular": [
+      {
+       "src": "prints/lavajatofacil-en-cel-1.webp",
+       "alt": "WashEasy home screen with the lot queue and the day's work orders"
+      },
+      {
+       "src": "prints/lavajatofacil-en-cel-2.webp",
+       "alt": "Lot queue in WashEasy: waiting, washing, drying and ready"
+      },
+      {
+       "src": "prints/lavajatofacil-en-cel-3.webp",
+       "alt": "Work order in WashEasy, with services and price by vehicle size"
+      },
+      {
+       "src": "prints/lavajatofacil-en-cel-4.webp",
+       "alt": "Cash drawer by shift in WashEasy"
+      },
+      {
+       "src": "prints/lavajatofacil-en-cel-5.webp",
+       "alt": "Bookings by bay in WashEasy"
+      },
+      {
+       "src": "prints/lavajatofacil-en-cel-6.webp",
+       "alt": "Services and prices in WashEasy"
+      },
+      {
+       "src": "prints/lavajatofacil-en-cel-7.webp",
+       "alt": "Product inventory in WashEasy"
+      },
+      {
+       "src": "prints/lavajatofacil-en-cel-8.webp",
+       "alt": "Reports in WashEasy"
+      }
+     ],
+     "desktop": {
+      "url": "https://github.com/nespolidigital/downloads/releases/download/lavajatofacil-v1.0.11/LavaJatoFacil-Computador-Portatil-1.0.11.exe",
+      "tamanho": "82 MB",
+      "notaHtml": "How to use it: on your phone, open <strong>Settings &gt; Backup &gt; Back up now</strong>, create a password (at least 6 characters), take the .json file to your computer and open the program with the same password.",
+      "avisoHtml": "When you download it, your browser may show a security warning — that's normal for new programs that don't have a digital signature yet. In the downloads panel, click the <strong>arrow next to the file</strong> and choose <strong>Keep anyway</strong>. When opening the program, click <strong>More info → Run anyway</strong>. The program is from Nespoli Digital, works offline and your data stays only on your computer.",
+      "prints": [
+       {
+        "src": "prints/lavajatofacil-pc-en-1.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "WashEasy for Windows start screen, asking for the subscriber's backup import",
+        "legenda": "Start screen: the program opens with the backup generated on the subscriber's phone"
+       },
+       {
+        "src": "prints/lavajatofacil-pc-en-2.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Day dashboard in the Windows program, with the cars on the lot by stage, today's receipts and the cars delivered",
+        "legenda": "Day dashboard: the lot by stage and today's receipts"
+       },
+       {
+        "src": "prints/lavajatofacil-pc-en-3.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Lot queue in the Windows program, with each vehicle, the service, the current stage and the advance and deliver actions",
+        "legenda": "Lot queue: each car at its stage, up to delivery"
+       },
+       {
+        "src": "prints/lavajatofacil-pc-en-4.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Work order in the Windows program, with services, amounts and payment",
+        "legenda": "Work order: services, amounts and payment"
+       },
+       {
+        "src": "prints/lavajatofacil-pc-en-5.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Cash drawer in the Windows program, with the shift's receipts by payment method, the expected amount in the drawer and the closing",
+        "legenda": "Shift cash drawer: receipts by payment method and expected amount in the drawer"
+       },
+       {
+        "src": "prints/lavajatofacil-pc-en-6.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Services and prices by vehicle size in the Windows program",
+        "legenda": "Services: prices by vehicle size"
+       },
+       {
+        "src": "prints/lavajatofacil-pc-en-7.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Product inventory in the Windows program",
+        "legenda": "Inventory: products and stock"
+       },
+       {
+        "src": "prints/lavajatofacil-pc-en-8.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Reports in the Windows program, with revenue, average ticket, delivered cars and the month-end report in PDF",
+        "legenda": "Reports: revenue, average ticket and the month-end report in PDF"
+       }
+      ]
+     }
+    },
+    "es": {
+     "nome": "Lavacoches Fácil: Gestión",
+     "nomeCurto": "Lavacoches Fácil",
+     "funcao": "Gestión",
+     "titulo": "Lavacoches Fácil: Gestión | App Android gratis — Nespoli Digital",
+     "metaDescricao": "Cola de lavado, órdenes, reservas, bonos, comisiones y caja para lavaderos de coches y centros de detailing. Controla el negocio desde el móvil — y en el ordenador con Premium: € 14,99/mes o € 149,99/año. En América Latina, el precio se convierte a la moneda local.",
+     "privacidade": "https://nespolidigital.github.io/privacy/lavajatofacil.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/lavajatofacil-termos.html#es",
+     "icone": "icons-intl/lavajatofacil-es.webp",
+     "print": {
+      "src": "prints/lavajatofacil-es-app.webp",
+      "w": 420,
+      "h": 910
+     },
+     "intro": [
+      "Recibe el coche, sigue el lavado y cobra. Todo desde tu móvil.",
+      "Lavacoches Fácil ayuda a lavaderos de coches y centros de detailing a controlar el patio, el equipo y la caja. No hace falta crear una cuenta y tus datos se quedan en tu móvil."
+     ],
+     "publico": "Lavaderos de coches y centros de detailing que todavía controlan el patio de manera informal: colas que se desordenan en las horas punta, reclamaciones por daños sin una inspección de entrada que las resuelva, cajas que no cierran al cambiar de turno y bonos de lavado y convenios anotados en cuadernos.",
+     "recursos": [
+      {
+       "t": "Cola del patio y órdenes",
+       "d": "esperando, lavando, secado y listo; precios por tamaño del vehículo, de motos a furgonetas, y agenda de reservas por bahía, con mensaje de confirmación listo."
+      },
+      {
+       "t": "Inspección de entrada",
+       "d": "mapa de daños, nivel de combustible, firma y fotos — 3 por inspección en el plan gratis, sin límite en Premium."
+      },
+      {
+       "t": "Documentos",
+       "d": "orden en PDF con código QR y texto para impresora térmica de 58 y 80 mm."
+      },
+      {
+       "t": "Caja por turno",
+       "d": "ingresos, retiros y gastos, con el resumen del turno listo para enviar al cerrar la caja (Premium)."
+      },
+      {
+       "t": "Bonos y convenios",
+       "d": "bonos de lavados prepagados con saldo y vencimiento, convenios con empresas con descuento y cuenta mensual, y tarjeta de fidelidad con sellos gratis para todos."
+      },
+      {
+       "t": "Equipo y comisiones",
+       "d": "comisiones de empleados con adelantos y extracto en PDF."
+      },
+      {
+       "t": "Informes y stock",
+       "d": "informes por período, servicio, tamaño, horario punta y cliente, cierre del mes en PDF y hojas de cálculo (CSV) (Premium); stock de productos y consumo por servicio; copia de seguridad con contraseña — la misma copia abre el programa para Windows."
+      }
+     ],
+     "dores": [
+      {
+       "problema": "En las horas punta, los lavaderos que controlan la cola del patio de manera informal entregan los coches fuera de orden y hacen esperar a los clientes mucho más de lo razonable.",
+       "solucao": "Las órdenes con cola del patio de Lavacoches Fácil organizan el flujo, desde la entrada del vehículo hasta la entrega."
+      },
+      {
+       "problema": "Atribuir arañazos y daños al lavado es una de las reclamaciones más comunes del sector, y sin una inspección de entrada la palabra del cliente vale más que la del lavadero.",
+       "solucao": "La inspección con fotos de Lavacoches Fácil registra el estado del vehículo a la entrada — 3 fotos por inspección en el plan gratis y sin límite en Premium."
+      },
+      {
+       "problema": "Con varios operarios y cambios de turno, la caja del lavadero rara vez cierra sin divergencias sobre lo que se cobró y lo que quedó en convenio.",
+       "solucao": "La caja por turno de Lavacoches Fácil cierra las órdenes de cada período, separando los cobros del turno."
+      },
+      {
+       "problema": "Los bonos de lavado y los convenios controlados en cuadernos permiten que los clientes usen más lavados de los que compraron, sin que el establecimiento se dé cuenta.",
+       "solucao": "Los bonos y convenios quedan registrados por cliente en Lavacoches Fácil, con el consumo acompañado en las órdenes."
+      }
+     ],
+     "gratis": [
+      "8 órdenes por día (eliminar una no devuelve el cupo)",
+      "25 clientes, 2 empleados activos y 1 modelo de bono",
+      "Cola del patio: esperando, lavando, secado y listo",
+      "Inspección de entrada con mapa de daños, combustible, firma y 3 fotos",
+      "Precios por tamaño del vehículo, de motos a furgonetas",
+      "Agenda de reservas por bahía, con mensaje de confirmación",
+      "Tarjeta de fidelidad con sellos, gratis para todos",
+      "Orden en PDF con código QR y texto para impresora térmica de 58 y 80 mm",
+      "Caja por turno con ingresos, retiros y gastos",
+      "Copia de seguridad con contraseña"
+     ],
+     "premium": [
+      "Órdenes, clientes y fotos de inspección sin límite",
+      "Empleados y modelos de bono sin límite",
+      "PDF con tu logotipo y sin el nombre de la app",
+      "Informes por período, servicio, tamaño, horario punta y cliente",
+      "Cierre del mes en PDF, comparado con el mes anterior",
+      "Resumen del turno listo para enviar al cerrar la caja",
+      "Hojas de cálculo (CSV)"
+     ],
+     "precoPremium": "Premium: € 14,99/mes o € 149,99/año. En América Latina, el precio se convierte a la moneda local de cada país (el plan anual es 10 veces el mensual local).",
+     "faq": [
+      {
+       "q": "¿Lavacoches Fácil es gratis?",
+       "a": "Sí. Lavacoches Fácil es gratis para descargar y usar en Android. En el plan gratis, los límites actuales son: hasta 8 órdenes por día (eliminar una no devuelve el cupo), 25 clientes, 2 empleados activos y 1 modelo de bono. Si necesitas más, el Premium libera los recursos completos de la app."
+      },
+      {
+       "q": "¿Qué libera el Premium de Lavacoches Fácil?",
+       "a": "Órdenes, clientes y fotos de inspección sin límite; empleados y modelos de bono sin límite; PDF con tu logotipo y sin el nombre de la app; informes por período, servicio, tamaño, horario punta y cliente; cierre del mes en PDF; resumen del turno listo para enviar; y hojas de cálculo (CSV). El Premium cuesta € 14,99/mes o € 149,99/año (en América Latina, el precio se convierte a la moneda local)."
+      },
+      {
+       "q": "¿Dónde descargo Lavacoches Fácil?",
+       "a": "En Google Play, para teléfonos Android. Solo toca el botón \"Descargar en Google Play\" de esta página e instálala — la app es de Nespoli Digital."
+      },
+      {
+       "q": "¿Puedo usar Lavacoches Fácil en el ordenador?",
+       "a": "Sí. Los suscriptores Premium pueden usar el programa para Windows desde esta página: haz una copia de seguridad en la app y ábrela en el ordenador, con los mismos datos."
+      }
+     ],
+     "printsCelular": [
+      {
+       "src": "prints/lavajatofacil-es-cel-1.webp",
+       "alt": "Pantalla inicial de Lavacoches Fácil con la cola del patio y las órdenes del día"
+      },
+      {
+       "src": "prints/lavajatofacil-es-cel-2.webp",
+       "alt": "Cola del patio en Lavacoches Fácil: esperando, lavando, secado y listo"
+      },
+      {
+       "src": "prints/lavajatofacil-es-cel-3.webp",
+       "alt": "Orden de trabajo en Lavacoches Fácil, con servicios y precio por tamaño"
+      },
+      {
+       "src": "prints/lavajatofacil-es-cel-4.webp",
+       "alt": "Caja por turno en Lavacoches Fácil"
+      },
+      {
+       "src": "prints/lavajatofacil-es-cel-5.webp",
+       "alt": "Reservas por bahía en Lavacoches Fácil"
+      },
+      {
+       "src": "prints/lavajatofacil-es-cel-6.webp",
+       "alt": "Servicios y precios en Lavacoches Fácil"
+      },
+      {
+       "src": "prints/lavajatofacil-es-cel-7.webp",
+       "alt": "Stock de productos en Lavacoches Fácil"
+      },
+      {
+       "src": "prints/lavajatofacil-es-cel-8.webp",
+       "alt": "Informes en Lavacoches Fácil"
+      }
+     ],
+     "desktop": {
+      "url": "https://github.com/nespolidigital/downloads/releases/download/lavajatofacil-v1.0.11/LavaJatoFacil-Computador-Portatil-1.0.11.exe",
+      "tamanho": "82 MB",
+      "notaHtml": "Cómo usarlo: en el teléfono, abre <strong>Ajustes &gt; Copia de seguridad &gt; Hacer copia ahora</strong>, crea una contraseña (mínimo 6 caracteres), lleva el archivo .json a la computadora y abre el programa con la misma contraseña.",
+      "avisoHtml": "Al descargar, el navegador puede mostrar un aviso de seguridad — es normal en programas nuevos, todavía sin firma digital. En el panel de descargas, haz clic en la <strong>flechita junto al archivo</strong> y elige <strong>Conservar de todos modos</strong>. Al abrir el programa, haz clic en <strong>Más información → Ejecutar de todos modos</strong>. El programa es de Nespoli Digital, funciona sin internet y tus datos quedan solo en tu computadora.",
+      "prints": [
+       {
+        "src": "prints/lavajatofacil-pc-es-1.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Pantalla inicial de Lavacoches Fácil para Windows, pidiendo importar la copia de seguridad del suscriptor",
+        "legenda": "Pantalla inicial: el programa se abre con la copia generada en el teléfono del suscriptor"
+       },
+       {
+        "src": "prints/lavajatofacil-pc-es-2.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Panel del día en el programa para ordenador, con los coches en el patio por etapa, lo cobrado hoy y los coches entregados",
+        "legenda": "Panel del día: el patio por etapa y lo cobrado hoy"
+       },
+       {
+        "src": "prints/lavajatofacil-pc-es-3.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Cola del patio en el programa para ordenador, con cada vehículo, el servicio, la etapa actual y las acciones de avanzar y entregar",
+        "legenda": "Cola del patio: cada coche en su etapa, hasta la entrega"
+       },
+       {
+        "src": "prints/lavajatofacil-pc-es-4.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Orden de trabajo en el programa para ordenador, con servicios, valores y cobro",
+        "legenda": "Orden de trabajo: servicios, valores y cobro"
+       },
+       {
+        "src": "prints/lavajatofacil-pc-es-5.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Caja en el programa para ordenador, con los ingresos del turno por forma de pago, el esperado en el cajón y el cierre",
+        "legenda": "Caja del turno: ingresos por forma de pago y esperado en el cajón"
+       },
+       {
+        "src": "prints/lavajatofacil-pc-es-6.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Servicios y precios por tamaño del vehículo en el programa para ordenador",
+        "legenda": "Servicios: precios por tamaño del vehículo"
+       },
+       {
+        "src": "prints/lavajatofacil-pc-es-7.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Stock de productos en el programa para ordenador",
+        "legenda": "Stock: productos y existencias"
+       },
+       {
+        "src": "prints/lavajatofacil-pc-es-8.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Informes en el programa para ordenador, con facturación, ticket medio, coches entregados y el cierre del mes en PDF",
+        "legenda": "Informes: facturación, ticket medio y cierre del mes en PDF"
+       }
+      ]
+     }
+    }
    }
   },
   {
