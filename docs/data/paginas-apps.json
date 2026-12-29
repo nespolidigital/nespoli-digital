@@ -12908,35 +12908,47 @@
    "privacidade": "https://nespolidigital.github.io/privacy/mestredeobraspro.html",
    "noAppsJson": true,
    "titulo": "Mestre de Obras Pro | App Android grátis — Nespoli Digital",
-   "metaDescricao": "App de gestão de obras para mestres de obras, pedreiros e empreiteiros: diário de obra, equipe, orçamento, medições e financeiro de cada obra, tudo offline no…",
+   "metaDescricao": "Mestre de Obras Pro: diário de obra com fotos, presença e pagamento da equipe, orçamento, medições e calculadora de materiais. Android e computador.",
    "intro": [
-    "App de gestão de obras para mestres de obras, pedreiros e empreiteiros: diário de obra, equipe, orçamento, medições e financeiro de cada obra, tudo offline no celular."
+    "O Mestre de Obras Pro organiza a obra do começo ao fim: diário com fotos, equipe, orçamento, medições e financeiro, tudo sem internet."
    ],
    "publico": "Mestres de obras, pedreiros e empreiteiros que controlam a obra no caderno ou na cabeça: esquecer quem trabalhou em qual obra, errar o fechamento da semana da equipe, perder foto do andamento, não saber se a obra está dando lucro e demorar para cobrar a medição do cliente.",
    "recursos": [
     {
-     "t": "Obras",
-     "d": "cadastro com cliente, endereço, contrato e datas; andamento em % e status."
+     "t": null,
+     "d": "Obras e clientes, com endereço, prazo e avanço em %"
     },
     {
-     "t": "Diário de obra",
-     "d": "clima, equipe presente, serviços com o % alcançado, ocorrências, materiais recebidos e fotos com data e hora."
+     "t": null,
+     "d": "Diário de obra com clima, equipe, serviços, ocorrências, materiais e fotos"
     },
     {
-     "t": "Equipe",
-     "d": "presença por obra (dia, meio dia, falta, chuva), horas extras com 50%, vales e adiantamentos, fechamento da semana com assinatura na tela e recibo em PDF ou WhatsApp."
+     "t": null,
+     "d": "Presença por obra: dia, meio dia, falta e chuva, com horas extras e vales"
     },
     {
-     "t": "Orçamento",
-     "d": "itens por etapa com mão de obra + material e BDI."
+     "t": null,
+     "d": "Fechamento da semana com assinatura na tela e recibo em PDF"
     },
     {
-     "t": "Medições e financeiro",
-     "d": "medições (enviada, aprovada, paga), recebimentos, despesas, saldo e lucro por obra; calculadora de materiais."
+     "t": null,
+     "d": "Orçamento por etapas com mão de obra, material e BDI"
     },
     {
-     "t": "Relatórios e backup",
-     "d": "relatório de andamento com fotos para o cliente, backup completo em arquivo e exclusão de dados. Dados só no aparelho."
+     "t": null,
+     "d": "Calculadora de alvenaria, concreto, reboco, contrapiso, piso e tinta"
+    },
+    {
+     "t": null,
+     "d": "Medições, recebimentos, despesas, saldo e lucro por obra"
+    },
+    {
+     "t": null,
+     "d": "Relatório com fotos para o cliente"
+    },
+    {
+     "t": null,
+     "d": "Em português, inglês e espanhol, com a moeda que você escolher"
     }
    ],
    "dores": [
@@ -12959,27 +12971,29 @@
    ],
    "doresFonte": "pesquisa",
    "gratis": [
-    "Até 2 obras em aberto (não concluídas)",
-    "Até 3 pessoas ativas na equipe (era 5 até a 1.0.0; corte da correção 1.0.1)",
-    "Sempre grátis: diário com fotos, presença, horas extras, vales, fechamento com recibo, orçamento, calculadora, materiais, medições, financeiro por obra, PDFs (com a linha \"Feito com Mestre de Obras Pro\"), backup e exclusão de dados.",
-    "Anúncio discreto (banner) só nas listas de Obras, Diário, Clientes e Materiais — nunca na tela inicial, formulários ou detalhes."
+    "1 obra em aberto (as concluídas não contam)",
+    "2 pessoas ativas na equipe",
+    "Diário, presença, orçamento, calculadora, medições e PDFs liberados",
+    "PDFs com a linha \"Feito com Mestre de Obras Pro\"",
+    "Quem já passou do limite não perde nada; só não cria itens novos"
    ],
    "premium": [
     "Obras e equipe sem limite",
-    "QR Code Pix na medição (tela e PDF)",
-    "Logomarca do usuário nos PDFs, sem a linha \"Feito com\"",
-    "Painel financeiro geral (gráfico e fluxo de caixa de todas as obras)",
-    "Planilha CSV",
-    "Sem anúncios"
+    "QR Code Pix na medição, na tela e no PDF",
+    "Sua logomarca nos PDFs, sem a linha \"Feito com Mestre de Obras Pro\"",
+    "Painel financeiro de todas as obras, com gráfico e fluxo de caixa",
+    "Planilha (CSV)",
+    "Versão para computador (Windows)",
+    "Telas sem anúncios"
    ],
    "faq": [
     {
      "q": "O Mestre de Obras Pro é grátis?",
-     "a": "Sim. O Mestre de Obras Pro é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Até 2 obras em aberto (não concluídas); Até 3 pessoas ativas na equipe (era 5 até a 1.0.0; corte da correção 1.0.1); Sempre grátis: diário com fotos, presença, horas extras, vales, fechamento com recibo, orçamento, calculadora, materiais, medições, financeiro por obra, PDFs (com a linha \"Feito com Mestre de Obras Pro\"), backup e exclusão de dados.. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. O Mestre de Obras Pro é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: 1 obra em aberto (as concluídas não contam); 2 pessoas ativas na equipe; Diário, presença, orçamento, calculadora, medições e PDFs liberados; PDFs com a linha \"Feito com Mestre de Obras Pro\". Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
     },
     {
      "q": "O que o Premium do Mestre de Obras Pro libera?",
-     "a": "Obras e equipe sem limite; QR Code Pix na medição (tela e PDF); Logomarca do usuário nos PDFs, sem a linha \"Feito com\"; Painel financeiro geral (gráfico e fluxo de caixa de todas as obras)."
+     "a": "Obras e equipe sem limite; QR Code Pix na medição, na tela e no PDF; Sua logomarca nos PDFs, sem a linha \"Feito com Mestre de Obras Pro\"; Painel financeiro de todas as obras, com gráfico e fluxo de caixa; Planilha (CSV); Versão para computador (Windows); Telas sem anúncios."
     },
     {
      "q": "Onde baixo o Mestre de Obras Pro?",
@@ -12992,7 +13006,52 @@
     "h": 910
    },
    "gancho": "Fechamento de equipe com assinatura na tela acaba com o 'eu vim sim' sem prova.",
-   "palavras": 687
+   "palavras": 687,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/mestredeobraspro-v1.0.2/MestredeObrasPro-Computador-Portatil-1.0.2.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/mestredeobraspro-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: 1) No celular, abra o Mestre de Obras Pro e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Mestre de Obras Pro no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "83 MB",
+    "prints": [
+     {
+      "src": "prints/mestredeobraspro-pc-1.webp",
+      "alt": "Tela inicial do Mestre de Obras Pro para computador, pedindo a importação do backup do assinante, gerado no celular em arquivo .json",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+     },
+     {
+      "src": "prints/mestredeobraspro-pc-2.webp",
+      "alt": "Início do programa de computador do Mestre de Obras Pro, com o resumo do dia",
+      "legenda": "Início: o resumo de tudo, em tela grande"
+     },
+     {
+      "src": "prints/mestredeobraspro-pc-3.webp",
+      "alt": "Obra no programa de computador do Mestre de Obras Pro, com o avanço físico, o recebido, os gastos e o saldo",
+      "legenda": "Obra: avanço, recebido, gastos e saldo"
+     },
+     {
+      "src": "prints/mestredeobraspro-pc-4.webp",
+      "alt": "Orçamento no programa de computador do Mestre de Obras Pro, com as etapas, a mão de obra, o material e o percentual executado",
+      "legenda": "Orçamento: etapas, mão de obra e material"
+     },
+     {
+      "src": "prints/mestredeobraspro-pc-5.webp",
+      "alt": "Diário de obra no programa de computador do Mestre de Obras Pro, com o clima, a equipe e os serviços de cada dia",
+      "legenda": "Diário: clima, equipe e serviços do dia"
+     },
+     {
+      "src": "prints/mestredeobraspro-pc-6.webp",
+      "alt": "Equipe no programa de computador do Mestre de Obras Pro, com os dias, as horas extras, os vales e o valor a pagar de cada pessoa na semana",
+      "legenda": "Equipe: o fechamento da semana de cada pessoa"
+     }
+    ]
+   }
   },
   {
    "slug": "garagify",
