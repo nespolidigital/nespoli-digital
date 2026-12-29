@@ -18979,7 +18979,7 @@
    "gancho": "Retalho organizado é material de graça pro próximo serviço.",
    "palavras": 571,
    "desktop": {
-    "url": "https://github.com/nespolidigital/downloads/releases/download/serralheriafacil-v1.0.13/SerralheriaFacil-Computador-Portatil-1.0.13.exe",
+    "url": "https://github.com/nespolidigital/downloads/releases/download/serralheriafacil-v1.0.14/SerralheriaFacil-Computador-Portatil-1.0.14.exe",
     "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
     "avisoFigura": {
      "src": "prints/serralheriafacil-pc-aviso-download.webp",
@@ -19022,6 +19022,384 @@
       "legenda": "Estoque: saldos, alertas de mínimo e planos de corte"
      }
     ]
+   },
+   "intl": {
+    "en": {
+     "nome": "WeldEasy: Metalwork Management",
+     "nomeCurto": "WeldEasy",
+     "funcao": "Metalwork Management",
+     "titulo": "WeldEasy: Metalwork Management | Free Android app — Nespoli Digital",
+     "metaDescricao": "Quotes, cut plans, steel weight and work orders for welders and fab shops. Jobs, quotes, stock and reports on your phone — and on your computer with Premium: US$ 14.99/month or US$ 149.99/year.",
+     "privacidade": "https://nespolidigital.github.io/privacy/serralheriafacil.html#en",
+     "icone": "icons-intl/serralheriafacil-en.webp",
+     "print": {
+      "src": "prints/serralheriafacil-en-app.webp",
+      "w": 420,
+      "h": 910
+     },
+     "intro": [
+      "Measure the job, price it, plan the cuts and deliver. All from your phone.",
+      "WeldEasy helps solo welders and small fabrication shops keep jobs, quotes and money in one place. There is no account to create, and your data stays on your phone."
+     ],
+     "publico": "Solo welders and small fabrication shops who run the business on notebooks and messaging apps: quotes priced without the real weight of the steel, cut material wasted, installments and balances agreed only verbally and no way to tell whether the month's revenue became profit.",
+     "recursos": [
+      {
+       "t": "Jobs and items",
+       "d": "job records with items (gates, railings, stairs, guardrails), sketch, measurements and photos by stage; the cut list follows the item measurements."
+      },
+      {
+       "t": "Quotes and work orders",
+       "d": "quotes with material, hardware, labor and margin, in PDF or by WhatsApp; work orders with stages, installments and balance due; warranty and maintenance contracts."
+      },
+      {
+       "t": "Cut plans",
+       "d": "bar and sheet cut plans with nesting that use the offcuts you have in stock, with the savings of each plan."
+      },
+      {
+       "t": "Tools",
+       "d": "steel weight calculator for tubes, bars, angles, channels and sheets, editable profile library, and baluster spacing, paint and welding wire calculators."
+      },
+      {
+       "t": "Stock, suppliers and crew",
+       "d": "stock and offcuts, suppliers, purchase orders, crew members and hours logged per job."
+      },
+      {
+       "t": "Reports",
+       "d": "financial reports (revenue, costs, profit), monthly PDF report with the margin of each job and customer, and CSV export (Premium)."
+      },
+      {
+       "t": "Backup",
+       "d": "of your data in a password-protected file, with export and sharing — the same backup opens the Windows program for Premium subscribers."
+      }
+     ],
+     "dores": [
+      {
+       "problema": "Cutting profiles and sheets without a usage plan wastes expensive material and turns useful offcuts into scrap, eating the margin of every job.",
+       "solucao": "WeldEasy makes linear cut plans for profiles and nesting plans for sheets, writing off offcuts, so every bar and sheet goes further."
+      },
+      {
+       "problema": "Metalwork quotes calculated without the exact weight of the profiles lead to wrong prices, discovered only when buying the material.",
+       "solucao": "The steel weight calculator and the profile library with price per weight in WeldEasy give you the real material cost before you close the quote."
+      },
+      {
+       "problema": "When installments and the balance of a job are agreed only verbally, the final settlement often turns into an argument between welder and customer.",
+       "solucao": "WeldEasy records the quote with the breakdown per item, the work order, the installments and the balance of each job."
+      },
+      {
+       "problema": "Without reports, the shop owner cannot tell whether the month's revenue became profit after material and crew costs.",
+       "solucao": "WeldEasy financial reports show revenue, costs and profit, with CSV export on the Premium plan."
+      }
+     ],
+     "gratis": [
+      "5 new jobs per month (deleting a job does not give the slot back)",
+      "15 customers",
+      "3 photos per job",
+      "1 cut plan per day, up to 15 parts",
+      "PDF quotes, work orders, contracts, receipts and purchase orders",
+      "Stock, offcuts, suppliers, warranty and schedule with reminders",
+      "Password-protected backup"
+     ],
+     "premium": [
+      "Unlimited jobs, customers, photos and cut plans",
+      "PDFs with your company logo and without the app's name",
+      "Financial reports and spreadsheet export (CSV)",
+      "Monthly PDF report with the margin of each job and customer",
+      "Cut plans that use the offcuts you have in stock, bars and sheets",
+      "Quote by weight with a target margin",
+      "Crew hours and cost per job"
+     ],
+     "precoPremium": "Premium: US$ 14.99/month or US$ 149.99/year",
+     "faq": [
+      {
+       "q": "Is WeldEasy free?",
+       "a": "Yes. WeldEasy is free to download and use on Android. On the free plan, the current limits are: up to 5 new jobs per month (deleting a job does not give the slot back); up to 15 customers; up to 3 photos per job; 1 cut plan per day, up to 15 parts. If you need more, Premium unlocks the app's full features."
+      },
+      {
+       "q": "What does WeldEasy Premium unlock?",
+       "a": "Unlimited jobs, customers, photos and cut plans; PDFs with your company logo and without the app's name; financial reports and spreadsheet export (CSV); monthly PDF report with the margin of each job and customer; cut plans that use the offcuts you have in stock; quote by weight with a target margin; and crew hours and cost per job. Premium costs US$ 14.99/month or US$ 149.99/year."
+      },
+      {
+       "q": "Where do I download WeldEasy?",
+       "a": "On Google Play, for Android phones. Just tap the \"Get it on Google Play\" button on this page and install it — the app is by Nespoli Digital."
+      },
+      {
+       "q": "Can I use WeldEasy on my computer?",
+       "a": "Yes. Premium subscribers can use the Windows program from this page: make a backup in the app and open it on your computer, with the same data."
+      }
+     ],
+     "printsCelular": [
+      {
+       "src": "prints/serralheriafacil-en-cel-1.webp",
+       "alt": "WeldEasy home screen with the jobs summary and shortcuts"
+      },
+      {
+       "src": "prints/serralheriafacil-en-cel-2.webp",
+       "alt": "WeldEasy jobs list"
+      },
+      {
+       "src": "prints/serralheriafacil-en-cel-3.webp",
+       "alt": "Job items in WeldEasy, with sketch and photos"
+      },
+      {
+       "src": "prints/serralheriafacil-en-cel-4.webp",
+       "alt": "Quote with cost breakdown in WeldEasy"
+      },
+      {
+       "src": "prints/serralheriafacil-en-cel-5.webp",
+       "alt": "Bar cut plan in WeldEasy"
+      },
+      {
+       "src": "prints/serralheriafacil-en-cel-6.webp",
+       "alt": "Work order in WeldEasy"
+      },
+      {
+       "src": "prints/serralheriafacil-en-cel-7.webp",
+       "alt": "PDF quote in WeldEasy"
+      },
+      {
+       "src": "prints/serralheriafacil-en-cel-8.webp",
+       "alt": "Steel weight calculator in WeldEasy"
+      }
+     ],
+     "desktop": {
+      "url": "https://github.com/nespolidigital/downloads/releases/download/serralheriafacil-v1.0.14/SerralheriaFacil-Computador-Portatil-1.0.14.exe",
+      "tamanho": "82 MB",
+      "notaHtml": "How to use it: on your phone, open <strong>Settings &gt; Backup &gt; Back up now</strong>, create a password (at least 6 characters), take the .json file to your computer and open the program with the same password.",
+      "avisoHtml": "When you download it, your browser may show a security warning — that's normal for new programs that don't have a digital signature yet. In the downloads panel, click the <strong>arrow next to the file</strong> and choose <strong>Keep anyway</strong>. When opening the program, click <strong>More info → Run anyway</strong>. The program is from Nespoli Digital, works offline and your data stays only on your computer.",
+      "prints": [
+       {
+        "src": "prints/serralheriafacil-pc-en-1.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "WeldEasy for Windows start screen, asking for the subscriber's backup import",
+        "legenda": "Start screen: the program opens with the backup generated on the subscriber's phone"
+       },
+       {
+        "src": "prints/serralheriafacil-pc-en-2.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Home screen of the Windows program, the Welder's Workbench, with the day's operating summary",
+        "legenda": "Welder's Workbench: pending quotes, production and stock at a glance"
+       },
+       {
+        "src": "prints/serralheriafacil-pc-en-3.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Jobs and fabrication list in the Windows program, with the stage and amount of each job",
+        "legenda": "Jobs and fabrication, with the stage and amount of each one"
+       },
+       {
+        "src": "prints/serralheriafacil-pc-en-4.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Quote in the Windows program, with the cost breakdown, the margin and the price for the customer",
+        "legenda": "Quotes: costs, margin and suggested price for the customer"
+       },
+       {
+        "src": "prints/serralheriafacil-pc-en-5.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Work order in the Windows program, with the timeline of the job stages",
+        "legenda": "Work order: the stages of the job, from measuring to delivery"
+       },
+       {
+        "src": "prints/serralheriafacil-pc-en-6.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Cut plan in the Windows program, with bar cutting and offcut use",
+        "legenda": "Cut plans: bars and sheets making the most of offcuts"
+       }
+      ]
+     }
+    },
+    "es": {
+     "nome": "Herrería Fácil: Gestión Taller",
+     "nomeCurto": "Herrería Fácil",
+     "funcao": "Gestión de taller",
+     "titulo": "Herrería Fácil: Gestión Taller | App Android gratis — Nespoli Digital",
+     "metaDescricao": "Presupuestos, plan de corte, peso de perfiles y órdenes de trabajo para herreros. Obras, clientes, inventario e informes en el teléfono — y en la computadora con Premium: € 14,99/mes o € 149,99/año. En América Latina, el precio se convierte a la moneda local.",
+     "privacidade": "https://nespolidigital.github.io/privacy/serralheriafacil.html#es",
+     "icone": "icons-intl/serralheriafacil-es.webp",
+     "print": {
+      "src": "prints/serralheriafacil-es-app.webp",
+      "w": 420,
+      "h": 910
+     },
+     "intro": [
+      "Mide la obra, haz el presupuesto, planea los cortes y entrega. Todo desde tu teléfono.",
+      "Herrería Fácil ayuda a herreros, cerrajeros y talleres de carpintería metálica a tener obras, presupuestos y dinero en un solo lugar. No hace falta crear una cuenta y tus datos se quedan en tu teléfono."
+     ],
+     "publico": "Herreros y talleres de carpintería metálica que controlan todo en cuadernos y mensajes: presupuestos sin el peso real de los perfiles, material desperdiciado en los cortes, pagos parciales y saldos acordados solo de palabra y sin saber si el mes dejó ganancia.",
+     "recursos": [
+      {
+       "t": "Obras y elementos",
+       "d": "registro de obras con elementos (portones, puertas, rejas, barandas, escaleras y techos), croquis, medidas y fotos por etapa; la lista de corte sigue las medidas del elemento."
+      },
+      {
+       "t": "Presupuestos y órdenes",
+       "d": "presupuestos con material, herrajes, mano de obra y margen, en PDF o por WhatsApp; órdenes de trabajo con etapas, pagos parciales y saldo; garantía y contratos de mantenimiento."
+      },
+      {
+       "t": "Plan de corte",
+       "d": "de barras y de láminas, con aprovechamiento (nesting) y baja de los retazos del inventario."
+      },
+      {
+       "t": "Herramientas",
+       "d": "calculadora de peso de perfiles, biblioteca de perfiles editable y calculadoras de balaustres, pintura, soldadura y precio por peso."
+      },
+      {
+       "t": "Inventario, proveedores y equipo",
+       "d": "materiales y retazos, proveedores, pedidos de compra, miembros del equipo y horas por obra."
+      },
+      {
+       "t": "Informes",
+       "d": "informes financieros (ingresos, costos y ganancia), informe mensual en PDF con el margen de cada obra y cliente, y exportación CSV (Premium)."
+      },
+      {
+       "t": "Copia de seguridad",
+       "d": "de tus datos en un archivo con contraseña, con exportación y uso compartido — la misma copia abre el programa de Windows para los suscriptores Premium."
+      }
+     ],
+     "dores": [
+      {
+       "problema": "Cortar perfiles y láminas sin un plan de aprovechamiento desperdicia material caro y convierte retazos útiles en chatarra, comiéndose el margen de cada trabajo.",
+       "solucao": "Herrería Fácil hace el plan de corte lineal de perfiles y el de láminas con aprovechamiento (nesting) y baja de retazos, para aprovechar mejor cada barra y cada lámina."
+      },
+      {
+       "problema": "Los presupuestos de herrería calculados sin el peso exacto de los perfiles terminan en precios equivocados, descubiertos recién al comprar el material.",
+       "solucao": "La calculadora de peso de perfiles y la biblioteca de perfiles con precio por kilo de Herrería Fácil dan el costo real del material antes de cerrar el presupuesto."
+      },
+      {
+       "problema": "Cuando los pagos parciales y el saldo de un trabajo se acuerdan solo de palabra, el cierre final suele terminar en discusión entre el herrero y el cliente.",
+       "solucao": "Herrería Fácil registra el presupuesto con el detalle por elemento, la orden de trabajo, los pagos parciales y el saldo de cada obra."
+      },
+      {
+       "problema": "Sin informes, el dueño del taller no sabe si la facturación del mes se convirtió en ganancia después de los costos de material y equipo.",
+       "solucao": "Los informes financieros de Herrería Fácil muestran ingresos, costos y ganancia, con exportación CSV en el plan Premium."
+      }
+     ],
+     "gratis": [
+      "5 obras nuevas al mes (eliminar una obra no devuelve el cupo)",
+      "15 clientes",
+      "3 fotos por obra",
+      "1 plan de corte al día, de hasta 15 piezas",
+      "Presupuestos, órdenes de trabajo, contratos, recibos y pedidos de compra en PDF",
+      "Inventario, retazos, proveedores, garantía y agenda con recordatorios",
+      "Copia de seguridad con contraseña"
+     ],
+     "premium": [
+      "Obras, clientes, fotos y planes de corte sin límite",
+      "PDF con el logotipo de tu empresa y sin el nombre de la app",
+      "Informes financieros y exportación a hoja de cálculo (CSV)",
+      "Informe mensual en PDF con el margen de cada obra y cliente",
+      "Planes de corte que aprovechan los retazos del inventario, en barras y láminas",
+      "Presupuesto por peso con margen objetivo",
+      "Horas del equipo y costo por obra"
+     ],
+     "precoPremium": "Premium: € 14,99/mes o € 149,99/año. En América Latina, el precio se convierte a la moneda local de cada país (el plan anual es 10 veces el mensual local).",
+     "faq": [
+      {
+       "q": "¿Herrería Fácil es gratis?",
+       "a": "Sí. Herrería Fácil es gratis para descargar y usar en Android. En el plan gratis, los límites actuales son: hasta 5 obras nuevas al mes (eliminar una obra no devuelve el cupo); hasta 15 clientes; hasta 3 fotos por obra; 1 plan de corte al día, de hasta 15 piezas. Si necesitas más, el Premium libera los recursos completos de la app."
+      },
+      {
+       "q": "¿Qué libera el Premium de Herrería Fácil?",
+       "a": "Obras, clientes, fotos y planes de corte sin límite; PDF con el logotipo de tu empresa y sin el nombre de la app; informes financieros y exportación a hoja de cálculo (CSV); informe mensual en PDF con el margen de cada obra y cliente; planes de corte que aprovechan los retazos del inventario; presupuesto por peso con margen objetivo; y horas del equipo y costo por obra. El Premium cuesta € 14,99/mes o € 149,99/año (en América Latina, el precio se convierte a la moneda local)."
+      },
+      {
+       "q": "¿Dónde descargo Herrería Fácil?",
+       "a": "En Google Play, para teléfonos Android. Solo toca el botón \"Descargar en Google Play\" de esta página e instálala: la app es de Nespoli Digital."
+      },
+      {
+       "q": "¿Puedo usar Herrería Fácil en la computadora?",
+       "a": "Sí. Los suscriptores Premium pueden usar el programa para Windows de esta página: haz una copia de seguridad en la app y ábrela en la computadora, con los mismos datos."
+      }
+     ],
+     "printsCelular": [
+      {
+       "src": "prints/serralheriafacil-es-cel-1.webp",
+       "alt": "Pantalla principal de Herrería Fácil con el resumen de las obras"
+      },
+      {
+       "src": "prints/serralheriafacil-es-cel-2.webp",
+       "alt": "Lista de obras de Herrería Fácil"
+      },
+      {
+       "src": "prints/serralheriafacil-es-cel-3.webp",
+       "alt": "Elementos de una obra en Herrería Fácil, con croquis y fotos"
+      },
+      {
+       "src": "prints/serralheriafacil-es-cel-4.webp",
+       "alt": "Presupuesto con costos en Herrería Fácil"
+      },
+      {
+       "src": "prints/serralheriafacil-es-cel-5.webp",
+       "alt": "Plan de corte en Herrería Fácil"
+      },
+      {
+       "src": "prints/serralheriafacil-es-cel-6.webp",
+       "alt": "Orden de trabajo en Herrería Fácil"
+      },
+      {
+       "src": "prints/serralheriafacil-es-cel-7.webp",
+       "alt": "Presupuesto en PDF de Herrería Fácil"
+      },
+      {
+       "src": "prints/serralheriafacil-es-cel-8.webp",
+       "alt": "Calculadora de peso de perfiles en Herrería Fácil"
+      }
+     ],
+     "desktop": {
+      "url": "https://github.com/nespolidigital/downloads/releases/download/serralheriafacil-v1.0.14/SerralheriaFacil-Computador-Portatil-1.0.14.exe",
+      "tamanho": "82 MB",
+      "notaHtml": "Cómo usarlo: en el teléfono, abre <strong>Ajustes &gt; Copia de seguridad &gt; Hacer copia ahora</strong>, crea una contraseña (mínimo 6 caracteres), lleva el archivo .json a la computadora y abre el programa con la misma contraseña.",
+      "avisoHtml": "Al descargarlo, el navegador puede mostrar un aviso de seguridad: es normal en programas nuevos, todavía sin firma digital. En el panel de descargas, haz clic en la <strong>flechita junto al archivo</strong> y elige <strong>Conservar de todos modos</strong>. Al abrir el programa, haz clic en <strong>Más información → Ejecutar de todos modos</strong>. El programa es de Nespoli Digital, funciona sin internet y tus datos se quedan solo en tu computadora.",
+      "prints": [
+       {
+        "src": "prints/serralheriafacil-pc-es-1.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Pantalla inicial de Herrería Fácil para Windows, pidiendo importar la copia de seguridad del suscriptor",
+        "legenda": "Pantalla inicial: el programa se abre con la copia generada en el teléfono del suscriptor"
+       },
+       {
+        "src": "prints/serralheriafacil-pc-es-2.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Pantalla principal del programa de Windows, la Mesa del Herrero, con el resumen operativo del día",
+        "legenda": "Mesa del Herrero: presupuestos pendientes, producción e inventario de un vistazo"
+       },
+       {
+        "src": "prints/serralheriafacil-pc-es-3.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Lista de obras y fabricación en el programa de Windows, con la etapa y el valor de cada obra",
+        "legenda": "Obras y fabricación, con la etapa y el valor de cada una"
+       },
+       {
+        "src": "prints/serralheriafacil-pc-es-4.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Presupuesto en el programa de Windows, con el detalle de costos, el margen y el precio para el cliente",
+        "legenda": "Presupuestos: costos, margen y precio sugerido para el cliente"
+       },
+       {
+        "src": "prints/serralheriafacil-pc-es-5.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Orden de trabajo en el programa de Windows, con la línea de tiempo de las etapas de la obra",
+        "legenda": "Orden de trabajo: las etapas de la obra, de la medición a la entrega"
+       },
+       {
+        "src": "prints/serralheriafacil-pc-es-6.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Plan de corte en el programa de Windows, con el corte de barras y el aprovechamiento de retazos",
+        "legenda": "Planes de corte: barras y láminas aprovechando los retazos"
+       }
+      ]
+     }
+    }
    }
   },
   {
