@@ -13051,6 +13051,381 @@
       "legenda": "Equipe: o fechamento da semana de cada pessoa"
      }
     ]
+   },
+   "termos": "https://nespolidigital.github.io/privacy/mestredeobraspro-termos.html",
+   "intl": {
+    "en": {
+     "nome": "Foreman Pro: Crew & Job Log",
+     "nomeCurto": "Foreman Pro",
+     "funcao": "Crew & Job Log",
+     "titulo": "Foreman Pro: Crew & Job Log | Free Android app — Nespoli Digital",
+     "metaDescricao": "Daily job log with photos, crew pay, estimates, progress bills and materials. Run the job from your phone — and on your computer with Premium: US$ 14.99/month or US$ 149.99/year.",
+     "privacidade": "https://nespolidigital.github.io/privacy/mestredeobraspro.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/mestredeobraspro-termos.html#en",
+     "icone": "icons-intl/mestredeobraspro-en.webp",
+     "print": {
+      "src": "prints/mestredeobraspro-en-app.webp",
+      "w": 420,
+      "h": 910
+     },
+     "precoPremium": "Premium: US$ 14.99/month or US$ 149.99/year",
+     "intro": [
+      "Run the job, the crew and the money from your phone, even with no signal.",
+      "Foreman Pro helps foremen, small builders and remodelers keep the daily log, pay the crew and bill the client. There is no account to create, and your data stays on your phone."
+     ],
+     "publico": "Foremen, masons and small builders who run the job from a notebook or from memory: forgetting who worked on which job, getting the crew's weekly pay wrong, losing progress photos, not knowing whether the job is making money and taking too long to bill the client for the progress made.",
+     "recursos": [
+      {
+       "t": "Jobs and clients",
+       "d": "address, deadline, person in charge and percent complete for every job."
+      },
+      {
+       "t": "Daily log with photos",
+       "d": "weather, crew on site, work done, issues, materials received and photos with date and time."
+      },
+      {
+       "t": "Attendance and weekly pay",
+       "d": "full day, half day, absent or rained out, overtime at 50%, advances, and the weekly closing with a signature on screen and a PDF receipt."
+      },
+      {
+       "t": "Estimates by phase",
+       "d": "labor and materials per unit, optional overhead & profit, percent complete from the daily log and a PDF for the client."
+      },
+      {
+       "t": "Material calculator",
+       "d": "masonry, concrete, drywall, stucco, screed, tile and paint, with editable quantities and a shopping list you can send."
+      },
+      {
+       "t": "Progress bills and money",
+       "d": "progress bills with status (sent, approved, paid), payments received, expenses, balance and profit for each job."
+      },
+      {
+       "t": "Client reports",
+       "d": "a progress report with photos, ready to send to the client."
+      },
+      {
+       "t": "Your region, your rules",
+       "d": "choose region, language, currency, units and date format in Settings — and Premium subscribers open the same backup in the Windows program."
+      }
+     ],
+     "dores": [
+      {
+       "problema": "Crew attendance kept from memory — who showed up, who missed, who worked half a day because of rain — turns into an argument at almost every weekly closing.",
+       "solucao": "Foreman Pro records attendance by job (full day, half day, absent, rain), overtime at 50%, advances and deductions, and the weekly closing comes out with a signature on screen and a PDF receipt."
+      },
+      {
+       "problema": "Owners who cannot follow the job up close keep asking for progress by phone, and the foreman has nothing organized to show them.",
+       "solucao": "The Foreman Pro progress report with photos shows the work done and the percent complete, ready to send to the client."
+      },
+      {
+       "problema": "Without a daily log, it is impossible to rebuild what was done on a given day when a problem shows up months later, like a leak.",
+       "solucao": "The Foreman Pro daily log records weather, crew on site, work done, issues, materials received and photos with date and time."
+      },
+      {
+       "problema": "Progress bills sent without status tracking leave the foreman not knowing whether they were approved, paid or forgotten by the client.",
+       "solucao": "In Foreman Pro, progress bills have a status (sent, approved and paid) and the finances show payments received, expenses, balance and profit by job."
+      }
+     ],
+     "gratis": [
+      "1 open job (finished jobs don't count)",
+      "2 active crew members",
+      "Daily log, attendance, estimates, calculator, progress bills and PDFs unlocked",
+      "PDFs with the line \"Made with Foreman Pro\"",
+      "If you are already over the limit, you lose nothing; you just can't create new items"
+     ],
+     "premium": [
+      "Unlimited jobs and crew",
+      "Your logo on every PDF, without the \"Made with Foreman Pro\" line",
+      "Finance dashboard for all jobs, with charts and cash flow",
+      "Spreadsheets (CSV)",
+      "Windows computer version",
+      "No ads on screens"
+     ],
+     "faq": [
+      {
+       "q": "Is Foreman Pro free?",
+       "a": "Yes. Foreman Pro is free to download and use on Android. On the free plan, the current limits are: 1 open job (finished jobs don't count); 2 active crew members; daily log, attendance, estimates, calculator, progress bills and PDFs unlocked; PDFs with the line \"Made with Foreman Pro\". If you need more, Premium unlocks the app's full features."
+      },
+      {
+       "q": "What does Foreman Pro Premium unlock?",
+       "a": "Unlimited jobs and crew; your logo on every PDF, without the \"Made with Foreman Pro\" line; finance dashboard for all jobs, with charts and cash flow; spreadsheets (CSV); the Windows computer version; and screens without ads. Premium costs US$ 14.99/month or US$ 149.99/year."
+      },
+      {
+       "q": "Where do I download Foreman Pro?",
+       "a": "On Google Play, for Android phones. Just tap the \"Get it on Google Play\" button on this page and install it — the app is by Nespoli Digital."
+      }
+     ],
+     "printsCelular": [
+      {
+       "src": "prints/mestredeobraspro-en-cel-1.webp",
+       "alt": "Foreman Pro home screen with the jobs of the day"
+      },
+      {
+       "src": "prints/mestredeobraspro-en-cel-2.webp",
+       "alt": "Job summary in Foreman Pro, with progress, payments and balance"
+      },
+      {
+       "src": "prints/mestredeobraspro-en-cel-3.webp",
+       "alt": "Estimate by phase in Foreman Pro, with labor and materials"
+      },
+      {
+       "src": "prints/mestredeobraspro-en-cel-4.webp",
+       "alt": "Daily log in Foreman Pro, with weather, crew and work done"
+      },
+      {
+       "src": "prints/mestredeobraspro-en-cel-5.webp",
+       "alt": "Crew weekly closing in Foreman Pro"
+      },
+      {
+       "src": "prints/mestredeobraspro-en-cel-6.webp",
+       "alt": "Crew attendance by job in Foreman Pro"
+      },
+      {
+       "src": "prints/mestredeobraspro-en-cel-7.webp",
+       "alt": "Material calculator in Foreman Pro"
+      },
+      {
+       "src": "prints/mestredeobraspro-en-cel-8.webp",
+       "alt": "Finances of all jobs in Foreman Pro"
+      }
+     ],
+     "desktop": {
+      "url": "https://github.com/nespolidigital/downloads/releases/download/mestredeobraspro-v1.0.2/MestredeObrasPro-Computador-Portatil-1.0.2.exe",
+      "tamanho": "83 MB",
+      "notaHtml": "How to use it: 1) On your phone, open Foreman Pro and tap <strong>Settings &gt; Backup &gt; Back up now</strong>; create the backup password (at least 6 characters) and keep the .json file. 2) Move the file to your computer (WhatsApp, email or USB cable). 3) Open the Foreman Pro program on your computer, choose the backup file and type the same password. Done: your data shows up on the computer. The program works offline and the data stays on your computer.",
+      "avisoHtml": "When you download it, your browser may show a security warning — that's normal for new programs that don't have a digital signature yet. In the downloads panel, click the <strong>arrow next to the file</strong> and choose <strong>Keep anyway</strong>. When opening the program, click <strong>More info → Run anyway</strong>. The program is from Nespoli Digital, works offline and your data stays only on your computer.",
+      "prints": [
+       {
+        "src": "prints/mestredeobraspro-pc-en-1.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Foreman Pro for Windows start screen, asking for the subscriber's backup import",
+        "legenda": "Start screen: the program opens with the backup generated on the subscriber's phone"
+       },
+       {
+        "src": "prints/mestredeobraspro-pc-en-2.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Foreman Pro for Windows home screen with the summary of all jobs",
+        "legenda": "Home: the summary of everything, on the big screen"
+       },
+       {
+        "src": "prints/mestredeobraspro-pc-en-3.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Job screen in Foreman Pro for Windows, with progress, payments, expenses and balance",
+        "legenda": "Job: progress, payments received, expenses and balance"
+       },
+       {
+        "src": "prints/mestredeobraspro-pc-en-4.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Estimate screen in Foreman Pro for Windows, with phases, labor and materials",
+        "legenda": "Estimate: phases, labor and materials"
+       },
+       {
+        "src": "prints/mestredeobraspro-pc-en-5.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Daily log screen in Foreman Pro for Windows, with weather and crew",
+        "legenda": "Daily log: weather, crew and the day's work"
+       },
+       {
+        "src": "prints/mestredeobraspro-pc-en-6.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Crew screen in Foreman Pro for Windows, with each person's weekly closing",
+        "legenda": "Crew: each person's weekly closing"
+       }
+      ]
+     }
+    },
+    "es": {
+     "nome": "Maestro de Obra Pro: Gestión",
+     "nomeCurto": "Maestro de Obra Pro",
+     "funcao": "Gestión de Obras",
+     "titulo": "Maestro de Obra Pro: Gestión | App Android gratis — Nespoli Digital",
+     "metaDescricao": "Diario de obra con fotos, equipo, presupuestos, certificaciones y materiales. Controla la obra desde el móvil — y en el ordenador con Premium: € 14,99/mes o € 149,99/año. En América Latina, el precio se convierte a la moneda local.",
+     "privacidade": "https://nespolidigital.github.io/privacy/mestredeobraspro.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/mestredeobraspro-termos.html#es",
+     "icone": "icons-intl/mestredeobraspro-es.webp",
+     "print": {
+      "src": "prints/mestredeobraspro-es-app.webp",
+      "w": 420,
+      "h": 910
+     },
+     "precoPremium": "Premium: € 14,99/mes o € 149,99/año. En América Latina, el precio se convierte a la moneda local de cada país (el plan anual es 10 veces el mensual local).",
+     "intro": [
+      "Lleva la obra, el equipo y el dinero desde tu móvil, incluso sin internet.",
+      "Maestro de Obra Pro ayuda a maestros de obra, contratistas y pequeños constructores a registrar cada día, pagar al equipo y cobrar los avances. No hace falta crear una cuenta y tus datos se quedan en tu móvil."
+     ],
+     "publico": "Maestros de obra, albañiles y contratistas que controlan la obra en un cuaderno o de memoria: olvidar quién trabajó en cada obra, equivocarse en el pago semanal del equipo, perder las fotos del avance, no saber si la obra deja ganancia y tardar en cobrar la certificación al cliente.",
+     "recursos": [
+      {
+       "t": "Obras y clientes",
+       "d": "dirección, plazo, responsable y porcentaje de avance de cada obra."
+      },
+      {
+       "t": "Diario de obra con fotos",
+       "d": "clima, equipo presente, trabajos, incidencias, materiales recibidos y fotos con fecha y hora."
+      },
+      {
+       "t": "Asistencia y pago semanal",
+       "d": "día, medio día, falta o parado por lluvia, horas extra al 50%, adelantos, y el cierre de la semana con firma en pantalla y recibo en PDF."
+      },
+      {
+       "t": "Presupuestos por etapas",
+       "d": "mano de obra y material por unidad, gastos generales y beneficio opcionales, avance desde el diario de obra y PDF para el cliente."
+      },
+      {
+       "t": "Calculadora de materiales",
+       "d": "albañilería, hormigón, revoco, solera, piso y pintura, con cantidades editables y lista de compra para enviar."
+      },
+      {
+       "t": "Certificaciones y dinero",
+       "d": "certificaciones de avance con estado (enviada, aprobada y pagada), cobros, gastos, saldo y ganancia por obra."
+      },
+      {
+       "t": "Informes para el cliente",
+       "d": "un informe de avance con fotos, listo para enviar al cliente."
+      },
+      {
+       "t": "Tu región, tus reglas",
+       "d": "elige región, idioma, moneda, medidas y formato de fecha en Ajustes — y los suscriptores Premium abren la misma copia de seguridad en el programa para Windows."
+      }
+     ],
+     "dores": [
+      {
+       "problema": "El control de asistencia del equipo hecho de memoria — quién vino, quién faltó, quién hizo medio día por la lluvia — genera conflicto en casi todos los cierres semanales.",
+       "solucao": "Maestro de Obra Pro registra la asistencia por obra (día, medio día, falta y lluvia), horas extra con recargo del 50%, adelantos y descuentos, y el cierre de la semana sale con firma en pantalla y recibo en PDF."
+      },
+      {
+       "problema": "Los propietarios que no siguen la obra de cerca piden el avance por teléfono, y el maestro de obra no tiene material organizado para responder.",
+       "solucao": "El informe de avance con fotos de Maestro de Obra Pro muestra los trabajos ejecutados y el porcentaje alcanzado, listo para enviar al cliente."
+      },
+      {
+       "problema": "Sin diario de obra, es imposible reconstruir lo que se hizo en un día determinado cuando surge un problema meses después, como una filtración.",
+       "solucao": "El diario de obra de Maestro de Obra Pro registra clima, equipo presente, trabajos, incidencias, materiales recibidos y fotos con fecha y hora."
+      },
+      {
+       "problema": "Las certificaciones enviadas sin control de estado dejan al maestro sin saber si fueron aprobadas, pagadas u olvidadas por el cliente.",
+       "solucao": "En Maestro de Obra Pro, las certificaciones tienen estado (enviada, aprobada y pagada) y las finanzas muestran cobros, gastos, saldo y ganancia por obra."
+      }
+     ],
+     "gratis": [
+      "1 obra abierta (las terminadas no cuentan)",
+      "2 personas activas en el equipo",
+      "Diario de obra, asistencia, presupuestos, calculadora, certificaciones y PDF liberados",
+      "PDF con la línea \"Hecho con Maestro de Obra Pro\"",
+      "Si ya superaste el límite, no pierdes nada; solo no puedes crear elementos nuevos"
+     ],
+     "premium": [
+      "Obras y equipo sin límite",
+      "Tu logotipo en los PDF, sin la línea \"Hecho con Maestro de Obra Pro\"",
+      "Panel financiero de todas las obras, con gráficos y flujo de caja",
+      "Hojas de cálculo (CSV)",
+      "Versión para ordenador (Windows)",
+      "Pantallas sin anuncios"
+     ],
+     "faq": [
+      {
+       "q": "¿Maestro de Obra Pro es gratis?",
+       "a": "Sí. Maestro de Obra Pro es gratis para descargar y usar en Android. En el plan gratis, los límites actuales son: 1 obra abierta (las terminadas no cuentan); 2 personas activas en el equipo; diario de obra, asistencia, presupuestos, calculadora, certificaciones y PDF liberados; PDF con la línea \"Hecho con Maestro de Obra Pro\". Si necesitas más, Premium libera los recursos completos de la app."
+      },
+      {
+       "q": "¿Qué libera el Premium de Maestro de Obra Pro?",
+       "a": "Obras y equipo sin límite; tu logotipo en los PDF, sin la línea \"Hecho con Maestro de Obra Pro\"; panel financiero de todas las obras, con gráficos y flujo de caja; hojas de cálculo (CSV); la versión para ordenador (Windows); y pantallas sin anuncios. Premium cuesta € 14,99/mes o € 149,99/año (en América Latina, el precio se convierte a la moneda local)."
+      },
+      {
+       "q": "¿Dónde descargo Maestro de Obra Pro?",
+       "a": "En Google Play, para teléfonos Android. Solo toca el botón \"Disponible en Google Play\" de esta página e instálala — la app es de Nespoli Digital."
+      }
+     ],
+     "printsCelular": [
+      {
+       "src": "prints/mestredeobraspro-es-cel-1.webp",
+       "alt": "Pantalla inicial de Maestro de Obra Pro con las obras del día"
+      },
+      {
+       "src": "prints/mestredeobraspro-es-cel-2.webp",
+       "alt": "Resumen de la obra en Maestro de Obra Pro, con avance, cobros y saldo"
+      },
+      {
+       "src": "prints/mestredeobraspro-es-cel-3.webp",
+       "alt": "Presupuesto por etapas en Maestro de Obra Pro, con mano de obra y materiales"
+      },
+      {
+       "src": "prints/mestredeobraspro-es-cel-4.webp",
+       "alt": "Diario de obra en Maestro de Obra Pro, con clima, equipo y trabajos"
+      },
+      {
+       "src": "prints/mestredeobraspro-es-cel-5.webp",
+       "alt": "Cierre semanal del equipo en Maestro de Obra Pro"
+      },
+      {
+       "src": "prints/mestredeobraspro-es-cel-6.webp",
+       "alt": "Asistencia del equipo por obra en Maestro de Obra Pro"
+      },
+      {
+       "src": "prints/mestredeobraspro-es-cel-7.webp",
+       "alt": "Calculadora de materiales en Maestro de Obra Pro"
+      },
+      {
+       "src": "prints/mestredeobraspro-es-cel-8.webp",
+       "alt": "Finanzas de todas las obras en Maestro de Obra Pro"
+      }
+     ],
+     "desktop": {
+      "url": "https://github.com/nespolidigital/downloads/releases/download/mestredeobraspro-v1.0.2/MestredeObrasPro-Computador-Portatil-1.0.2.exe",
+      "tamanho": "83 MB",
+      "notaHtml": "Cómo usarlo: 1) En el móvil, abre Maestro de Obra Pro y toca <strong>Ajustes &gt; Copia de seguridad &gt; Hacer copia ahora</strong>; crea la contraseña de la copia (mínimo 6 caracteres) y guarda el archivo .json. 2) Pasa el archivo al ordenador (WhatsApp, correo o cable USB). 3) Abre el programa Maestro de Obra Pro en el ordenador, elige el archivo de copia y escribe la misma contraseña. Listo: tus datos aparecen en el ordenador. El programa funciona sin internet y los datos quedan guardados en tu ordenador.",
+      "avisoHtml": "Al descargarlo, el navegador puede mostrar un aviso de seguridad — es normal en programas nuevos, que aún no tienen firma digital. En el panel de descargas, haz clic en la <strong>flechita junto al archivo</strong> y elige <strong>Conservar de todos modos</strong>. Al abrir el programa, haz clic en <strong>Más información → Ejecutar de todos modos</strong>. El programa es de Nespoli Digital, funciona sin internet y tus datos quedan solo en tu ordenador.",
+      "prints": [
+       {
+        "src": "prints/mestredeobraspro-pc-es-1.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Pantalla inicial de Maestro de Obra Pro para Windows, pidiendo importar la copia de seguridad del suscriptor",
+        "legenda": "Pantalla inicial: el programa abre con la copia de seguridad generada en el móvil del suscriptor"
+       },
+       {
+        "src": "prints/mestredeobraspro-pc-es-2.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Pantalla inicial de Maestro de Obra Pro para Windows con el resumen de todas las obras",
+        "legenda": "Inicio: el resumen de todo, en pantalla grande"
+       },
+       {
+        "src": "prints/mestredeobraspro-pc-es-3.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Pantalla de la obra en Maestro de Obra Pro para Windows, con avance, cobros, gastos y saldo",
+        "legenda": "Obra: avance, cobrado, gastos y saldo"
+       },
+       {
+        "src": "prints/mestredeobraspro-pc-es-4.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Pantalla de presupuesto en Maestro de Obra Pro para Windows, con etapas, mano de obra y materiales",
+        "legenda": "Presupuesto: etapas, mano de obra y material"
+       },
+       {
+        "src": "prints/mestredeobraspro-pc-es-5.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Pantalla del diario de obra en Maestro de Obra Pro para Windows, con clima y equipo",
+        "legenda": "Diario de obra: clima, equipo y trabajos del día"
+       },
+       {
+        "src": "prints/mestredeobraspro-pc-es-6.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Pantalla del equipo en Maestro de Obra Pro para Windows, con el cierre semanal de cada persona",
+        "legenda": "Equipo: el cierre de la semana de cada persona"
+       }
+      ]
+     }
+    }
    }
   },
   {
