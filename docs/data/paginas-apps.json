@@ -18502,6 +18502,7 @@
    "icone": "icons/com.reciclapro.app.webp",
    "play": "https://play.google.com/store/apps/details?id=com.reciclapro.app",
    "privacidade": "https://nespolidigital.github.io/privacy/reciclapro.html",
+   "termos": "https://nespolidigital.github.io/privacy/reciclapro-termos.html",
    "noAppsJson": true,
    "titulo": "Recicla Pro: Gestão | App Android grátis — Nespoli Digital",
    "metaDescricao": "App de gestão para depósitos de recicláveis, ferros-velhos e cooperativas: compras com pesagem, pagamento em dinheiro, Pix ou a prazo com recibo em PDF, vendas…",
@@ -18593,7 +18594,7 @@
    "gancho": "Pesagem registrada na hora: compra, caixa e estoque fechando juntos.",
    "palavras": 446,
    "desktop": {
-    "url": "https://github.com/nespolidigital/downloads/releases/download/reciclapro-v1.0.10/ReciclaPro-Computador-Portatil-1.0.10.exe",
+    "url": "https://github.com/nespolidigital/downloads/releases/download/reciclapro-v1.0.11/ReciclaPro-Computador-Portatil-1.0.11.exe",
     "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
     "avisoFigura": {
      "src": "prints/reciclapro-pc-aviso-download.webp",
@@ -18636,6 +18637,416 @@
       "legenda": "Estoque por material, com valor total e alertas de mínimo"
      }
     ]
+   },
+   "intl": {
+    "en": {
+     "nome": "ScrapEasy: Recycling Manager",
+     "nomeCurto": "ScrapEasy",
+     "funcao": "Recycling Manager",
+     "titulo": "ScrapEasy: Recycling Manager | Free Android app — Nespoli Digital",
+     "metaDescricao": "Purchases with weighing, sales, inventory, bales and cash for scrap yards, recycling centers and buy-back centers. Run the yard from your phone — and on your computer with Premium: US$ 14.99/month or US$ 149.99/year.",
+     "privacidade": "https://nespolidigital.github.io/privacy/reciclapro.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/reciclapro-termos.html#en",
+     "icone": "icons-intl/reciclapro-en.webp",
+     "print": {
+      "src": "prints/reciclapro-en-app.webp",
+      "w": 420,
+      "h": 910
+     },
+     "intro": [
+      "Weigh the material, pay the seller, know your margin. All from your phone.",
+      "ScrapEasy helps scrap yards, recycling centers, buy-back centers and co-ops run purchases, sales and inventory. There is no account to create, and your data stays on your phone."
+     ],
+     "publico": "Scrap yards, recycling centers, buy-back centers and co-ops that still run purchases on notebooks: weighings that never match the cash drawer or the inventory at the end of the month, outdated price lists eating the margin, and advances to sellers with no record.",
+     "recursos": [
+      {
+       "t": "Purchases with weighing",
+       "d": "weighing with tare, containers and moisture or contamination deductions; several weighings added up in one purchase, special prices by supplier and truck weighing with gross, tare and the buyer's weight."
+      },
+      {
+       "t": "Receipts and documents",
+       "d": "purchase receipts and load tickets as PDF, plus 58 mm and 80 mm thermal receipt text, and ready WhatsApp messages for receipts, payments and collections."
+      },
+      {
+       "t": "Sales and inventory",
+       "d": "inventory by material, loose and baled, with QR labels for bales; pickup locations, truck routes, contracts and load goals that show how much is missing to fill the truck."
+      },
+      {
+       "t": "Cash and advances",
+       "d": "cash drawer, supplier advances with a PDF statement of the balance, and accounts payable."
+      },
+      {
+       "t": "Materials and prices",
+       "d": "price history, change alerts and suggested price, with margin by material (Premium)."
+      },
+      {
+       "t": "Co-op mode",
+       "d": "members, daily records and payout split for cooperatives."
+      },
+      {
+       "t": "Reports and backup",
+       "d": "monthly report in PDF compared with the previous month, cash report by period in PDF and spreadsheets (CSV), environmental indicators and break-even point (Premium); password-protected backup — the same backup opens the Windows program."
+      }
+     ],
+     "dores": [
+      {
+       "problema": "Purchases of recyclable materials with weighing, recorded in notebooks, never match the cash drawer or the inventory at the end of the month.",
+       "solucao": "ScrapEasy records purchases with weighing linked to suppliers and sellers, inventory, bales and cash."
+      },
+      {
+       "problema": "Recyclable material prices change constantly, and crews buying with outdated price lists destroy the operation's margin.",
+       "solucao": "ScrapEasy centralizes materials and prices, with margin by material available on the Premium plan."
+      },
+      {
+       "problema": "Advances and cash payments to sellers with no record turn into losses nobody can trace.",
+       "solucao": "In ScrapEasy, advances are recorded by supplier and seller inside the operation's control."
+      },
+      {
+       "problema": "Recycling licenses and contracts expire without follow-up, exposing the operation to fines and shutdowns.",
+       "solucao": "ScrapEasy registers the company's contracts and licenses, with deadline alerts 30, 15 and 7 days ahead, alongside pickup routes, goals and team."
+      }
+     ],
+     "gratis": [
+      "30 purchases and 15 sales per month (deleting one does not give the slot back)",
+      "Unlimited suppliers, buyers and materials",
+      "Weighing with tare, containers and moisture or contamination deductions",
+      "Purchase receipts and load tickets as PDF, plus thermal receipt text (58 mm and 80 mm)",
+      "Inventory by material, loose and baled, with QR labels for bales",
+      "Cash drawer, supplier advances and accounts payable",
+      "Password-protected backup"
+     ],
+     "premium": [
+      "Unlimited purchases and sales",
+      "PDFs with your logo and without the app's name",
+      "Margin by material, environmental indicators and break-even point",
+      "Monthly report in PDF, compared with the previous month",
+      "Cash report by period in PDF and spreadsheets (CSV)",
+      "Price history, change alerts and suggested price",
+      "Advance balance by supplier with a PDF statement",
+      "License and contract deadline alerts (30, 15 and 7 days)"
+     ],
+     "precoPremium": "Premium: US$ 14.99/month or US$ 149.99/year",
+     "faq": [
+      {
+       "q": "Is ScrapEasy free?",
+       "a": "Yes. ScrapEasy is free to download and use on Android. On the free plan, the current limits are: up to 30 purchases and 15 sales per month (deleting one does not give the slot back). If you need more, Premium unlocks the app's full features."
+      },
+      {
+       "q": "What does ScrapEasy Premium unlock?",
+       "a": "Unlimited purchases and sales; PDFs with your logo and without the app's name; margin by material, environmental indicators and break-even point; monthly report in PDF; cash report by period in PDF and spreadsheets (CSV); price history, change alerts and suggested price; advance balance by supplier with a PDF statement; and license and contract deadline alerts. Premium costs US$ 14.99/month or US$ 149.99/year."
+      },
+      {
+       "q": "Where do I download ScrapEasy?",
+       "a": "On Google Play, for Android phones. Just tap the \"Get it on Google Play\" button on this page and install it — the app is by Nespoli Digital."
+      },
+      {
+       "q": "Can I use ScrapEasy on my computer?",
+       "a": "Yes. Premium subscribers can use the Windows program from this page: make a backup in the app and open it on your computer, with the same data."
+      }
+     ],
+     "printsCelular": [
+      {
+       "src": "prints/reciclapro-en-cel-1.webp",
+       "alt": "ScrapEasy home screen with the day's purchases, sales, inventory and cash"
+      },
+      {
+       "src": "prints/reciclapro-en-cel-2.webp",
+       "alt": "Purchases in ScrapEasy, with supplier, materials and weights"
+      },
+      {
+       "src": "prints/reciclapro-en-cel-3.webp",
+       "alt": "Purchase receipt in ScrapEasy"
+      },
+      {
+       "src": "prints/reciclapro-en-cel-4.webp",
+       "alt": "Sales in ScrapEasy"
+      },
+      {
+       "src": "prints/reciclapro-en-cel-5.webp",
+       "alt": "Inventory by material in ScrapEasy, loose and baled"
+      },
+      {
+       "src": "prints/reciclapro-en-cel-6.webp",
+       "alt": "Bales in ScrapEasy, with QR labels"
+      },
+      {
+       "src": "prints/reciclapro-en-cel-7.webp",
+       "alt": "Pickup routes in ScrapEasy"
+      },
+      {
+       "src": "prints/reciclapro-en-cel-8.webp",
+       "alt": "Monthly report in ScrapEasy"
+      }
+     ],
+     "desktop": {
+      "url": "https://github.com/nespolidigital/downloads/releases/download/reciclapro-v1.0.11/ReciclaPro-Computador-Portatil-1.0.11.exe",
+      "tamanho": "82 MB",
+      "notaHtml": "How to use it: on your phone, open <strong>Settings &gt; Backup &gt; Back up now</strong>, create a password (at least 6 characters), take the .json file to your computer and open the program with the same password.",
+      "avisoHtml": "When you download it, your browser may show a security warning — that's normal for new programs that don't have a digital signature yet. In the downloads panel, click the <strong>arrow next to the file</strong> and choose <strong>Keep anyway</strong>. When opening the program, click <strong>More info → Run anyway</strong>. The program is from Nespoli Digital, works offline and your data stays only on your computer.",
+      "prints": [
+       {
+        "src": "prints/reciclapro-pc-en-1.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "ScrapEasy for Windows start screen, asking for the subscriber's backup import",
+        "legenda": "Start screen: the program opens with the backup generated on the subscriber's phone"
+       },
+       {
+        "src": "prints/reciclapro-pc-en-2.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Home screen of the Windows program, with purchases and sales of the day, inventory, cash, amounts payable and receivable and minimum stock alerts",
+        "legenda": "Day summary: purchases, sales, inventory and cash at a glance"
+       },
+       {
+        "src": "prints/reciclapro-pc-en-3.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Purchase list in the Windows program, with supplier, materials, weights, amounts and payment method",
+        "legenda": "Purchases: supplier, materials, weights and amounts"
+       },
+       {
+        "src": "prints/reciclapro-pc-en-4.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Detail of a purchase in the Windows program, with the weighed materials, the total and the PDF receipt, WhatsApp and thermal printing options",
+        "legenda": "Purchase receipt as PDF, on WhatsApp or on the thermal printer"
+       },
+       {
+        "src": "prints/reciclapro-pc-en-5.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Sales list in the Windows program, with buyer, weight, amount and payment status",
+        "legenda": "Sales: buyer, weight, amount and what is still to receive"
+       },
+       {
+        "src": "prints/reciclapro-pc-en-6.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Inventory in the Windows program, with balance by material, inventory value and below-minimum alerts",
+        "legenda": "Inventory by material, with total value and minimum alerts"
+       },
+       {
+        "src": "prints/reciclapro-pc-en-7.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Bales in the Windows program, with QR labels",
+        "legenda": "Bales: pressed material ready to ship, with QR labels"
+       },
+       {
+        "src": "prints/reciclapro-pc-en-8.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Monthly report in the Windows program, compared with the previous month",
+        "legenda": "Monthly report: the month's results compared with the previous one"
+       }
+      ]
+     }
+    },
+    "es": {
+     "nome": "Reciclaje Fácil: Gestión",
+     "nomeCurto": "Reciclaje Fácil",
+     "funcao": "Gestión",
+     "titulo": "Reciclaje Fácil: Gestión | App Android gratis — Nespoli Digital",
+     "metaDescricao": "Compras con pesaje, ventas, stock, fardos y caja para chatarrerías, recicladoras y depósitos. Controla el negocio desde el teléfono — y en la computadora con Premium: € 14,99/mes o € 149,99/año. En América Latina, el precio se convierte a la moneda local.",
+     "privacidade": "https://nespolidigital.github.io/privacy/reciclapro.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/reciclapro-termos.html#es",
+     "icone": "icons-intl/reciclapro-es.webp",
+     "print": {
+      "src": "prints/reciclapro-es-app.webp",
+      "w": 420,
+      "h": 910
+     },
+     "intro": [
+      "Pesa el material, paga al proveedor y conoce tu margen. Todo desde tu teléfono.",
+      "Reciclaje Fácil ayuda a chatarrerías, recicladoras, depósitos y cooperativas a controlar compras, ventas y stock. No hace falta crear una cuenta y tus datos se quedan en tu teléfono."
+     ],
+     "publico": "Chatarrerías, recicladoras, depósitos y cooperativas que todavía controlan las compras en cuadernos: pesajes que no cierran con la caja ni con el stock al final del mes, tablas de precios desactualizadas que destruyen el margen y anticipos a proveedores sin registro.",
+     "recursos": [
+      {
+       "t": "Compras con pesaje",
+       "d": "pesaje con tara, recipientes y descuento por humedad o impurezas; varios pesajes sumados en una sola compra, precios especiales por proveedor y pesaje del camión con bruto, tara y peso del comprador."
+      },
+      {
+       "t": "Recibos y documentos",
+       "d": "recibos de compra y notas de carga en PDF, texto para impresora térmica de 58 y 80 mm y mensajes de WhatsApp listos para recibos, pagos y cobros."
+      },
+      {
+       "t": "Ventas y stock",
+       "d": "stock por material, suelto y prensado, con etiqueta QR para los fardos; puntos de recogida, rutas, contratos y metas de carga que muestran cuánto falta para llenar el camión."
+      },
+      {
+       "t": "Caja y anticipos",
+       "d": "caja del día, anticipos a proveedores con extracto del saldo en PDF y cuentas por pagar."
+      },
+      {
+       "t": "Materiales y precios",
+       "d": "historial de precios, alertas de variación y precio sugerido, con margen por material (Premium)."
+      },
+      {
+       "t": "Modo cooperativa",
+       "d": "socios, registro diario y reparto para cooperativas."
+      },
+      {
+       "t": "Informes y copia de seguridad",
+       "d": "informe del mes en PDF comparado con el mes anterior, informe de caja por período en PDF y hojas de cálculo (CSV), indicadores ambientales y punto de equilibrio (Premium); copia de seguridad con contraseña — la misma copia abre el programa para Windows."
+      }
+     ],
+     "dores": [
+      {
+       "problema": "Las compras de materiales reciclables con pesaje, registradas en cuadernos, no cierran con la caja ni con el stock al final del mes.",
+       "solucao": "Reciclaje Fácil registra compras con pesaje vinculadas a proveedores, stock, fardos y caja."
+      },
+      {
+       "problema": "Los precios de los materiales reciclables cambian constantemente, y los equipos que compran con tablas desactualizadas destruyen el margen de la operación.",
+       "solucao": "Reciclaje Fácil centraliza materiales y precios, con margen por material disponible en el plan Premium."
+      },
+      {
+       "problema": "Los anticipos y pagos a proveedores sin registro se convierten en pérdidas que nadie puede rastrear.",
+       "solucao": "En Reciclaje Fácil, los anticipos quedan registrados por proveedor dentro del control de la operación."
+      },
+      {
+       "problema": "Las licencias y contratos de las recicladoras vencen sin seguimiento, exponiendo la operación a multas y paralizaciones.",
+       "solucao": "Reciclaje Fácil registra los contratos y licencias de la empresa, con avisos de vencimiento 30, 15 y 7 días antes, junto con rutas de recogida, metas y equipo."
+      }
+     ],
+     "gratis": [
+      "30 compras y 15 ventas al mes (eliminar una no devuelve el cupo)",
+      "Proveedores, compradores y materiales sin límite",
+      "Pesaje con tara, recipientes y descuento por humedad o impurezas",
+      "Recibos de compra y notas de carga en PDF, y texto para impresora térmica de 58 y 80 mm",
+      "Stock por material, suelto y prensado, con etiqueta QR",
+      "Caja del día, anticipos y cuentas por pagar",
+      "Copia de seguridad con contraseña"
+     ],
+     "premium": [
+      "Compras y ventas sin límite",
+      "PDF con tu logotipo y sin el nombre de la app",
+      "Margen por material, indicadores ambientales y punto de equilibrio",
+      "Informe del mes en PDF, comparado con el mes anterior",
+      "Informe de caja por período en PDF y hojas de cálculo (CSV)",
+      "Historial de precios, alertas de variación y precio sugerido",
+      "Saldo de anticipos por proveedor con extracto en PDF",
+      "Avisos de vencimiento de licencias y contratos (30, 15 y 7 días)"
+     ],
+     "precoPremium": "Premium: € 14,99/mes o € 149,99/año. En América Latina, el precio se convierte a la moneda local de cada país (el plan anual es 10 veces el mensual local).",
+     "faq": [
+      {
+       "q": "¿Reciclaje Fácil es gratis?",
+       "a": "Sí. Reciclaje Fácil es gratis para descargar y usar en Android. En el plan gratis, los límites actuales son: hasta 30 compras y 15 ventas al mes (eliminar una no devuelve el cupo). Si necesitas más, el Premium libera los recursos completos de la app."
+      },
+      {
+       "q": "¿Qué libera el Premium de Reciclaje Fácil?",
+       "a": "Compras y ventas sin límite; PDF con tu logotipo y sin el nombre de la app; margen por material, indicadores ambientales y punto de equilibrio; informe del mes en PDF; informe de caja por período en PDF y hojas de cálculo (CSV); historial de precios, alertas de variación y precio sugerido; saldo de anticipos por proveedor con extracto en PDF; y avisos de vencimiento de licencias y contratos. El Premium cuesta € 14,99/mes o € 149,99/año (en América Latina, el precio se convierte a la moneda local)."
+      },
+      {
+       "q": "¿Dónde descargo Reciclaje Fácil?",
+       "a": "En Google Play, para teléfonos Android. Solo toca el botón \"Descargar en Google Play\" de esta página e instálala — la app es de Nespoli Digital."
+      },
+      {
+       "q": "¿Puedo usar Reciclaje Fácil en la computadora?",
+       "a": "Sí. Los suscriptores Premium pueden usar el programa para Windows desde esta página: haz una copia de seguridad en la app y ábrela en la computadora, con los mismos datos."
+      }
+     ],
+     "printsCelular": [
+      {
+       "src": "prints/reciclapro-es-cel-1.webp",
+       "alt": "Pantalla inicial de Reciclaje Fácil con las compras, ventas, stock y caja del día"
+      },
+      {
+       "src": "prints/reciclapro-es-cel-2.webp",
+       "alt": "Compras en Reciclaje Fácil, con proveedor, materiales y pesos"
+      },
+      {
+       "src": "prints/reciclapro-es-cel-3.webp",
+       "alt": "Recibo de compra en Reciclaje Fácil"
+      },
+      {
+       "src": "prints/reciclapro-es-cel-4.webp",
+       "alt": "Ventas en Reciclaje Fácil"
+      },
+      {
+       "src": "prints/reciclapro-es-cel-5.webp",
+       "alt": "Stock por material en Reciclaje Fácil, suelto y prensado"
+      },
+      {
+       "src": "prints/reciclapro-es-cel-6.webp",
+       "alt": "Fardos en Reciclaje Fácil, con etiqueta QR"
+      },
+      {
+       "src": "prints/reciclapro-es-cel-7.webp",
+       "alt": "Rutas de recogida en Reciclaje Fácil"
+      },
+      {
+       "src": "prints/reciclapro-es-cel-8.webp",
+       "alt": "Informe del mes en Reciclaje Fácil"
+      }
+     ],
+     "desktop": {
+      "url": "https://github.com/nespolidigital/downloads/releases/download/reciclapro-v1.0.11/ReciclaPro-Computador-Portatil-1.0.11.exe",
+      "tamanho": "82 MB",
+      "notaHtml": "Cómo usarlo: en el teléfono, abre <strong>Ajustes &gt; Copia de seguridad &gt; Hacer copia ahora</strong>, crea una contraseña (mínimo 6 caracteres), lleva el archivo .json a la computadora y abre el programa con la misma contraseña.",
+      "avisoHtml": "Al descargar, el navegador puede mostrar un aviso de seguridad — es normal en programas nuevos, todavía sin firma digital. En el panel de descargas, haz clic en la <strong>flechita junto al archivo</strong> y elige <strong>Conservar de todos modos</strong>. Al abrir el programa, haz clic en <strong>Más información → Ejecutar de todos modos</strong>. El programa es de Nespoli Digital, funciona sin internet y tus datos quedan solo en tu computadora.",
+      "prints": [
+       {
+        "src": "prints/reciclapro-pc-es-1.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Pantalla inicial de Reciclaje Fácil para Windows, pidiendo importar la copia de seguridad del suscriptor",
+        "legenda": "Pantalla inicial: el programa se abre con la copia generada en el teléfono del suscriptor"
+       },
+       {
+        "src": "prints/reciclapro-pc-es-2.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Pantalla principal del programa para computadora, con compras y ventas de hoy, stock, caja, valores por pagar y por cobrar y alertas de stock mínimo",
+        "legenda": "Resumen del día: compras, ventas, stock y caja de un vistazo"
+       },
+       {
+        "src": "prints/reciclapro-pc-es-3.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Lista de compras en el programa para computadora, con proveedor, materiales, pesos, valores y forma de pago",
+        "legenda": "Compras: proveedor, materiales, pesos y valores"
+       },
+       {
+        "src": "prints/reciclapro-pc-es-4.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Detalle de una compra en el programa para computadora, con los materiales pesados, el total y las opciones de recibo en PDF, WhatsApp e impresión térmica",
+        "legenda": "Recibo de la compra en PDF, por WhatsApp o en la impresora térmica"
+       },
+       {
+        "src": "prints/reciclapro-pc-es-5.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Lista de ventas en el programa para computadora, con comprador, peso, valor y situación del cobro",
+        "legenda": "Ventas: comprador, peso, valor y lo que falta cobrar"
+       },
+       {
+        "src": "prints/reciclapro-pc-es-6.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Stock en el programa para computadora, con saldo en kilos por material, valor del stock y alertas de material por debajo del mínimo",
+        "legenda": "Stock por material, con valor total y alertas de mínimo"
+       },
+       {
+        "src": "prints/reciclapro-pc-es-7.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Fardos en el programa para computadora, con etiqueta QR",
+        "legenda": "Fardos: material prensado listo para enviar, con etiqueta QR"
+       },
+       {
+        "src": "prints/reciclapro-pc-es-8.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Informe del mes en el programa para computadora, comparado con el mes anterior",
+        "legenda": "Informe del mes: los resultados del mes comparados con el anterior"
+       }
+      ]
+     }
+    }
    }
   },
   {
