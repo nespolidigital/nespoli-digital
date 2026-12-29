@@ -11696,7 +11696,7 @@
    "gancho": "Foto do problema já é meio orçamento. Não deixe ela se perder no WhatsApp.",
    "palavras": 483,
    "desktop": {
-    "url": "https://github.com/nespolidigital/downloads/releases/download/maridodealuguel-v1.0.11/MaridodeAluguel-Computador-Portatil-1.0.11.exe",
+    "url": "https://github.com/nespolidigital/downloads/releases/download/maridodealuguel-v1.0.12/MaridodeAluguel-Computador-Portatil-1.0.12.exe",
     "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
     "avisoFigura": {
      "src": "prints/maridodealuguel-pc-aviso-download.webp",
@@ -11739,6 +11739,414 @@
       "legenda": "Catálogo de serviços: preço, tempo e materiais de cada um"
      }
     ]
+   },
+   "intl": {
+    "en": {
+     "nome": "HandyEasy: Handyman Manager",
+     "nomeCurto": "HandyEasy",
+     "funcao": "Handyman Manager",
+     "titulo": "HandyEasy: Handyman Manager | Free Android app — Nespoli Digital",
+     "metaDescricao": "Quotes, jobs, schedule, payments and PDF receipts for handyman businesses. Clients, jobs and money on your phone — and on your computer with Premium: US$ 14.99/month or US$ 149.99/year.",
+     "privacidade": "https://nespolidigital.github.io/privacy/maridodealuguel.html#en",
+     "icone": "icons-intl/maridodealuguel-en.webp",
+     "print": {
+      "src": "prints/maridodealuguel-en-app.webp",
+      "w": 420,
+      "h": 910
+     },
+     "intro": [
+      "Quote the job, book the visit, get paid. All from your phone.",
+      "HandyEasy helps solo handymen and small repair crews keep clients, jobs and money in one place. There is no account to create, and your data stays on your phone."
+     ],
+     "publico": "Solo handymen and small repair crews who run the business on notebooks and messaging apps: photo requests lost among chats, visits agreed only verbally, time on each job never measured and no way to tell the real hourly rate at the end of the month.",
+     "recursos": [
+      {
+       "t": "Clients and jobs",
+       "d": "clients and addresses, jobs with photos before and after, materials, tools, helpers, partners and waitlist."
+      },
+      {
+       "t": "Quotes and documents",
+       "d": "unlimited quotes, priced by the job or by billed hours, with minimum time and travel fee; PDF quotes, receipts, warranty certificates and maintenance plan agreements."
+      },
+      {
+       "t": "Schedule",
+       "d": "job schedule with timer, checklist and client signature on completion, and free time slots ready to send to the client."
+      },
+      {
+       "t": "Payments",
+       "d": "payments and balances per job, with ready messages to confirm visits, say you are on your way and follow up on payments."
+      },
+      {
+       "t": "Monthly maintenance plans",
+       "d": "monthly plans for recurring clients, with scheduled visits and a ready-made message for each visit (Premium)."
+      },
+      {
+       "t": "Daily kit and favorite services",
+       "d": "the daily kit with the tools and materials for the jobs of the day, and favorite services to build a quote in a few taps."
+      },
+      {
+       "t": "Reports and backup",
+       "d": "financial reports, CSV export and a monthly PDF report with your real hourly rate (Premium); password-protected backup — the same backup opens the Windows program."
+      }
+     ],
+     "dores": [
+      {
+       "problema": "Repair clients usually send a photo of the problem on WhatsApp, but the request gets lost among the chats and the job goes to a competitor.",
+       "solucao": "In HandyEasy, photo requests become organized jobs, with client, address and schedule in one place."
+      },
+      {
+       "problema": "Handymen do several jobs a day and, without measuring the time of each one, cannot tell whether the price charged covers travel and the hours worked.",
+       "solucao": "HandyEasy's job schedule has a timer, recording the time of each job together with the payment."
+      },
+      {
+       "problema": "Clients who call every month for recurring maintenance are often treated as one-off jobs, renegotiated at every visit.",
+       "solucao": "HandyEasy's monthly maintenance plans organize recurring clients and their visits in a monthly plan format."
+      },
+      {
+       "problema": "Repairs without a documented warranty lead to unfair charges when another part breaks months after the visit.",
+       "solucao": "HandyEasy issues PDF documents — quote, receipt, warranty and agreement — delimiting what was done in each job."
+      }
+     ],
+     "gratis": [
+      "12 new jobs per month (deleting a job does not give the slot back)",
+      "20 clients",
+      "1 monthly maintenance plan",
+      "5 photos per job and 4 per address",
+      "Unlimited quotes",
+      "PDF quotes, receipts, warranty certificates and maintenance plan agreements",
+      "Materials, tools, helpers, partners and waitlist",
+      "Password-protected backup"
+     ],
+     "premium": [
+      "Unlimited jobs, clients and monthly plans",
+      "Up to 30 before and after photos per job",
+      "PDFs with your logo and without the app's name",
+      "Financial reports and spreadsheet export (CSV)",
+      "Monthly PDF report with your real hourly rate",
+      "Scheduled maintenance plan visits with a ready-made message",
+      "Favorite services, so you can build a quote in a few taps"
+     ],
+     "precoPremium": "Premium: US$ 14.99/month or US$ 149.99/year",
+     "faq": [
+      {
+       "q": "Is HandyEasy free?",
+       "a": "Yes. HandyEasy is free to download and use on Android. On the free plan, the current limits are: up to 12 new jobs per month (deleting a job does not give the slot back); up to 20 clients; 1 monthly maintenance plan; up to 5 photos per job and 4 per address. If you need more, Premium unlocks the app's full features."
+      },
+      {
+       "q": "What does HandyEasy Premium unlock?",
+       "a": "Unlimited jobs, clients and monthly plans; up to 30 before and after photos per job; PDFs with your logo and without the app's name; financial reports and spreadsheet export (CSV); monthly PDF report with your real hourly rate; scheduled maintenance plan visits with a ready-made message; and favorite services to build a quote in a few taps. Premium costs US$ 14.99/month or US$ 149.99/year."
+      },
+      {
+       "q": "Where do I download HandyEasy?",
+       "a": "On Google Play, for Android phones. Just tap the \"Get it on Google Play\" button on this page and install it — the app is by Nespoli Digital."
+      },
+      {
+       "q": "Can I use HandyEasy on my computer?",
+       "a": "Yes. Premium subscribers can use the Windows program from this page: make a backup in the app and open it on your computer, with the same data."
+      }
+     ],
+     "printsCelular": [
+      {
+       "src": "prints/maridodealuguel-en-cel-1.webp",
+       "alt": "HandyEasy home screen with the jobs of the day"
+      },
+      {
+       "src": "prints/maridodealuguel-en-cel-2.webp",
+       "alt": "Schedule in HandyEasy, with the booked visits"
+      },
+      {
+       "src": "prints/maridodealuguel-en-cel-3.webp",
+       "alt": "Quote in HandyEasy, with services, materials and total"
+      },
+      {
+       "src": "prints/maridodealuguel-en-cel-4.webp",
+       "alt": "Job in HandyEasy, with photos, checklist and signature"
+      },
+      {
+       "src": "prints/maridodealuguel-en-cel-5.webp",
+       "alt": "Payments in HandyEasy"
+      },
+      {
+       "src": "prints/maridodealuguel-en-cel-6.webp",
+       "alt": "Monthly maintenance plans in HandyEasy"
+      },
+      {
+       "src": "prints/maridodealuguel-en-cel-7.webp",
+       "alt": "Reports in HandyEasy"
+      },
+      {
+       "src": "prints/maridodealuguel-en-cel-8.webp",
+       "alt": "Daily kit in HandyEasy, with the tools and materials for the day"
+      }
+     ],
+     "desktop": {
+      "url": "https://github.com/nespolidigital/downloads/releases/download/maridodealuguel-v1.0.12/MaridodeAluguel-Computador-Portatil-1.0.12.exe",
+      "tamanho": "82 MB",
+      "notaHtml": "How to use it: on your phone, open <strong>Settings &gt; Backup &gt; Back up now</strong>, create a password (at least 6 characters), take the .json file to your computer and open the program with the same password.",
+      "avisoHtml": "When you download it, your browser may show a security warning — that's normal for new programs that don't have a digital signature yet. In the downloads panel, click the <strong>arrow next to the file</strong> and choose <strong>Keep anyway</strong>. When opening the program, click <strong>More info → Run anyway</strong>. The program is from Nespoli Digital, works offline and your data stays only on your computer.",
+      "prints": [
+       {
+        "src": "prints/maridodealuguel-pc-en-1.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "HandyEasy for Windows start screen, asking for the subscriber's backup import",
+        "legenda": "Start screen: the program opens with the backup generated on the subscriber's phone"
+       },
+       {
+        "src": "prints/maridodealuguel-pc-en-2.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Home screen of the Windows program, with the day summary: visits, amounts to receive, monthly revenue and goal",
+        "legenda": "Day summary: visits, amounts to receive, revenue and monthly goal"
+       },
+       {
+        "src": "prints/maridodealuguel-pc-en-3.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Schedule in the Windows program, with the visits of the day and the route button",
+        "legenda": "Schedule: the visits of the day in order"
+       },
+       {
+        "src": "prints/maridodealuguel-pc-en-4.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Quote in the Windows program, with status, amounts and margin",
+        "legenda": "Quotes: status, amounts and real margin"
+       },
+       {
+        "src": "prints/maridodealuguel-pc-en-5.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Job in the Windows program, with photos and the completion checklist",
+        "legenda": "Jobs: photos, checklist and client signature"
+       },
+       {
+        "src": "prints/maridodealuguel-pc-en-6.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Payments in the Windows program, with what came in and what is still due",
+        "legenda": "Payments: received and outstanding amounts per job"
+       },
+       {
+        "src": "prints/maridodealuguel-pc-en-7.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Monthly maintenance plans in the Windows program",
+        "legenda": "Monthly plans: scheduled visits for each recurring client"
+       },
+       {
+        "src": "prints/maridodealuguel-pc-en-8.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Reports in the Windows program, with revenue and the real hourly rate",
+        "legenda": "Reports: revenue, costs and your real hourly rate"
+       }
+      ]
+     }
+    },
+    "es": {
+     "nome": "Manitas Fácil: Gestión y Citas",
+     "nomeCurto": "Manitas Fácil",
+     "funcao": "Gestión y Citas",
+     "titulo": "Manitas Fácil: Gestión y Citas | App Android gratis — Nespoli Digital",
+     "metaDescricao": "Presupuestos, visitas, agenda y cobros para manitas y técnicos de reparación. Clientes, trabajos y dinero en el teléfono — y en la computadora con Premium: € 14,99/mes o € 149,99/año. En América Latina, el precio se convierte a la moneda local.",
+     "privacidade": "https://nespolidigital.github.io/privacy/maridodealuguel.html#es",
+     "icone": "icons-intl/maridodealuguel-es.webp",
+     "print": {
+      "src": "prints/maridodealuguel-es-app.webp",
+      "w": 420,
+      "h": 910
+     },
+     "intro": [
+      "Haz el presupuesto, agenda la visita y cobra. Todo desde tu teléfono.",
+      "Manitas Fácil ayuda a profesionales de pequeñas reparaciones a tener clientes, trabajos y dinero en un solo lugar. No hace falta crear una cuenta y tus datos se quedan en tu teléfono."
+     ],
+     "publico": "Manitas y pequeños equipos de reparación que controlan todo en cuadernos y mensajes: pedidos por foto perdidos entre las conversaciones, visitas acordadas solo de palabra, tiempo de cada trabajo sin medir y sin saber el valor real de la hora al cerrar el mes.",
+     "recursos": [
+      {
+       "t": "Clientes y trabajos",
+       "d": "clientes y direcciones, trabajos con fotos de antes y después, materiales, herramientas, ayudantes, aliados y lista de espera."
+      },
+      {
+       "t": "Presupuestos y documentos",
+       "d": "presupuestos sin límite, por servicio o por hora, con tiempo mínimo y traslado; presupuestos, recibos, garantías y contratos de plan mensual en PDF."
+      },
+      {
+       "t": "Agenda",
+       "d": "agenda de trabajos con cronómetro, lista de entrega y firma del cliente, y horarios libres listos para enviar al cliente."
+      },
+      {
+       "t": "Cobros",
+       "d": "pagos y saldos por trabajo, con mensajes listos para confirmar la visita, avisar que vas en camino y cobrar."
+      },
+      {
+       "t": "Planes mensuales de mantenimiento",
+       "d": "planes mensuales para clientes recurrentes, con visitas programadas y un mensaje listo para cada visita (Premium)."
+      },
+      {
+       "t": "Kit del día y servicios frecuentes",
+       "d": "el kit del día con las herramientas y los materiales de cada trabajo, y servicios frecuentes para armar el presupuesto en pocos toques."
+      },
+      {
+       "t": "Informes y copia de seguridad",
+       "d": "informes financieros, exportación CSV e informe mensual en PDF con tu valor real por hora (Premium); copia de seguridad con contraseña — la misma copia abre el programa de Windows."
+      }
+     ],
+     "dores": [
+      {
+       "problema": "Los clientes de los profesionales de reparaciones suelen enviar la foto del problema por WhatsApp, pero el pedido se pierde entre las conversaciones y el trabajo se lo lleva un competidor.",
+       "solucao": "En Manitas Fácil, los pedidos por foto se convierten en trabajos organizados, con cliente, dirección y agenda en un solo lugar."
+      },
+      {
+       "problema": "Quien vive de pequeñas reparaciones hace varios trabajos por día y, sin medir el tiempo de cada uno, no sabe si el precio cobrado cubre el traslado y las horas trabajadas.",
+       "solucao": "La agenda de trabajos de Manitas Fácil tiene cronómetro, registrando el tiempo de cada servicio junto con el cobro."
+      },
+      {
+       "problema": "Los clientes que llaman todos los meses para mantenimientos recurrentes suelen tratarse como trabajos sueltos, renegociados en cada visita.",
+       "solucao": "Los planes mensuales de mantenimiento de Manitas Fácil organizan a los clientes recurrentes y sus visitas en formato de mensualidad."
+      },
+      {
+       "problema": "Las reparaciones sin garantía documentada generan cobros indebidos cuando otro componente falla meses después de la visita.",
+       "solucao": "Manitas Fácil emite documentos en PDF de presupuesto, recibo, garantía y contrato, delimitando lo que se hizo en cada trabajo."
+      }
+     ],
+     "gratis": [
+      "12 trabajos nuevos al mes (eliminar un trabajo no devuelve el cupo)",
+      "20 clientes",
+      "1 plan mensual de mantenimiento",
+      "5 fotos por trabajo y 4 por dirección",
+      "Presupuestos sin límite",
+      "Presupuestos, recibos, garantías y contratos de plan mensual en PDF",
+      "Materiales, herramientas, ayudantes, aliados y lista de espera",
+      "Copia de seguridad con contraseña"
+     ],
+     "premium": [
+      "Trabajos, clientes y planes mensuales sin límite",
+      "Hasta 30 fotos de antes y después por trabajo",
+      "PDF con tu logotipo y sin el nombre de la app",
+      "Informes financieros y exportación a hoja de cálculo (CSV)",
+      "Informe mensual en PDF con tu valor real por hora",
+      "Visitas de mantenimiento programadas, con mensaje listo",
+      "Servicios frecuentes para armar el presupuesto en pocos toques"
+     ],
+     "precoPremium": "Premium: € 14,99/mes o € 149,99/año. En América Latina, el precio se convierte a la moneda local de cada país (el plan anual es 10 veces el mensual local).",
+     "faq": [
+      {
+       "q": "¿Manitas Fácil es gratis?",
+       "a": "Sí. Manitas Fácil es gratis para descargar y usar en Android. En el plan gratis, los límites actuales son: hasta 12 trabajos nuevos al mes (eliminar un trabajo no devuelve el cupo); hasta 20 clientes; 1 plan mensual de mantenimiento; hasta 5 fotos por trabajo y 4 por dirección. Si necesitas más, el Premium libera los recursos completos de la app."
+      },
+      {
+       "q": "¿Qué libera el Premium de Manitas Fácil?",
+       "a": "Trabajos, clientes y planes mensuales sin límite; hasta 30 fotos de antes y después por trabajo; PDF con tu logotipo y sin el nombre de la app; informes financieros y exportación a hoja de cálculo (CSV); informe mensual en PDF con tu valor real por hora; visitas de mantenimiento programadas, con mensaje listo; y servicios frecuentes para armar el presupuesto en pocos toques. El Premium cuesta € 14,99/mes o € 149,99/año (en América Latina, el precio se convierte a la moneda local)."
+      },
+      {
+       "q": "¿Dónde descargo Manitas Fácil?",
+       "a": "En Google Play, para teléfonos Android. Solo toca el botón \"Descargar en Google Play\" de esta página e instálala: la app es de Nespoli Digital."
+      },
+      {
+       "q": "¿Puedo usar Manitas Fácil en la computadora?",
+       "a": "Sí. Los suscriptores Premium pueden usar el programa para Windows de esta página: haz una copia de seguridad en la app y ábrela en la computadora, con los mismos datos."
+      }
+     ],
+     "printsCelular": [
+      {
+       "src": "prints/maridodealuguel-es-cel-1.webp",
+       "alt": "Pantalla principal de Manitas Fácil con los trabajos del día"
+      },
+      {
+       "src": "prints/maridodealuguel-es-cel-2.webp",
+       "alt": "Agenda de Manitas Fácil, con las visitas programadas"
+      },
+      {
+       "src": "prints/maridodealuguel-es-cel-3.webp",
+       "alt": "Presupuesto en Manitas Fácil, con servicios, materiales y total"
+      },
+      {
+       "src": "prints/maridodealuguel-es-cel-4.webp",
+       "alt": "Trabajo en Manitas Fácil, con fotos, lista de entrega y firma"
+      },
+      {
+       "src": "prints/maridodealuguel-es-cel-5.webp",
+       "alt": "Cobros en Manitas Fácil"
+      },
+      {
+       "src": "prints/maridodealuguel-es-cel-6.webp",
+       "alt": "Planes mensuales de mantenimiento en Manitas Fácil"
+      },
+      {
+       "src": "prints/maridodealuguel-es-cel-7.webp",
+       "alt": "Informes en Manitas Fácil"
+      },
+      {
+       "src": "prints/maridodealuguel-es-cel-8.webp",
+       "alt": "Kit del día en Manitas Fácil, con las herramientas y los materiales del día"
+      }
+     ],
+     "desktop": {
+      "url": "https://github.com/nespolidigital/downloads/releases/download/maridodealuguel-v1.0.12/MaridodeAluguel-Computador-Portatil-1.0.12.exe",
+      "tamanho": "82 MB",
+      "notaHtml": "Cómo usarlo: en el teléfono, abre <strong>Ajustes &gt; Copia de seguridad &gt; Hacer copia ahora</strong>, crea una contraseña (mínimo 6 caracteres), lleva el archivo .json a la computadora y abre el programa con la misma contraseña.",
+      "avisoHtml": "Al descargarlo, el navegador puede mostrar un aviso de seguridad: es normal en programas nuevos, todavía sin firma digital. En el panel de descargas, haz clic en la <strong>flechita junto al archivo</strong> y elige <strong>Conservar de todos modos</strong>. Al abrir el programa, haz clic en <strong>Más información → Ejecutar de todos modos</strong>. El programa es de Nespoli Digital, funciona sin internet y tus datos se quedan solo en tu computadora.",
+      "prints": [
+       {
+        "src": "prints/maridodealuguel-pc-es-1.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Pantalla inicial de Manitas Fácil para Windows, pidiendo importar la copia de seguridad del suscriptor",
+        "legenda": "Pantalla inicial: el programa se abre con la copia generada en el teléfono del suscriptor"
+       },
+       {
+        "src": "prints/maridodealuguel-pc-es-2.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Pantalla principal del programa de Windows, con el resumen del día: visitas, valores a cobrar, facturación del mes y meta mensual",
+        "legenda": "Resumen del día: visitas, a cobrar, facturación y meta del mes"
+       },
+       {
+        "src": "prints/maridodealuguel-pc-es-3.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Agenda en el programa de Windows, con las visitas del día y el botón de ruta",
+        "legenda": "Agenda: las visitas del día en orden"
+       },
+       {
+        "src": "prints/maridodealuguel-pc-es-4.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Presupuesto en el programa de Windows, con estado, valores y margen",
+        "legenda": "Presupuestos: estado, valores y margen real"
+       },
+       {
+        "src": "prints/maridodealuguel-pc-es-5.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Trabajo en el programa de Windows, con fotos y la lista de entrega",
+        "legenda": "Trabajos: fotos, lista de entrega y firma del cliente"
+       },
+       {
+        "src": "prints/maridodealuguel-pc-es-6.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Cobros en el programa de Windows, con lo cobrado y lo que falta cobrar",
+        "legenda": "Cobros: valores cobrados y pendientes por trabajo"
+       },
+       {
+        "src": "prints/maridodealuguel-pc-es-7.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Planes mensuales de mantenimiento en el programa de Windows",
+        "legenda": "Planes mensuales: visitas programadas de cada cliente recurrente"
+       },
+       {
+        "src": "prints/maridodealuguel-pc-es-8.webp",
+        "w": 1280,
+        "h": 860,
+        "alt": "Informes en el programa de Windows, con la facturación y el valor real por hora",
+        "legenda": "Informes: ingresos, costos y tu valor real por hora"
+       }
+      ]
+     }
+    }
    }
   },
   {
