@@ -12092,6 +12092,106 @@
       "legenda": "Plano de corte das chapas, direto no computador"
      }
     ]
+   },
+   "intl": {
+    "en": {
+     "nome": "WoodEasy: Cabinet Shop Manager",
+     "nomeCurto": "WoodEasy",
+     "funcao": "Cabinet Shop Manager",
+     "titulo": "WoodEasy: Cabinet Shop Manager | Free Android app — Nespoli Digital",
+     "metaDescricao": "Quotes, cut plans, jobs, payments and inventory for cabinet and furniture shops, even offline. Also on your computer with Premium: US$ 14.99/month or US$ 149.99/year.",
+     "privacidade": "https://nespolidigital.github.io/privacy/marcenariafacil.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/marcenariafacil-termos.html#en",
+     "icone": "icons-intl/marcenariafacil-en.webp",
+     "intro": [
+      "Measure, quote, cut, build and get paid, all from your phone, even with no signal in the shop.",
+      "WoodEasy keeps clients, jobs, measurements, quotes, cut plans and money in one place. There is no account to create, and your data stays on your phone."
+     ],
+     "publico": "Cabinetmakers, custom furniture makers and small woodworking shops.",
+     "recursos": [
+      {
+       "t": "Quotes",
+       "d": "price by room with materials, labor and markup, plus discount, deposit and installments, in a PDF ready to send."
+      },
+      {
+       "t": "Cut plans",
+       "d": "parts in inches and fractions laid out on 4x8 sheets, with kerf, trim, grain and a step-by-step cut sequence."
+      },
+      {
+       "t": "Jobs",
+       "d": "stages, room measurements, photos you can mark up and a shopping list for each job."
+      },
+      {
+       "t": "Money",
+       "d": "payments, expenses, installments with due dates and the result of each job."
+      },
+      {
+       "t": "Inventory",
+       "d": "sheets, hardware, edge banding and offcuts you can still use."
+      },
+      {
+       "t": "Client updates",
+       "d": "quote, approved, production started, piece ready, installation and delivery, with the WhatsApp message ready to send (Premium)."
+      },
+      {
+       "t": "Part labels",
+       "d": "one PDF label per part with size, room, grain and edge banding (Premium)."
+      },
+      {
+       "t": "Your region, your rules",
+       "d": "choose region, language, currency, units and date format in Settings."
+      }
+     ]
+    },
+    "es": {
+     "nome": "Carpintería Fácil: Gestión",
+     "nomeCurto": "Carpintería Fácil",
+     "funcao": "Gestión",
+     "titulo": "Carpintería Fácil: Gestión | App Android gratis — Nespoli Digital",
+     "metaDescricao": "Presupuestos, plan de corte, obras, cobros y stock para carpinterías, incluso sin internet. También en tu computadora con Premium: € 14,99/mes o € 149,99/año.",
+     "privacidade": "https://nespolidigital.github.io/privacy/marcenariafacil.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/marcenariafacil-termos.html#es",
+     "icone": "icons-intl/marcenariafacil-es.webp",
+     "intro": [
+      "Mide, presupuesta, corta, fabrica y cobra desde tu celular, incluso sin internet en el taller.",
+      "Carpintería Fácil reúne clientes, obras, mediciones, presupuestos, planes de corte y dinero en un solo lugar. No hace falta crear una cuenta y tus datos se quedan en tu celular."
+     ],
+     "publico": "Carpinteros, mueblistas y talleres de muebles a medida.",
+     "recursos": [
+      {
+       "t": "Presupuestos",
+       "d": "por ambiente, con materiales, mano de obra y margen, descuento, anticipo y cuotas, en un PDF listo para enviar."
+      },
+      {
+       "t": "Plan de corte",
+       "d": "acomoda las piezas en los tableros, con sierra, refilado, sentido de la veta y secuencia de cortes."
+      },
+      {
+       "t": "Obras",
+       "d": "etapas, mediciones de cada ambiente, fotos con anotaciones y lista de compras de cada obra."
+      },
+      {
+       "t": "Dinero",
+       "d": "cobros, gastos, cuotas con vencimiento y el resultado de cada obra."
+      },
+      {
+       "t": "Stock",
+       "d": "tableros, herrajes, cubrecantos y retazos que todavía sirven."
+      },
+      {
+       "t": "Avisos al cliente",
+       "d": "presupuesto, aprobado, fabricación iniciada, mueble listo, instalación y entrega, con el mensaje de WhatsApp listo (Premium)."
+      },
+      {
+       "t": "Etiquetas de piezas",
+       "d": "una etiqueta en PDF por pieza, con medida, ambiente, veta y cubrecantos (Premium)."
+      },
+      {
+       "t": "Con la moneda de tu país",
+       "d": "elige región, idioma, moneda, medidas y formato de fecha en Ajustes."
+      }
+     ]
+    }
    }
   },
   {
