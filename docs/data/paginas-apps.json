@@ -11369,9 +11369,9 @@
    "privacidade": "https://nespolidigital.github.io/privacy/luminna.html",
    "noAppsJson": true,
    "titulo": "Luminna: Gestão de Beleza | App Android grátis — Nespoli Digital",
-   "metaDescricao": "App para organizar e gerenciar o trabalho de maquiadoras e profissionais de beleza, com agenda de atendimentos e gestão do negócio pelo celular.",
+   "metaDescricao": "Sua agenda de beleza, sem caos. Controle de horários, clientes e materiais em um só lugar, para você atender com leveza. Baixe o Luminna grátis no Android.",
    "intro": [
-    "App para organizar e gerenciar o trabalho de maquiadoras e profissionais de beleza, com agenda de atendimentos e gestão do negócio pelo celular."
+    "O Luminna reúne gerenciamento de agenda, clientes e materiais em um só lugar, para você atender com leveza e cuidar da sua carreira de forma prática e eficiente."
    ],
    "publico": null,
    "recursos": [],
@@ -11390,23 +11390,24 @@
     },
     {
      "problema": "A divulgação no Instagram é essencial para captar clientes na área da beleza, mas o conteúdo costuma ser improvisado e irregular por falta de planejamento.",
-     "solucao": "O Luminna inclui planejamento de conteúdo para redes sociais dentro do próprio app de gestão — 5 posts planejados por mês no plano gratuito e sem limite no Premium."
+     "solucao": "O Luminna inclui planejamento de conteúdo para redes sociais dentro do próprio app de gestão — 6 posts planejados por mês no plano gratuito e sem limite no Premium."
     }
    ],
    "doresFonte": "pesquisa",
    "gratis": [
-    "Clientes: 15",
-    "Produtos: 10",
-    "Orçamentos novos: 3 por mês",
+    "Clientes: 5",
+    "Produtos/materiais: 15",
+    "Orçamentos: 3 por mês",
     "Portfólio: 6 fotos",
-    "Posts planejados: 5 por mês",
-    "Fotos por atendimento (antes + depois): 8 (igual nos dois planos)"
+    "Posts planejados: 6 por mês"
    ],
-   "premium": [],
+   "premium": [
+    "Clientes, produtos, orçamentos, portfólio e posts sem limite"
+   ],
    "faq": [
     {
      "q": "O Luminna é grátis?",
-     "a": "Sim. O Luminna é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Clientes: 15; Produtos: 10; Orçamentos novos: 3 por mês."
+     "a": "Sim. O Luminna é grátis para baixar e usar no Android. No Plano Grátis, os limites atuais são: 5 clientes, 15 produtos/materiais, 3 orçamentos por mês, 6 fotos no portfólio e 6 posts planejados por mês. No Premium, esses itens são ilimitados."
     },
     {
      "q": "Onde baixo o Luminna?",
@@ -11419,7 +11420,27 @@
     "h": 885
    },
    "gancho": "Produto vencido na cliente é o tipo de erro que acaba com uma reputação.",
-   "palavras": 298
+   "palavras": 298,
+   "intl": {
+    "en": {
+     "nome": "Luminna: Beauty Manager",
+     "nomeCurto": "Luminna",
+     "titulo": "Luminna: Beauty Manager | Free Android app — Nespoli Digital",
+     "metaDescricao": "Your beauty schedule, without the chaos. Appointments, clients and supplies in one place for makeup artists and beauty professionals. Free on Android.",
+     "privacidade": "https://nespolidigital.github.io/privacy/luminna.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/luminna-termos.html#en",
+     "icone": "icons/com.luminna.app.webp"
+    },
+    "es": {
+     "nome": "Luminna: Gestión de Belleza",
+     "nomeCurto": "Luminna",
+     "titulo": "Luminna: Gestión de Belleza | App Android gratis — Nespoli Digital",
+     "metaDescricao": "Tu agenda de belleza, sin caos. Horarios, clientes y materiales en un solo lugar para maquillaje y belleza. Descarga Luminna gratis en Android.",
+     "privacidade": "https://nespolidigital.github.io/privacy/luminna.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/luminna-termos.html#es",
+     "icone": "icons/com.luminna.app.webp"
+    }
+   }
   },
   {
    "slug": "luthierpro",
