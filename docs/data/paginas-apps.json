@@ -20269,6 +20269,106 @@
       "legenda": "Orçamentos: valores e margem real de cada proposta"
      }
     ]
+   },
+   "intl": {
+    "en": {
+     "nome": "CoolEasy: HVAC Work Manager",
+     "nomeCurto": "CoolEasy",
+     "funcao": "HVAC Work Manager",
+     "titulo": "CoolEasy: HVAC Work Manager | Free Android app — Nespoli Digital",
+     "metaDescricao": "Quotes, work orders, units, maintenance contracts and BTU sizing for HVAC techs, even offline. Also on your computer with Premium: US$ 14.99/month or US$ 149.99/year.",
+     "privacidade": "https://nespolidigital.github.io/privacy/refrigeracaofacil.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/refrigeracaofacil-termos.html#en",
+     "icone": "icons-intl/refrigeracaofacil-en.webp",
+     "intro": [
+      "Quote, schedule, service and get paid, all from your phone, even with no signal in the mechanical room.",
+      "CoolEasy keeps clients, units, quotes, work orders, maintenance plans and money in one place. There is no account to create, and your data stays on your phone."
+     ],
+     "publico": "HVAC and refrigeration technicians and small service companies.",
+     "recursos": [
+      {
+       "t": "Quotes and work orders",
+       "d": "equipment options, services, parts and discount, plus photos, checklist, client signature, receipt and warranty in PDF."
+      },
+      {
+       "t": "Units and history",
+       "d": "brand, model, BTU, refrigerant, serial numbers and everything done to each unit."
+      },
+      {
+       "t": "QR labels",
+       "d": "one per unit: read it from a photo and open its history."
+      },
+      {
+       "t": "Maintenance contracts",
+       "d": "scheduled visits, inspection reports and cleaning reminders."
+      },
+      {
+       "t": "Calculators",
+       "d": "BTU sizing by room, installation kit, energy use and inverter payback."
+      },
+      {
+       "t": "Stock and team",
+       "d": "parts and refrigerant with minimum stock, suppliers, tools and team."
+      },
+      {
+       "t": "Client updates",
+       "d": "visit, on the way, quote, service completed and maintenance due, with the WhatsApp message ready to send (Premium)."
+      },
+      {
+       "t": "Your region, your rules",
+       "d": "choose region, language, currency, units and date format in Settings."
+      }
+     ]
+    },
+    "es": {
+     "nome": "Refrigeración Fácil: Gestión",
+     "nomeCurto": "Refrigeración Fácil",
+     "funcao": "Gestión",
+     "titulo": "Refrigeración Fácil: Gestión | App Android gratis — Nespoli Digital",
+     "metaDescricao": "Presupuestos, órdenes, equipos, contratos y cálculo de BTU para técnicos de aire acondicionado, sin internet. También en tu computadora con Premium: € 14,99/mes o € 149,99/año.",
+     "privacidade": "https://nespolidigital.github.io/privacy/refrigeracaofacil.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/refrigeracaofacil-termos.html#es",
+     "icone": "icons-intl/refrigeracaofacil-es.webp",
+     "intro": [
+      "Presupuesta, agenda, atiende y cobra desde tu celular, incluso sin internet.",
+      "Refrigeración Fácil reúne clientes, equipos, presupuestos, órdenes de servicio, contratos y dinero en un solo lugar. No hace falta crear una cuenta y tus datos se quedan en tu celular."
+     ],
+     "publico": "Técnicos y empresas de aire acondicionado y refrigeración.",
+     "recursos": [
+      {
+       "t": "Presupuestos y órdenes",
+       "d": "opciones de equipo, servicios, materiales y descuento, con fotos, checklist, firma del cliente, recibo y garantía en PDF."
+      },
+      {
+       "t": "Equipos e historial",
+       "d": "marca, modelo, BTU, refrigerante, números de serie y todo lo que se hizo en cada equipo."
+      },
+      {
+       "t": "Etiquetas QR",
+       "d": "una por equipo: léela desde una foto y abre su historial."
+      },
+      {
+       "t": "Contratos de mantenimiento",
+       "d": "visitas programadas, informes de inspección y recordatorios de limpieza."
+      },
+      {
+       "t": "Calculadoras",
+       "d": "BTU por ambiente, kit de instalación, consumo y recuperación de la inversión en inverter."
+      },
+      {
+       "t": "Inventario y equipo de trabajo",
+       "d": "repuestos y refrigerantes con stock mínimo, proveedores, herramientas y técnicos."
+      },
+      {
+       "t": "Avisos al cliente",
+       "d": "visita, en camino, presupuesto, servicio terminado y mantenimiento, con el mensaje de WhatsApp listo (Premium)."
+      },
+      {
+       "t": "Con la moneda de tu país",
+       "d": "elige región, idioma, moneda, medidas y formato de fecha en Ajustes."
+      }
+     ]
+    }
    }
   },
   {
