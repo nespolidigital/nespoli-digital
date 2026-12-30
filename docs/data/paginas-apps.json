@@ -22682,6 +22682,106 @@
       "legenda": "Relatórios: faturamento, custos e lucro por tipo de produto"
      }
     ]
+   },
+   "intl": {
+    "en": {
+     "nome": "GlassEasy: Glass Shop Manager",
+     "nomeCurto": "GlassEasy",
+     "funcao": "Glass Shop Manager",
+     "titulo": "GlassEasy: Glass Shop Manager | Free Android app — Nespoli Digital",
+     "metaDescricao": "Measurements, quotes, work orders, cut plans and production for glaziers and glass shops, even offline. Also on your computer with Premium: US$ 14.99/month or US$ 149.99/year.",
+     "privacidade": "https://nespolidigital.github.io/privacy/vidracariafacil.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/vidracariafacil-termos.html#en",
+     "icone": "icons-intl/vidracariafacil-en.webp",
+     "intro": [
+      "Measure, quote, cut, install and get paid, all from your phone, even with no signal on site.",
+      "GlassEasy keeps customers, quotes, work orders, cut plans, production and inventory in one place. There is no account to create, and your data stays on your phone."
+     ],
+     "publico": "Glaziers and small glass shops.",
+     "recursos": [
+      {
+       "t": "Measurements and sketches",
+       "d": "opening size, gaps and cut size in inches with fractions, with a sketch of each piece and job photos."
+      },
+      {
+       "t": "Quotes",
+       "d": "price by square foot with glass, hardware and labor, ready to send as a PDF."
+      },
+      {
+       "t": "Work orders",
+       "d": "job stages, deposit, payments and balance due."
+      },
+      {
+       "t": "Cut plan",
+       "d": "fits the pieces on the sheet, allows for kerf and reuses your offcuts."
+      },
+      {
+       "t": "Production",
+       "d": "every piece through 7 stages, from cutting to shipping."
+      },
+      {
+       "t": "Inventory and suppliers",
+       "d": "sheets, profiles, hardware and tempering orders checked piece by piece."
+      },
+      {
+       "t": "Customer updates",
+       "d": "measurement, quote, glass ready and installation, with the WhatsApp message ready to send (Premium)."
+      },
+      {
+       "t": "Your region, your rules",
+       "d": "choose region, language, currency, units and date format in Settings."
+      }
+     ]
+    },
+    "es": {
+     "nome": "Cristalería Fácil: Gestión",
+     "nomeCurto": "Cristalería Fácil",
+     "funcao": "Gestión",
+     "titulo": "Cristalería Fácil: Gestión | App Android gratis — Nespoli Digital",
+     "metaDescricao": "Medición, presupuestos, órdenes, plan de corte y producción para vidrieros y cristalerías, sin internet. También en tu computadora con Premium: € 14,99/mes o € 149,99/año.",
+     "privacidade": "https://nespolidigital.github.io/privacy/vidracariafacil.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/vidracariafacil-termos.html#es",
+     "icone": "icons-intl/vidracariafacil-es.webp",
+     "intro": [
+      "Mide, presupuesta, corta, instala y cobra desde tu celular, incluso sin internet en la obra.",
+      "Cristalería Fácil reúne clientes, presupuestos, órdenes, plan de corte, producción e inventario en un solo lugar. No hace falta crear una cuenta y tus datos se quedan en tu celular."
+     ],
+     "publico": "Vidrieros y cristalerías pequeñas.",
+     "recursos": [
+      {
+       "t": "Medición y croquis",
+       "d": "medida del vano, holguras y medida de corte, con el croquis de cada pieza y fotos de la obra."
+      },
+      {
+       "t": "Presupuestos",
+       "d": "cálculo por m² con vidrio, herrajes y mano de obra, listo para enviar en PDF."
+      },
+      {
+       "t": "Órdenes de servicio",
+       "d": "etapas de la obra, anticipo, pagos y saldo por cobrar."
+      },
+      {
+       "t": "Plan de corte",
+       "d": "acomoda las piezas en la plancha, considera el disco y aprovecha los retazos."
+      },
+      {
+       "t": "Producción",
+       "d": "cada pieza en 7 etapas, del corte al despacho."
+      },
+      {
+       "t": "Inventario y proveedores",
+       "d": "planchas, perfiles, herrajes y pedidos de templado revisados pieza por pieza."
+      },
+      {
+       "t": "Avisos al cliente",
+       "d": "medición, presupuesto, vidrio listo e instalación, con el mensaje de WhatsApp listo (Premium)."
+      },
+      {
+       "t": "Con la moneda de tu país",
+       "d": "elige región, idioma, moneda, medidas y formato de fecha en Ajustes."
+      }
+     ]
+    }
    }
   },
   {
