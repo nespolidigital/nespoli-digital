@@ -9436,6 +9436,106 @@
       "legenda": "Clientes: cadastro com recorrentes, telefone e WhatsApp"
      }
     ]
+   },
+   "intl": {
+    "en": {
+     "nome": "FreightEasy: Hauling Manager",
+     "nomeCurto": "FreightEasy",
+     "funcao": "Hauling Manager",
+     "titulo": "FreightEasy: Hauling Manager | Free Android app — Nespoli Digital",
+     "metaDescricao": "Price freight jobs, send quotes, get paid and track your truck costs, even offline. Also on your computer with Premium: US$ 14.99/month or US$ 149.99/year.",
+     "privacidade": "https://nespolidigital.github.io/privacy/fretecerto.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/fretecerto-termos.html#en",
+     "icone": "icons-intl/fretecerto-en.webp",
+     "intro": [
+      "Price the job, send the quote and get paid, all from your phone, even with no signal.",
+      "FreightEasy works out what to charge, sends the quote to your client and keeps track of jobs, payments and what your vehicle really costs. There is no account to create, and your data stays on your phone."
+     ],
+     "publico": "Haulers, movers, delivery drivers and owner-operators who price jobs on the spot and want to know the cost and the profit before saying yes.",
+     "recursos": [
+      {
+       "t": "Pricing",
+       "d": "rate per mile with empty return, helpers, stairs, waiting time, tolls and extras, with cost and profit before you say yes."
+      },
+      {
+       "t": "Quotes",
+       "d": "send as a message or a PDF, mark as approved or declined, and turn into a job with one tap."
+      },
+      {
+       "t": "Jobs",
+       "d": "schedule with stops, addresses, photos, the client's signature and proof of delivery in PDF."
+      },
+      {
+       "t": "Getting paid",
+       "d": "partial payments, what is due, what is late and statements for repeat clients."
+      },
+      {
+       "t": "Your vehicle",
+       "d": "fuel log with real miles per gallon, expenses, maintenance and real cost per mile."
+      },
+      {
+       "t": "Client updates",
+       "d": "quote, picked up, on the way, arrived and delivered, with the WhatsApp message ready to send (Premium)."
+      },
+      {
+       "t": "Moving inventory",
+       "d": "volume, weight and number of trips for each move (Premium)."
+      },
+      {
+       "t": "Your region, your rules",
+       "d": "choose region, language, currency, units and date format in Settings."
+      }
+     ]
+    },
+    "es": {
+     "nome": "Fletes Fácil: Gestión y Carga",
+     "nomeCurto": "Fletes Fácil",
+     "funcao": "Gestión y Carga",
+     "titulo": "Fletes Fácil: Gestión y Carga | App Android gratis — Nespoli Digital",
+     "metaDescricao": "Precio del flete, presupuestos, cobros y costos de tu vehículo, incluso sin internet. También en tu computadora con Premium: € 14,99/mes o € 149,99/año.",
+     "privacidade": "https://nespolidigital.github.io/privacy/fretecerto.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/fretecerto-termos.html#es",
+     "icone": "icons-intl/fretecerto-es.webp",
+     "intro": [
+      "Calcula el precio del flete, envía el presupuesto y cobra desde tu celular, incluso sin internet.",
+      "Fletes Fácil calcula cuánto cobrar, envía el presupuesto al cliente y lleva los fletes, los cobros y lo que de verdad cuesta tu vehículo. No hace falta crear una cuenta y tus datos se quedan en tu celular."
+     ],
+     "publico": "Fleteros, mudanzas, repartidores y transportistas independientes que dan el precio en el momento y quieren saber el costo y la ganancia antes de cerrar.",
+     "recursos": [
+      {
+       "t": "Precio del flete",
+       "d": "cálculo por km con regreso vacío, ayudantes, pisos, espera, peajes y adicionales, con costo y ganancia antes de cerrar."
+      },
+      {
+       "t": "Presupuestos",
+       "d": "envíalos como mensaje o en PDF, márcalos como aprobados o rechazados y conviértelos en flete con un toque."
+      },
+      {
+       "t": "Fletes",
+       "d": "agenda con paradas, direcciones, fotos, firma del cliente y comprobante de entrega en PDF."
+      },
+      {
+       "t": "Cobros",
+       "d": "pagos parciales, lo que falta cobrar, lo vencido y el estado de cuenta de clientes frecuentes."
+      },
+      {
+       "t": "Tu vehículo",
+       "d": "combustible y consumo real, gastos, mantenimiento y costo real por km."
+      },
+      {
+       "t": "Avisos al cliente",
+       "d": "presupuesto, carga recogida, en camino, llegué y entrega hecha, con el mensaje de WhatsApp listo (Premium)."
+      },
+      {
+       "t": "Inventario de mudanza",
+       "d": "volumen, peso y cantidad de viajes de cada mudanza (Premium)."
+      },
+      {
+       "t": "Con la moneda de tu país",
+       "d": "elige región, idioma, moneda, medidas y formato de fecha en Ajustes."
+      }
+     ]
+    }
    }
   },
   {
