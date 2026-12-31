@@ -13308,6 +13308,106 @@
       "legenda": "Serviços: duração, preço e retorno sugerido"
      }
     ]
+   },
+   "intl": {
+    "en": {
+     "nome": "Massage Pro: Spa Manager",
+     "nomeCurto": "Massage Pro",
+     "funcao": "Spa Manager",
+     "titulo": "Massage Pro: Spa Manager | Free Android app — Nespoli Digital",
+     "metaDescricao": "Calendar, client files, session records, packages and cash for massage therapists and small spas, even offline. Also on your computer with Premium: US$ 14.99/month or US$ 149.99/year.",
+     "privacidade": "https://nespolidigital.github.io/privacy/massagempro.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/massagempro-termos.html#en",
+     "icone": "icons-intl/massagempro-en.webp",
+     "intro": [
+      "Massage Pro is the business manager for massage therapists, bodyworkers and small spas: calendar, client files, sessions, packages and money in one place.",
+      "There is no account to create, it works offline, and your data stays on your phone, protected by a PIN."
+     ],
+     "publico": "Independent massage therapists, bodyworkers and owners of small massage studios and spas.",
+     "recursos": [
+      {
+       "t": "Calendar without conflicts",
+       "d": "day, week and month by therapist and room, with waitlist, blocked times and open times to share."
+      },
+      {
+       "t": "Client files",
+       "d": "health history form, consent and conduct forms signed on screen, with PDF."
+      },
+      {
+       "t": "Body map",
+       "d": "mark reported complaints and areas worked, and compare two sessions."
+      },
+      {
+       "t": "Session records",
+       "d": "discomfort before and after, notes, aftercare instructions and payment."
+      },
+      {
+       "t": "Packages and gift certificates",
+       "d": "balance and expiry date, plus an image to share."
+      },
+      {
+       "t": "Cash register",
+       "d": "opening float, expenses, closing count and receipts in PDF."
+      },
+      {
+       "t": "WhatsApp messages",
+       "d": "confirmation, reminder, package balance, birthday and return, with the text ready to send (Premium)."
+      },
+      {
+       "t": "Your country, your currency",
+       "d": "choose country, language, currency, units and date format in Settings."
+      }
+     ]
+    },
+    "es": {
+     "nome": "Masaje Pro: Gestión de Masajes",
+     "nomeCurto": "Masaje Pro",
+     "funcao": "Gestión de Masajes",
+     "titulo": "Masaje Pro: Gestión de Masajes | App Android gratis — Nespoli Digital",
+     "metaDescricao": "Agenda, fichas de clientes, sesiones, paquetes y caja para masajistas y espacios de masaje, sin internet. También en tu computadora con Premium: € 14,99/mes o € 149,99/año.",
+     "privacidade": "https://nespolidigital.github.io/privacy/massagempro.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/massagempro-termos.html#es",
+     "icone": "icons-intl/massagempro-es.webp",
+     "intro": [
+      "Masaje Pro es la app de gestión para masajistas, terapeutas corporales y espacios de masaje: agenda, fichas, sesiones, paquetes y dinero en un solo lugar.",
+      "No hace falta crear una cuenta, funciona sin internet y tus datos se quedan en tu celular, protegidos con PIN."
+     ],
+     "publico": "Masajistas independientes, terapeutas corporales y dueños de espacios de masaje.",
+     "recursos": [
+      {
+       "t": "Agenda sin choques",
+       "d": "día, semana y mes por profesional y sala, con lista de espera, bloqueos y horarios libres para compartir."
+      },
+      {
+       "t": "Ficha del cliente",
+       "d": "ficha de salud, consentimiento y conducta firmados en la pantalla, con PDF."
+      },
+      {
+       "t": "Mapa corporal",
+       "d": "marca las molestias informadas y las zonas trabajadas, y compara dos sesiones."
+      },
+      {
+       "t": "Registro de sesiones",
+       "d": "molestia antes y después, observaciones, indicaciones y pago."
+      },
+      {
+       "t": "Paquetes y vales de regalo",
+       "d": "saldo y vencimiento, con imagen para compartir."
+      },
+      {
+       "t": "Caja del día",
+       "d": "fondo de apertura, gastos, conteo al cierre y recibos en PDF."
+      },
+      {
+       "t": "Mensajes de WhatsApp",
+       "d": "confirmación, recordatorio, saldo del paquete, cumpleaños y regreso, con el texto listo (Premium)."
+      },
+      {
+       "t": "Con la moneda de tu país",
+       "d": "elige país, idioma, moneda y formato de fecha en Ajustes."
+      }
+     ]
+    }
    }
   },
   {
