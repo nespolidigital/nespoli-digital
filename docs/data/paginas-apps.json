@@ -18641,6 +18641,106 @@
       "legenda": "Relatórios: recebido, inadimplência e gráfico"
      }
     ]
+   },
+   "intl": {
+    "en": {
+     "nome": "Pool Pro: Pool Service Manager",
+     "nomeCurto": "Pool Pro",
+     "funcao": "Pool Service Manager",
+     "titulo": "Pool Pro: Pool Service Manager | Free Android app — Nespoli Digital",
+     "metaDescricao": "Daily route, water tests, chemical dosing, quotes, agreements and payments for pool service pros, even offline. Also on your computer with Premium: US$ 14.99/month or US$ 149.99/year.",
+     "privacidade": "https://nespolidigital.github.io/privacy/piscineiropro.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/piscineiropro-termos.html#en",
+     "icone": "icons-intl/piscineiropro-en.webp",
+     "intro": [
+      "Pool Pro organizes the day of pool cleaners and pool service companies: clients, pools, daily route, visits with photos and water tests, agreements, payments and chemical stock in one place.",
+      "There is no account to create, it works offline, and your data stays on your phone."
+     ],
+     "publico": "Pool cleaners and small pool service companies.",
+     "recursos": [
+      {
+       "t": "Clients and pools",
+       "d": "homes, HOAs, hotels and businesses, with pool volume in gallons, equipment and access notes."
+      },
+      {
+       "t": "Daily route",
+       "d": "visits in order, opened in Google Maps with one tap, and an easy way to move them on a rain day."
+      },
+      {
+       "t": "Water tests",
+       "d": "readings with in range, attention and out of range status, history and a PDF report."
+      },
+      {
+       "t": "Chemical dosing",
+       "d": "doses by pool volume, water replacement, filtration and minimum chlorine by stabilizer."
+      },
+      {
+       "t": "Green pool recovery",
+       "d": "a step by step plan with photos, chemicals used and cost."
+      },
+      {
+       "t": "Quotes and agreements",
+       "d": "by visit, month, hour or 1,000 gallons, with sales tax, signature on the screen and PDF."
+      },
+      {
+       "t": "WhatsApp messages",
+       "d": "visit, on my way, rain, report, repair, quote and payment, with the text ready to send (Premium)."
+      },
+      {
+       "t": "Your country, your currency",
+       "d": "choose country, language, currency, units and date format in Settings."
+      }
+     ]
+    },
+    "es": {
+     "nome": "Piscinas Pro: Gestión",
+     "nomeCurto": "Piscinas Pro",
+     "funcao": "Gestión de Piscinas",
+     "titulo": "Piscinas Pro: Gestión | App Android gratis — Nespoli Digital",
+     "metaDescricao": "Ruta del día, análisis del agua, dosificación, presupuestos, contratos y cobros para el mantenimiento de piscinas, sin internet. También en tu computadora con Premium: € 14,99/mes o € 149,99/año.",
+     "privacidade": "https://nespolidigital.github.io/privacy/piscineiropro.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/piscineiropro-termos.html#es",
+     "icone": "icons-intl/piscineiropro-es.webp",
+     "intro": [
+      "Piscinas Pro organiza el trabajo de quienes cuidan piscinas: clientes, piscinas, ruta del día, visitas con fotos y análisis del agua, contratos, cobros y stock de productos en un solo lugar.",
+      "No hace falta crear una cuenta, funciona sin internet y tus datos se quedan en tu celular."
+     ],
+     "publico": "Profesionales independientes y pequeñas empresas de mantenimiento de piscinas.",
+     "recursos": [
+      {
+       "t": "Clientes y piscinas",
+       "d": "casas, condominios, hoteles y empresas, con volumen, equipos y datos de acceso."
+      },
+      {
+       "t": "Ruta del día",
+       "d": "visitas en orden, abiertas en Google Maps con un toque, y cambio de fecha fácil cuando llueve."
+      },
+      {
+       "t": "Análisis del agua",
+       "d": "lecturas con semáforo, historial con gráficos e informe en PDF."
+      },
+      {
+       "t": "Dosificación química",
+       "d": "dosis según el volumen, cambio de agua, filtración y cloro mínimo según el estabilizante."
+      },
+      {
+       "t": "Recuperación de agua verde",
+       "d": "plan por etapas con fotos, productos usados y costo."
+      },
+      {
+       "t": "Presupuestos y contratos",
+       "d": "por visita, mes, hora o m³, con impuesto, firma en la pantalla y PDF."
+      },
+      {
+       "t": "Avisos por WhatsApp",
+       "d": "visita, en camino, lluvia, informe, reparación, presupuesto y cobro, con el texto listo (Premium)."
+      },
+      {
+       "t": "Con la moneda de tu país",
+       "d": "elige país, idioma, moneda, medidas y formato de fecha en Ajustes."
+      }
+     ]
+    }
    }
   },
   {
