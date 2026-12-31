@@ -21527,27 +21527,47 @@
     },
     {
      "t": "Orçamento e OS",
-     "d": "orçamento com rateio por item, ordem de serviço sincronizada com o orçamento, parcelas e saldo."
+     "d": "orçamento em PDF com material, mão de obra e margem, ordem de serviço, parcelas e saldo."
+    },
+    {
+     "t": "PDF que ajuda a fechar",
+     "d": "desenho da peça com medidas, fotos da obra, QR Code do Pix e a sua logo no orçamento (Premium)."
+    },
+    {
+     "t": "Orçamentos parados",
+     "d": "lista de quem ainda não respondeu, com lembrete no celular e mensagem pronta no WhatsApp (Premium)."
+    },
+    {
+     "t": "Caixa da oficina",
+     "d": "contas a pagar, entradas e saídas, com a previsão do fim do mês."
+    },
+    {
+     "t": "Galpão por medidas",
+     "d": "informe largura, comprimento e altura e veja em 3D, com peso estimado e lista de peças."
+    },
+    {
+     "t": "Peças em 3D",
+     "d": "portão, grade e guarda-corpo na tela para mostrar ao cliente."
     },
     {
      "t": "Plano de corte",
-     "d": "linear (perfis) e de chapas, com aproveitamento (nesting) e baixa de retalhos."
+     "d": "de barras e de chapas, com aproveitamento e uso dos retalhos do estoque (Premium)."
     },
     {
      "t": "Ferramentas",
-     "d": "calculadora de peso de perfis, biblioteca de perfis com preço/kg, produção e agenda."
+     "d": "calculadora de peso do metalon e de outros perfis, biblioteca de perfis com preço por quilo, produção e agenda."
     },
     {
      "t": "Estoque, fornecedores e equipe",
-     "d": "materiais, pedidos de compra, membros e apontamento de horas."
+     "d": "materiais, pedidos de compra, equipe e horas por obra."
     },
     {
      "t": "Relatórios",
-     "d": "financeiro (faturamento, custos, lucro) e exportação CSV (Premium)."
+     "d": "faturamento, custos e lucro, com planilha CSV (Premium)."
     },
     {
      "t": "Backup",
-     "d": "dos dados em arquivo, com exportação e compartilhamento."
+     "d": "dos dados em arquivo protegido por senha."
     }
    ],
    "dores": [
@@ -21677,6 +21697,26 @@
       {
        "t": "Quotes and work orders",
        "d": "quotes with material, hardware, labor and margin, in PDF or by WhatsApp; work orders with stages, installments and balance due; warranty and maintenance contracts."
+      },
+      {
+       "t": "A PDF that helps you close",
+       "d": "drawing of the piece with measurements, job photos and your logo in the quote (Premium)."
+      },
+      {
+       "t": "Unanswered quotes",
+       "d": "a list of customers who have not replied, with phone reminders and a ready-to-send message (Premium)."
+      },
+      {
+       "t": "Shop cash book",
+       "d": "bills to pay, money in and out, and the forecast for the end of the month."
+      },
+      {
+       "t": "Steel building by size",
+       "d": "enter width, length and height and see it in 3D, with estimated weight and parts list."
+      },
+      {
+       "t": "Pieces in 3D",
+       "d": "gates, railings and guardrails on the screen to show your customer."
       },
       {
        "t": "Cut plans",
@@ -21866,6 +21906,26 @@
       {
        "t": "Presupuestos y órdenes",
        "d": "presupuestos con material, herrajes, mano de obra y margen, en PDF o por WhatsApp; órdenes de trabajo con etapas, pagos parciales y saldo; garantía y contratos de mantenimiento."
+      },
+      {
+       "t": "Un PDF que ayuda a cerrar",
+       "d": "dibujo de la pieza con medidas, fotos de la obra y tu logotipo en el presupuesto (Premium)."
+      },
+      {
+       "t": "Presupuestos sin respuesta",
+       "d": "lista de quienes aún no respondieron, con recordatorio en el teléfono y mensaje listo para WhatsApp (Premium)."
+      },
+      {
+       "t": "Caja del taller",
+       "d": "cuentas por pagar, entradas y salidas, con la previsión de fin de mes."
+      },
+      {
+       "t": "Nave por medidas",
+       "d": "indica ancho, largo y alto y mírala en 3D, con peso estimado y lista de piezas."
+      },
+      {
+       "t": "Piezas en 3D",
+       "d": "portones, rejas y barandas en la pantalla para mostrar al cliente."
       },
       {
        "t": "Plan de corte",
