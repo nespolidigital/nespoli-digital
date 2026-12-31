@@ -1191,6 +1191,106 @@
       "legenda": "Financeiro do mês, com relatório em PDF"
      }
     ]
+   },
+   "intl": {
+    "en": {
+     "nome": "RepairEasy: Repair Manager",
+     "nomeCurto": "RepairEasy",
+     "funcao": "Repair Manager",
+     "titulo": "RepairEasy: Repair Manager | Free Android app — Nespoli Digital",
+     "metaDescricao": "Repair tickets, quotes, bench, parts stock and warranty for phone and laptop repair shops, even offline. Also on your computer with Premium: US$ 14.99/month or US$ 149.99/year.",
+     "privacidade": "https://nespolidigital.github.io/privacy/assistenciatecnicafacil-en.html",
+     "termos": "https://nespolidigital.github.io/privacy/assistenciatecnicafacil-termos-en.html",
+     "icone": "icons-intl/assistenciatecnicafacil-en.webp",
+     "intro": [
+      "RepairEasy keeps every repair in your shop organized, from the counter to pickup: cell phones, tablets, laptops, game consoles and smartwatches.",
+      "Tickets, customers, quotes, parts and money stay in one place. There is no account to create, and your data stays on your phone."
+     ],
+     "publico": "Cell phone, tablet, laptop and game console repair shops, and technicians who work on their own.",
+     "recursos": [
+      {
+       "t": "Repair tickets",
+       "d": "check-in slip with QR code, device checklist, photos and terms signed on screen."
+      },
+      {
+       "t": "Protected passcodes",
+       "d": "the customer's passcode or pattern stored encrypted, behind a PIN."
+      },
+      {
+       "t": "Quotes",
+       "d": "parts from your stock and labor, with the customer's approval on record."
+      },
+      {
+       "t": "Bench",
+       "d": "devices by stage: to diagnose, in repair and waiting for a part."
+      },
+      {
+       "t": "Parts stock",
+       "d": "automatic stock updates on each repair and low-stock alerts."
+      },
+      {
+       "t": "Warranty",
+       "d": "lookup by IMEI or serial number, with warranty certificate and receipt in PDF."
+      },
+      {
+       "t": "Customer updates",
+       "d": "check-in, quote, ready for pickup and warranty, with the WhatsApp message ready to send (Premium)."
+      },
+      {
+       "t": "Your country, your currency",
+       "d": "choose country, language, currency and date format in Settings."
+      }
+     ]
+    },
+    "es": {
+     "nome": "Servicio Técnico Fácil: Taller",
+     "nomeCurto": "Servicio Técnico Fácil",
+     "funcao": "Taller",
+     "titulo": "Servicio Técnico Fácil: Taller | App Android gratis — Nespoli Digital",
+     "metaDescricao": "Órdenes de reparación, presupuesto, inventario de repuestos y garantía para talleres de celulares y laptops, sin internet. También en tu computadora con Premium: € 14,99/mes o € 149,99/año.",
+     "privacidade": "https://nespolidigital.github.io/privacy/assistenciatecnicafacil-es.html",
+     "termos": "https://nespolidigital.github.io/privacy/assistenciatecnicafacil-termos-es.html",
+     "icone": "icons-intl/assistenciatecnicafacil-es.webp",
+     "intro": [
+      "Servicio Técnico Fácil ordena las reparaciones de tu taller, desde el mostrador hasta la entrega: celulares, tablets, laptops, consolas y smartwatches.",
+      "Órdenes, clientes, presupuestos, repuestos y dinero en un solo lugar. No hace falta crear una cuenta y tus datos se quedan en tu celular."
+     ],
+     "publico": "Talleres de reparación de celulares, tablets, laptops y consolas, y técnicos independientes.",
+     "recursos": [
+      {
+       "t": "Órdenes de reparación",
+       "d": "comprobante con código QR, checklist del equipo, fotos y términos firmados en la pantalla."
+      },
+      {
+       "t": "Contraseñas protegidas",
+       "d": "la contraseña o el patrón del cliente guardado con cifrado y PIN."
+      },
+      {
+       "t": "Presupuestos",
+       "d": "repuestos del inventario y mano de obra, con la aprobación del cliente registrada."
+      },
+      {
+       "t": "Taller por etapas",
+       "d": "equipos por analizar, en reparación y esperando repuesto."
+      },
+      {
+       "t": "Inventario de repuestos",
+       "d": "descuento automático en cada reparación y aviso de mínimo."
+      },
+      {
+       "t": "Garantías",
+       "d": "consulta por IMEI o número de serie, con certificado de garantía y recibo en PDF."
+      },
+      {
+       "t": "Avisos al cliente",
+       "d": "ingreso, presupuesto, listo para retirar y garantía, con el mensaje de WhatsApp listo (Premium)."
+      },
+      {
+       "t": "Con la moneda de tu país",
+       "d": "elige país, idioma, moneda y formato de fecha en Ajustes."
+      }
+     ]
+    }
    }
   },
   {
