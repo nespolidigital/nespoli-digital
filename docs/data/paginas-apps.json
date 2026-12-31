@@ -4263,32 +4263,48 @@
    "publico": "Confeiteiras que trabalham por encomenda e controlam tudo em caderno/WhatsApp: esquecer encomenda, não saber o custo real do bolo, errar o preço, perder o sinal combinado e ficar sem ingrediente no dia da produção.",
    "recursos": [
     {
+     "t": "Precificação",
+     "d": "custo da ficha técnica, mão de obra, despesas, taxa da maquininha e margem, com o preço de cada bolo e doce."
+    },
+    {
+     "t": "Doces no prejuízo",
+     "d": "o app avisa quando um preço do cardápio não cobre o custo; quais são e o preço certo, no Premium."
+    },
+    {
      "t": "Encomendas",
-     "d": "cadastro completo com itens, sinal, pagamentos, status e produção; repetir pedido e transformar a calculadora de festa em encomenda."
+     "d": "itens, sinal, saldo, status e produção, com aviso quando o dia já está cheio e lucro de cada encomenda (Premium)."
+    },
+    {
+     "t": "Cardápio com fotos",
+     "d": "PDF com as fotos dos produtos para enviar no WhatsApp: 5 produtos no grátis, todos com a sua marca no Premium."
+    },
+    {
+     "t": "Caixa e fiado",
+     "d": "o que entrou, o que saiu, contas a pagar e quem está devendo."
     },
     {
      "t": "Receitas e ficha técnica",
-     "d": "ingredientes com medidas caseiras convertidas, custo por receita e por unidade, modo cozinha e escalar receita."
+     "d": "medidas caseiras convertidas, custo por receita e por unidade, modo cozinha e receita na quantidade que você precisa."
     },
     {
-     "t": "Precificação",
-     "d": "custo + mão de obra + despesas fixas + margem, com arredondamento comercial."
+     "t": "Etiquetas",
+     "d": "fabricação, validade, ingredientes e alergênicos prontos para imprimir (Premium)."
+    },
+    {
+     "t": "Pix na encomenda",
+     "d": "QR Code com o valor do sinal ou do saldo (Premium)."
     },
     {
      "t": "Estoque e lista de compras",
-     "d": "baixa automática pela produção, faltas sinalizadas e lista gerada das encomendas."
-    },
-    {
-     "t": "Clientes, cardápio e portfólio",
-     "d": "cadastro de clientes, produtos com foto e ficha técnica ligada."
+     "d": "baixa pela produção e lista gerada das encomendas."
     },
     {
      "t": "Relatórios e ferramentas",
-     "d": "relatório financeiro, calculadora de festa, timer de forno com notificação, modelos de WhatsApp."
+     "d": "relatório financeiro (Premium), calculadora de festa, timer e modelos de WhatsApp."
     },
     {
      "t": "Backup",
-     "d": "dos dados em arquivo, com exportação e compartilhamento."
+     "d": "dos dados em arquivo protegido por senha."
     }
    ],
    "dores": [
@@ -4311,27 +4327,36 @@
    ],
    "doresFonte": "pesquisa",
    "gratis": [
-    "Até 6 receitas cadastradas (as 3 de exemplo não contam)",
-    "Até 5 encomendas novas por mês",
-    "Até 20 clientes",
-    "Até 2 fotos por item",
+    "6 receitas (as de exemplo não contam)",
+    "5 encomendas novas por mês (excluir não devolve a vaga do mês)",
+    "20 clientes",
+    "2 fotos por item",
+    "5 lançamentos no caixa por mês",
+    "Cardápio com fotos de até 5 produtos",
     "Lista de compras dos próximos 7 dias",
-    "Anúncios: banner AdMob só nas telas principais (Início, Encomendas, Receitas, Ingredientes), em faixa reservada; banner próprio \"Seja Premium\" nas demais telas do grátis"
+    "Nada do que você cadastrou some se passar do limite"
    ],
    "premium": [
-    "Tudo ilimitado (receitas, encomendas, clientes, fotos e qualquer período na lista)",
-    "PDF com o logotipo da confeitaria e sem a marca do app",
-    "Relatório financeiro + exportação CSV",
-    "Sem anúncios"
+    "Receitas, encomendas, clientes, fotos e caixa sem limite",
+    "Lucro de cada encomenda e quais doces dão prejuízo",
+    "Cardápio com todas as fotos e a sua marca",
+    "PDF com a sua logo e QR Code do Pix",
+    "Etiquetas com validade e alergênicos",
+    "Mensagens prontas no WhatsApp",
+    "Reajuste do cardápio de uma vez",
+    "Lista de compras de qualquer período",
+    "Relatório financeiro e planilha (CSV)",
+    "Versão para computador (Windows)",
+    "Telas sem anúncios"
    ],
    "faq": [
     {
      "q": "O Confeitaria Fácil é grátis?",
-     "a": "Sim. O Confeitaria Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Até 6 receitas cadastradas (as 3 de exemplo não contam); Até 5 encomendas novas por mês; Até 20 clientes. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. O Confeitaria Fácil é grátis para baixar e usar no Android. O plano grátis traz 6 receitas, 5 encomendas novas por mês, 20 clientes, 2 fotos por item, 5 lançamentos no caixa por mês e cardápio com fotos de até 5 produtos. Nada do que você cadastrou some se passar do limite. Quem precisa de mais pode assinar o Premium."
     },
     {
      "q": "O que o Premium do Confeitaria Fácil libera?",
-     "a": "Tudo ilimitado (receitas, encomendas, clientes, fotos e qualquer período na lista); PDF com o logotipo da confeitaria e sem a marca do app; Relatório financeiro + exportação CSV; Sem anúncios."
+     "a": "Receitas, encomendas, clientes, fotos e caixa sem limite; Lucro de cada encomenda e quais doces dão prejuízo; Cardápio com todas as fotos e a sua marca; PDF com a sua logo e QR Code do Pix; Etiquetas com validade e alergênicos; Mensagens prontas no WhatsApp; Reajuste do cardápio de uma vez; Lista de compras de qualquer período; Relatório financeiro e planilha (CSV); Versão para computador (Windows); Telas sem anúncios."
     },
     {
      "q": "Onde baixo o Confeitaria Fácil?",
@@ -4414,6 +4439,22 @@
       {
        "t": "Orders",
        "d": "full order records with items, deposit, payments, status and production; repeat orders and turning the party calculator into an order."
+      },
+      {
+       "t": "Items sold at a loss",
+       "d": "a warning when a menu price does not cover its cost; which ones and the right price, on Premium."
+      },
+      {
+       "t": "Photo menu",
+       "d": "a PDF with your product photos to send to customers: 5 products free, all of them with your brand on Premium."
+      },
+      {
+       "t": "Cash book",
+       "d": "money in, money out, bills to pay and who owes you."
+      },
+      {
+       "t": "Profit and labels",
+       "d": "profit on each order, and labels with best-by date, ingredients and allergens (Premium)."
       },
       {
        "t": "Recipes and costing",
@@ -4603,6 +4644,22 @@
       {
        "t": "Pedidos",
        "d": "registro completo con elementos, anticipo, pagos, estado y producción; repetir pedidos y convertir la calculadora de fiesta en un pedido."
+      },
+      {
+       "t": "Productos con pérdida",
+       "d": "aviso cuando un precio del menú no cubre su costo; cuáles son y el precio correcto, en Premium."
+      },
+      {
+       "t": "Menú con fotos",
+       "d": "PDF con las fotos de tus productos para enviar por WhatsApp: 5 productos gratis, todos con tu marca en Premium."
+      },
+      {
+       "t": "Caja y fiado",
+       "d": "lo que entró, lo que salió, cuentas por pagar y quién te debe."
+      },
+      {
+       "t": "Ganancia y etiquetas",
+       "d": "ganancia de cada pedido y etiquetas con caducidad, ingredientes y alérgenos (Premium)."
       },
       {
        "t": "Recetas y ficha técnica",
