@@ -12369,6 +12369,26 @@
    "publico": "Marceneiros autônomos e pequenas marcenarias.",
    "recursos": [
     {
+     "t": "Móvel em 3D",
+     "d": "monte armário, balcão, aéreo, torre, gaveteiro ou estante, veja em 3D e gere o plano de corte (Premium)."
+    },
+    {
+     "t": "Imagens no orçamento",
+     "d": "fotos do projeto e o 3D do móvel dentro do PDF (Premium)."
+    },
+    {
+     "t": "Agenda e recibo",
+     "d": "visitas, entregas e instalações marcadas, e recibo de pagamento em PDF (Premium)."
+    },
+    {
+     "t": "Orçamentos sem resposta",
+     "d": "o app mostra quem ainda não respondeu, com a mensagem de retorno pronta (Premium)."
+    },
+    {
+     "t": "Conta e nuvem",
+     "d": "opcional: os mesmos dados no celular e no computador (Premium)."
+    },
+    {
      "t": null,
      "d": "Obras/clientes"
     },
@@ -12429,6 +12449,12 @@
     "Mostra banner do AdMob (não personalizado) numa faixa própria em Obras, Clientes e Corte (nunca no Início)"
    ],
    "premium": [
+    "Móvel em 3D que vira plano de corte",
+    "Imagens e 3D no orçamento",
+    "Agenda de visitas, entregas e instalações",
+    "Recibo de pagamento em PDF",
+    "Orçamentos sem resposta com a mensagem pronta",
+    "Conta e nuvem: celular e computador com os mesmos dados",
     "Planos de corte de qualquer tamanho",
     "Etiquetas das peças em PDF",
     "Fotos sem limite nas obras",
@@ -12459,7 +12485,7 @@
    "palavras": 500,
    "desktop": {
     "url": "https://github.com/nespolidigital/downloads/releases/download/marcenariafacil-v1.0.11/MarcenariaFacil-Computador-Portatil-1.0.11.exe",
-    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, e funciona sem internet.",
     "avisoFigura": {
      "src": "prints/marcenariafacil-pc-aviso-download.webp",
      "alt": "Painel de downloads do navegador com o aviso do arquivo do Marcenaria Fácil para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
@@ -12471,8 +12497,8 @@
     "prints": [
      {
       "src": "prints/marcenariafacil-pc-1.webp",
-      "alt": "Tela inicial do Marcenaria Fácil para computador, pedindo a importação do backup do assinante",
-      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+      "alt": "Tela inicial do Marcenaria Fácil para computador, com a entrada pela conta ou pelo backup",
+      "legenda": "Tela inicial: entre com a conta do celular ou com o backup"
      },
      {
       "src": "prints/marcenariafacil-pc-2.webp",
@@ -12513,10 +12539,30 @@
      "icone": "icons-intl/marcenariafacil-en.webp",
      "intro": [
       "Measure, quote, cut, build and get paid, all from your phone, even with no signal in the shop.",
-      "WoodEasy keeps clients, jobs, measurements, quotes, cut plans and money in one place. There is no account to create, and your data stays on your phone."
+      "WoodEasy keeps clients, jobs, measurements, quotes, cut plans and money in one place. Your data stays on your phone; the cloud account is optional, for subscribers."
      ],
      "publico": "Cabinetmakers, custom furniture makers and small woodworking shops.",
      "recursos": [
+      {
+       "t": "Cabinets in 3D",
+       "d": "build a wardrobe, base or wall cabinet, tower, drawers or bookcase, see it in 3D and get the cut plan (Premium)."
+      },
+      {
+       "t": "Images in the quote",
+       "d": "project photos and the 3D view inside the PDF (Premium)."
+      },
+      {
+       "t": "Schedule and receipts",
+       "d": "visits, deliveries and installs, plus payment receipts in PDF (Premium)."
+      },
+      {
+       "t": "Unanswered quotes",
+       "d": "see who has not replied, with the follow-up message ready (Premium)."
+      },
+      {
+       "t": "Account and cloud",
+       "d": "optional: the same data on phone and computer (Premium)."
+      },
       {
        "t": "Quotes",
        "d": "price by room with materials, labor and markup, plus discount, deposit and installments, in a PDF ready to send."
@@ -12562,10 +12608,30 @@
      "icone": "icons-intl/marcenariafacil-es.webp",
      "intro": [
       "Mide, presupuesta, corta, fabrica y cobra desde tu celular, incluso sin internet en el taller.",
-      "Carpintería Fácil reúne clientes, obras, mediciones, presupuestos, planes de corte y dinero en un solo lugar. No hace falta crear una cuenta y tus datos se quedan en tu celular."
+      "Carpintería Fácil reúne clientes, obras, mediciones, presupuestos, planes de corte y dinero en un solo lugar. Tus datos se quedan en tu celular; la cuenta con nube es opcional, para suscriptores."
      ],
      "publico": "Carpinteros, mueblistas y talleres de muebles a medida.",
      "recursos": [
+      {
+       "t": "Muebles en 3D",
+       "d": "arma armario, bajo mesada, alacena, torre, cajonera o estante, míralo en 3D y genera el plan de corte (Premium)."
+      },
+      {
+       "t": "Imágenes en el presupuesto",
+       "d": "fotos del proyecto y el 3D dentro del PDF (Premium)."
+      },
+      {
+       "t": "Agenda y recibo",
+       "d": "visitas, entregas e instalaciones, y recibo de pago en PDF (Premium)."
+      },
+      {
+       "t": "Presupuestos sin respuesta",
+       "d": "mira quién no respondió, con el mensaje listo (Premium)."
+      },
+      {
+       "t": "Cuenta y nube",
+       "d": "opcional: los mismos datos en el celular y la computadora (Premium)."
+      },
       {
        "t": "Presupuestos",
        "d": "por ambiente, con materiales, mano de obra y margen, descuento, anticipo y cuotas, en un PDF listo para enviar."
