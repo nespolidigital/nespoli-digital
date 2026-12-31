@@ -11340,6 +11340,106 @@
       "legenda": "Checklists: tarefas por cômodo para cada tipo de faxina"
      }
     ]
+   },
+   "intl": {
+    "en": {
+     "nome": "CleanEasy: Cleaning Manager",
+     "nomeCurto": "CleanEasy",
+     "funcao": "Cleaning Manager",
+     "titulo": "CleanEasy: Cleaning Manager | Free Android app — Nespoli Digital",
+     "metaDescricao": "Schedule, clients, quotes, checklists and payments for house cleaners and small cleaning businesses, even offline. Also on your computer with Premium: US$ 14.99/month or US$ 149.99/year.",
+     "privacidade": "https://nespolidigital.github.io/privacy/limpclean.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/limpclean-termos.html#en",
+     "icone": "icons-intl/limpclean-en.webp",
+     "intro": [
+      "CleanEasy keeps a cleaning business organized: schedule, clients, checklists, before and after photos, quotes and payments in one place.",
+      "There is no account to create, it works offline, and your data stays on your phone."
+     ],
+     "publico": "House cleaners, office cleaners and small cleaning businesses.",
+     "recursos": [
+      {
+       "t": "Cleaning schedule",
+       "d": "one-time and recurring visits, by day, week and month, with a warning when they are too close together."
+      },
+      {
+       "t": "Client files",
+       "d": "address, property type, access notes, pets, and the history of visits and payments."
+      },
+      {
+       "t": "Room-by-room checklist",
+       "d": "a task list for each type of service, checked off on the job."
+      },
+      {
+       "t": "Before and after photos",
+       "d": "stored on your phone and added to the PDF service report."
+      },
+      {
+       "t": "Quote calculator",
+       "d": "price by time, square feet, rooms and extras, with a PDF ready to share."
+      },
+      {
+       "t": "Sent quotes",
+       "d": "see who approved, who declined and who still has to answer."
+      },
+      {
+       "t": "WhatsApp messages",
+       "d": "confirmation, on my way, reschedule, job done, cancellation and payment reminder, with the text ready to send (Premium)."
+      },
+      {
+       "t": "Your country, your currency",
+       "d": "choose country, language, currency, units and date format in Settings."
+      }
+     ]
+    },
+    "es": {
+     "nome": "Limpieza Fácil: Gestión",
+     "nomeCurto": "Limpieza Fácil",
+     "funcao": "Gestión de Limpieza",
+     "titulo": "Limpieza Fácil: Gestión | App Android gratis — Nespoli Digital",
+     "metaDescricao": "Agenda, clientes, presupuestos, tareas y cobros para quien trabaja en limpieza, sin internet. También en tu computadora con Premium: € 14,99/mes o € 149,99/año.",
+     "privacidade": "https://nespolidigital.github.io/privacy/limpclean.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/limpclean-termos.html#es",
+     "icone": "icons-intl/limpclean-es.webp",
+     "intro": [
+      "Limpieza Fácil organiza el día a día de quien trabaja en limpieza: agenda, clientes, lista de tareas, fotos de antes y después, presupuestos y cobros en un solo lugar.",
+      "No hace falta crear una cuenta, funciona sin internet y tus datos se quedan en tu celular."
+     ],
+     "publico": "Personas que limpian casas y oficinas, y pequeñas empresas de limpieza.",
+     "recursos": [
+      {
+       "t": "Agenda de limpiezas",
+       "d": "visitas únicas y recurrentes, por día, semana y mes, con aviso cuando los horarios quedan muy justos."
+      },
+      {
+       "t": "Ficha del cliente",
+       "d": "dirección, tipo de inmueble, notas de acceso, mascotas e historial de visitas y pagos."
+      },
+      {
+       "t": "Tareas por ambiente",
+       "d": "una lista para cada tipo de servicio, que se marca durante la limpieza."
+      },
+      {
+       "t": "Fotos de antes y después",
+       "d": "guardadas en tu celular e incluidas en el informe en PDF."
+      },
+      {
+       "t": "Calculadora de presupuestos",
+       "d": "precio por tiempo, m², ambientes y extras, con PDF listo para compartir."
+      },
+      {
+       "t": "Presupuestos enviados",
+       "d": "mira quién aprobó, quién rechazó y quién falta responder."
+      },
+      {
+       "t": "Mensajes de WhatsApp",
+       "d": "confirmación, en camino, cambio de fecha, limpieza terminada, cancelación y cobro, con el texto listo (Premium)."
+      },
+      {
+       "t": "Con la moneda de tu país",
+       "d": "elige país, idioma, moneda y formato de fecha en Ajustes."
+      }
+     ]
+    }
    }
   },
   {
