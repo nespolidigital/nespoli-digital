@@ -10525,6 +10525,106 @@
       "legenda": "Clientes: mensalistas, jardins e contato rápido"
      }
     ]
+   },
+   "intl": {
+    "en": {
+     "nome": "Garden Pro: Lawn Care Manager",
+     "nomeCurto": "Garden Pro",
+     "funcao": "Lawn Care Manager",
+     "titulo": "Garden Pro: Lawn Care Manager | Free Android app — Nespoli Digital",
+     "metaDescricao": "Clients, daily route, quotes, contracts and payments for lawn care pros and landscapers, even offline. Also on your computer with Premium: US$ 14.99/month or US$ 149.99/year.",
+     "privacidade": "https://nespolidigital.github.io/privacy/jardineiropro.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/jardineiropro-termos.html#en",
+     "icone": "icons-intl/jardineiropro-en.webp",
+     "intro": [
+      "Garden Pro organizes the day of lawn care pros, gardeners and landscapers, from the quote to the visit report: clients, properties, contracts, route, treatments, stock, crew and payments in one place.",
+      "There is no account to create, it works offline, and your data stays on your phone."
+     ],
+     "publico": "Lawn care pros, gardeners and small landscaping companies.",
+     "recursos": [
+      {
+       "t": "Clients and properties",
+       "d": "homes, HOAs and businesses, with area, grass, soil, sun, irrigation and plants."
+      },
+      {
+       "t": "Daily route",
+       "d": "visits in order, opened in Google Maps with one tap, and an easy way to move them on a rain day."
+      },
+      {
+       "t": "Quotes",
+       "d": "by 1,000 sq ft, linear foot, cubic yard, hour or unit, with travel, discount, tax and a PDF ready to share."
+      },
+      {
+       "t": "Maintenance contracts",
+       "d": "flat monthly price or price per visit, with the client signature and a PDF."
+      },
+      {
+       "t": "Field calculators",
+       "d": "sod and seed, soil and mulch, fertilizer, plants, irrigation, spray mix and job cost."
+      },
+      {
+       "t": "Lawn and plant care",
+       "d": "a yearly program for warm-season and cool-season grass, and a treatment log with rate, PPE and re-entry time."
+      },
+      {
+       "t": "WhatsApp notices",
+       "d": "visit, rain, quote, contract, payment, treatment and warranty, with the text ready to send (Premium)."
+      },
+      {
+       "t": "Your country, your currency",
+       "d": "choose country, language, currency, units and date format in Settings."
+      }
+     ]
+    },
+    "es": {
+     "nome": "Jardinería Pro: Gestión",
+     "nomeCurto": "Jardinería Pro",
+     "funcao": "Gestión de Jardinería",
+     "titulo": "Jardinería Pro: Gestión | App Android gratis — Nespoli Digital",
+     "metaDescricao": "Clientes, ruta del día, presupuestos, contratos y cobros para jardineros y paisajistas, sin internet. También en tu computadora con Premium: € 14,99/mes o € 149,99/año.",
+     "privacidade": "https://nespolidigital.github.io/privacy/jardineiropro.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/jardineiropro-termos.html#es",
+     "icone": "icons-intl/jardineiropro-es.webp",
+     "intro": [
+      "Jardinería Pro organiza el día a día de jardineros y empresas de paisajismo, del presupuesto al informe de la visita: clientes, jardines, contratos, ruta, tratamientos, inventario, equipo y cobros en un solo lugar.",
+      "No hace falta crear una cuenta, funciona sin internet y tus datos se quedan en tu celular."
+     ],
+     "publico": "Jardineros independientes y pequeñas empresas de jardinería y paisajismo.",
+     "recursos": [
+      {
+       "t": "Clientes y jardines",
+       "d": "casas, condominios y empresas, con área, pasto, suelo, sol, riego y plantas."
+      },
+      {
+       "t": "Ruta del día",
+       "d": "visitas en orden, abiertas en Google Maps con un toque, y cambio de fecha fácil cuando llueve."
+      },
+      {
+       "t": "Presupuestos",
+       "d": "por m², metro lineal, m³, hora o unidad, con traslado, descuento, impuesto y PDF listo."
+      },
+      {
+       "t": "Contratos de mantenimiento",
+       "d": "valor mensual fijo o por visita hecha, con la firma del cliente y PDF."
+      },
+      {
+       "t": "Calculadoras de campo",
+       "d": "pasto y semillas, tierra y corteza, fertilizante, plantas, riego, mezcla para pulverizar y costo del trabajo."
+      },
+      {
+       "t": "Cuidado del jardín",
+       "d": "programa anual para pasto de verano y de invierno, y registro de tratamientos con dosis, EPP y reingreso."
+      },
+      {
+       "t": "Avisos por WhatsApp",
+       "d": "visita, lluvia, presupuesto, contrato, cobro, tratamiento y garantía, con el texto listo (Premium)."
+      },
+      {
+       "t": "Con la moneda de tu país",
+       "d": "elige país, idioma, moneda, medidas y formato de fecha en Ajustes."
+      }
+     ]
+    }
    }
   },
   {
