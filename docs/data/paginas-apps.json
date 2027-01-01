@@ -13285,6 +13285,26 @@
    "publico": null,
    "recursos": [
     {
+     "t": "Conta e nuvem",
+     "d": "opcional: os mesmos dados no celular e no computador, com a mesma conta (Premium)."
+    },
+    {
+     "t": "Ambiente em 3D",
+     "d": "gire o ambiente com a pedra escolhida e leve a imagem no PDF do orçamento (Premium)."
+    },
+    {
+     "t": "Até 3 pedras por orçamento",
+     "d": "o cliente compara o total de cada uma (Premium)."
+    },
+    {
+     "t": "DXF e etiquetas",
+     "d": "desenho em escala real para a máquina de corte e etiqueta de cada peça (Premium)."
+    },
+    {
+     "t": "Caixa do mês",
+     "d": "contas a pagar, a receber e saldo (Premium)."
+    },
+    {
      "t": null,
      "d": "Obras/projetos"
     },
@@ -13337,7 +13357,13 @@
    ],
    "doresFonte": "pesquisa",
    "gratis": [],
-   "premium": [],
+   "premium": [
+    "Conta e nuvem: celular e computador com os mesmos dados",
+    "Ambiente em 3D",
+    "Até 3 pedras por orçamento",
+    "DXF e etiquetas",
+    "Caixa do mês"
+   ],
    "faq": [
     {
      "q": "O Marmoraria Fácil é grátis?",
@@ -13366,7 +13392,7 @@
    },
    "desktop": {
     "url": "https://github.com/nespolidigital/downloads/releases/download/marmorariafacil-v1.0.11/MarmorariaFacil-Computador-Portatil-1.0.11.exe",
-    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, e funciona sem internet.",
     "avisoFigura": {
      "src": "prints/marmorariafacil-pc-aviso-download.webp",
      "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
@@ -13374,13 +13400,13 @@
      "w": 376,
      "h": 546
     },
-    "notaHtml": "Como usar: no celular, abra <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
+    "notaHtml": "Sem conta, use o backup: no celular, abra <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
     "tamanho": "84 MB",
     "prints": [
      {
       "src": "prints/marmorariafacil-pc-1.webp",
-      "alt": "Tela inicial do Marmoraria Fácil para computador, pedindo a importação do backup do assinante",
-      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+      "alt": "Tela inicial do Marmoraria Fácil para computador, com a entrada do assinante",
+      "legenda": "Tela inicial: entre com a conta do celular ou com o backup"
      },
      {
       "src": "prints/marmorariafacil-pc-2.webp",
@@ -13421,10 +13447,30 @@
      "icone": "icons-intl/marmorariafacil-en.webp",
      "intro": [
       "Measure, draw, quote, cut and install, all from your phone, even with no signal on site.",
-      "StoneEasy keeps clients, jobs, pieces, quotes, work orders, slabs and money in one place. There is no account to create, and your data stays on your phone."
+      "StoneEasy keeps clients, jobs, pieces, quotes, work orders, slabs and money in one place. Your data stays on your phone; the cloud account is optional, for subscribers."
      ],
      "publico": "Countertop fabricators, stone shops and installers.",
      "recursos": [
+      {
+       "t": "Account & cloud",
+       "d": "optional: the same data on your phone and computer, with one account (Premium)."
+      },
+      {
+       "t": "3D room view",
+       "d": "rotate the room with the chosen stone and add the image to the quote PDF (Premium)."
+      },
+      {
+       "t": "Up to 3 stones per quote",
+       "d": "the client compares each total (Premium)."
+      },
+      {
+       "t": "DXF and labels",
+       "d": "full-scale drawing for the cutting machine and a label for each piece (Premium)."
+      },
+      {
+       "t": "Monthly cash",
+       "d": "bills to pay, money to collect and balance (Premium)."
+      },
       {
        "t": "Pieces and drawings",
        "d": "straight, L-shaped and U-shaped countertops in inches with fractions, with sink and cooktop cutouts."
@@ -13470,10 +13516,30 @@
      "icone": "icons-intl/marmorariafacil-es.webp",
      "intro": [
       "Mide, dibuja, presupuesta, corta e instala desde tu celular, incluso sin internet en la obra.",
-      "Marmolería Fácil reúne clientes, obras, piezas, presupuestos, pedidos, placas y cobros en un solo lugar. No hace falta crear una cuenta y tus datos se quedan en tu celular."
+      "Marmolería Fácil reúne clientes, obras, piezas, presupuestos, pedidos, placas y cobros en un solo lugar. Tus datos se quedan en tu celular; la cuenta en la nube es opcional, para suscriptores."
      ],
      "publico": "Marmolerías, marmolistas e instaladores.",
      "recursos": [
+      {
+       "t": "Cuenta y nube",
+       "d": "opcional: los mismos datos en el teléfono y en la computadora, con la misma cuenta (Premium)."
+      },
+      {
+       "t": "Ambiente en 3D",
+       "d": "gira el ambiente con la piedra elegida y lleva la imagen al PDF del presupuesto (Premium)."
+      },
+      {
+       "t": "Hasta 3 piedras por presupuesto",
+       "d": "el cliente compara el total de cada una (Premium)."
+      },
+      {
+       "t": "DXF y etiquetas",
+       "d": "dibujo a escala real para la máquina de corte y etiqueta de cada pieza (Premium)."
+      },
+      {
+       "t": "Caja del mes",
+       "d": "cuentas por pagar, por cobrar y saldo (Premium)."
+      },
       {
        "t": "Piezas y croquis",
        "d": "cubiertas rectas, en L y en U, con recortes para tarja y parrilla en el dibujo."
@@ -14267,7 +14333,7 @@
      "desktop": {
       "url": "https://github.com/nespolidigital/downloads/releases/download/mestredeobraspro-v1.0.2/MestredeObrasPro-Computador-Portatil-1.0.2.exe",
       "tamanho": "83 MB",
-      "notaHtml": "Cómo usarlo: 1) En el móvil, abre Maestro de Obra Pro y toca <strong>Ajustes &gt; Copia de seguridad &gt; Hacer copia ahora</strong>; crea la contraseña de la copia (mínimo 6 caracteres) y guarda el archivo .json. 2) Pasa el archivo al ordenador (WhatsApp, correo o cable USB). 3) Abre el programa Maestro de Obra Pro en el ordenador, elige el archivo de copia y escribe la misma contraseña. Listo: tus datos aparecen en el ordenador. El programa funciona sin internet y los datos quedan guardados en tu ordenador.",
+      "notaHtml": "Cómo usarlo: 1) En el móvil, abre Maestro de Obra Pro y toca <strong>Ajustes &gt; Copia de seguridad &gt; Hacer copia ahora</strong>; crea la contraseña de la copia (mínimo 6 caracteres) y guarda el archivo .json. 2) Pasa el archivo al ordenador (WhatsApp, correo o cable USB). 3) Abre el programa Maestro de Obra Pro en el ordenador, elige el archivo de copia y escribe la misma contraseña. Listo: tus datos aparecen en el ordenador. El programa funciona sin internet.",
       "avisoHtml": "Al descargarlo, el navegador puede mostrar un aviso de seguridad — es normal en programas nuevos, que aún no tienen firma digital. En el panel de descargas, haz clic en la <strong>flechita junto al archivo</strong> y elige <strong>Conservar de todos modos</strong>. Al abrir el programa, haz clic en <strong>Más información → Ejecutar de todos modos</strong>. El programa es de Nespoli Digital, funciona sin internet y tus datos quedan solo en tu ordenador.",
       "prints": [
        {
