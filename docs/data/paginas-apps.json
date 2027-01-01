@@ -1191,6 +1191,106 @@
       "legenda": "Financeiro do mês, com relatório em PDF"
      }
     ]
+   },
+   "intl": {
+    "en": {
+     "nome": "RepairEasy: Repair Manager",
+     "nomeCurto": "RepairEasy",
+     "funcao": "Repair Manager",
+     "titulo": "RepairEasy: Repair Manager | Free Android app — Nespoli Digital",
+     "metaDescricao": "Repair tickets, quotes, bench, parts stock and warranty for phone and laptop repair shops, even offline. Also on your computer with Premium: US$ 14.99/month or US$ 149.99/year.",
+     "privacidade": "https://nespolidigital.github.io/privacy/assistenciatecnicafacil-en.html",
+     "termos": "https://nespolidigital.github.io/privacy/assistenciatecnicafacil-termos-en.html",
+     "icone": "icons-intl/assistenciatecnicafacil-en.webp",
+     "intro": [
+      "RepairEasy keeps every repair in your shop organized, from the counter to pickup: cell phones, tablets, laptops, game consoles and smartwatches.",
+      "Tickets, customers, quotes, parts and money stay in one place. There is no account to create, and your data stays on your phone."
+     ],
+     "publico": "Cell phone, tablet, laptop and game console repair shops, and technicians who work on their own.",
+     "recursos": [
+      {
+       "t": "Repair tickets",
+       "d": "check-in slip with QR code, device checklist, photos and terms signed on screen."
+      },
+      {
+       "t": "Protected passcodes",
+       "d": "the customer's passcode or pattern stored encrypted, behind a PIN."
+      },
+      {
+       "t": "Quotes",
+       "d": "parts from your stock and labor, with the customer's approval on record."
+      },
+      {
+       "t": "Bench",
+       "d": "devices by stage: to diagnose, in repair and waiting for a part."
+      },
+      {
+       "t": "Parts stock",
+       "d": "automatic stock updates on each repair and low-stock alerts."
+      },
+      {
+       "t": "Warranty",
+       "d": "lookup by IMEI or serial number, with warranty certificate and receipt in PDF."
+      },
+      {
+       "t": "Customer updates",
+       "d": "check-in, quote, ready for pickup and warranty, with the WhatsApp message ready to send (Premium)."
+      },
+      {
+       "t": "Your country, your currency",
+       "d": "choose country, language, currency and date format in Settings."
+      }
+     ]
+    },
+    "es": {
+     "nome": "Servicio Técnico Fácil: Taller",
+     "nomeCurto": "Servicio Técnico Fácil",
+     "funcao": "Taller",
+     "titulo": "Servicio Técnico Fácil: Taller | App Android gratis — Nespoli Digital",
+     "metaDescricao": "Órdenes de reparación, presupuesto, inventario de repuestos y garantía para talleres de celulares y laptops, sin internet. También en tu computadora con Premium: € 14,99/mes o € 149,99/año.",
+     "privacidade": "https://nespolidigital.github.io/privacy/assistenciatecnicafacil-es.html",
+     "termos": "https://nespolidigital.github.io/privacy/assistenciatecnicafacil-termos-es.html",
+     "icone": "icons-intl/assistenciatecnicafacil-es.webp",
+     "intro": [
+      "Servicio Técnico Fácil ordena las reparaciones de tu taller, desde el mostrador hasta la entrega: celulares, tablets, laptops, consolas y smartwatches.",
+      "Órdenes, clientes, presupuestos, repuestos y dinero en un solo lugar. No hace falta crear una cuenta y tus datos se quedan en tu celular."
+     ],
+     "publico": "Talleres de reparación de celulares, tablets, laptops y consolas, y técnicos independientes.",
+     "recursos": [
+      {
+       "t": "Órdenes de reparación",
+       "d": "comprobante con código QR, checklist del equipo, fotos y términos firmados en la pantalla."
+      },
+      {
+       "t": "Contraseñas protegidas",
+       "d": "la contraseña o el patrón del cliente guardado con cifrado y PIN."
+      },
+      {
+       "t": "Presupuestos",
+       "d": "repuestos del inventario y mano de obra, con la aprobación del cliente registrada."
+      },
+      {
+       "t": "Taller por etapas",
+       "d": "equipos por analizar, en reparación y esperando repuesto."
+      },
+      {
+       "t": "Inventario de repuestos",
+       "d": "descuento automático en cada reparación y aviso de mínimo."
+      },
+      {
+       "t": "Garantías",
+       "d": "consulta por IMEI o número de serie, con certificado de garantía y recibo en PDF."
+      },
+      {
+       "t": "Avisos al cliente",
+       "d": "ingreso, presupuesto, listo para retirar y garantía, con el mensaje de WhatsApp listo (Premium)."
+      },
+      {
+       "t": "Con la moneda de tu país",
+       "d": "elige país, idioma, moneda y formato de fecha en Ajustes."
+      }
+     ]
+    }
    }
   },
   {
@@ -2994,49 +3094,65 @@
    "privacidade": "https://nespolidigital.github.io/privacy/caminhoneirofacil.html",
    "noAppsJson": true,
    "titulo": "Caminhoneiro Fácil: Gestão | App Android grátis — Nespoli Digital",
-   "metaDescricao": "- Play Store: https://play.google.com/store/apps/details?id=com.caminhoneirofacil.app Organiza a vida do caminhoneiro no celular e sem internet, controlando…",
+   "metaDescricao": "Fretes, diesel, gastos, pneus, contas e documentos do caminhão no celular. Veja o lucro por km e o piso mínimo do frete antes de aceitar a carga.",
    "intro": [
-    "- Play Store: https://play.google.com/store/apps/details?id=com.caminhoneirofacil.app Organiza a vida do caminhoneiro no celular e sem internet, controlando fretes, diesel, gastos, documentos e jornada. - Cadastro de fretes com origem, destino, contratante, carga, km e valor - Adiantamento, saldo, descontos e aviso de atraso - Lucro do frete e lucro por km - Fotos do canhoto e recibo em PDF - Cobrança pelo WhatsApp - Abastecimentos de diesel e ARLA com média km/L - Calculadora \"esse frete compensa?\" - Hodômetro e manutenção preventiva - Documentos com vencimento (CRLV, tacógrafo, seguro, CNH, exame toxicológico, ANTT) e lembretes - Registro de jornada - Relatórios de fretes, custos e lucro - Dados ficam no aparelho, com backup em arquivo Caminhoneiros autônomos, agregados e pequenos frotistas."
+    "O Caminhoneiro Fácil organiza a vida de quem vive da estrada, no celular e sem internet. Antes de aceitar a carga, você vê se o frete paga a viagem e quanto pedir. Depois, acompanha adiantamento, saldo, diesel, gastos e o lucro por km de cada viagem. Os dados ficam no aparelho, com backup em arquivo."
    ],
-   "publico": "Caminhoneiros autônomos e pequenas frotas.",
+   "publico": "Caminhoneiros autônomos, agregados e pequenas frotas.",
    "recursos": [
     {
      "t": null,
-     "d": "Fretes"
+     "d": "Aceito ou recuso? Lucro da viagem e quanto pedir pelo menos"
     },
     {
      "t": null,
-     "d": "Gastos e diesel"
+     "d": "Piso mínimo do frete por eixo, distância e tipo de carga, com a tabela publicada pela ANTT"
     },
     {
      "t": null,
-     "d": "Abastecimentos e média km/L"
+     "d": "Frete fechado, por tonelada ou por saca, com vale-pedágio e CIOT"
     },
     {
      "t": null,
-     "d": "Contratantes"
+     "d": "Adiantamento, saldo e cobrança no WhatsApp"
     },
     {
      "t": null,
-     "d": "Contas a receber"
+     "d": "Diesel, ARLA e média km/L de tanque cheio a tanque cheio"
     },
     {
      "t": null,
-     "d": "Calculadora de frete (com piso ANTT)"
+     "d": "Lançamento por voz: \"350 litros a 6,39\""
     },
     {
      "t": null,
-     "d": "Jornada de trabalho com histórico"
+     "d": "Para onde foi o dinheiro: de cada R$ 100, quanto ficou com você"
+    },
+    {
+     "t": null,
+     "d": "Pneus com rodízio, recapagem e custo por km"
+    },
+    {
+     "t": null,
+     "d": "Contas do caminhão e quantos km faltam rodar para pagar o mês"
+    },
+    {
+     "t": null,
+     "d": "Checklist de saída com foto"
     },
     {
      "t": null,
      "d": "Documentos com aviso de vencimento (CNH, toxicológico, RNTRC, CRLV, seguro, tacógrafo)"
+    },
+    {
+     "t": null,
+     "d": "Jornada de direção e descanso com histórico"
     }
    ],
    "dores": [
     {
      "problema": "Sob pressão para não ficar parado, caminhoneiros autônomos aceitam fretes abaixo do piso mínimo sem perceber, trabalhando para pagar os custos da viagem.",
-     "solucao": "A calculadora de frete do Caminhoneiro Fácil considera o piso ANTT, e é gratuita e ilimitada."
+     "solucao": "O app calcula o piso pelo número de eixos, a distância e a carga, mostra o lucro da viagem e diz quanto pedir. É grátis e sem limite de uso."
     },
     {
      "problema": "O diesel é o maior custo do caminhoneiro autônomo, mas a maioria não mede a média de consumo real do caminhão.",
@@ -3047,31 +3163,45 @@
      "solucao": "O Caminhoneiro Fácil cadastra os documentos com aviso de vencimento."
     },
     {
-     "problema": "Sem histórico de jornada, o caminhoneiro não tem como comprovar horas de direção e descanso quando questionado.",
-     "solucao": "A jornada de trabalho com histórico do Caminhoneiro Fácil registra direção e descanso ao longo do tempo."
+     "problema": "Sem histórico de jornada, fica difícil lembrar as horas de direção e de descanso de cada dia.",
+     "solucao": "A jornada de trabalho com histórico do Caminhoneiro Fácil registra direção e descanso ao longo do tempo. É um apoio e não substitui o tacógrafo nem o controle oficial."
     }
    ],
    "doresFonte": "pesquisa",
    "gratis": [
-    "8 fretes novos por mês",
+    "3 fretes novos por mês",
     "1 caminhão",
     "4 documentos",
-    "4 itens de manutenção preventiva por caminhão",
-    "2 fotos por frete"
+    "4 itens de manutenção por caminhão",
+    "2 fotos por frete",
+    "6 pneus e 3 contas do caminhão",
+    "5 lançamentos por voz por mês",
+    "Calculadora, piso do frete, gastos e abastecimentos sem limite"
    ],
    "premium": [
-    "Assinatura: caminhoneirofacil_premium (base plans monthly/yearly)",
-    "Preços: os da Google Play (referência do catálogo: R$ 7,99/mês e R$ 79,99/ano)",
-    "Libera: fretes, documentos, manutenção e fotos sem limite (até 15 fotos por frete), vários caminhões (frota), motoristas com comissão e acerto em PDF, recibo sem a linha do app e com QR Code Pix, relatórios avançados (rota/contratante/caminhão, PDF p/ contador, CSV), PDF da jornada, histórico de cálculos e sem anúncios."
+    "Fretes, documentos, manutenção, pneus e contas sem limite",
+    "Avisos prontos e contraproposta no WhatsApp",
+    "Vários caminhões e motoristas, com comissão e acerto em PDF",
+    "Recibo com QR Code Pix e sem a linha do app",
+    "PDF do piso do frete para negociar",
+    "Relatórios por rota, contratante e caminhão, com PDF e planilha",
+    "Lançamento por voz sem limite",
+    "Checklist próprio e PDF da jornada",
+    "Até 15 fotos por frete",
+    "Sem anúncios"
    ],
    "faq": [
     {
      "q": "O Caminhoneiro Fácil é grátis?",
-     "a": "Sim. O Caminhoneiro Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: 8 fretes novos por mês; 1 caminhão; 4 documentos. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. O Caminhoneiro Fácil é grátis para baixar e usar no Android. O plano grátis traz 3 fretes novos por mês, 1 caminhão e 4 documentos, com calculadora, piso do frete, gastos e abastecimentos sem limite. Nada do que você cadastrou some se passar do limite. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
     },
     {
      "q": "O que o Premium do Caminhoneiro Fácil libera?",
-     "a": "Assinatura: caminhoneirofacil_premium (base plans monthly/yearly); Preços: os da Google Play (referência do catálogo: R$ 7,99/mês e R$ 79,99/ano); Libera: fretes, documentos, manutenção e fotos sem limite (até 15 fotos por frete), vários caminhões (frota), motoristas com comissão e acerto em PDF, recibo sem a linha do app e com QR Code Pix, relatórios avançados (rota/contratante/caminhão, PDF p/ contador, CSV), PDF da jornada, histórico de cálculos e sem anúncios.."
+     "a": "Fretes, documentos, manutenção, pneus e contas sem limite; Avisos prontos e contraproposta no WhatsApp; Vários caminhões e motoristas, com comissão e acerto em PDF; Recibo com QR Code Pix e sem a linha do app; PDF do piso do frete para negociar; Relatórios por rota, contratante e caminhão, com PDF e planilha; Lançamento por voz sem limite; Checklist próprio e PDF da jornada; Até 15 fotos por frete; Sem anúncios. O preço é o da Google Play: R$ 7,99 por mês ou R$ 79,99 por ano no Brasil."
+    },
+    {
+     "q": "O app é da ANTT?",
+     "a": "Não. O Caminhoneiro Fácil é da Nespoli Digital e não tem ligação com órgão do governo. A tabela do piso vem da portaria publicada pela ANTT; confira a vigente antes de fechar o frete."
     },
     {
      "q": "Onde baixo o Caminhoneiro Fácil?",
@@ -4133,32 +4263,48 @@
    "publico": "Confeiteiras que trabalham por encomenda e controlam tudo em caderno/WhatsApp: esquecer encomenda, não saber o custo real do bolo, errar o preço, perder o sinal combinado e ficar sem ingrediente no dia da produção.",
    "recursos": [
     {
+     "t": "Precificação",
+     "d": "custo da ficha técnica, mão de obra, despesas, taxa da maquininha e margem, com o preço de cada bolo e doce."
+    },
+    {
+     "t": "Doces no prejuízo",
+     "d": "o app avisa quando um preço do cardápio não cobre o custo; quais são e o preço certo, no Premium."
+    },
+    {
      "t": "Encomendas",
-     "d": "cadastro completo com itens, sinal, pagamentos, status e produção; repetir pedido e transformar a calculadora de festa em encomenda."
+     "d": "itens, sinal, saldo, status e produção, com aviso quando o dia já está cheio e lucro de cada encomenda (Premium)."
+    },
+    {
+     "t": "Cardápio com fotos",
+     "d": "PDF com as fotos dos produtos para enviar no WhatsApp: 5 produtos no grátis, todos com a sua marca no Premium."
+    },
+    {
+     "t": "Caixa e fiado",
+     "d": "o que entrou, o que saiu, contas a pagar e quem está devendo."
     },
     {
      "t": "Receitas e ficha técnica",
-     "d": "ingredientes com medidas caseiras convertidas, custo por receita e por unidade, modo cozinha e escalar receita."
+     "d": "medidas caseiras convertidas, custo por receita e por unidade, modo cozinha e receita na quantidade que você precisa."
     },
     {
-     "t": "Precificação",
-     "d": "custo + mão de obra + despesas fixas + margem, com arredondamento comercial."
+     "t": "Etiquetas",
+     "d": "fabricação, validade, ingredientes e alergênicos prontos para imprimir (Premium)."
+    },
+    {
+     "t": "Pix na encomenda",
+     "d": "QR Code com o valor do sinal ou do saldo (Premium)."
     },
     {
      "t": "Estoque e lista de compras",
-     "d": "baixa automática pela produção, faltas sinalizadas e lista gerada das encomendas."
-    },
-    {
-     "t": "Clientes, cardápio e portfólio",
-     "d": "cadastro de clientes, produtos com foto e ficha técnica ligada."
+     "d": "baixa pela produção e lista gerada das encomendas."
     },
     {
      "t": "Relatórios e ferramentas",
-     "d": "relatório financeiro, calculadora de festa, timer de forno com notificação, modelos de WhatsApp."
+     "d": "relatório financeiro (Premium), calculadora de festa, timer e modelos de WhatsApp."
     },
     {
      "t": "Backup",
-     "d": "dos dados em arquivo, com exportação e compartilhamento."
+     "d": "dos dados em arquivo protegido por senha."
     }
    ],
    "dores": [
@@ -4181,27 +4327,36 @@
    ],
    "doresFonte": "pesquisa",
    "gratis": [
-    "Até 6 receitas cadastradas (as 3 de exemplo não contam)",
-    "Até 5 encomendas novas por mês",
-    "Até 20 clientes",
-    "Até 2 fotos por item",
+    "6 receitas (as de exemplo não contam)",
+    "5 encomendas novas por mês (excluir não devolve a vaga do mês)",
+    "20 clientes",
+    "2 fotos por item",
+    "5 lançamentos no caixa por mês",
+    "Cardápio com fotos de até 5 produtos",
     "Lista de compras dos próximos 7 dias",
-    "Anúncios: banner AdMob só nas telas principais (Início, Encomendas, Receitas, Ingredientes), em faixa reservada; banner próprio \"Seja Premium\" nas demais telas do grátis"
+    "Nada do que você cadastrou some se passar do limite"
    ],
    "premium": [
-    "Tudo ilimitado (receitas, encomendas, clientes, fotos e qualquer período na lista)",
-    "PDF com o logotipo da confeitaria e sem a marca do app",
-    "Relatório financeiro + exportação CSV",
-    "Sem anúncios"
+    "Receitas, encomendas, clientes, fotos e caixa sem limite",
+    "Lucro de cada encomenda e quais doces dão prejuízo",
+    "Cardápio com todas as fotos e a sua marca",
+    "PDF com a sua logo e QR Code do Pix",
+    "Etiquetas com validade e alergênicos",
+    "Mensagens prontas no WhatsApp",
+    "Reajuste do cardápio de uma vez",
+    "Lista de compras de qualquer período",
+    "Relatório financeiro e planilha (CSV)",
+    "Versão para computador (Windows)",
+    "Telas sem anúncios"
    ],
    "faq": [
     {
      "q": "O Confeitaria Fácil é grátis?",
-     "a": "Sim. O Confeitaria Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Até 6 receitas cadastradas (as 3 de exemplo não contam); Até 5 encomendas novas por mês; Até 20 clientes. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. O Confeitaria Fácil é grátis para baixar e usar no Android. O plano grátis traz 6 receitas, 5 encomendas novas por mês, 20 clientes, 2 fotos por item, 5 lançamentos no caixa por mês e cardápio com fotos de até 5 produtos. Nada do que você cadastrou some se passar do limite. Quem precisa de mais pode assinar o Premium."
     },
     {
      "q": "O que o Premium do Confeitaria Fácil libera?",
-     "a": "Tudo ilimitado (receitas, encomendas, clientes, fotos e qualquer período na lista); PDF com o logotipo da confeitaria e sem a marca do app; Relatório financeiro + exportação CSV; Sem anúncios."
+     "a": "Receitas, encomendas, clientes, fotos e caixa sem limite; Lucro de cada encomenda e quais doces dão prejuízo; Cardápio com todas as fotos e a sua marca; PDF com a sua logo e QR Code do Pix; Etiquetas com validade e alergênicos; Mensagens prontas no WhatsApp; Reajuste do cardápio de uma vez; Lista de compras de qualquer período; Relatório financeiro e planilha (CSV); Versão para computador (Windows); Telas sem anúncios."
     },
     {
      "q": "Onde baixo o Confeitaria Fácil?",
@@ -4284,6 +4439,22 @@
       {
        "t": "Orders",
        "d": "full order records with items, deposit, payments, status and production; repeat orders and turning the party calculator into an order."
+      },
+      {
+       "t": "Items sold at a loss",
+       "d": "a warning when a menu price does not cover its cost; which ones and the right price, on Premium."
+      },
+      {
+       "t": "Photo menu",
+       "d": "a PDF with your product photos to send to customers: 5 products free, all of them with your brand on Premium."
+      },
+      {
+       "t": "Cash book",
+       "d": "money in, money out, bills to pay and who owes you."
+      },
+      {
+       "t": "Profit and labels",
+       "d": "profit on each order, and labels with best-by date, ingredients and allergens (Premium)."
       },
       {
        "t": "Recipes and costing",
@@ -4473,6 +4644,22 @@
       {
        "t": "Pedidos",
        "d": "registro completo con elementos, anticipo, pagos, estado y producción; repetir pedidos y convertir la calculadora de fiesta en un pedido."
+      },
+      {
+       "t": "Productos con pérdida",
+       "d": "aviso cuando un precio del menú no cubre su costo; cuáles son y el precio correcto, en Premium."
+      },
+      {
+       "t": "Menú con fotos",
+       "d": "PDF con las fotos de tus productos para enviar por WhatsApp: 5 productos gratis, todos con tu marca en Premium."
+      },
+      {
+       "t": "Caja y fiado",
+       "d": "lo que entró, lo que salió, cuentas por pagar y quién te debe."
+      },
+      {
+       "t": "Ganancia y etiquetas",
+       "d": "ganancia de cada pedido y etiquetas con caducidad, ingredientes y alérgenos (Premium)."
       },
       {
        "t": "Recetas y ficha técnica",
@@ -9436,6 +9623,106 @@
       "legenda": "Clientes: cadastro com recorrentes, telefone e WhatsApp"
      }
     ]
+   },
+   "intl": {
+    "en": {
+     "nome": "FreightEasy: Hauling Manager",
+     "nomeCurto": "FreightEasy",
+     "funcao": "Hauling Manager",
+     "titulo": "FreightEasy: Hauling Manager | Free Android app — Nespoli Digital",
+     "metaDescricao": "Price freight jobs, send quotes, get paid and track your truck costs, even offline. Also on your computer with Premium: US$ 14.99/month or US$ 149.99/year.",
+     "privacidade": "https://nespolidigital.github.io/privacy/fretecerto.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/fretecerto-termos.html#en",
+     "icone": "icons-intl/fretecerto-en.webp",
+     "intro": [
+      "Price the job, send the quote and get paid, all from your phone, even with no signal.",
+      "FreightEasy works out what to charge, sends the quote to your client and keeps track of jobs, payments and what your vehicle really costs. There is no account to create, and your data stays on your phone."
+     ],
+     "publico": "Haulers, movers, delivery drivers and owner-operators who price jobs on the spot and want to know the cost and the profit before saying yes.",
+     "recursos": [
+      {
+       "t": "Pricing",
+       "d": "rate per mile with empty return, helpers, stairs, waiting time, tolls and extras, with cost and profit before you say yes."
+      },
+      {
+       "t": "Quotes",
+       "d": "send as a message or a PDF, mark as approved or declined, and turn into a job with one tap."
+      },
+      {
+       "t": "Jobs",
+       "d": "schedule with stops, addresses, photos, the client's signature and proof of delivery in PDF."
+      },
+      {
+       "t": "Getting paid",
+       "d": "partial payments, what is due, what is late and statements for repeat clients."
+      },
+      {
+       "t": "Your vehicle",
+       "d": "fuel log with real miles per gallon, expenses, maintenance and real cost per mile."
+      },
+      {
+       "t": "Client updates",
+       "d": "quote, picked up, on the way, arrived and delivered, with the WhatsApp message ready to send (Premium)."
+      },
+      {
+       "t": "Moving inventory",
+       "d": "volume, weight and number of trips for each move (Premium)."
+      },
+      {
+       "t": "Your region, your rules",
+       "d": "choose region, language, currency, units and date format in Settings."
+      }
+     ]
+    },
+    "es": {
+     "nome": "Fletes Fácil: Gestión y Carga",
+     "nomeCurto": "Fletes Fácil",
+     "funcao": "Gestión y Carga",
+     "titulo": "Fletes Fácil: Gestión y Carga | App Android gratis — Nespoli Digital",
+     "metaDescricao": "Precio del flete, presupuestos, cobros y costos de tu vehículo, incluso sin internet. También en tu computadora con Premium: € 14,99/mes o € 149,99/año.",
+     "privacidade": "https://nespolidigital.github.io/privacy/fretecerto.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/fretecerto-termos.html#es",
+     "icone": "icons-intl/fretecerto-es.webp",
+     "intro": [
+      "Calcula el precio del flete, envía el presupuesto y cobra desde tu celular, incluso sin internet.",
+      "Fletes Fácil calcula cuánto cobrar, envía el presupuesto al cliente y lleva los fletes, los cobros y lo que de verdad cuesta tu vehículo. No hace falta crear una cuenta y tus datos se quedan en tu celular."
+     ],
+     "publico": "Fleteros, mudanzas, repartidores y transportistas independientes que dan el precio en el momento y quieren saber el costo y la ganancia antes de cerrar.",
+     "recursos": [
+      {
+       "t": "Precio del flete",
+       "d": "cálculo por km con regreso vacío, ayudantes, pisos, espera, peajes y adicionales, con costo y ganancia antes de cerrar."
+      },
+      {
+       "t": "Presupuestos",
+       "d": "envíalos como mensaje o en PDF, márcalos como aprobados o rechazados y conviértelos en flete con un toque."
+      },
+      {
+       "t": "Fletes",
+       "d": "agenda con paradas, direcciones, fotos, firma del cliente y comprobante de entrega en PDF."
+      },
+      {
+       "t": "Cobros",
+       "d": "pagos parciales, lo que falta cobrar, lo vencido y el estado de cuenta de clientes frecuentes."
+      },
+      {
+       "t": "Tu vehículo",
+       "d": "combustible y consumo real, gastos, mantenimiento y costo real por km."
+      },
+      {
+       "t": "Avisos al cliente",
+       "d": "presupuesto, carga recogida, en camino, llegué y entrega hecha, con el mensaje de WhatsApp listo (Premium)."
+      },
+      {
+       "t": "Inventario de mudanza",
+       "d": "volumen, peso y cantidad de viajes de cada mudanza (Premium)."
+      },
+      {
+       "t": "Con la moneda de tu país",
+       "d": "elige región, idioma, moneda, medidas y formato de fecha en Ajustes."
+      }
+     ]
+    }
    }
   },
   {
@@ -10325,6 +10612,106 @@
       "legenda": "Clientes: mensalistas, jardins e contato rápido"
      }
     ]
+   },
+   "intl": {
+    "en": {
+     "nome": "Garden Pro: Lawn Care Manager",
+     "nomeCurto": "Garden Pro",
+     "funcao": "Lawn Care Manager",
+     "titulo": "Garden Pro: Lawn Care Manager | Free Android app — Nespoli Digital",
+     "metaDescricao": "Clients, daily route, quotes, contracts and payments for lawn care pros and landscapers, even offline. Also on your computer with Premium: US$ 14.99/month or US$ 149.99/year.",
+     "privacidade": "https://nespolidigital.github.io/privacy/jardineiropro.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/jardineiropro-termos.html#en",
+     "icone": "icons-intl/jardineiropro-en.webp",
+     "intro": [
+      "Garden Pro organizes the day of lawn care pros, gardeners and landscapers, from the quote to the visit report: clients, properties, contracts, route, treatments, stock, crew and payments in one place.",
+      "There is no account to create, it works offline, and your data stays on your phone."
+     ],
+     "publico": "Lawn care pros, gardeners and small landscaping companies.",
+     "recursos": [
+      {
+       "t": "Clients and properties",
+       "d": "homes, HOAs and businesses, with area, grass, soil, sun, irrigation and plants."
+      },
+      {
+       "t": "Daily route",
+       "d": "visits in order, opened in Google Maps with one tap, and an easy way to move them on a rain day."
+      },
+      {
+       "t": "Quotes",
+       "d": "by 1,000 sq ft, linear foot, cubic yard, hour or unit, with travel, discount, tax and a PDF ready to share."
+      },
+      {
+       "t": "Maintenance contracts",
+       "d": "flat monthly price or price per visit, with the client signature and a PDF."
+      },
+      {
+       "t": "Field calculators",
+       "d": "sod and seed, soil and mulch, fertilizer, plants, irrigation, spray mix and job cost."
+      },
+      {
+       "t": "Lawn and plant care",
+       "d": "a yearly program for warm-season and cool-season grass, and a treatment log with rate, PPE and re-entry time."
+      },
+      {
+       "t": "WhatsApp notices",
+       "d": "visit, rain, quote, contract, payment, treatment and warranty, with the text ready to send (Premium)."
+      },
+      {
+       "t": "Your country, your currency",
+       "d": "choose country, language, currency, units and date format in Settings."
+      }
+     ]
+    },
+    "es": {
+     "nome": "Jardinería Pro: Gestión",
+     "nomeCurto": "Jardinería Pro",
+     "funcao": "Gestión de Jardinería",
+     "titulo": "Jardinería Pro: Gestión | App Android gratis — Nespoli Digital",
+     "metaDescricao": "Clientes, ruta del día, presupuestos, contratos y cobros para jardineros y paisajistas, sin internet. También en tu computadora con Premium: € 14,99/mes o € 149,99/año.",
+     "privacidade": "https://nespolidigital.github.io/privacy/jardineiropro.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/jardineiropro-termos.html#es",
+     "icone": "icons-intl/jardineiropro-es.webp",
+     "intro": [
+      "Jardinería Pro organiza el día a día de jardineros y empresas de paisajismo, del presupuesto al informe de la visita: clientes, jardines, contratos, ruta, tratamientos, inventario, equipo y cobros en un solo lugar.",
+      "No hace falta crear una cuenta, funciona sin internet y tus datos se quedan en tu celular."
+     ],
+     "publico": "Jardineros independientes y pequeñas empresas de jardinería y paisajismo.",
+     "recursos": [
+      {
+       "t": "Clientes y jardines",
+       "d": "casas, condominios y empresas, con área, pasto, suelo, sol, riego y plantas."
+      },
+      {
+       "t": "Ruta del día",
+       "d": "visitas en orden, abiertas en Google Maps con un toque, y cambio de fecha fácil cuando llueve."
+      },
+      {
+       "t": "Presupuestos",
+       "d": "por m², metro lineal, m³, hora o unidad, con traslado, descuento, impuesto y PDF listo."
+      },
+      {
+       "t": "Contratos de mantenimiento",
+       "d": "valor mensual fijo o por visita hecha, con la firma del cliente y PDF."
+      },
+      {
+       "t": "Calculadoras de campo",
+       "d": "pasto y semillas, tierra y corteza, fertilizante, plantas, riego, mezcla para pulverizar y costo del trabajo."
+      },
+      {
+       "t": "Cuidado del jardín",
+       "d": "programa anual para pasto de verano y de invierno, y registro de tratamientos con dosis, EPP y reingreso."
+      },
+      {
+       "t": "Avisos por WhatsApp",
+       "d": "visita, lluvia, presupuesto, contrato, cobro, tratamiento y garantía, con el texto listo (Premium)."
+      },
+      {
+       "t": "Con la moneda de tu país",
+       "d": "elige país, idioma, moneda, medidas y formato de fecha en Ajustes."
+      }
+     ]
+    }
    }
   },
   {
@@ -11140,6 +11527,106 @@
       "legenda": "Checklists: tarefas por cômodo para cada tipo de faxina"
      }
     ]
+   },
+   "intl": {
+    "en": {
+     "nome": "CleanEasy: Cleaning Manager",
+     "nomeCurto": "CleanEasy",
+     "funcao": "Cleaning Manager",
+     "titulo": "CleanEasy: Cleaning Manager | Free Android app — Nespoli Digital",
+     "metaDescricao": "Schedule, clients, quotes, checklists and payments for house cleaners and small cleaning businesses, even offline. Also on your computer with Premium: US$ 14.99/month or US$ 149.99/year.",
+     "privacidade": "https://nespolidigital.github.io/privacy/limpclean.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/limpclean-termos.html#en",
+     "icone": "icons-intl/limpclean-en.webp",
+     "intro": [
+      "CleanEasy keeps a cleaning business organized: schedule, clients, checklists, before and after photos, quotes and payments in one place.",
+      "There is no account to create, it works offline, and your data stays on your phone."
+     ],
+     "publico": "House cleaners, office cleaners and small cleaning businesses.",
+     "recursos": [
+      {
+       "t": "Cleaning schedule",
+       "d": "one-time and recurring visits, by day, week and month, with a warning when they are too close together."
+      },
+      {
+       "t": "Client files",
+       "d": "address, property type, access notes, pets, and the history of visits and payments."
+      },
+      {
+       "t": "Room-by-room checklist",
+       "d": "a task list for each type of service, checked off on the job."
+      },
+      {
+       "t": "Before and after photos",
+       "d": "stored on your phone and added to the PDF service report."
+      },
+      {
+       "t": "Quote calculator",
+       "d": "price by time, square feet, rooms and extras, with a PDF ready to share."
+      },
+      {
+       "t": "Sent quotes",
+       "d": "see who approved, who declined and who still has to answer."
+      },
+      {
+       "t": "WhatsApp messages",
+       "d": "confirmation, on my way, reschedule, job done, cancellation and payment reminder, with the text ready to send (Premium)."
+      },
+      {
+       "t": "Your country, your currency",
+       "d": "choose country, language, currency, units and date format in Settings."
+      }
+     ]
+    },
+    "es": {
+     "nome": "Limpieza Fácil: Gestión",
+     "nomeCurto": "Limpieza Fácil",
+     "funcao": "Gestión de Limpieza",
+     "titulo": "Limpieza Fácil: Gestión | App Android gratis — Nespoli Digital",
+     "metaDescricao": "Agenda, clientes, presupuestos, tareas y cobros para quien trabaja en limpieza, sin internet. También en tu computadora con Premium: € 14,99/mes o € 149,99/año.",
+     "privacidade": "https://nespolidigital.github.io/privacy/limpclean.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/limpclean-termos.html#es",
+     "icone": "icons-intl/limpclean-es.webp",
+     "intro": [
+      "Limpieza Fácil organiza el día a día de quien trabaja en limpieza: agenda, clientes, lista de tareas, fotos de antes y después, presupuestos y cobros en un solo lugar.",
+      "No hace falta crear una cuenta, funciona sin internet y tus datos se quedan en tu celular."
+     ],
+     "publico": "Personas que limpian casas y oficinas, y pequeñas empresas de limpieza.",
+     "recursos": [
+      {
+       "t": "Agenda de limpiezas",
+       "d": "visitas únicas y recurrentes, por día, semana y mes, con aviso cuando los horarios quedan muy justos."
+      },
+      {
+       "t": "Ficha del cliente",
+       "d": "dirección, tipo de inmueble, notas de acceso, mascotas e historial de visitas y pagos."
+      },
+      {
+       "t": "Tareas por ambiente",
+       "d": "una lista para cada tipo de servicio, que se marca durante la limpieza."
+      },
+      {
+       "t": "Fotos de antes y después",
+       "d": "guardadas en tu celular e incluidas en el informe en PDF."
+      },
+      {
+       "t": "Calculadora de presupuestos",
+       "d": "precio por tiempo, m², ambientes y extras, con PDF listo para compartir."
+      },
+      {
+       "t": "Presupuestos enviados",
+       "d": "mira quién aprobó, quién rechazó y quién falta responder."
+      },
+      {
+       "t": "Mensajes de WhatsApp",
+       "d": "confirmación, en camino, cambio de fecha, limpieza terminada, cancelación y cobro, con el texto listo (Premium)."
+      },
+      {
+       "t": "Con la moneda de tu país",
+       "d": "elige país, idioma, moneda y formato de fecha en Ajustes."
+      }
+     ]
+    }
    }
   },
   {
@@ -11269,9 +11756,9 @@
    "privacidade": "https://nespolidigital.github.io/privacy/luminna.html",
    "noAppsJson": true,
    "titulo": "Luminna: Gestão de Beleza | App Android grátis — Nespoli Digital",
-   "metaDescricao": "App para organizar e gerenciar o trabalho de maquiadoras e profissionais de beleza, com agenda de atendimentos e gestão do negócio pelo celular.",
+   "metaDescricao": "Sua agenda de beleza, sem caos. Controle de horários, clientes e materiais em um só lugar, para você atender com leveza. Baixe o Luminna grátis no Android.",
    "intro": [
-    "App para organizar e gerenciar o trabalho de maquiadoras e profissionais de beleza, com agenda de atendimentos e gestão do negócio pelo celular."
+    "O Luminna reúne gerenciamento de agenda, clientes e materiais em um só lugar, para você atender com leveza e cuidar da sua carreira de forma prática e eficiente."
    ],
    "publico": null,
    "recursos": [],
@@ -11290,23 +11777,24 @@
     },
     {
      "problema": "A divulgação no Instagram é essencial para captar clientes na área da beleza, mas o conteúdo costuma ser improvisado e irregular por falta de planejamento.",
-     "solucao": "O Luminna inclui planejamento de conteúdo para redes sociais dentro do próprio app de gestão — 5 posts planejados por mês no plano gratuito e sem limite no Premium."
+     "solucao": "O Luminna inclui planejamento de conteúdo para redes sociais dentro do próprio app de gestão — 6 posts planejados por mês no plano gratuito e sem limite no Premium."
     }
    ],
    "doresFonte": "pesquisa",
    "gratis": [
-    "Clientes: 15",
-    "Produtos: 10",
-    "Orçamentos novos: 3 por mês",
+    "Clientes: 5",
+    "Produtos/materiais: 15",
+    "Orçamentos: 3 por mês",
     "Portfólio: 6 fotos",
-    "Posts planejados: 5 por mês",
-    "Fotos por atendimento (antes + depois): 8 (igual nos dois planos)"
+    "Posts planejados: 6 por mês"
    ],
-   "premium": [],
+   "premium": [
+    "Clientes, produtos, orçamentos, portfólio e posts sem limite"
+   ],
    "faq": [
     {
      "q": "O Luminna é grátis?",
-     "a": "Sim. O Luminna é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Clientes: 15; Produtos: 10; Orçamentos novos: 3 por mês."
+     "a": "Sim. O Luminna é grátis para baixar e usar no Android. No Plano Grátis, os limites atuais são: 5 clientes, 15 produtos/materiais, 3 orçamentos por mês, 6 fotos no portfólio e 6 posts planejados por mês. No Premium, esses itens são ilimitados."
     },
     {
      "q": "Onde baixo o Luminna?",
@@ -11319,7 +11807,27 @@
     "h": 885
    },
    "gancho": "Produto vencido na cliente é o tipo de erro que acaba com uma reputação.",
-   "palavras": 298
+   "palavras": 298,
+   "intl": {
+    "en": {
+     "nome": "Luminna: Beauty Manager",
+     "nomeCurto": "Luminna",
+     "titulo": "Luminna: Beauty Manager | Free Android app — Nespoli Digital",
+     "metaDescricao": "Your beauty schedule, without the chaos. Appointments, clients and supplies in one place for makeup artists and beauty professionals. Free on Android.",
+     "privacidade": "https://nespolidigital.github.io/privacy/luminna.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/luminna-termos.html#en",
+     "icone": "icons/com.luminna.app.webp"
+    },
+    "es": {
+     "nome": "Luminna: Gestión de Belleza",
+     "nomeCurto": "Luminna",
+     "titulo": "Luminna: Gestión de Belleza | App Android gratis — Nespoli Digital",
+     "metaDescricao": "Tu agenda de belleza, sin caos. Horarios, clientes y materiales en un solo lugar para maquillaje y belleza. Descarga Luminna gratis en Android.",
+     "privacidade": "https://nespolidigital.github.io/privacy/luminna.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/luminna-termos.html#es",
+     "icone": "icons/com.luminna.app.webp"
+    }
+   }
   },
   {
    "slug": "luthierpro",
@@ -11861,6 +12369,26 @@
    "publico": "Marceneiros autônomos e pequenas marcenarias.",
    "recursos": [
     {
+     "t": "Móvel em 3D",
+     "d": "monte armário, balcão, aéreo, torre, gaveteiro ou estante, veja em 3D e gere o plano de corte (Premium)."
+    },
+    {
+     "t": "Imagens no orçamento",
+     "d": "fotos do projeto e o 3D do móvel dentro do PDF (Premium)."
+    },
+    {
+     "t": "Agenda e recibo",
+     "d": "visitas, entregas e instalações marcadas, e recibo de pagamento em PDF (Premium)."
+    },
+    {
+     "t": "Orçamentos sem resposta",
+     "d": "o app mostra quem ainda não respondeu, com a mensagem de retorno pronta (Premium)."
+    },
+    {
+     "t": "Conta e nuvem",
+     "d": "opcional: os mesmos dados no celular e no computador (Premium)."
+    },
+    {
      "t": null,
      "d": "Obras/clientes"
     },
@@ -11921,6 +12449,12 @@
     "Mostra banner do AdMob (não personalizado) numa faixa própria em Obras, Clientes e Corte (nunca no Início)"
    ],
    "premium": [
+    "Móvel em 3D que vira plano de corte",
+    "Imagens e 3D no orçamento",
+    "Agenda de visitas, entregas e instalações",
+    "Recibo de pagamento em PDF",
+    "Orçamentos sem resposta com a mensagem pronta",
+    "Conta e nuvem: celular e computador com os mesmos dados",
     "Planos de corte de qualquer tamanho",
     "Etiquetas das peças em PDF",
     "Fotos sem limite nas obras",
@@ -11951,7 +12485,7 @@
    "palavras": 500,
    "desktop": {
     "url": "https://github.com/nespolidigital/downloads/releases/download/marcenariafacil-v1.0.11/MarcenariaFacil-Computador-Portatil-1.0.11.exe",
-    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, e funciona sem internet.",
     "avisoFigura": {
      "src": "prints/marcenariafacil-pc-aviso-download.webp",
      "alt": "Painel de downloads do navegador com o aviso do arquivo do Marcenaria Fácil para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
@@ -11963,8 +12497,8 @@
     "prints": [
      {
       "src": "prints/marcenariafacil-pc-1.webp",
-      "alt": "Tela inicial do Marcenaria Fácil para computador, pedindo a importação do backup do assinante",
-      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+      "alt": "Tela inicial do Marcenaria Fácil para computador, com a entrada pela conta ou pelo backup",
+      "legenda": "Tela inicial: entre com a conta do celular ou com o backup"
      },
      {
       "src": "prints/marcenariafacil-pc-2.webp",
@@ -11992,6 +12526,146 @@
       "legenda": "Plano de corte das chapas, direto no computador"
      }
     ]
+   },
+   "intl": {
+    "en": {
+     "nome": "WoodEasy: Cabinet Shop Manager",
+     "nomeCurto": "WoodEasy",
+     "funcao": "Cabinet Shop Manager",
+     "titulo": "WoodEasy: Cabinet Shop Manager | Free Android app — Nespoli Digital",
+     "metaDescricao": "Quotes, cut plans, jobs, payments and inventory for cabinet and furniture shops, even offline. Also on your computer with Premium: US$ 14.99/month or US$ 149.99/year.",
+     "privacidade": "https://nespolidigital.github.io/privacy/marcenariafacil.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/marcenariafacil-termos.html#en",
+     "icone": "icons-intl/marcenariafacil-en.webp",
+     "intro": [
+      "Measure, quote, cut, build and get paid, all from your phone, even with no signal in the shop.",
+      "WoodEasy keeps clients, jobs, measurements, quotes, cut plans and money in one place. Your data stays on your phone; the cloud account is optional, for subscribers."
+     ],
+     "publico": "Cabinetmakers, custom furniture makers and small woodworking shops.",
+     "recursos": [
+      {
+       "t": "Cabinets in 3D",
+       "d": "build a wardrobe, base or wall cabinet, tower, drawers or bookcase, see it in 3D and get the cut plan (Premium)."
+      },
+      {
+       "t": "Images in the quote",
+       "d": "project photos and the 3D view inside the PDF (Premium)."
+      },
+      {
+       "t": "Schedule and receipts",
+       "d": "visits, deliveries and installs, plus payment receipts in PDF (Premium)."
+      },
+      {
+       "t": "Unanswered quotes",
+       "d": "see who has not replied, with the follow-up message ready (Premium)."
+      },
+      {
+       "t": "Account and cloud",
+       "d": "optional: the same data on phone and computer (Premium)."
+      },
+      {
+       "t": "Quotes",
+       "d": "price by room with materials, labor and markup, plus discount, deposit and installments, in a PDF ready to send."
+      },
+      {
+       "t": "Cut plans",
+       "d": "parts in inches and fractions laid out on 4x8 sheets, with kerf, trim, grain and a step-by-step cut sequence."
+      },
+      {
+       "t": "Jobs",
+       "d": "stages, room measurements, photos you can mark up and a shopping list for each job."
+      },
+      {
+       "t": "Money",
+       "d": "payments, expenses, installments with due dates and the result of each job."
+      },
+      {
+       "t": "Inventory",
+       "d": "sheets, hardware, edge banding and offcuts you can still use."
+      },
+      {
+       "t": "Client updates",
+       "d": "quote, approved, production started, piece ready, installation and delivery, with the WhatsApp message ready to send (Premium)."
+      },
+      {
+       "t": "Part labels",
+       "d": "one PDF label per part with size, room, grain and edge banding (Premium)."
+      },
+      {
+       "t": "Your region, your rules",
+       "d": "choose region, language, currency, units and date format in Settings."
+      }
+     ]
+    },
+    "es": {
+     "nome": "Carpintería Fácil: Gestión",
+     "nomeCurto": "Carpintería Fácil",
+     "funcao": "Gestión",
+     "titulo": "Carpintería Fácil: Gestión | App Android gratis — Nespoli Digital",
+     "metaDescricao": "Presupuestos, plan de corte, obras, cobros y stock para carpinterías, incluso sin internet. También en tu computadora con Premium: € 14,99/mes o € 149,99/año.",
+     "privacidade": "https://nespolidigital.github.io/privacy/marcenariafacil.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/marcenariafacil-termos.html#es",
+     "icone": "icons-intl/marcenariafacil-es.webp",
+     "intro": [
+      "Mide, presupuesta, corta, fabrica y cobra desde tu celular, incluso sin internet en el taller.",
+      "Carpintería Fácil reúne clientes, obras, mediciones, presupuestos, planes de corte y dinero en un solo lugar. Tus datos se quedan en tu celular; la cuenta con nube es opcional, para suscriptores."
+     ],
+     "publico": "Carpinteros, mueblistas y talleres de muebles a medida.",
+     "recursos": [
+      {
+       "t": "Muebles en 3D",
+       "d": "arma armario, bajo mesada, alacena, torre, cajonera o estante, míralo en 3D y genera el plan de corte (Premium)."
+      },
+      {
+       "t": "Imágenes en el presupuesto",
+       "d": "fotos del proyecto y el 3D dentro del PDF (Premium)."
+      },
+      {
+       "t": "Agenda y recibo",
+       "d": "visitas, entregas e instalaciones, y recibo de pago en PDF (Premium)."
+      },
+      {
+       "t": "Presupuestos sin respuesta",
+       "d": "mira quién no respondió, con el mensaje listo (Premium)."
+      },
+      {
+       "t": "Cuenta y nube",
+       "d": "opcional: los mismos datos en el celular y la computadora (Premium)."
+      },
+      {
+       "t": "Presupuestos",
+       "d": "por ambiente, con materiales, mano de obra y margen, descuento, anticipo y cuotas, en un PDF listo para enviar."
+      },
+      {
+       "t": "Plan de corte",
+       "d": "acomoda las piezas en los tableros, con sierra, refilado, sentido de la veta y secuencia de cortes."
+      },
+      {
+       "t": "Obras",
+       "d": "etapas, mediciones de cada ambiente, fotos con anotaciones y lista de compras de cada obra."
+      },
+      {
+       "t": "Dinero",
+       "d": "cobros, gastos, cuotas con vencimiento y el resultado de cada obra."
+      },
+      {
+       "t": "Stock",
+       "d": "tableros, herrajes, cubrecantos y retazos que todavía sirven."
+      },
+      {
+       "t": "Avisos al cliente",
+       "d": "presupuesto, aprobado, fabricación iniciada, mueble listo, instalación y entrega, con el mensaje de WhatsApp listo (Premium)."
+      },
+      {
+       "t": "Etiquetas de piezas",
+       "d": "una etiqueta en PDF por pieza, con medida, ambiente, veta y cubrecantos (Premium)."
+      },
+      {
+       "t": "Con la moneda de tu país",
+       "d": "elige región, idioma, moneda, medidas y formato de fecha en Ajustes."
+      }
+     ]
+    }
    }
   },
   {
@@ -12719,6 +13393,106 @@
       "legenda": "Clientes: tipo, telefone e obras de cada um"
      }
     ]
+   },
+   "intl": {
+    "en": {
+     "nome": "StoneEasy: Countertop Manager",
+     "nomeCurto": "StoneEasy",
+     "funcao": "Countertop Manager",
+     "titulo": "StoneEasy: Countertop Manager | Free Android app — Nespoli Digital",
+     "metaDescricao": "Measurements, quotes, slab cut plans and fabrication for countertop shops, even offline. Also on your computer with Premium: US$ 14.99/month or US$ 149.99/year.",
+     "privacidade": "https://nespolidigital.github.io/privacy/marmorariafacil.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/marmorariafacil-termos.html#en",
+     "icone": "icons-intl/marmorariafacil-en.webp",
+     "intro": [
+      "Measure, draw, quote, cut and install, all from your phone, even with no signal on site.",
+      "StoneEasy keeps clients, jobs, pieces, quotes, work orders, slabs and money in one place. There is no account to create, and your data stays on your phone."
+     ],
+     "publico": "Countertop fabricators, stone shops and installers.",
+     "recursos": [
+      {
+       "t": "Pieces and drawings",
+       "d": "straight, L-shaped and U-shaped countertops in inches with fractions, with sink and cooktop cutouts."
+      },
+      {
+       "t": "Quotes and approval",
+       "d": "price by square foot with edges, cutouts and installation, PDF with the drawings and client signature on screen."
+      },
+      {
+       "t": "Slab cut plan",
+       "d": "slab layout with yield, waste, blade width and vein direction."
+      },
+      {
+       "t": "Slabs and remnants",
+       "d": "slab inventory, with usable remnants saved for the next job."
+      },
+      {
+       "t": "Fabrication",
+       "d": "work orders and stages, piece by piece, with breakage and rework."
+      },
+      {
+       "t": "Cost and profit",
+       "d": "deposits, installments, cost and profit by job, and a monthly PDF report."
+      },
+      {
+       "t": "Client updates",
+       "d": "measurement, quote, piece ready and installation, with the WhatsApp message ready to send (Premium)."
+      },
+      {
+       "t": "Your region, your rules",
+       "d": "choose region, language, currency, units and date format in Settings."
+      }
+     ]
+    },
+    "es": {
+     "nome": "Marmolería Fácil: Gestión",
+     "nomeCurto": "Marmolería Fácil",
+     "funcao": "Gestión",
+     "titulo": "Marmolería Fácil: Gestión | App Android gratis — Nespoli Digital",
+     "metaDescricao": "Medidas, piezas, presupuestos, plan de corte de placas y producción para marmolerías, sin internet. También en tu computadora con Premium: € 14,99/mes o € 149,99/año.",
+     "privacidade": "https://nespolidigital.github.io/privacy/marmorariafacil.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/marmorariafacil-termos.html#es",
+     "icone": "icons-intl/marmorariafacil-es.webp",
+     "intro": [
+      "Mide, dibuja, presupuesta, corta e instala desde tu celular, incluso sin internet en la obra.",
+      "Marmolería Fácil reúne clientes, obras, piezas, presupuestos, pedidos, placas y cobros en un solo lugar. No hace falta crear una cuenta y tus datos se quedan en tu celular."
+     ],
+     "publico": "Marmolerías, marmolistas e instaladores.",
+     "recursos": [
+      {
+       "t": "Piezas y croquis",
+       "d": "cubiertas rectas, en L y en U, con recortes para tarja y parrilla en el dibujo."
+      },
+      {
+       "t": "Presupuestos y aprobación",
+       "d": "precio por m² con cantos, recortes e instalación, PDF con los croquis y firma del cliente en la pantalla."
+      },
+      {
+       "t": "Plan de corte",
+       "d": "distribución en la placa con aprovechamiento, desperdicio, disco y sentido de la veta."
+      },
+      {
+       "t": "Placas y retazos",
+       "d": "inventario de placas, con los retazos útiles guardados para la próxima obra."
+      },
+      {
+       "t": "Producción",
+       "d": "pedidos y etapas, pieza por pieza, con roturas y retrabajo."
+      },
+      {
+       "t": "Costo y ganancia",
+       "d": "anticipos, cuotas, costo y ganancia por obra, e informe del mes en PDF."
+      },
+      {
+       "t": "Avisos al cliente",
+       "d": "medición, presupuesto, pieza lista e instalación, con el mensaje de WhatsApp listo (Premium)."
+      },
+      {
+       "t": "Con la moneda de tu país",
+       "d": "elige región, idioma, moneda, medidas y formato de fecha en Ajustes."
+      }
+     ]
+    }
    }
   },
   {
@@ -12887,6 +13661,106 @@
       "legenda": "Serviços: duração, preço e retorno sugerido"
      }
     ]
+   },
+   "intl": {
+    "en": {
+     "nome": "Massage Pro: Spa Manager",
+     "nomeCurto": "Massage Pro",
+     "funcao": "Spa Manager",
+     "titulo": "Massage Pro: Spa Manager | Free Android app — Nespoli Digital",
+     "metaDescricao": "Calendar, client files, session records, packages and cash for massage therapists and small spas, even offline. Also on your computer with Premium: US$ 14.99/month or US$ 149.99/year.",
+     "privacidade": "https://nespolidigital.github.io/privacy/massagempro.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/massagempro-termos.html#en",
+     "icone": "icons-intl/massagempro-en.webp",
+     "intro": [
+      "Massage Pro is the business manager for massage therapists, bodyworkers and small spas: calendar, client files, sessions, packages and money in one place.",
+      "There is no account to create, it works offline, and your data stays on your phone, protected by a PIN."
+     ],
+     "publico": "Independent massage therapists, bodyworkers and owners of small massage studios and spas.",
+     "recursos": [
+      {
+       "t": "Calendar without conflicts",
+       "d": "day, week and month by therapist and room, with waitlist, blocked times and open times to share."
+      },
+      {
+       "t": "Client files",
+       "d": "health history form, consent and conduct forms signed on screen, with PDF."
+      },
+      {
+       "t": "Body map",
+       "d": "mark reported complaints and areas worked, and compare two sessions."
+      },
+      {
+       "t": "Session records",
+       "d": "discomfort before and after, notes, aftercare instructions and payment."
+      },
+      {
+       "t": "Packages and gift certificates",
+       "d": "balance and expiry date, plus an image to share."
+      },
+      {
+       "t": "Cash register",
+       "d": "opening float, expenses, closing count and receipts in PDF."
+      },
+      {
+       "t": "WhatsApp messages",
+       "d": "confirmation, reminder, package balance, birthday and return, with the text ready to send (Premium)."
+      },
+      {
+       "t": "Your country, your currency",
+       "d": "choose country, language, currency, units and date format in Settings."
+      }
+     ]
+    },
+    "es": {
+     "nome": "Masaje Pro: Gestión de Masajes",
+     "nomeCurto": "Masaje Pro",
+     "funcao": "Gestión de Masajes",
+     "titulo": "Masaje Pro: Gestión de Masajes | App Android gratis — Nespoli Digital",
+     "metaDescricao": "Agenda, fichas de clientes, sesiones, paquetes y caja para masajistas y espacios de masaje, sin internet. También en tu computadora con Premium: € 14,99/mes o € 149,99/año.",
+     "privacidade": "https://nespolidigital.github.io/privacy/massagempro.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/massagempro-termos.html#es",
+     "icone": "icons-intl/massagempro-es.webp",
+     "intro": [
+      "Masaje Pro es la app de gestión para masajistas, terapeutas corporales y espacios de masaje: agenda, fichas, sesiones, paquetes y dinero en un solo lugar.",
+      "No hace falta crear una cuenta, funciona sin internet y tus datos se quedan en tu celular, protegidos con PIN."
+     ],
+     "publico": "Masajistas independientes, terapeutas corporales y dueños de espacios de masaje.",
+     "recursos": [
+      {
+       "t": "Agenda sin choques",
+       "d": "día, semana y mes por profesional y sala, con lista de espera, bloqueos y horarios libres para compartir."
+      },
+      {
+       "t": "Ficha del cliente",
+       "d": "ficha de salud, consentimiento y conducta firmados en la pantalla, con PDF."
+      },
+      {
+       "t": "Mapa corporal",
+       "d": "marca las molestias informadas y las zonas trabajadas, y compara dos sesiones."
+      },
+      {
+       "t": "Registro de sesiones",
+       "d": "molestia antes y después, observaciones, indicaciones y pago."
+      },
+      {
+       "t": "Paquetes y vales de regalo",
+       "d": "saldo y vencimiento, con imagen para compartir."
+      },
+      {
+       "t": "Caja del día",
+       "d": "fondo de apertura, gastos, conteo al cierre y recibos en PDF."
+      },
+      {
+       "t": "Mensajes de WhatsApp",
+       "d": "confirmación, recordatorio, saldo del paquete, cumpleaños y regreso, con el texto listo (Premium)."
+      },
+      {
+       "t": "Con la moneda de tu país",
+       "d": "elige país, idioma, moneda y formato de fecha en Ajustes."
+      }
+     ]
+    }
    }
   },
   {
@@ -17920,6 +18794,106 @@
       "legenda": "Relatórios: recebido, inadimplência e gráfico"
      }
     ]
+   },
+   "intl": {
+    "en": {
+     "nome": "Pool Pro: Pool Service Manager",
+     "nomeCurto": "Pool Pro",
+     "funcao": "Pool Service Manager",
+     "titulo": "Pool Pro: Pool Service Manager | Free Android app — Nespoli Digital",
+     "metaDescricao": "Daily route, water tests, chemical dosing, quotes, agreements and payments for pool service pros, even offline. Also on your computer with Premium: US$ 14.99/month or US$ 149.99/year.",
+     "privacidade": "https://nespolidigital.github.io/privacy/piscineiropro.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/piscineiropro-termos.html#en",
+     "icone": "icons-intl/piscineiropro-en.webp",
+     "intro": [
+      "Pool Pro organizes the day of pool cleaners and pool service companies: clients, pools, daily route, visits with photos and water tests, agreements, payments and chemical stock in one place.",
+      "There is no account to create, it works offline, and your data stays on your phone."
+     ],
+     "publico": "Pool cleaners and small pool service companies.",
+     "recursos": [
+      {
+       "t": "Clients and pools",
+       "d": "homes, HOAs, hotels and businesses, with pool volume in gallons, equipment and access notes."
+      },
+      {
+       "t": "Daily route",
+       "d": "visits in order, opened in Google Maps with one tap, and an easy way to move them on a rain day."
+      },
+      {
+       "t": "Water tests",
+       "d": "readings with in range, attention and out of range status, history and a PDF report."
+      },
+      {
+       "t": "Chemical dosing",
+       "d": "doses by pool volume, water replacement, filtration and minimum chlorine by stabilizer."
+      },
+      {
+       "t": "Green pool recovery",
+       "d": "a step by step plan with photos, chemicals used and cost."
+      },
+      {
+       "t": "Quotes and agreements",
+       "d": "by visit, month, hour or 1,000 gallons, with sales tax, signature on the screen and PDF."
+      },
+      {
+       "t": "WhatsApp messages",
+       "d": "visit, on my way, rain, report, repair, quote and payment, with the text ready to send (Premium)."
+      },
+      {
+       "t": "Your country, your currency",
+       "d": "choose country, language, currency, units and date format in Settings."
+      }
+     ]
+    },
+    "es": {
+     "nome": "Piscinas Pro: Gestión",
+     "nomeCurto": "Piscinas Pro",
+     "funcao": "Gestión de Piscinas",
+     "titulo": "Piscinas Pro: Gestión | App Android gratis — Nespoli Digital",
+     "metaDescricao": "Ruta del día, análisis del agua, dosificación, presupuestos, contratos y cobros para el mantenimiento de piscinas, sin internet. También en tu computadora con Premium: € 14,99/mes o € 149,99/año.",
+     "privacidade": "https://nespolidigital.github.io/privacy/piscineiropro.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/piscineiropro-termos.html#es",
+     "icone": "icons-intl/piscineiropro-es.webp",
+     "intro": [
+      "Piscinas Pro organiza el trabajo de quienes cuidan piscinas: clientes, piscinas, ruta del día, visitas con fotos y análisis del agua, contratos, cobros y stock de productos en un solo lugar.",
+      "No hace falta crear una cuenta, funciona sin internet y tus datos se quedan en tu celular."
+     ],
+     "publico": "Profesionales independientes y pequeñas empresas de mantenimiento de piscinas.",
+     "recursos": [
+      {
+       "t": "Clientes y piscinas",
+       "d": "casas, condominios, hoteles y empresas, con volumen, equipos y datos de acceso."
+      },
+      {
+       "t": "Ruta del día",
+       "d": "visitas en orden, abiertas en Google Maps con un toque, y cambio de fecha fácil cuando llueve."
+      },
+      {
+       "t": "Análisis del agua",
+       "d": "lecturas con semáforo, historial con gráficos e informe en PDF."
+      },
+      {
+       "t": "Dosificación química",
+       "d": "dosis según el volumen, cambio de agua, filtración y cloro mínimo según el estabilizante."
+      },
+      {
+       "t": "Recuperación de agua verde",
+       "d": "plan por etapas con fotos, productos usados y costo."
+      },
+      {
+       "t": "Presupuestos y contratos",
+       "d": "por visita, mes, hora o m³, con impuesto, firma en la pantalla y PDF."
+      },
+      {
+       "t": "Avisos por WhatsApp",
+       "d": "visita, en camino, lluvia, informe, reparación, presupuesto y cobro, con el texto listo (Premium)."
+      },
+      {
+       "t": "Con la moneda de tu país",
+       "d": "elige país, idioma, moneda, medidas y formato de fecha en Ajustes."
+      }
+     ]
+    }
    }
   },
   {
@@ -20048,6 +21022,106 @@
       "legenda": "Orçamentos: valores e margem real de cada proposta"
      }
     ]
+   },
+   "intl": {
+    "en": {
+     "nome": "CoolEasy: HVAC Work Manager",
+     "nomeCurto": "CoolEasy",
+     "funcao": "HVAC Work Manager",
+     "titulo": "CoolEasy: HVAC Work Manager | Free Android app — Nespoli Digital",
+     "metaDescricao": "Quotes, work orders, units, maintenance contracts and BTU sizing for HVAC techs, even offline. Also on your computer with Premium: US$ 14.99/month or US$ 149.99/year.",
+     "privacidade": "https://nespolidigital.github.io/privacy/refrigeracaofacil.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/refrigeracaofacil-termos.html#en",
+     "icone": "icons-intl/refrigeracaofacil-en.webp",
+     "intro": [
+      "Quote, schedule, service and get paid, all from your phone, even with no signal in the mechanical room.",
+      "CoolEasy keeps clients, units, quotes, work orders, maintenance plans and money in one place. There is no account to create, and your data stays on your phone."
+     ],
+     "publico": "HVAC and refrigeration technicians and small service companies.",
+     "recursos": [
+      {
+       "t": "Quotes and work orders",
+       "d": "equipment options, services, parts and discount, plus photos, checklist, client signature, receipt and warranty in PDF."
+      },
+      {
+       "t": "Units and history",
+       "d": "brand, model, BTU, refrigerant, serial numbers and everything done to each unit."
+      },
+      {
+       "t": "QR labels",
+       "d": "one per unit: read it from a photo and open its history."
+      },
+      {
+       "t": "Maintenance contracts",
+       "d": "scheduled visits, inspection reports and cleaning reminders."
+      },
+      {
+       "t": "Calculators",
+       "d": "BTU sizing by room, installation kit, energy use and inverter payback."
+      },
+      {
+       "t": "Stock and team",
+       "d": "parts and refrigerant with minimum stock, suppliers, tools and team."
+      },
+      {
+       "t": "Client updates",
+       "d": "visit, on the way, quote, service completed and maintenance due, with the WhatsApp message ready to send (Premium)."
+      },
+      {
+       "t": "Your region, your rules",
+       "d": "choose region, language, currency, units and date format in Settings."
+      }
+     ]
+    },
+    "es": {
+     "nome": "Refrigeración Fácil: Gestión",
+     "nomeCurto": "Refrigeración Fácil",
+     "funcao": "Gestión",
+     "titulo": "Refrigeración Fácil: Gestión | App Android gratis — Nespoli Digital",
+     "metaDescricao": "Presupuestos, órdenes, equipos, contratos y cálculo de BTU para técnicos de aire acondicionado, sin internet. También en tu computadora con Premium: € 14,99/mes o € 149,99/año.",
+     "privacidade": "https://nespolidigital.github.io/privacy/refrigeracaofacil.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/refrigeracaofacil-termos.html#es",
+     "icone": "icons-intl/refrigeracaofacil-es.webp",
+     "intro": [
+      "Presupuesta, agenda, atiende y cobra desde tu celular, incluso sin internet.",
+      "Refrigeración Fácil reúne clientes, equipos, presupuestos, órdenes de servicio, contratos y dinero en un solo lugar. No hace falta crear una cuenta y tus datos se quedan en tu celular."
+     ],
+     "publico": "Técnicos y empresas de aire acondicionado y refrigeración.",
+     "recursos": [
+      {
+       "t": "Presupuestos y órdenes",
+       "d": "opciones de equipo, servicios, materiales y descuento, con fotos, checklist, firma del cliente, recibo y garantía en PDF."
+      },
+      {
+       "t": "Equipos e historial",
+       "d": "marca, modelo, BTU, refrigerante, números de serie y todo lo que se hizo en cada equipo."
+      },
+      {
+       "t": "Etiquetas QR",
+       "d": "una por equipo: léela desde una foto y abre su historial."
+      },
+      {
+       "t": "Contratos de mantenimiento",
+       "d": "visitas programadas, informes de inspección y recordatorios de limpieza."
+      },
+      {
+       "t": "Calculadoras",
+       "d": "BTU por ambiente, kit de instalación, consumo y recuperación de la inversión en inverter."
+      },
+      {
+       "t": "Inventario y equipo de trabajo",
+       "d": "repuestos y refrigerantes con stock mínimo, proveedores, herramientas y técnicos."
+      },
+      {
+       "t": "Avisos al cliente",
+       "d": "visita, en camino, presupuesto, servicio terminado y mantenimiento, con el mensaje de WhatsApp listo (Premium)."
+      },
+      {
+       "t": "Con la moneda de tu país",
+       "d": "elige región, idioma, moneda, medidas y formato de fecha en Ajustes."
+      }
+     ]
+    }
    }
   },
   {
@@ -20576,27 +21650,47 @@
     },
     {
      "t": "Orçamento e OS",
-     "d": "orçamento com rateio por item, ordem de serviço sincronizada com o orçamento, parcelas e saldo."
+     "d": "orçamento em PDF com material, mão de obra e margem, ordem de serviço, parcelas e saldo."
+    },
+    {
+     "t": "PDF que ajuda a fechar",
+     "d": "desenho da peça com medidas, fotos da obra, QR Code do Pix e a sua logo no orçamento (Premium)."
+    },
+    {
+     "t": "Orçamentos parados",
+     "d": "lista de quem ainda não respondeu, com lembrete no celular e mensagem pronta no WhatsApp (Premium)."
+    },
+    {
+     "t": "Caixa da oficina",
+     "d": "contas a pagar, entradas e saídas, com a previsão do fim do mês."
+    },
+    {
+     "t": "Galpão por medidas",
+     "d": "informe largura, comprimento e altura e veja em 3D, com peso estimado e lista de peças."
+    },
+    {
+     "t": "Peças em 3D",
+     "d": "portão, grade e guarda-corpo na tela para mostrar ao cliente."
     },
     {
      "t": "Plano de corte",
-     "d": "linear (perfis) e de chapas, com aproveitamento (nesting) e baixa de retalhos."
+     "d": "de barras e de chapas, com aproveitamento e uso dos retalhos do estoque (Premium)."
     },
     {
      "t": "Ferramentas",
-     "d": "calculadora de peso de perfis, biblioteca de perfis com preço/kg, produção e agenda."
+     "d": "calculadora de peso do metalon e de outros perfis, biblioteca de perfis com preço por quilo, produção e agenda."
     },
     {
      "t": "Estoque, fornecedores e equipe",
-     "d": "materiais, pedidos de compra, membros e apontamento de horas."
+     "d": "materiais, pedidos de compra, equipe e horas por obra."
     },
     {
      "t": "Relatórios",
-     "d": "financeiro (faturamento, custos, lucro) e exportação CSV (Premium)."
+     "d": "faturamento, custos e lucro, com planilha CSV (Premium)."
     },
     {
      "t": "Backup",
-     "d": "dos dados em arquivo, com exportação e compartilhamento."
+     "d": "dos dados em arquivo protegido por senha."
     }
    ],
    "dores": [
@@ -20726,6 +21820,26 @@
       {
        "t": "Quotes and work orders",
        "d": "quotes with material, hardware, labor and margin, in PDF or by WhatsApp; work orders with stages, installments and balance due; warranty and maintenance contracts."
+      },
+      {
+       "t": "A PDF that helps you close",
+       "d": "drawing of the piece with measurements, job photos and your logo in the quote (Premium)."
+      },
+      {
+       "t": "Unanswered quotes",
+       "d": "a list of customers who have not replied, with phone reminders and a ready-to-send message (Premium)."
+      },
+      {
+       "t": "Shop cash book",
+       "d": "bills to pay, money in and out, and the forecast for the end of the month."
+      },
+      {
+       "t": "Steel building by size",
+       "d": "enter width, length and height and see it in 3D, with estimated weight and parts list."
+      },
+      {
+       "t": "Pieces in 3D",
+       "d": "gates, railings and guardrails on the screen to show your customer."
       },
       {
        "t": "Cut plans",
@@ -20915,6 +22029,26 @@
       {
        "t": "Presupuestos y órdenes",
        "d": "presupuestos con material, herrajes, mano de obra y margen, en PDF o por WhatsApp; órdenes de trabajo con etapas, pagos parciales y saldo; garantía y contratos de mantenimiento."
+      },
+      {
+       "t": "Un PDF que ayuda a cerrar",
+       "d": "dibujo de la pieza con medidas, fotos de la obra y tu logotipo en el presupuesto (Premium)."
+      },
+      {
+       "t": "Presupuestos sin respuesta",
+       "d": "lista de quienes aún no respondieron, con recordatorio en el teléfono y mensaje listo para WhatsApp (Premium)."
+      },
+      {
+       "t": "Caja del taller",
+       "d": "cuentas por pagar, entradas y salidas, con la previsión de fin de mes."
+      },
+      {
+       "t": "Nave por medidas",
+       "d": "indica ancho, largo y alto y mírala en 3D, con peso estimado y lista de piezas."
+      },
+      {
+       "t": "Piezas en 3D",
+       "d": "portones, rejas y barandas en la pantalla para mostrar al cliente."
       },
       {
        "t": "Plan de corte",
@@ -22361,6 +23495,106 @@
       "legenda": "Relatórios: faturamento, custos e lucro por tipo de produto"
      }
     ]
+   },
+   "intl": {
+    "en": {
+     "nome": "GlassEasy: Glass Shop Manager",
+     "nomeCurto": "GlassEasy",
+     "funcao": "Glass Shop Manager",
+     "titulo": "GlassEasy: Glass Shop Manager | Free Android app — Nespoli Digital",
+     "metaDescricao": "Measurements, quotes, work orders, cut plans and production for glaziers and glass shops, even offline. Also on your computer with Premium: US$ 14.99/month or US$ 149.99/year.",
+     "privacidade": "https://nespolidigital.github.io/privacy/vidracariafacil.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/vidracariafacil-termos.html#en",
+     "icone": "icons-intl/vidracariafacil-en.webp",
+     "intro": [
+      "Measure, quote, cut, install and get paid, all from your phone, even with no signal on site.",
+      "GlassEasy keeps customers, quotes, work orders, cut plans, production and inventory in one place. There is no account to create, and your data stays on your phone."
+     ],
+     "publico": "Glaziers and small glass shops.",
+     "recursos": [
+      {
+       "t": "Measurements and sketches",
+       "d": "opening size, gaps and cut size in inches with fractions, with a sketch of each piece and job photos."
+      },
+      {
+       "t": "Quotes",
+       "d": "price by square foot with glass, hardware and labor, ready to send as a PDF."
+      },
+      {
+       "t": "Work orders",
+       "d": "job stages, deposit, payments and balance due."
+      },
+      {
+       "t": "Cut plan",
+       "d": "fits the pieces on the sheet, allows for kerf and reuses your offcuts."
+      },
+      {
+       "t": "Production",
+       "d": "every piece through 7 stages, from cutting to shipping."
+      },
+      {
+       "t": "Inventory and suppliers",
+       "d": "sheets, profiles, hardware and tempering orders checked piece by piece."
+      },
+      {
+       "t": "Customer updates",
+       "d": "measurement, quote, glass ready and installation, with the WhatsApp message ready to send (Premium)."
+      },
+      {
+       "t": "Your region, your rules",
+       "d": "choose region, language, currency, units and date format in Settings."
+      }
+     ]
+    },
+    "es": {
+     "nome": "Cristalería Fácil: Gestión",
+     "nomeCurto": "Cristalería Fácil",
+     "funcao": "Gestión",
+     "titulo": "Cristalería Fácil: Gestión | App Android gratis — Nespoli Digital",
+     "metaDescricao": "Medición, presupuestos, órdenes, plan de corte y producción para vidrieros y cristalerías, sin internet. También en tu computadora con Premium: € 14,99/mes o € 149,99/año.",
+     "privacidade": "https://nespolidigital.github.io/privacy/vidracariafacil.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/vidracariafacil-termos.html#es",
+     "icone": "icons-intl/vidracariafacil-es.webp",
+     "intro": [
+      "Mide, presupuesta, corta, instala y cobra desde tu celular, incluso sin internet en la obra.",
+      "Cristalería Fácil reúne clientes, presupuestos, órdenes, plan de corte, producción e inventario en un solo lugar. No hace falta crear una cuenta y tus datos se quedan en tu celular."
+     ],
+     "publico": "Vidrieros y cristalerías pequeñas.",
+     "recursos": [
+      {
+       "t": "Medición y croquis",
+       "d": "medida del vano, holguras y medida de corte, con el croquis de cada pieza y fotos de la obra."
+      },
+      {
+       "t": "Presupuestos",
+       "d": "cálculo por m² con vidrio, herrajes y mano de obra, listo para enviar en PDF."
+      },
+      {
+       "t": "Órdenes de servicio",
+       "d": "etapas de la obra, anticipo, pagos y saldo por cobrar."
+      },
+      {
+       "t": "Plan de corte",
+       "d": "acomoda las piezas en la plancha, considera el disco y aprovecha los retazos."
+      },
+      {
+       "t": "Producción",
+       "d": "cada pieza en 7 etapas, del corte al despacho."
+      },
+      {
+       "t": "Inventario y proveedores",
+       "d": "planchas, perfiles, herrajes y pedidos de templado revisados pieza por pieza."
+      },
+      {
+       "t": "Avisos al cliente",
+       "d": "medición, presupuesto, vidrio listo e instalación, con el mensaje de WhatsApp listo (Premium)."
+      },
+      {
+       "t": "Con la moneda de tu país",
+       "d": "elige región, idioma, moneda, medidas y formato de fecha en Ajustes."
+      }
+     ]
+    }
    }
   },
   {
