@@ -21645,6 +21645,10 @@
    "publico": null,
    "recursos": [
     {
+     "t": "Conta e nuvem",
+     "d": "opcional: os mesmos dados no celular e no computador, com a mesma conta (Premium)."
+    },
+    {
      "t": "Obras e itens",
      "d": "cadastro de obras com itens, medidas, croqui e fotos por etapa; a lista de corte acompanha as medidas do item."
     },
@@ -21720,6 +21724,7 @@
     "Anúncios: banner AdMob só nas abas Obras, Clientes e Estoque, em faixa reservada; banner próprio \"Seja Premium\" no Início e nas demais telas do grátis"
    ],
    "premium": [
+    "Conta e nuvem: celular e computador com os mesmos dados",
     "Obras, clientes, fotos e planos de corte ilimitados",
     "PDF com o logotipo da empresa, sem a marca do app",
     "Relatórios financeiros completos + exportação CSV",
@@ -21749,7 +21754,7 @@
    "palavras": 571,
    "desktop": {
     "url": "https://github.com/nespolidigital/downloads/releases/download/serralheriafacil-v1.0.14/SerralheriaFacil-Computador-Portatil-1.0.14.exe",
-    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, e funciona sem internet.",
     "avisoFigura": {
      "src": "prints/serralheriafacil-pc-aviso-download.webp",
      "alt": "Painel de downloads do navegador com o aviso do arquivo do Serralheria Fácil para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
@@ -21757,13 +21762,13 @@
      "w": 376,
      "h": 546
     },
-    "notaHtml": "Como usar: no celular, abra <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
+    "notaHtml": "Sem conta, use o backup: no celular, abra <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
     "tamanho": "82 MB",
     "prints": [
      {
       "src": "prints/serralheriafacil-pc-1.webp",
-      "alt": "Tela inicial do Serralheria Fácil para computador, pedindo a importação do backup do assinante",
-      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+      "alt": "Tela inicial do Serralheria Fácil para computador, com a entrada do assinante",
+      "legenda": "Tela inicial: entre com a conta do celular ou com o backup"
      },
      {
       "src": "prints/serralheriafacil-pc-2.webp",
@@ -21809,10 +21814,14 @@
      },
      "intro": [
       "Measure the job, price it, plan the cuts and deliver. All from your phone.",
-      "WeldEasy helps solo welders and small fabrication shops keep jobs, quotes and money in one place. There is no account to create, and your data stays on your phone."
+      "WeldEasy helps solo welders and small fabrication shops keep jobs, quotes and money in one place. Your data stays on your phone; the cloud account is optional, for subscribers."
      ],
      "publico": "Solo welders and small fabrication shops who run the business on notebooks and messaging apps: quotes priced without the real weight of the steel, cut material wasted, installments and balances agreed only verbally and no way to tell whether the month's revenue became profit.",
      "recursos": [
+      {
+       "t": "Account & cloud",
+       "d": "optional: the same data on your phone and computer, with one account (Premium)."
+      },
       {
        "t": "Jobs and items",
        "d": "job records with items (gates, railings, stairs, guardrails), sketch, measurements and photos by stage; the cut list follows the item measurements."
@@ -21890,6 +21899,7 @@
       "Password-protected backup"
      ],
      "premium": [
+      "Account & cloud: same data on phone and computer",
       "Unlimited jobs, customers, photos and cut plans",
       "PDFs with your company logo and without the app's name",
       "Financial reports and spreadsheet export (CSV)",
@@ -21914,7 +21924,7 @@
       },
       {
        "q": "Can I use WeldEasy on my computer?",
-       "a": "Yes. Premium subscribers can use the Windows program from this page: make a backup in the app and open it on your computer, with the same data."
+       "a": "Yes. Premium subscribers can use the Windows program from this page: sign in with the same account as your phone, or make a backup in the app and open it on your computer."
       }
      ],
      "printsCelular": [
@@ -21955,14 +21965,14 @@
       "url": "https://github.com/nespolidigital/downloads/releases/download/serralheriafacil-v1.0.14/SerralheriaFacil-Computador-Portatil-1.0.14.exe",
       "tamanho": "82 MB",
       "notaHtml": "How to use it: on your phone, open <strong>Settings &gt; Backup &gt; Back up now</strong>, create a password (at least 6 characters), take the .json file to your computer and open the program with the same password.",
-      "avisoHtml": "When you download it, your browser may show a security warning — that's normal for new programs that don't have a digital signature yet. In the downloads panel, click the <strong>arrow next to the file</strong> and choose <strong>Keep anyway</strong>. When opening the program, click <strong>More info → Run anyway</strong>. The program is from Nespoli Digital, works offline and your data stays only on your computer.",
+      "avisoHtml": "When you download it, your browser may show a security warning — that's normal for new programs that don't have a digital signature yet. In the downloads panel, click the <strong>arrow next to the file</strong> and choose <strong>Keep anyway</strong>. When opening the program, click <strong>More info → Run anyway</strong>. The program is from Nespoli Digital, and works offline.",
       "prints": [
        {
         "src": "prints/serralheriafacil-pc-en-1.webp",
         "w": 1280,
         "h": 860,
-        "alt": "WeldEasy for Windows start screen, asking for the subscriber's backup import",
-        "legenda": "Start screen: the program opens with the backup generated on the subscriber's phone"
+        "alt": "WeldEasy for Windows start screen, with the subscriber sign-in",
+        "legenda": "Start screen: sign in with your account or use the backup"
        },
        {
         "src": "prints/serralheriafacil-pc-en-2.webp",
@@ -22022,6 +22032,10 @@
      ],
      "publico": "Herreros y talleres de carpintería metálica que controlan todo en cuadernos y mensajes: presupuestos sin el peso real de los perfiles, material desperdiciado en los cortes, pagos parciales y saldos acordados solo de palabra y sin saber si el mes dejó ganancia.",
      "recursos": [
+      {
+       "t": "Cuenta y nube",
+       "d": "opcional: los mismos datos en el teléfono y en la computadora, con la misma cuenta (Premium)."
+      },
       {
        "t": "Obras y elementos",
        "d": "registro de obras con elementos (portones, puertas, rejas, barandas, escaleras y techos), croquis, medidas y fotos por etapa; la lista de corte sigue las medidas del elemento."
@@ -22099,6 +22113,7 @@
       "Copia de seguridad con contraseña"
      ],
      "premium": [
+      "Cuenta y nube: teléfono y computadora con los mismos datos",
       "Obras, clientes, fotos y planes de corte sin límite",
       "PDF con el logotipo de tu empresa y sin el nombre de la app",
       "Informes financieros y exportación a hoja de cálculo (CSV)",
@@ -22123,7 +22138,7 @@
       },
       {
        "q": "¿Puedo usar Herrería Fácil en la computadora?",
-       "a": "Sí. Los suscriptores Premium pueden usar el programa para Windows de esta página: haz una copia de seguridad en la app y ábrela en la computadora, con los mismos datos."
+       "a": "Sí. Los suscriptores Premium pueden usar el programa para Windows de esta página: entra con la misma cuenta del teléfono, o haz una copia de seguridad en la app y ábrela en la computadora."
       }
      ],
      "printsCelular": [
@@ -22163,15 +22178,15 @@
      "desktop": {
       "url": "https://github.com/nespolidigital/downloads/releases/download/serralheriafacil-v1.0.14/SerralheriaFacil-Computador-Portatil-1.0.14.exe",
       "tamanho": "82 MB",
-      "notaHtml": "Cómo usarlo: en el teléfono, abre <strong>Ajustes &gt; Copia de seguridad &gt; Hacer copia ahora</strong>, crea una contraseña (mínimo 6 caracteres), lleva el archivo .json a la computadora y abre el programa con la misma contraseña.",
-      "avisoHtml": "Al descargarlo, el navegador puede mostrar un aviso de seguridad: es normal en programas nuevos, todavía sin firma digital. En el panel de descargas, haz clic en la <strong>flechita junto al archivo</strong> y elige <strong>Conservar de todos modos</strong>. Al abrir el programa, haz clic en <strong>Más información → Ejecutar de todos modos</strong>. El programa es de Nespoli Digital, funciona sin internet y tus datos se quedan solo en tu computadora.",
+      "notaHtml": "Sin cuenta, usa la copia: en el teléfono, abre <strong>Ajustes &gt; Copia de seguridad &gt; Hacer copia ahora</strong>, crea una contraseña (mínimo 6 caracteres), lleva el archivo .json a la computadora y abre el programa con la misma contraseña.",
+      "avisoHtml": "Al descargarlo, el navegador puede mostrar un aviso de seguridad: es normal en programas nuevos, todavía sin firma digital. En el panel de descargas, haz clic en la <strong>flechita junto al archivo</strong> y elige <strong>Conservar de todos modos</strong>. Al abrir el programa, haz clic en <strong>Más información → Ejecutar de todos modos</strong>. El programa es de Nespoli Digital, y funciona sin internet.",
       "prints": [
        {
         "src": "prints/serralheriafacil-pc-es-1.webp",
         "w": 1280,
         "h": 860,
-        "alt": "Pantalla inicial de Herrería Fácil para Windows, pidiendo importar la copia de seguridad del suscriptor",
-        "legenda": "Pantalla inicial: el programa se abre con la copia generada en el teléfono del suscriptor"
+        "alt": "Pantalla inicial de Herrería Fácil para Windows, con la entrada del suscriptor",
+        "legenda": "Pantalla inicial: entra con tu cuenta o usa la copia"
        },
        {
         "src": "prints/serralheriafacil-pc-es-2.webp",
