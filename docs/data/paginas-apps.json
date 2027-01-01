@@ -4263,6 +4263,10 @@
    "publico": "Confeiteiras que trabalham por encomenda e controlam tudo em caderno/WhatsApp: esquecer encomenda, não saber o custo real do bolo, errar o preço, perder o sinal combinado e ficar sem ingrediente no dia da produção.",
    "recursos": [
     {
+     "t": "Conta e nuvem",
+     "d": "opcional: os mesmos dados no celular e no computador, com a mesma conta (Premium)."
+    },
+    {
      "t": "Precificação",
      "d": "custo da ficha técnica, mão de obra, despesas, taxa da maquininha e margem, com o preço de cada bolo e doce."
     },
@@ -4337,6 +4341,7 @@
     "Nada do que você cadastrou some se passar do limite"
    ],
    "premium": [
+    "Conta e nuvem: celular e computador com os mesmos dados",
     "Receitas, encomendas, clientes, fotos e caixa sem limite",
     "Lucro de cada encomenda e quais doces dão prejuízo",
     "Cardápio com todas as fotos e a sua marca",
@@ -4372,7 +4377,7 @@
    "palavras": 624,
    "desktop": {
     "url": "https://github.com/nespolidigital/downloads/releases/download/confeitariafacil-v1.0.14/ConfeitariaFacil-Computador-Portatil-1.0.14.exe",
-    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, e funciona sem internet.",
     "avisoFigura": {
      "src": "prints/confeitariafacil-pc-aviso-download.webp",
      "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
@@ -4380,13 +4385,13 @@
      "w": 376,
      "h": 546
     },
-    "notaHtml": "Como usar: no celular, abra <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
+    "notaHtml": "Sem conta, use o backup: no celular, abra <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
     "tamanho": "82 MB",
     "prints": [
      {
       "src": "prints/confeitariafacil-pc-1.webp",
-      "alt": "Tela inicial do Confeitaria Fácil para computador, pedindo a importação do backup do assinante",
-      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+      "alt": "Tela inicial do Confeitaria Fácil para computador, com a entrada do assinante",
+      "legenda": "Tela inicial: entre com a conta do celular ou com o backup"
      },
      {
       "src": "prints/confeitariafacil-pc-2.webp",
@@ -4432,10 +4437,14 @@
      },
      "intro": [
       "Take cake orders, know what each recipe costs and price with confidence.",
-      "CakeEasy helps home bakers, cake decorators and small bakeries keep orders, recipes and money in one place. There is no account to create, and your data stays on your phone."
+      "CakeEasy helps home bakers, cake decorators and small bakeries keep orders, recipes and money in one place. Your data stays on your phone; the cloud account is optional, for subscribers."
      ],
      "publico": "Home bakers and small bakeries who work by order and control everything in notebooks and messaging apps: forgotten orders, not knowing the real cost of a cake, wrong prices, lost deposits and running out of ingredients on production day.",
      "recursos": [
+      {
+       "t": "Account & cloud",
+       "d": "optional: the same data on your phone and computer, with one account (Premium)."
+      },
       {
        "t": "Orders",
        "d": "full order records with items, deposit, payments, status and production; repeat orders and turning the party calculator into an order."
@@ -4508,6 +4517,7 @@
       "PDF quotes, receipts, order agreements, recipe cards and menu"
      ],
      "premium": [
+      "Account & cloud: same data on phone and computer",
       "Unlimited recipes, orders, customers and photos",
       "Shopping list for any period",
       "PDFs with your bakery logo and without the app's name",
@@ -4533,7 +4543,7 @@
       },
       {
        "q": "Can I use CakeEasy on my computer?",
-       "a": "Yes. Premium subscribers can use the Windows program from this page: make a backup in the app and open it on your computer, with the same data."
+       "a": "Yes. Premium subscribers can use the Windows program from this page: sign in with the same account as your phone, or make a backup in the app and open it on your computer."
       }
      ],
      "printsCelular": [
@@ -4574,14 +4584,14 @@
       "url": "https://github.com/nespolidigital/downloads/releases/download/confeitariafacil-v1.0.14/ConfeitariaFacil-Computador-Portatil-1.0.14.exe",
       "tamanho": "82 MB",
       "notaHtml": "How to use it: on your phone, open <strong>Settings &gt; Backup &gt; Back up now</strong>, create a password (at least 6 characters), take the .json file to your computer and open the program with the same password.",
-      "avisoHtml": "When you download it, your browser may show a security warning — that's normal for new programs that don't have a digital signature yet. In the downloads panel, click the <strong>arrow next to the file</strong> and choose <strong>Keep anyway</strong>. When opening the program, click <strong>More info → Run anyway</strong>. The program is from Nespoli Digital, works offline and your data stays only on your computer.",
+      "avisoHtml": "When you download it, your browser may show a security warning — that's normal for new programs that don't have a digital signature yet. In the downloads panel, click the <strong>arrow next to the file</strong> and choose <strong>Keep anyway</strong>. When opening the program, click <strong>More info → Run anyway</strong>. The program is from Nespoli Digital, and works offline.",
       "prints": [
        {
         "src": "prints/confeitariafacil-pc-en-1.webp",
         "w": 1280,
         "h": 860,
-        "alt": "CakeEasy for Windows start screen, asking for the subscriber's backup import",
-        "legenda": "Start screen: the program opens with the backup generated on the subscriber's phone"
+        "alt": "CakeEasy for Windows start screen, with the subscriber sign-in",
+        "legenda": "Start screen: sign in with your account or use the backup"
        },
        {
         "src": "prints/confeitariafacil-pc-en-2.webp",
@@ -4637,10 +4647,14 @@
      },
      "intro": [
       "Recibe pedidos, conoce el costo de cada receta y pon precios con seguridad.",
-      "Pastelería Fácil ayuda a reposteros y pastelerías pequeñas a tener pedidos, recetas y dinero en un solo lugar. No hace falta crear una cuenta y tus datos se quedan en tu teléfono."
+      "Pastelería Fácil ayuda a reposteros y pastelerías pequeñas a tener pedidos, recetas y dinero en un solo lugar. Tus datos se quedan en tu teléfono; la cuenta en la nube es opcional, para suscriptores."
      ],
      "publico": "Reposteros que trabajan por pedido y controlan todo en cuadernos y mensajes: olvidar un pedido, no saber el costo real del pastel, equivocarse en el precio, perder el anticipo acordado y quedarse sin un ingrediente el día de la producción.",
      "recursos": [
+      {
+       "t": "Cuenta y nube",
+       "d": "opcional: los mismos datos en el teléfono y en la computadora, con la misma cuenta (Premium)."
+      },
       {
        "t": "Pedidos",
        "d": "registro completo con elementos, anticipo, pagos, estado y producción; repetir pedidos y convertir la calculadora de fiesta en un pedido."
@@ -4713,6 +4727,7 @@
       "Presupuestos, recibos, contratos de pedido, fichas técnicas y menú en PDF"
      ],
      "premium": [
+      "Cuenta y nube: teléfono y computadora con los mismos datos",
       "Recetas, pedidos, clientes y fotos sin límite",
       "Lista de compras para cualquier período",
       "PDF con el logotipo de tu pastelería y sin el nombre de la app",
@@ -4738,7 +4753,7 @@
       },
       {
        "q": "¿Puedo usar Pastelería Fácil en la computadora?",
-       "a": "Sí. Los suscriptores Premium pueden usar el programa para Windows de esta página: haz una copia de seguridad en la app y ábrela en la computadora, con los mismos datos."
+       "a": "Sí. Los suscriptores Premium pueden usar el programa para Windows de esta página: entra con la misma cuenta del teléfono, o haz una copia de seguridad en la app y ábrela en la computadora."
       }
      ],
      "printsCelular": [
@@ -4778,15 +4793,15 @@
      "desktop": {
       "url": "https://github.com/nespolidigital/downloads/releases/download/confeitariafacil-v1.0.14/ConfeitariaFacil-Computador-Portatil-1.0.14.exe",
       "tamanho": "82 MB",
-      "notaHtml": "Cómo usarlo: en el teléfono, abre <strong>Ajustes &gt; Copia de seguridad &gt; Hacer copia ahora</strong>, crea una contraseña (mínimo 6 caracteres), lleva el archivo .json a la computadora y abre el programa con la misma contraseña.",
-      "avisoHtml": "Al descargarlo, el navegador puede mostrar un aviso de seguridad: es normal en programas nuevos, todavía sin firma digital. En el panel de descargas, haz clic en la <strong>flechita junto al archivo</strong> y elige <strong>Conservar de todos modos</strong>. Al abrir el programa, haz clic en <strong>Más información → Ejecutar de todos modos</strong>. El programa es de Nespoli Digital, funciona sin internet y tus datos se quedan solo en tu computadora.",
+      "notaHtml": "Sin cuenta, usa la copia: en el teléfono, abre <strong>Ajustes &gt; Copia de seguridad &gt; Hacer copia ahora</strong>, crea una contraseña (mínimo 6 caracteres), lleva el archivo .json a la computadora y abre el programa con la misma contraseña.",
+      "avisoHtml": "Al descargarlo, el navegador puede mostrar un aviso de seguridad: es normal en programas nuevos, todavía sin firma digital. En el panel de descargas, haz clic en la <strong>flechita junto al archivo</strong> y elige <strong>Conservar de todos modos</strong>. Al abrir el programa, haz clic en <strong>Más información → Ejecutar de todos modos</strong>. El programa es de Nespoli Digital, y funciona sin internet.",
       "prints": [
        {
         "src": "prints/confeitariafacil-pc-es-1.webp",
         "w": 1280,
         "h": 860,
-        "alt": "Pantalla inicial de Pastelería Fácil para Windows, pidiendo importar la copia de seguridad del suscriptor",
-        "legenda": "Pantalla inicial: el programa se abre con la copia generada en el teléfono del suscriptor"
+        "alt": "Pantalla inicial de Pastelería Fácil para Windows, con la entrada del suscriptor",
+        "legenda": "Pantalla inicial: entra con tu cuenta o usa la copia"
        },
        {
         "src": "prints/confeitariafacil-pc-es-2.webp",
@@ -13054,7 +13069,7 @@
      },
      "intro": [
       "Haz el presupuesto, agenda la visita y cobra. Todo desde tu teléfono.",
-      "Manitas Fácil ayuda a profesionales de pequeñas reparaciones a tener clientes, trabajos y dinero en un solo lugar. No hace falta crear una cuenta y tus datos se quedan en tu teléfono."
+      "Manitas Fácil ayuda a profesionales de pequeñas reparaciones a tener clientes, trabajos y dinero en un solo lugar. Tus datos se quedan en tu teléfono; la cuenta en la nube es opcional, para suscriptores."
      ],
      "publico": "Manitas y pequeños equipos de reparación que controlan todo en cuadernos y mensajes: pedidos por foto perdidos entre las conversaciones, visitas acordadas solo de palabra, tiempo de cada trabajo sin medir y sin saber el valor real de la hora al cerrar el mes.",
      "recursos": [
@@ -20682,7 +20697,7 @@
      },
      "intro": [
       "Pesa el material, paga al proveedor y conoce tu margen. Todo desde tu teléfono.",
-      "Reciclaje Fácil ayuda a chatarrerías, recicladoras, depósitos y cooperativas a controlar compras, ventas y stock. No hace falta crear una cuenta y tus datos se quedan en tu teléfono."
+      "Reciclaje Fácil ayuda a chatarrerías, recicladoras, depósitos y cooperativas a controlar compras, ventas y stock. Tus datos se quedan en tu teléfono; la cuenta en la nube es opcional, para suscriptores."
      ],
      "publico": "Chatarrerías, recicladoras, depósitos y cooperativas que todavía controlan las compras en cuadernos: pesajes que no cierran con la caja ni con el stock al final del mes, tablas de precios desactualizadas que destruyen el margen y anticipos a proveedores sin registro.",
      "recursos": [
@@ -22028,7 +22043,7 @@
      },
      "intro": [
       "Mide la obra, haz el presupuesto, planea los cortes y entrega. Todo desde tu teléfono.",
-      "Herrería Fácil ayuda a herreros, cerrajeros y talleres de carpintería metálica a tener obras, presupuestos y dinero en un solo lugar. No hace falta crear una cuenta y tus datos se quedan en tu teléfono."
+      "Herrería Fácil ayuda a herreros, cerrajeros y talleres de carpintería metálica a tener obras, presupuestos y dinero en un solo lugar. Tus datos se quedan en tu teléfono; la cuenta en la nube es opcional, para suscriptores."
      ],
      "publico": "Herreros y talleres de carpintería metálica que controlan todo en cuadernos y mensajes: presupuestos sin el peso real de los perfiles, material desperdiciado en los cortes, pagos parciales y saldos acordados solo de palabra y sin saber si el mes dejó ganancia.",
      "recursos": [
