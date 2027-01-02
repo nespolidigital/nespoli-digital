@@ -24879,7 +24879,7 @@
     },
     {
      "q": "O Oficina Mecânica Fácil funciona no computador?",
-     "a": "Sim. Assinantes Premium baixam o programa para Windows nesta página e abrem com um backup feito no app. A entrada pela conta chega na versão 1.0.5."
+     "a": "Sim. Assinantes Premium baixam o programa para Windows nesta página e entram com a mesma conta do celular ou com um backup feito no app."
     },
     {
      "q": "O app emite nota fiscal?",
@@ -24898,7 +24898,7 @@
    "gancho": "Post de apresentação do Oficina Mecânica Fácil: gestão — o que ele faz e para quem é.",
    "palavras": 336,
    "desktop": {
-    "url": "https://github.com/nespolidigital/downloads/releases/download/mecanicar-v1.0.4/OficinaMecanicaFacil-Computador-Portatil-1.0.4.exe",
+    "url": "https://github.com/nespolidigital/downloads/releases/download/mecanicar-v1.0.5/OficinaMecanicaFacil-Computador-Portatil-1.0.5.exe",
     "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
     "avisoFigura": {
      "src": "prints/mecanicar-pc-aviso-download.webp",
@@ -24907,38 +24907,53 @@
      "w": 376,
      "h": 546
     },
-    "notaHtml": "Como usar: 1) No celular, abra o Oficina Mecânica Fácil e toque em <strong>Mais &gt; Backup &amp; .ZIP &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .zip gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Oficina Mecânica Fácil no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
-    "tamanho": "82 MB",
+    "notaHtml": "Sem conta, use o backup: 1) No celular, abra o Oficina Mecânica Fácil e toque em <strong>Mais &gt; Backup &amp; .ZIP &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .zip gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Oficina Mecânica Fácil no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "88 MB",
     "prints": [
      {
       "src": "prints/mecanicar-pc-1.webp",
-      "alt": "Tela inicial do Oficina Mecânica Fácil para computador, pedindo a importação do backup do assinante, gerado no celular em arquivo .zip",
-      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+      "alt": "Oficina Mecânica Fácil: Tela inicial: entre com a conta do celular ou com o backup",
+      "legenda": "Tela inicial: entre com a conta do celular ou com o backup"
      },
      {
       "src": "prints/mecanicar-pc-2.webp",
-      "alt": "Início no programa de computador do Oficina Mecânica Fácil, com o resumo da oficina no dia",
+      "alt": "Oficina Mecânica Fácil: Início: o dia da oficina num relance",
       "legenda": "Início: o dia da oficina num relance"
      },
      {
       "src": "prints/mecanicar-pc-3.webp",
-      "alt": "Pátio no programa de computador do Oficina Mecânica Fácil, com os veículos em cada etapa do serviço",
+      "alt": "Oficina Mecânica Fácil: Pátio: cada veículo na sua etapa",
       "legenda": "Pátio: cada veículo na sua etapa"
      },
      {
       "src": "prints/mecanicar-pc-4.webp",
-      "alt": "Agenda no programa de computador do Oficina Mecânica Fácil, com as manutenções e os retornos marcados",
-      "legenda": "Agenda: manutenções e retornos"
+      "alt": "Oficina Mecânica Fácil: Ordem de serviço com peças e mão de obra",
+      "legenda": "Ordem de serviço com peças e mão de obra"
      },
      {
       "src": "prints/mecanicar-pc-5.webp",
-      "alt": "Clientes no programa de computador do Oficina Mecânica Fácil, com os clientes e os veículos de cada um",
-      "legenda": "Clientes: cadastro com os veículos"
+      "alt": "Oficina Mecânica Fácil: Inspeção em verde, amarelo e vermelho",
+      "legenda": "Inspeção em verde, amarelo e vermelho"
      },
      {
       "src": "prints/mecanicar-pc-6.webp",
-      "alt": "Mais no programa de computador do Oficina Mecânica Fácil, com peças, caixa do mês, backup e ajustes",
-      "legenda": "Mais: peças, caixa do mês e ajustes"
+      "alt": "Oficina Mecânica Fácil: Ordem de serviço em PDF",
+      "legenda": "Ordem de serviço em PDF"
+     },
+     {
+      "src": "prints/mecanicar-pc-7.webp",
+      "alt": "Oficina Mecânica Fácil: Agenda da oficina",
+      "legenda": "Agenda da oficina"
+     },
+     {
+      "src": "prints/mecanicar-pc-8.webp",
+      "alt": "Oficina Mecânica Fácil: Clientes e veículos",
+      "legenda": "Clientes e veículos"
+     },
+     {
+      "src": "prints/mecanicar-pc-9.webp",
+      "alt": "Oficina Mecânica Fácil: Caixa do mês, contas a receber e comissões",
+      "legenda": "Caixa do mês, contas a receber e comissões"
      }
     ]
    },
