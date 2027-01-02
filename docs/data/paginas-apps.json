@@ -42632,78 +42632,141 @@
    "privacidade": "https://nespolidigital.github.io/privacy/funilariafacil.html",
    "noAppsJson": true,
    "titulo": "Funilaria Fácil | App Android grátis — Nespoli Digital",
-   "metaDescricao": "App para funilarias e oficinas de pintura automotiva: orçamentos por painel, ordens de serviço com etapas e fotos, assinatura na entrada e na entrega, seguradoras, pátio, cabine e PDFs — offline.",
+   "metaDescricao": "App para funilaria e pintura automotiva: orçamento por painel, OS com etapas e fotos, seguradoras, pátio, cabine, estoque e PDFs. Grátis para baixar.",
    "intro": [
-    "O Funilaria Fácil organiza funilarias e oficinas de pintura automotiva, do orçamento à entrega do veículo. Serve o funileiro autônomo e a oficina com equipe, sem conta e sem internet.",
-    "Orçamentos por painel viram ordens de serviço com etapas, fotos e checklist; a entrada e a entrega têm assinatura do cliente; e o pátio, a cabine de pintura, as seguradoras e os pagamentos ficam sob controle no celular."
+    "O Funilaria Fácil organiza a funilaria e a oficina de pintura, do orçamento por painel à entrega do carro: etapas, fotos, assinatura do cliente, seguradoras, pátio, cabine, tintas e pagamentos. Funciona sem conta e sem internet."
    ],
-   "publico": "Funileiros autônomos, oficinas de funilaria e pintura automotiva e martelinhos que trabalham com seguradoras e frotas.",
+   "publico": "funileiros autônomos, oficinas de funilaria e pintura e martelinhos, inclusive quem atende seguradoras e frotas.",
    "recursos": [
     {
-     "d": "cadastro com fotos e QR do veículo para identificar cada carro no pátio.",
-     "t": "Clientes e veículos"
+     "t": "Orçamento por painel",
+     "d": "mapa de danos, horas de funilaria e pintura e materiais."
     },
     {
-     "d": "orçamento por painel e ordem de serviço com etapas, fotos e checklist até a entrega.",
-     "t": "Orçamentos por painel e OS"
+     "t": "Ordem de serviço",
+     "d": "etapas, fotos de antes, durante e depois, checklist e vistoria."
     },
     {
-     "d": "assinatura na tela na entrada e na entrega do veículo, registrada junto da OS.",
-     "t": "Assinatura do cliente"
+     "t": "Assinatura do cliente",
+     "d": "na entrada e na entrega do veículo."
     },
     {
-     "d": "serviços de seguradoras, frotas e serviços terceirizados organizados por veículo.",
-     "t": "Seguradoras e frotas"
+     "t": "Pagamentos",
+     "d": "sinal, parcelas, franquia e complemento da seguradora."
     },
     {
-     "d": "controle do pátio, da cabine de pintura e da agenda da oficina.",
-     "t": "Pátio, cabine e agenda"
+     "t": "PDFs",
+     "d": "orçamento, OS, entrega, garantia e recibo."
     },
     {
-     "d": "peças e estoque, campos livres para fórmulas de cor, garantias e pagamentos, com PDFs de orçamento, OS, entrega, garantia e recibo.",
-     "t": "Peças, cores e PDFs"
+     "t": "Clientes e veículos",
+     "d": "cadastro com fotos e QR do veículo."
+    },
+    {
+     "t": "Seguradoras e frotas",
+     "d": "sinistros, frotas e serviços terceirizados."
+    },
+    {
+     "t": "Pátio, cabine e agenda",
+     "d": "onde está cada carro e o que entra na pintura."
+    },
+    {
+     "t": "Peças e tintas",
+     "d": "estoque de tintas e insumos, peças e fichas de cor."
+    },
+    {
+     "t": "Equipe e relatórios",
+     "d": "comissões, margens, segurança e resíduos."
+    },
+    {
+     "t": "Oficina Pro",
+     "d": "martelinho e granizo por tabela, dossiê da seguradora, carros parados e serviço rápido (Premium)."
+    },
+    {
+     "t": "Avisar o cliente",
+     "d": "WhatsApp ou Telegram, com a mensagem pronta (Premium)."
     }
    ],
    "dores": [
     {
-     "problema": "Carro que entra na funilaria sem registro fotográfico volta como acusação: qualquer amassado antigo vira 'foi aqui dentro'.",
-     "solucao": "O Funilaria Fácil registra o veículo com fotos e checklist na entrada, com assinatura do cliente — e repete o processo na entrega."
+     "problema": "O cliente busca o carro e diz que o amassado foi feito na oficina.",
+     "solucao": "As fotos, a vistoria e a assinatura da entrada ficam guardadas na OS."
     },
     {
-     "problema": "Orçamento de funilaria feito no papel, painel por painel, se perde no meio das ordens de serviço e das seguradoras.",
-     "solucao": "O orçamento por painel vira ordem de serviço com etapas e fotos, e os serviços de seguradoras e frotas ficam separados por veículo."
+     "problema": "A seguradora pede fotos e valores, e você junta tudo na correria.",
+     "solucao": "Sinistro, franquia e complemento ficam na OS. No Premium, o dossiê sai com as fotos numeradas."
     },
     {
-     "problema": "Pátio cheio sem saber qual carro está em qual etapa atrasa entrega e ocupa a cabine fora de hora.",
-     "solucao": "Pátio, cabine de pintura e agenda ficam no app: cada veículo tem sua etapa, suas fotos e seu prazo visíveis."
+     "problema": "O pátio está cheio e ninguém sabe qual carro entra na cabine.",
+     "solucao": "O pátio mostra a etapa de cada veículo, e a cabine e a agenda mostram o que vem depois."
+    },
+    {
+     "problema": "O carro foi entregue, mas você não sabe se deu lucro.",
+     "solucao": "Os relatórios comparam o valor cobrado com o custo de peças, tinta e mão de obra e mostram a margem de cada OS."
     }
    ],
    "doresFonte": "sobre",
    "gratis": [
-    "Até 8 ordens de serviço novas por mês",
-    "Até 15 veículos e 15 itens no estoque",
-    "4 fotos por OS e 3 por veículo",
-    "Clientes, orçamentos, seguradoras, pátio, cabine, agenda, garantias, pagamentos e todos os PDFs"
+    "3 OS novas por mês",
+    "5 clientes",
+    "5 veículos",
+    "5 itens de estoque",
+    "2 fotos por OS e 2 por veículo",
+    "Orçamentos e todos os PDFs",
+    "Seguradoras, pátio, cabine e agenda",
+    "Garantias e pagamentos",
+    "Backup em arquivo com senha",
+    "Com anúncio nas listas"
    ],
    "premium": [
-    "Ordens de serviço, veículos e itens de estoque sem limite",
+    "R$ 7,99/mês ou R$ 79,99/ano (2 meses grátis no anual)",
+    "OS, clientes, veículos e estoque sem limite",
     "Até 40 fotos por OS e por veículo",
-    "PDFs sem a linha do app, com a cor da oficina, modo compacto e colunas de custo",
-    "Exportação de relatórios em planilha (CSV)",
+    "PDFs sem a linha do app e com a cor da oficina",
+    "PDF em modo compacto e com colunas de custo",
+    "Relatórios em planilha (CSV)",
+    "Martelinho e granizo por tabela",
+    "Dossiê da seguradora com fotos numeradas",
+    "Carros e orçamentos parados e serviço rápido",
+    "Três níveis de reparo e particular × seguro",
+    "Retoque em garantia",
+    "Avisar o cliente por WhatsApp ou Telegram",
+    "Conta e nuvem opcionais",
+    "Programa para computador (Windows), pela conta ou pelo backup",
     "Sem anúncios"
    ],
    "faq": [
     {
      "q": "O Funilaria Fácil é grátis?",
-     "a": "Sim. O Funilaria Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Até 8 ordens de serviço novas por mês; Até 15 veículos e 15 itens no estoque; 4 fotos por OS e 3 por veículo. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. É grátis para baixar e usar no Android. O plano grátis traz 3 OS novas por mês, 5 clientes, 5 veículos, 5 itens de estoque, 2 fotos por OS e 2 por veículo. O que já foi cadastrado continua abrindo e editável; o limite só bloqueia criar."
     },
     {
      "q": "O que o Premium do Funilaria Fácil libera?",
-     "a": "Ordens de serviço, veículos e itens de estoque sem limite; Até 40 fotos por OS e por veículo; PDFs sem a linha do app, com a cor da oficina, modo compacto e colunas de custo; Exportação de relatórios em planilha (CSV); Sem anúncios."
+     "a": "Tudo sem limite, até 40 fotos por OS e por veículo, martelinho e granizo por tabela, dossiê da seguradora, três níveis de reparo, PDFs com a cor da oficina, planilha, avisos ao cliente, conta e nuvem e o programa para computador. Custa R$ 7,99/mês ou R$ 79,99/ano (2 meses grátis no anual), e você cancela quando quiser."
+    },
+    {
+     "q": "Os PDFs saem no plano grátis?",
+     "a": "Sim. Orçamento, OS, entrega, garantia e recibo são sempre grátis. O Premium tira a linha do app e coloca a cor da oficina."
+    },
+    {
+     "q": "O app dá a fórmula da tinta?",
+     "a": "Não. A fórmula segue o fabricante e o pintor: o app guarda o que você anota na ficha de cor."
+    },
+    {
+     "q": "O app emite nota fiscal?",
+     "a": "Não. Os valores são calculados com o que você lança, e a nota é emitida fora do app."
+    },
+    {
+     "q": "O Funilaria Fácil funciona no computador?",
+     "a": "Sim. Assinantes Premium baixam o programa para Windows nesta página e entram com a mesma conta do celular, com um código gerado no celular ou com um backup feito no app. Os lembretes ficam só no celular."
+    },
+    {
+     "q": "Onde ficam os meus dados?",
+     "a": "No seu celular, sem cadastro, com backup em arquivo protegido por senha. A conta e a nuvem são opcionais, para assinantes."
     },
     {
      "q": "Onde baixo o Funilaria Fácil?",
-     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar. O app é da Nespoli Digital."
     }
    ],
    "print": {
@@ -42712,7 +42775,576 @@
     "h": 910
    },
    "gancho": "Post de apresentação do Funilaria Fácil: foto e assinatura na entrada do carro, sem discussão na entrega.",
-   "palavras": 522
+   "palavras": 522,
+   "intl": {
+    "en": {
+     "nome": "BodyShopEasy: Estimates & ROs",
+     "nomeCurto": "BodyShopEasy",
+     "funcao": "Collision repair and auto paint shop manager",
+     "titulo": "BodyShopEasy: Estimates & ROs | Free Android app — Nespoli Digital",
+     "metaDescricao": "App for collision repair and auto paint shops: estimates by panel, repair orders with photos, insurance claims, yard, paint booth and PDFs. Free to download.",
+     "privacidade": "https://nespolidigital.github.io/privacy/funilariafacil.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/funilariafacil-termos.html#en",
+     "icone": "icons-intl/funilariafacil-en.webp",
+     "intro": [
+      "BodyShopEasy runs your body and paint shop, from the panel-by-panel estimate to vehicle delivery: stages, photos, customer signatures, insurers, yard, booth, paint and payments.",
+      "It works offline with no account, and your data stays on your phone. The cloud is optional, for subscribers."
+     ],
+     "publico": "Collision repair shops, auto painters, paintless dent repair (PDR) techs and solo body techs.",
+     "recursos": [
+      {
+       "t": "Estimates by panel",
+       "d": "damage map, body and paint labor hours and materials."
+      },
+      {
+       "t": "Repair orders",
+       "d": "stages, before, during and after photos, checklist and final inspection."
+      },
+      {
+       "t": "Customer signature",
+       "d": "at drop-off and at delivery."
+      },
+      {
+       "t": "Payments",
+       "d": "deposit, installments, insurance deductible and supplements."
+      },
+      {
+       "t": "PDFs",
+       "d": "estimate, repair order, delivery, warranty and receipt."
+      },
+      {
+       "t": "Customers and vehicles",
+       "d": "records with photos and a vehicle QR code."
+      },
+      {
+       "t": "Insurers and fleets",
+       "d": "claims, fleets and sublet work."
+      },
+      {
+       "t": "Yard, booth and schedule",
+       "d": "where each car is and what goes into paint next."
+      },
+      {
+       "t": "Parts and paint",
+       "d": "paint and supplies inventory, parts and color formula sheets."
+      },
+      {
+       "t": "Crew and reports",
+       "d": "commissions, margins, shop safety and waste records."
+      },
+      {
+       "t": "Shop Pro",
+       "d": "PDR and hail pricing from your table, insurer file, stalled cars and quick jobs (Premium)."
+      },
+      {
+       "t": "Notify the customer",
+       "d": "SMS, WhatsApp or Telegram, with a ready message (Premium)."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "BodyShopEasy runs collision repair and auto paint shops, from the estimate to vehicle delivery. It works for the solo body tech and for shops with a crew, with no account and no internet needed."
+      ],
+      "blocos": [
+       {
+        "t": "Estimates and repair orders",
+        "c": [
+         {
+          "li": [
+           "Estimates by panel, with a damage map, body and paint labor hours and materials",
+           "Repair orders with stages, before, during and after photos, checklist and final inspection",
+           "Customer signature at drop-off and at delivery",
+           "Payments, deposit, installments, insurance deductible and supplements",
+           "Estimate, repair order, delivery, warranty and receipt PDFs through the share screen"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Every day in the shop",
+        "c": [
+         {
+          "li": [
+           "Customers and vehicles with photos and a vehicle QR code",
+           "Insurers, claims, fleets and sublet work",
+           "Yard board, paint booth and schedule",
+           "Parts, paint and supplies inventory, and color formula sheets",
+           "Warranties, customer follow-up and portfolio",
+           "Crew and commissions, shop safety and waste records",
+           "Reports, margins and reminders",
+           "Metric or imperial units, your currency and your date format",
+           "Password-protected file backup and full data deletion whenever you want"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Free plan",
+        "c": [
+         {
+          "p": "On the free plan: up to 3 new ROs per month, 5 customers, 5 vehicles, 5 stock items, 2 photos per RO and 2 per vehicle. Everything already saved still opens and can be edited; the limit only blocks creating new items. Estimates, insurers, yard, booth, schedule, warranties, payments, every PDF and backup are always free."
+         }
+        ]
+       },
+       {
+        "t": "Premium",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Unlimited repair orders, customers, vehicles and inventory items",
+           "Up to 40 photos per repair order and per vehicle",
+           "PDFs without the app line, with your shop color, compact mode and cost columns",
+           "Report export to spreadsheet (CSV)",
+           "Shop Pro: PDR and hail pricing from your own table, insurer file with numbered photos, stalled cars and estimates, and quick jobs",
+           "Three repair levels, customer pay vs. insurance, and warranty touch-ups",
+           "Customer updates by SMS, WhatsApp or Telegram with a ready message",
+           "Windows computer program: sign in with your account or use your backup",
+           "Account & cloud (optional): the same data on your phone, another device and the computer",
+           "No Premium banners"
+          ]
+         },
+         {
+          "p": "Monthly or yearly subscription through Google Play. Cancel anytime."
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "Amounts are calculated from what you enter. BodyShopEasy is made for collision repair shops, auto painters, dent repair (PDR) techs and body men who want simple shop management. The app does not issue tax invoices. Paint formulas follow the manufacturer and the painter: the app only keeps what you write down."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/funilariafacil-cel-en-1.webp",
+       "arq": "1-home.png",
+       "alt": "BodyShopEasy: home with alerts and today's schedule",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/funilariafacil-cel-en-2.webp",
+       "arq": "2-orders.png",
+       "alt": "BodyShopEasy: repair orders with stage, priority and amount",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/funilariafacil-cel-en-3.webp",
+       "arq": "3-order.png",
+       "alt": "BodyShopEasy: a repair order with current stage and delivery forecast",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/funilariafacil-cel-en-4.webp",
+       "arq": "4-estimate.png",
+       "alt": "BodyShopEasy: estimate by vehicle panel",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/funilariafacil-cel-en-5.webp",
+       "arq": "5-hail.png",
+       "alt": "BodyShopEasy: hail pricing from your shop table (Premium)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/funilariafacil-cel-en-6.webp",
+       "arq": "6-payments.png",
+       "alt": "BodyShopEasy: repair order payments with deposit, deductible and installments",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/funilariafacil-cel-en-7.webp",
+       "arq": "7-yard.png",
+       "alt": "BodyShopEasy: yard board with cars by stage",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/funilariafacil-cel-en-8.webp",
+       "arq": "8-reports.png",
+       "alt": "BodyShopEasy: revenue, cost and margin reports",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    },
+    "es": {
+     "nome": "Chapa y Pintura Fácil: Taller",
+     "nomeCurto": "Chapa y Pintura Fácil",
+     "funcao": "Gestión del taller de chapa y pintura",
+     "titulo": "Chapa y Pintura Fácil: Taller | App Android gratis — Nespoli Digital",
+     "metaDescricao": "App para talleres de chapa y pintura: cotización por panel, órdenes con etapas y fotos, aseguradoras, patio, cabina, inventario y PDF. Descarga gratis.",
+     "privacidade": "https://nespolidigital.github.io/privacy/funilariafacil.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/funilariafacil-termos.html#es",
+     "icone": "icons-intl/funilariafacil-es.webp",
+     "intro": [
+      "Chapa y Pintura Fácil organiza tu taller de hojalatería, chapa y pintura, de la cotización por panel a la entrega del auto: etapas, fotos, firma del cliente, aseguradoras, patio, cabina, pinturas y pagos.",
+      "Funciona sin internet y sin cuenta, y los datos quedan en tu celular. La nube es opcional, para suscriptores."
+     ],
+     "publico": "Talleres de hojalatería, chapa y pintura, hojalateros independientes y técnicos de desabollado sin pintura.",
+     "recursos": [
+      {
+       "t": "Cotización por panel",
+       "d": "mapa de daños, horas de chapa y pintura y materiales."
+      },
+      {
+       "t": "Orden de trabajo",
+       "d": "etapas, fotos de antes, durante y después, checklist e inspección final."
+      },
+      {
+       "t": "Firma del cliente",
+       "d": "en la recepción y en la entrega del vehículo."
+      },
+      {
+       "t": "Pagos",
+       "d": "anticipo, cuotas, deducible y suplemento de la aseguradora."
+      },
+      {
+       "t": "PDF",
+       "d": "cotización, orden, entrega, garantía y recibo."
+      },
+      {
+       "t": "Clientes y vehículos",
+       "d": "registro con fotos y código QR del vehículo."
+      },
+      {
+       "t": "Aseguradoras y flotas",
+       "d": "siniestros, flotas y trabajos con terceros."
+      },
+      {
+       "t": "Patio, cabina y agenda",
+       "d": "dónde está cada auto y qué entra a pintura."
+      },
+      {
+       "t": "Piezas y pinturas",
+       "d": "inventario de pinturas e insumos, piezas y fichas de color."
+      },
+      {
+       "t": "Equipo e informes",
+       "d": "comisiones, márgenes, seguridad y residuos."
+      },
+      {
+       "t": "Taller Pro",
+       "d": "desabollado y granizo por tabla, expediente para la aseguradora, autos detenidos y servicio rápido (Premium)."
+      },
+      {
+       "t": "Avisar al cliente",
+       "d": "WhatsApp o Telegram, con el mensaje listo (Premium)."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "Chapa y Pintura Fácil organiza talleres de hojalatería, chapa y pintura automotriz, desde la cotización hasta la entrega del vehículo. Sirve al hojalatero independiente y al taller con equipo, y funciona sin cuenta y sin internet."
+      ],
+      "blocos": [
+       {
+        "t": "Cotizaciones y órdenes de trabajo",
+        "c": [
+         {
+          "li": [
+           "Cotización (presupuesto) por panel, con mapa de daños, horas de chapa y pintura y materiales",
+           "Orden de trabajo con etapas, fotos de antes, durante y después, checklist e inspección final",
+           "Firma del cliente en la recepción y en la entrega",
+           "Pagos, anticipo, cuotas, deducible y suplemento de la aseguradora",
+           "PDF de cotización, orden, entrega, garantía y recibo desde la pantalla de compartir"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "El taller día a día",
+        "c": [
+         {
+          "li": [
+           "Clientes y vehículos con fotos y código QR del vehículo",
+           "Aseguradoras, siniestros, flotas y trabajos con terceros",
+           "Patio, cabina de pintura y agenda",
+           "Piezas, inventario de pinturas e insumos, y fichas de color",
+           "Garantías, seguimiento del cliente y portafolio",
+           "Equipo y comisiones, seguridad y residuos",
+           "Informes, márgenes y recordatorios",
+           "Medidas métricas o imperiales, tu moneda y tu formato de fecha",
+           "Respaldo en archivo protegido con contraseña y borrado total cuando quieras"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Plan gratis",
+        "c": [
+         {
+          "p": "En el plan gratis: hasta 3 OT nuevas por mes, 5 clientes, 5 vehículos, 5 artículos de inventario, 2 fotos por OT y 2 por vehículo. Lo que ya registraste sigue abriendo y se puede editar; el límite solo bloquea crear. Cotizaciones, aseguradoras, patio, cabina, agenda, garantías, pagos, todos los PDF y el respaldo son siempre gratis."
+         }
+        ]
+       },
+       {
+        "t": "Premium",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Órdenes de trabajo, clientes, vehículos y artículos de inventario sin límite",
+           "Hasta 40 fotos por orden y por vehículo",
+           "PDF sin la línea de la app, con el color del taller, modo compacto y columnas de costo",
+           "Exportación de informes a hoja de cálculo (CSV)",
+           "Taller Pro: desabollado sin pintura y granizo por tabla, expediente para la aseguradora con fotos numeradas, autos y cotizaciones detenidos y servicio rápido",
+           "Tres niveles de reparación, particular o seguro, y retoque en garantía",
+           "Avisar al cliente por WhatsApp o Telegram con el mensaje listo",
+           "Programa para computadora (Windows): entra con tu cuenta o con tu respaldo",
+           "Cuenta y nube (opcional): los mismos datos en el celular, en otro dispositivo y en la computadora",
+           "Sin avisos de Premium"
+          ]
+         },
+         {
+          "p": "Suscripción mensual o anual por Google Play. Cancela cuando quieras."
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "Los importes se calculan con lo que registras. La app no emite facturas fiscales. Las fórmulas de pintura siguen al fabricante y al pintor: la app solo guarda lo que anotas."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/funilariafacil-cel-es-1.webp",
+       "arq": "1-home.png",
+       "alt": "Chapa y Pintura Fácil: inicio con alertas y agenda del día",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/funilariafacil-cel-es-2.webp",
+       "arq": "2-orders.png",
+       "alt": "Chapa y Pintura Fácil: órdenes de trabajo con etapa, prioridad e importe",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/funilariafacil-cel-es-3.webp",
+       "arq": "3-order.png",
+       "alt": "Chapa y Pintura Fácil: la orden con etapa actual y previsión de entrega",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/funilariafacil-cel-es-4.webp",
+       "arq": "4-estimate.png",
+       "alt": "Chapa y Pintura Fácil: cotización por panel del vehículo",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/funilariafacil-cel-es-5.webp",
+       "arq": "5-hail.png",
+       "alt": "Chapa y Pintura Fácil: granizo por la tabla del taller (Premium)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/funilariafacil-cel-es-6.webp",
+       "arq": "6-payments.png",
+       "alt": "Chapa y Pintura Fácil: pagos de la orden con anticipo, deducible y cuotas",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/funilariafacil-cel-es-7.webp",
+       "arq": "7-yard.png",
+       "alt": "Chapa y Pintura Fácil: patio con los autos por etapa",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/funilariafacil-cel-es-8.webp",
+       "arq": "8-reports.png",
+       "alt": "Chapa y Pintura Fácil: informes de ingresos, costo y margen",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    }
+   },
+   "completa": {
+    "intro": [
+     "O Funilaria Fácil organiza funilarias e oficinas de pintura automotiva, do orçamento à entrega do veículo. Serve o funileiro autônomo e a oficina com equipe, e funciona sem conta e sem internet."
+    ],
+    "blocos": [
+     {
+      "t": "Orçamentos e ordens de serviço",
+      "c": [
+       {
+        "li": [
+         "Orçamento por painel, com mapa de danos, horas de funilaria e pintura e materiais",
+         "Ordem de serviço com etapas, fotos de antes, durante e depois, checklist e vistoria",
+         "Assinatura do cliente na entrada e na entrega",
+         "Pagamentos, sinal, parcelas, franquia e complemento da seguradora",
+         "PDFs de orçamento, OS, entrega, garantia e recibo pela tela de compartilhar"
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Oficina no dia a dia",
+      "c": [
+       {
+        "li": [
+         "Clientes e veículos com fotos e QR do veículo",
+         "Seguradoras, sinistros, frotas e serviços terceirizados",
+         "Pátio, cabine de pintura e agenda",
+         "Peças, estoque de tintas e insumos, e fichas de cor",
+         "Garantias, relacionamento com o cliente e portfólio",
+         "Equipe e comissões, segurança e resíduos",
+         "Relatórios, margens e lembretes",
+         "Backup em arquivo protegido por senha e exclusão total quando quiser"
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Plano grátis",
+      "c": [
+       {
+        "p": "No plano grátis: até 3 OS novas por mês, 5 clientes, 5 veículos, 5 itens de estoque, 2 fotos por OS e 2 por veículo. O que já foi cadastrado continua abrindo e editável; o limite só bloqueia criar. Orçamentos, seguradoras, pátio, cabine, agenda, garantias, pagamentos, todos os PDFs e o backup são sempre grátis."
+       }
+      ]
+     },
+     {
+      "t": "Premium",
+      "premium": true,
+      "c": [
+       {
+        "li": [
+         "Ordens de serviço, clientes, veículos e itens de estoque sem limite",
+         "Até 40 fotos por OS e por veículo",
+         "PDFs sem a linha do app, com a cor da oficina, modo compacto e colunas de custo",
+         "Exportação de relatórios em planilha (CSV)",
+         "Oficina Pro: martelinho e granizo por tabela, dossiê da seguradora com fotos numeradas, carros e orçamentos parados e serviço rápido",
+         "Três níveis de reparo, particular × seguro e retoque em garantia",
+         "Avisar o cliente pelo WhatsApp ou Telegram com a mensagem pronta",
+         "Programa para computador (Windows): entre com a sua conta ou com o backup",
+         "Conta e nuvem (opcional): os mesmos dados no celular, em outro aparelho e no computador",
+         "Sem anúncios"
+        ]
+       },
+       {
+        "p": "Assinatura mensal ou anual pela Google Play. Cancele quando quiser."
+       }
+      ]
+     }
+    ],
+    "notas": [
+     "Os valores são calculados com o que você lança. O app não emite nota fiscal. Fórmulas de tinta seguem o fabricante e o pintor: o app só guarda o que você anota."
+    ]
+   },
+   "printsCelular": [
+    {
+     "src": "prints/funilariafacil-cel-pt-1.webp",
+     "arq": "prints-pt/1-home.png",
+     "alt": "Início do Funilaria Fácil com alertas e agenda do dia",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/funilariafacil-cel-pt-2.webp",
+     "arq": "prints-pt/2-orders.png",
+     "alt": "Ordens de serviço com etapa, prioridade e valor",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/funilariafacil-cel-pt-3.webp",
+     "arq": "prints-pt/3-order.png",
+     "alt": "A OS com etapa atual e previsão de entrega",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/funilariafacil-cel-pt-4.webp",
+     "arq": "prints-pt/4-estimate.png",
+     "alt": "Orçamento por painel do veículo",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/funilariafacil-cel-pt-5.webp",
+     "arq": "prints-pt/5-hail.png",
+     "alt": "Granizo pela tabela da oficina (Premium)",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/funilariafacil-cel-pt-6.webp",
+     "arq": "prints-pt/6-payments.png",
+     "alt": "Pagamentos da OS com sinal, franquia e parcelas",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/funilariafacil-cel-pt-7.webp",
+     "arq": "prints-pt/7-yard.png",
+     "alt": "Pátio com os carros por etapa",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/funilariafacil-cel-pt-8.webp",
+     "arq": "prints-pt/8-reports.png",
+     "alt": "Relatórios de receita, custo e margem",
+     "w": 540,
+     "h": 1170
+    }
+   ],
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/funilariafacil-v1.0.2/FunilariaFacil-Computador-Portatil-1.0.2.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, e funciona sem internet.",
+    "avisoFigura": {
+     "src": "prints/vidracariafacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Sem conta, use o backup: 1) No celular, abra o Funilaria Fácil e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 4 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Funilaria Fácil no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "87 MB",
+    "prints": [
+     {
+      "src": "prints/funilariafacil-pc-1.webp",
+      "alt": "Funilaria Fácil: Tela inicial: entre com a conta do celular ou com o backup",
+      "legenda": "Tela inicial: entre com a conta do celular ou com o backup"
+     },
+     {
+      "src": "prints/funilariafacil-pc-2.webp",
+      "alt": "Funilaria Fácil: Início com alertas, agenda e acesso rápido",
+      "legenda": "Início com alertas, agenda e acesso rápido"
+     },
+     {
+      "src": "prints/funilariafacil-pc-3.webp",
+      "alt": "Funilaria Fácil: Ordens de serviço por etapa e prioridade",
+      "legenda": "Ordens de serviço por etapa e prioridade"
+     },
+     {
+      "src": "prints/funilariafacil-pc-4.webp",
+      "alt": "Funilaria Fácil: A OS com etapa, previsão de entrega, fotos e pagamentos",
+      "legenda": "A OS com etapa, previsão de entrega, fotos e pagamentos"
+     },
+     {
+      "src": "prints/funilariafacil-pc-5.webp",
+      "alt": "Funilaria Fácil: Granizo: o total do carro pela tabela da oficina",
+      "legenda": "Granizo: o total do carro pela tabela da oficina"
+     },
+     {
+      "src": "prints/funilariafacil-pc-6.webp",
+      "alt": "Funilaria Fácil: Relatórios com receita, custo, margem e prazos",
+      "legenda": "Relatórios com receita, custo, margem e prazos"
+     }
+    ]
+   }
   },
   {
    "slug": "cartadeapresentacao",
