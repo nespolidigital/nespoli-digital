@@ -22767,86 +22767,135 @@
    "privacidade": "https://nespolidigital.github.io/privacy/capello.html",
    "noAppsJson": true,
    "titulo": "Minha Barbearia: Gestão | App Android grátis — Nespoli Digital",
-   "metaDescricao": "Gestão para barbearias e salões (1 a 4 profissionais), sem conta e sem internet — dados só no aparelho (SQLite): agenda com aviso de conflito, clientes e ficha…",
+   "metaDescricao": "App para barbearia e salão pequeno: agenda, fila, caixa do dia, fiado, fidelidade e comissões, no celular e no computador. Grátis para baixar.",
    "intro": [
-    "Gestão para barbearias e salões (1 a 4 profissionais), sem conta e sem internet — dados só no aparelho (SQLite): agenda com aviso de conflito, clientes e ficha de corte com fotos, pacotes e fidelidade, caixa do dia (abertura, sangria, reforço, fechamento), comandas, comissões por profissional (percentual ou fixo), vales, despesas, metas do mês, relatórios, recibo em PDF, lembretes de agenda e aniversariantes, backup em .zip e restauração."
+    "O Minha Barbearia organiza a barbearia ou o salão pequeno num lugar só: agenda por profissional, fila de quem chegou, caixa do dia, fiado, fidelidade e comissões. Funciona sem internet e sem cadastro, e os dados ficam no seu celular."
    ],
-   "publico": null,
+   "publico": "barbeiros, cabeleireiros e salões com 1 a 4 profissionais.",
    "recursos": [
     {
-     "t": null,
-     "d": "Gestão para barbearias e salões (1 a 4 profissionais)"
+     "t": "Agenda",
+     "d": "aviso de conflito, bloqueios, horários livres para divulgar e lembretes no celular."
     },
     {
-     "t": null,
-     "d": "Sem conta e sem internet — dados só no aparelho (SQLite): agenda com aviso de conflito"
+     "t": "Fila do dia",
+     "d": "quem chegou sem marcar, com início do atendimento em um toque."
     },
     {
-     "t": null,
-     "d": "Clientes e ficha de corte com fotos"
+     "t": "Caixa do dia",
+     "d": "abertura, sangria, reforço e fechamento com conferência."
     },
     {
-     "t": null,
-     "d": "Pacotes e fidelidade"
+     "t": "Atendimentos",
+     "d": "serviços e produtos, gorjeta, formas de pagamento, fiado e recibo em PDF."
     },
     {
-     "t": null,
-     "d": "Caixa do dia (abertura, sangria, reforço, fechamento)"
+     "t": "Fidelidade e pacotes",
+     "d": "carimbos, pacotes de cortes e sinal para quem falta."
     },
     {
-     "t": null,
-     "d": "Comandas"
+     "t": "Ficha do cliente",
+     "d": "observações do corte e fotos."
     },
     {
-     "t": null,
-     "d": "Comissões por profissional (percentual ou fixo)"
+     "t": "Clientes para chamar",
+     "d": "quem está sumido e os aniversariantes do dia."
     },
     {
-     "t": null,
-     "d": "Vales"
+     "t": "Comissões",
+     "d": "por profissional, sobre o bruto ou o líquido, com vales e acerto em PDF (Premium)."
+    },
+    {
+     "t": "Plano mensal",
+     "d": "cortes usados, vencimento e renda fixa do mês (Premium)."
+    },
+    {
+     "t": "Despesas e resumo",
+     "d": "gastos e resultado do mês."
+    },
+    {
+     "t": "Backup com senha",
+     "d": "arquivo para guardar e restaurar quando precisar."
     }
    ],
    "dores": [
     {
-     "problema": "Barbearias e salões com vários profissionais sofrem conflitos de agenda constantes quando o controle é feito em papel ou de memória.",
-     "solucao": "A agenda do Capello atende de 1 a 4 profissionais com aviso de conflito de horários, funcionando sem internet e sem conta."
+     "problema": "Dois clientes marcados no mesmo horário.",
+     "solucao": "O Minha Barbearia avisa do conflito na hora de marcar e mostra os horários livres."
     },
     {
-     "problema": "Sem ficha de corte, o padrão de cada cliente — máquina, degradê, acabamento — depende exclusivamente da memória do profissional.",
-     "solucao": "O Capello guarda a ficha de corte com fotos de cada cliente."
+     "problema": "Ninguém lembra como foi o último corte do cliente.",
+     "solucao": "A ficha guarda as observações do corte e as fotos."
     },
     {
-     "problema": "Comissões diferentes por profissional, calculadas manualmente, geram erros e conflitos no fechamento do mês.",
-     "solucao": "O Capello calcula comissões por profissional em percentual ou valor fixo, com vales, despesas e metas do mês."
+     "problema": "O caixa do dia não fecha e o fiado se perde.",
+     "solucao": "Abertura, sangria, reforço e fechamento com conferência, e o fiado de cada cliente anotado."
     },
     {
-     "problema": "Pacotes de serviços sem controle de uso geram divergências entre o salão e o cliente sobre quantas sessões restam.",
-     "solucao": "Os pacotes e a fidelidade do Capello registram o uso de cada cliente, junto das comandas e do caixa do dia."
+     "problema": "O acerto das comissões dá discussão no fim do mês.",
+     "solucao": "Com o Premium, o app calcula a comissão de cada profissional, desconta os vales e gera o acerto em PDF com assinatura."
     }
    ],
    "doresFonte": "pesquisa",
    "gratis": [
-    "1 profissional ativo (só o dono)",
-    "25 clientes ativos",
-    "2 fotos por cliente na ficha"
+    "1 profissional",
+    "Até 5 clientes ativos",
+    "1 modelo de pacote",
+    "2 fotos por cliente",
+    "Agenda com aviso de conflito, bloqueios, horários livres e lembretes",
+    "Fila do dia",
+    "Caixa do dia com abertura, sangria, reforço e fechamento",
+    "Atendimentos com gorjeta, formas de pagamento e fiado",
+    "Recibo em PDF",
+    "Fidelidade por carimbos, pacotes e sinal",
+    "Clientes para chamar de volta e aniversariantes",
+    "Despesas e resumo do mês",
+    "Backup com senha",
+    "Tema claro ou escuro"
    ],
    "premium": [
-    "Assinatura capello_premium (Google Play): mensal R$ 7,99 / anual R$ 79,99",
-    "Libera vários profissionais, clientes e fotos ilimitados, comissões e vales, relatórios de qualquer período, metas, CSV/PDF dos relatórios, PDF com logotipo e remove os anúncios",
-    "Compra com oferta exata (offerToken); ativação conferida pelo servidor próprio (capello-server)"
+    "R$ 7,99/mês ou R$ 79,99/ano",
+    "Vários profissionais na agenda e no caixa",
+    "Clientes, modelos de pacote e fotos sem limite",
+    "Comissões, vales e fechamento por profissional",
+    "Acerto do profissional em PDF com assinatura",
+    "Relatórios de qualquer período em CSV e PDF com o seu logotipo",
+    "Metas do mês",
+    "Plano mensal do cliente",
+    "Cliente fixo com aviso de conflito",
+    "Confirmar os horários de amanhã em fila",
+    "Hora de voltar, pelo ritmo de cada cliente",
+    "Lista de espera para encaixe",
+    "Lucro dos produtos, parados na prateleira e lista de compras",
+    "Taxa da maquininha e lucro líquido",
+    "Aluguel de cadeira com vencimento e recibo",
+    "Painel da TV com a fila",
+    "Passo a passo do corte na ficha",
+    "Avisar pelo WhatsApp, Telegram, SMS ou outro app",
+    "Conta e nuvem opcional",
+    "Versão para computador (Windows)",
+    "Sem anúncios"
    ],
    "faq": [
     {
      "q": "O Minha Barbearia é grátis?",
-     "a": "Sim. O Minha Barbearia é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: 1 profissional ativo (só o dono); 25 clientes ativos; 2 fotos por cliente na ficha. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. É grátis para baixar e usar no Android. No plano grátis você tem 1 profissional, até 5 clientes ativos, 1 modelo de pacote e 2 fotos por cliente. O que você já cadastrou continua abrindo."
     },
     {
      "q": "O que o Premium do Minha Barbearia libera?",
-     "a": "Assinatura capello_premium (Google Play): mensal R$ 7,99 / anual R$ 79,99; Libera vários profissionais, clientes e fotos ilimitados, comissões e vales, relatórios de qualquer período, metas, CSV/PDF dos relatórios, PDF com logotipo e remove os anúncios; Compra com oferta exata (offerToken); ativação conferida pelo servidor próprio (capello-server)."
+     "a": "Vários profissionais, clientes sem limite, comissões e vales, relatórios completos, plano mensal, cliente fixo, lista de espera, aluguel de cadeira, painel da TV, avisos ao cliente, conta e nuvem e a versão para computador. Custa R$ 7,99/mês ou R$ 79,99/ano, com renovação automática até você cancelar. Não há teste grátis."
+    },
+    {
+     "q": "O Minha Barbearia funciona no computador?",
+     "a": "Sim. Assinantes Premium baixam o programa para Windows nesta página e entram com a mesma conta do celular ou com um backup feito no app."
+    },
+    {
+     "q": "Onde ficam os meus dados?",
+     "a": "No seu celular, sem cadastro. A conta e a nuvem são opcionais, para assinantes. Se o Premium acabar, nada é apagado."
     },
     {
      "q": "Onde baixo o Minha Barbearia?",
-     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar. O app é da Nespoli Digital."
     }
    ],
    "print": {
@@ -22855,7 +22904,565 @@
     "h": 910
    },
    "gancho": "Agenda com aviso de conflito pra até 4 profissionais: a cadeira certa, na hora certa.",
-   "palavras": 467
+   "palavras": 467,
+   "intl": {
+    "en": {
+     "nome": "My Barbershop: Agenda & Sales",
+     "nomeCurto": "My Barbershop",
+     "funcao": "Barbershop schedule and sales",
+     "titulo": "My Barbershop: Agenda & Sales | Free Android app — Nespoli Digital",
+     "metaDescricao": "Barbershop app: appointments, walk-in queue, daily register, tabs, loyalty and commissions, on phone and computer. Free to download.",
+     "privacidade": "https://nespolidigital.github.io/privacy/capello.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/capello-termos.html#en",
+     "icone": "icons-intl/capello-en.webp",
+     "intro": [
+      "My Barbershop runs a small barber shop or salon in one place: appointments per barber, walk-in queue, daily register, unpaid tabs, loyalty and commissions.",
+      "It works offline and with no sign-up: your data stays on your phone. The cloud is optional, for subscribers."
+     ],
+     "publico": "Barbers, stylists and salons with 1 to 4 chairs.",
+     "recursos": [
+      {
+       "t": "Schedule",
+       "d": "double-booking warning, time blocks, open slots ready to share and reminders on your phone."
+      },
+      {
+       "t": "Walk-in queue",
+       "d": "who is waiting without an appointment, with one-tap start of service."
+      },
+      {
+       "t": "Daily register",
+       "d": "opening float, cash drops, top-ups and end-of-day count."
+      },
+      {
+       "t": "Visits",
+       "d": "services and products, tips, payment methods, unpaid tabs and PDF receipt."
+      },
+      {
+       "t": "Loyalty and packages",
+       "d": "stamp card, haircut packages and deposits for no-shows."
+      },
+      {
+       "t": "Client record",
+       "d": "haircut notes and photos."
+      },
+      {
+       "t": "Clients to win back",
+       "d": "who stopped coming, plus today's birthdays."
+      },
+      {
+       "t": "Commissions",
+       "d": "per barber, on gross or net, with advances and payout PDF (Premium)."
+      },
+      {
+       "t": "Memberships",
+       "d": "cuts used, due date and monthly recurring income (Premium)."
+      },
+      {
+       "t": "Expenses and summary",
+       "d": "spending and monthly result."
+      },
+      {
+       "t": "Password-protected backup",
+       "d": "a file to keep and restore whenever you need it."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "My Barbershop runs a small barber shop or salon in one place: appointments per barber, walk-in queue, daily register, unpaid tabs, loyalty and commissions. It works offline and with no sign-up: your data stays on your phone, with file backup."
+      ],
+      "blocos": [
+       {
+        "t": "Free, forever",
+        "c": [
+         {
+          "li": [
+           "Appointments with double-booking warning, time blocks and open slots ready to share",
+           "Walk-in queue and one-tap start of service",
+           "Daily register: opening float, cash drops, top-ups and end-of-day count",
+           "Services and products per visit, tips, payment methods and unpaid tabs",
+           "PDF receipt to share",
+           "Stamp loyalty card, haircut packages and deposits for no-shows",
+           "Clients to win back and today's birthdays",
+           "Client record with haircut notes and photos",
+           "Expenses and monthly summary",
+           "Schedule reminders on your phone",
+           "Password-protected file backup and restore",
+           "Light or dark theme"
+          ]
+         },
+         {
+          "p": "Free plan: 1 team member, up to 5 active clients, 1 package template and 2 photos per client. What you've already added keeps opening."
+         }
+        ]
+       },
+       {
+        "t": "Premium",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Several barbers in the schedule and register",
+           "Unlimited clients, package templates and photos",
+           "Commissions per barber (on gross or net), advances and payouts",
+           "Barber payout PDF with signature",
+           "Reports for any period, by barber and service, as CSV and PDF with your logo",
+           "Monthly goals",
+           "Memberships: cuts used, due date and monthly recurring income",
+           "Standing appointments (every Friday, every 2 or 3 weeks) with conflict warning",
+           "Confirm tomorrow's appointments one by one",
+           "Time to come back: the app learns each client's rhythm",
+           "Waitlist to fill a freed slot",
+           "Product profit, slow movers and shopping list",
+           "Card fees and net profit per payment method",
+           "Booth / chair rent with due date and receipt",
+           "TV board with the walk-in queue in full screen",
+           "Haircut step by step in the record (clipper guard, fade, product)",
+           "Notify the client with a ready, editable message: SMS, WhatsApp, Telegram or another app",
+           "Account and cloud (optional): the same data on more than one device",
+           "Windows computer program with the same data as your phone: sign in with your account or your backup",
+           "No ads"
+          ]
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "Made for barbers, stylists and salons with 1 to 4 chairs: barber appointment book, cash register, barber commission, tabs, loyalty and lost clients. Prices in your currency; 12-hour clock and MM/DD dates in the US.",
+       "Monthly or yearly subscription through Google Play, auto-renewing until you cancel. No free trial. If Premium ends, nothing is deleted."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/capello-cel-en-1.webp",
+       "arq": "1-home.png",
+       "alt": "My Barbershop: home with the chair, the queue and the monthly goal",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/capello-cel-en-2.webp",
+       "arq": "2-schedule.png",
+       "alt": "My Barbershop: daily schedule per barber",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/capello-cel-en-3.webp",
+       "arq": "3-cash.png",
+       "alt": "My Barbershop: daily register",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/capello-cel-en-4.webp",
+       "arq": "4-clients.png",
+       "alt": "My Barbershop: clients with each haircut",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/capello-cel-en-5.webp",
+       "arq": "5-commissions.png",
+       "alt": "My Barbershop: commissions per barber",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/capello-cel-en-6.webp",
+       "arq": "6-reports.png",
+       "alt": "My Barbershop: monthly report with profit",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/capello-cel-en-7.webp",
+       "arq": "7-monthly-plans.png",
+       "alt": "My Barbershop: client memberships",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/capello-cel-en-8.webp",
+       "arq": "8-confirm-tomorrow.png",
+       "alt": "My Barbershop: confirm tomorrow's appointments",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    },
+    "es": {
+     "nome": "Mi Barbería: Agenda y Caja",
+     "nomeCurto": "Mi Barbería",
+     "funcao": "Agenda y caja para barberías",
+     "titulo": "Mi Barbería: Agenda y Caja | App Android gratis — Nespoli Digital",
+     "metaDescricao": "App para barberías y salones: agenda, fila, caja del día, cuentas pendientes, fidelidad y comisiones, en el celular y en la computadora.",
+     "privacidade": "https://nespolidigital.github.io/privacy/capello.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/capello-termos.html#es",
+     "icone": "icons-intl/capello-es.webp",
+     "intro": [
+      "Mi Barbería organiza la barbería o el salón pequeño en un solo lugar: agenda por profesional, fila de quien llegó sin cita, caja del día, cuentas pendientes, fidelidad y comisiones.",
+      "Funciona sin internet y sin registro: tus datos quedan en el celular. La nube es opcional, para suscriptores."
+     ],
+     "publico": "Barberos, peluqueros y salones de 1 a 4 profesionales.",
+     "recursos": [
+      {
+       "t": "Agenda",
+       "d": "aviso de choque de horarios, bloqueos, horarios libres para compartir y recordatorios en el celular."
+      },
+      {
+       "t": "Fila del día",
+       "d": "quien llegó sin cita, con inicio de la atención en un toque."
+      },
+      {
+       "t": "Caja del día",
+       "d": "apertura, retiros, refuerzos y cierre con arqueo."
+      },
+      {
+       "t": "Atenciones",
+       "d": "servicios y productos, propina, formas de pago, cuenta pendiente y recibo en PDF."
+      },
+      {
+       "t": "Fidelidad y paquetes",
+       "d": "sellos, paquetes de cortes y seña para quien falta."
+      },
+      {
+       "t": "Ficha del cliente",
+       "d": "notas del corte y fotos."
+      },
+      {
+       "t": "Clientes para volver a llamar",
+       "d": "quién dejó de venir y los cumpleaños del día."
+      },
+      {
+       "t": "Comisiones",
+       "d": "por profesional, sobre bruto o neto, con adelantos y liquidación en PDF (Premium)."
+      },
+      {
+       "t": "Plan mensual",
+       "d": "cortes usados, vencimiento e ingreso fijo del mes (Premium)."
+      },
+      {
+       "t": "Gastos y resumen",
+       "d": "gastos y resultado del mes."
+      },
+      {
+       "t": "Copia con contraseña",
+       "d": "un archivo para guardar y restaurar cuando lo necesites."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "Mi Barbería organiza la barbería o el salón pequeño en un solo lugar: agenda por profesional, fila de quien llegó sin cita, caja del día, cuentas pendientes, fidelidad y comisiones. Funciona sin internet y sin registro: tus datos quedan en el celular, con copia de seguridad en archivo."
+      ],
+      "blocos": [
+       {
+        "t": "Gratis, para siempre",
+        "c": [
+         {
+          "li": [
+           "Agenda con aviso de choque de horarios, bloqueos y horarios libres listos para compartir",
+           "Fila del día y comienzo de la atención con un toque",
+           "Caja del día: apertura, retiros, refuerzos y cierre con arqueo",
+           "Atenciones con servicios y productos, propina, formas de pago y cuenta pendiente",
+           "Recibo en PDF para compartir",
+           "Tarjeta de fidelidad con sellos, paquetes de cortes y seña para quien falta",
+           "Clientes para volver a llamar y cumpleaños del día",
+           "Ficha del cliente con notas del corte y fotos",
+           "Gastos y resumen del mes",
+           "Recordatorios de la agenda en el celular",
+           "Copia de seguridad en archivo con contraseña y restauración",
+           "Tema claro u oscuro"
+          ]
+         },
+         {
+          "p": "Plan gratis: 1 profesional, hasta 5 clientes activos, 1 modelo de paquete y 2 fotos por cliente. Lo que ya registraste sigue abriéndose."
+         }
+        ]
+       },
+       {
+        "t": "Premium",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Varios profesionales en la agenda y en la caja",
+           "Clientes, modelos de paquete y fotos sin límite",
+           "Comisiones por profesional (sobre bruto o neto), adelantos y cierre",
+           "Liquidación del profesional en PDF con firma",
+           "Informes de cualquier período, por profesional y servicio, en planilla (CSV) y PDF con tu logo",
+           "Metas del mes",
+           "Plan mensual del cliente: cortes usados, vencimiento e ingreso fijo del mes",
+           "Cliente fijo (todos los viernes, cada 15 o 21 días) con aviso de choque",
+           "Confirmar las citas de mañana en fila, una por una",
+           "Hora de volver: la app aprende el ritmo de cada cliente",
+           "Lista de espera para llenar un hueco",
+           "Ganancia de los productos, productos parados y lista de compras",
+           "Comisión del datáfono/terminal y ganancia neta por forma de pago",
+           "Alquiler de silla con vencimiento y recibo",
+           "Pantalla de TV con la fila a pantalla completa",
+           "Paso a paso del corte en la ficha (máquina, peine, degradado, producto)",
+           "Avisar al cliente con mensaje listo y editable: WhatsApp, Telegram, SMS u otra app",
+           "Cuenta y nube (opcional): los mismos datos en más de un dispositivo",
+           "Programa para computadora (Windows) con los mismos datos del celular: entra con la cuenta o con la copia de seguridad",
+           "Sin anuncios"
+          ]
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "Hecha para barberos, peluqueros y salones de 1 a 4 profesionales: agenda de barbería, control de caja, comisión del barbero, cuentas pendientes, fidelidad y clientes perdidos. Precios en la moneda de tu país.",
+       "Suscripción mensual o anual por Google Play, con renovación automática hasta que canceles. Sin prueba gratis. Si Premium termina, no se borra nada."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/capello-cel-es-1.webp",
+       "arq": "1-home.png",
+       "alt": "Mi Barbería: inicio con la silla, la fila y la meta del mes",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/capello-cel-es-2.webp",
+       "arq": "2-schedule.png",
+       "alt": "Mi Barbería: agenda del día por profesional",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/capello-cel-es-3.webp",
+       "arq": "3-cash.png",
+       "alt": "Mi Barbería: caja del día",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/capello-cel-es-4.webp",
+       "arq": "4-clients.png",
+       "alt": "Mi Barbería: clientes con el corte de cada uno",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/capello-cel-es-5.webp",
+       "arq": "5-commissions.png",
+       "alt": "Mi Barbería: comisiones por profesional",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/capello-cel-es-6.webp",
+       "arq": "6-reports.png",
+       "alt": "Mi Barbería: informe del mes con la ganancia",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/capello-cel-es-7.webp",
+       "arq": "7-monthly-plans.png",
+       "alt": "Mi Barbería: planes mensuales de los clientes",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/capello-cel-es-8.webp",
+       "arq": "8-confirm-tomorrow.png",
+       "alt": "Mi Barbería: confirmar las citas de mañana",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    }
+   },
+   "completa": {
+    "intro": [
+     "O Minha Barbearia organiza a barbearia ou o salão pequeno num lugar só: agenda por profissional, fila de quem chegou, caixa do dia, fiado, fidelidade e comissões. Funciona sem internet e sem cadastro: seus dados ficam no celular, com backup em arquivo."
+    ],
+    "blocos": [
+     {
+      "t": "Grátis, para sempre",
+      "c": [
+       {
+        "li": [
+         "Agenda com aviso de conflito de horário, bloqueios e horários livres prontos para divulgar",
+         "Fila do dia (quem chegou sem marcar) e início do atendimento com um toque",
+         "Caixa do dia: abertura, sangria, reforço e fechamento com conferência",
+         "Atendimentos com serviços e produtos, gorjeta, formas de pagamento e fiado",
+         "Recibo em PDF para compartilhar",
+         "Fidelidade por carimbos, pacotes de cortes e sinal para quem falta",
+         "Clientes para chamar de volta e aniversariantes do dia",
+         "Ficha do cliente com observações do corte e fotos",
+         "Despesas e resumo do mês",
+         "Lembretes da agenda no celular",
+         "Backup em arquivo com senha e restauração",
+         "Tema claro ou escuro"
+        ]
+       },
+       {
+        "p": "Limites do grátis: 1 profissional, até 5 clientes ativos, 1 modelo de pacote e 2 fotos por cliente. O que você já cadastrou continua abrindo."
+       }
+      ]
+     },
+     {
+      "t": "Premium",
+      "premium": true,
+      "c": [
+       {
+        "li": [
+         "Vários profissionais na agenda e no caixa",
+         "Clientes, modelos de pacote e fotos sem limite",
+         "Comissões por profissional (sobre o bruto ou o líquido), vales e fechamento",
+         "Acerto do profissional em PDF com assinatura",
+         "Relatórios de qualquer período, por profissional e serviço, em planilha (CSV) e PDF com o seu logotipo",
+         "Metas do mês",
+         "Plano mensal do cliente: cortes usados, vencimento e renda fixa do mês",
+         "Cliente fixo (toda sexta, a cada 15 ou 21 dias) com aviso de conflito",
+         "Confirmar os horários de amanhã em fila, um por um",
+         "Hora de voltar: o app aprende o ritmo de cada cliente",
+         "Lista de espera para encaixe quando vaga um horário",
+         "Lucro dos produtos, parados na prateleira e lista de compras",
+         "Taxa da maquininha e lucro líquido por forma de pagamento",
+         "Aluguel de cadeira com vencimento e recibo",
+         "Painel da TV com a fila em tela cheia",
+         "Passo a passo do corte na ficha (máquina, pente, degradê, produto)",
+         "Avisar o cliente com mensagem pronta e editável: WhatsApp, Telegram, SMS ou outro app",
+         "Conta e nuvem (opcional): os mesmos dados em mais de um aparelho",
+         "Programa para computador (Windows), com os mesmos dados do celular: entre com a conta ou com o backup",
+         "Sem anúncios"
+        ]
+       }
+      ]
+     }
+    ],
+    "notas": [
+     "Feito para barbeiro, cabeleireiro e salão com 1 a 4 profissionais: agenda de barbearia, controle de caixa, comissão de barbeiro, fiado, fidelidade e clientes sumidos.",
+     "Assinatura mensal ou anual pela Google Play, com renovação automática até você cancelar. Sem teste grátis. Se o Premium acabar, nada é apagado."
+    ]
+   },
+   "printsCelular": [
+    {
+     "src": "prints/capello-cel-pt-1.webp",
+     "arq": "prints-pt/1-home.png",
+     "alt": "Início do Minha Barbearia com a cadeira, a fila e a meta do mês",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/capello-cel-pt-2.webp",
+     "arq": "prints-pt/2-schedule.png",
+     "alt": "Agenda do dia por profissional",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/capello-cel-pt-3.webp",
+     "arq": "prints-pt/3-cash.png",
+     "alt": "Caixa do dia por forma de pagamento",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/capello-cel-pt-4.webp",
+     "arq": "prints-pt/4-clients.png",
+     "alt": "Clientes com o corte de cada um",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/capello-cel-pt-5.webp",
+     "arq": "prints-pt/5-commissions.png",
+     "alt": "Comissões por profissional (Premium)",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/capello-cel-pt-6.webp",
+     "arq": "prints-pt/6-reports.png",
+     "alt": "Relatório do mês com o lucro (Premium)",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/capello-cel-pt-7.webp",
+     "arq": "prints-pt/7-monthly-plans.png",
+     "alt": "Planos mensais dos clientes (Premium)",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/capello-cel-pt-8.webp",
+     "arq": "prints-pt/8-confirm-tomorrow.png",
+     "alt": "Confirmar os horários de amanhã (Premium)",
+     "w": 540,
+     "h": 1170
+    }
+   ],
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/capello-v1.0.4/MinhaBarbearia-Computador-Portatil-1.0.4.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, e funciona sem internet.",
+    "avisoFigura": {
+     "src": "prints/vidracariafacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Sem conta, use o backup: 1) No celular, abra o Minha Barbearia e toque em <strong>Mais &gt; Backup &gt; Fazer backup</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Minha Barbearia no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "87 MB",
+    "prints": [
+     {
+      "src": "prints/capello-pc-1.webp",
+      "alt": "Minha Barbearia: Tela inicial: entre com a conta do celular ou com o backup",
+      "legenda": "Tela inicial: entre com a conta do celular ou com o backup"
+     },
+     {
+      "src": "prints/capello-pc-2.webp",
+      "alt": "Minha Barbearia: Início: quem está na cadeira, próximos horários e meta do mês",
+      "legenda": "Início: quem está na cadeira, próximos horários e meta do mês"
+     },
+     {
+      "src": "prints/capello-pc-3.webp",
+      "alt": "Minha Barbearia: Agenda do dia por profissional",
+      "legenda": "Agenda do dia por profissional"
+     },
+     {
+      "src": "prints/capello-pc-4.webp",
+      "alt": "Minha Barbearia: Caixa do dia por forma de pagamento",
+      "legenda": "Caixa do dia por forma de pagamento"
+     },
+     {
+      "src": "prints/capello-pc-5.webp",
+      "alt": "Minha Barbearia: Clientes com o corte de cada um",
+      "legenda": "Clientes com o corte de cada um"
+     },
+     {
+      "src": "prints/capello-pc-6.webp",
+      "alt": "Minha Barbearia: Comissões por profissional",
+      "legenda": "Comissões por profissional"
+     },
+     {
+      "src": "prints/capello-pc-7.webp",
+      "alt": "Minha Barbearia: Relatório do mês com o lucro",
+      "legenda": "Relatório do mês com o lucro"
+     },
+     {
+      "src": "prints/capello-pc-8.webp",
+      "alt": "Minha Barbearia: Planos mensais dos clientes",
+      "legenda": "Planos mensais dos clientes"
+     },
+     {
+      "src": "prints/capello-pc-9.webp",
+      "alt": "Minha Barbearia: Confirmar os horários de amanhã",
+      "legenda": "Confirmar os horários de amanhã"
+     },
+     {
+      "src": "prints/capello-pc-10.webp",
+      "alt": "Minha Barbearia: Painel da TV com a fila em tela cheia",
+      "legenda": "Painel da TV com a fila em tela cheia"
+     }
+    ]
+   }
   },
   {
    "slug": "minhacafeteria",
