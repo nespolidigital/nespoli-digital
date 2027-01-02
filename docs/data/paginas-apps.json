@@ -27762,87 +27762,135 @@
    "privacidade": "https://nespolidigital.github.io/privacy/pedreiropro.html",
    "noAppsJson": true,
    "titulo": "Pedreiro Pro | App Android grátis — Nespoli Digital",
-   "metaDescricao": "App de gestão para pedreiros e pequenas empreiteiras: organiza clientes e obras do orçamento ao recibo final, com serviços e medidas, orçamento em PDF…",
+   "metaDescricao": "App para pedreiro e empreiteira: orçamento em PDF, obras, diário, equipe, diárias e recebimentos, no celular e no computador. Grátis para baixar.",
    "intro": [
-    "App de gestão para pedreiros e pequenas empreiteiras: organiza clientes e obras do orçamento ao recibo final, com serviços e medidas, orçamento em PDF, medições por etapa, diário de obra com fotos, equipe e diárias, recebimentos, materiais e calculadoras."
+    "O Pedreiro Pro organiza o dia a dia de quem trabalha com obra: do orçamento à entrega, com o diário, a equipe e os recebimentos no celular. Funciona sem internet e sem login, e os dados ficam no seu aparelho."
    ],
-   "publico": null,
+   "publico": "pedreiros, mestres de obras e pequenas empreiteiras.",
    "recursos": [
     {
-     "t": null,
-     "d": "Obras com orçamento"
+     "t": "Obras",
+     "d": "serviços e medidas com desconto de vãos, fotos e situação de cada uma."
     },
     {
-     "t": null,
-     "d": "Medições"
+     "t": "Orçamento",
+     "d": "itens, BDI e desconto, em PDF ou pelo WhatsApp."
     },
     {
-     "t": null,
-     "d": "Diário de obra com fotos"
+     "t": "Documentos em PDF",
+     "d": "contrato, recibo, medição por etapa, aditivo, diário e termo de entrega."
     },
     {
-     "t": null,
-     "d": "Recebimentos"
+     "t": "Calculadoras de material",
+     "d": "concreto, argamassa, alvenaria, piso e mais."
     },
     {
-     "t": null,
-     "d": "Aditivos e custos"
+     "t": "Equipe e diárias",
+     "d": "presença com diária e meia diária, vales e fechamento do período."
     },
     {
-     "t": null,
-     "d": "Clientes"
+     "t": "Recebimentos",
+     "d": "parcelas, atrasos e saldo a receber."
     },
     {
-     "t": null,
-     "d": "Equipe"
+     "t": "Materiais e compras",
+     "d": "fornecedores e equipamentos por obra."
     },
     {
-     "t": null,
-     "d": "Catálogo de serviços"
+     "t": "Agenda",
+     "d": "lembretes de visitas, cura e desforma."
+    },
+    {
+     "t": "Clientes",
+     "d": "histórico de obras e contato rápido."
+    },
+    {
+     "t": "Composição pronta",
+     "d": "a medida vira material, horas e preço."
+    },
+    {
+     "t": "Lucro por obra",
+     "d": "orçado × realizado, por etapa e por m² (Premium)."
+    },
+    {
+     "t": "Backup com senha",
+     "d": "arquivo com as fotos, para guardar e restaurar."
     }
    ],
    "dores": [
     {
-     "problema": "Pedreiros e pequenas empreiteiras ainda anotam orçamentos em papéis que ficam no canteiro, expostos a sujeira, umidade e extravio. Quando o papel some, vão junto os valores e o contato do cliente.",
-     "solucao": "No Pedreiro Pro, cada obra nasce com orçamento digital que pode ser gerado em PDF, guardado no celular e compartilhado com o cliente."
+     "problema": "O orçamento fica no papel, suja, molha e some no canteiro.",
+     "solucao": "No Pedreiro Pro o orçamento sai em PDF na hora e fica guardado na obra do cliente."
     },
     {
-     "problema": "Sem registro de recebimentos e medições, o acerto final da obra vira uma disputa de memórias entre pedreiro e cliente sobre quanto já foi pago.",
-     "solucao": "O Pedreiro Pro registra recebimentos, medições por etapa e aditivos em cada obra, documentando o que foi executado e o que já foi pago."
+     "problema": "No acerto, ninguém lembra quanto já foi feito e quanto já foi pago.",
+     "solucao": "Medição por etapa, recibos, parcelas e saldo a receber de cada obra."
     },
     {
-     "problema": "Comprar materiais por estimativa faz sobrar material parado na obra ou faltar no meio do serviço, obrigando a parar o trabalho para ir à loja.",
-     "solucao": "As calculadoras de materiais do Pedreiro Pro ajudam a dimensionar a compra a partir das medidas de cada serviço."
+     "problema": "Sobra material parado ou falta no meio do serviço.",
+     "solucao": "As calculadoras dão a quantidade a partir das medidas."
     },
     {
-     "problema": "As fotos de andamento tiradas pelo pedreiro se misturam às fotos pessoais na galeria do celular e não são encontradas quando o cliente pede uma prestação de contas visual da obra.",
-     "solucao": "O diário de obra do Pedreiro Pro guarda as fotos vinculadas a cada obra — 7 por obra no plano gratuito e até 60 no Premium — separadas da galeria pessoal."
+     "problema": "A obra termina e você não sabe se deu lucro.",
+     "solucao": "No Premium, o orçado × realizado mostra o desvio de cada etapa e o lucro final."
     }
    ],
    "doresFonte": "pesquisa",
    "gratis": [
     "5 clientes",
     "2 obras abertas ao mesmo tempo",
-    "7 fotos por obra",
+    "3 orçamentos novos por mês",
+    "2 fotos por obra",
     "2 pessoas na equipe",
-    "Quem já passou do limite não perde nada: o que já existe continua abrindo e sendo editado; só a criação de item novo acima do limite pede Premium. Backup e exclusão de dados são sempre grátis."
+    "3 composições prontas por mês",
+    "Calculadoras de material e documentos em PDF",
+    "Agenda, recebimentos, materiais, compras e equipamentos",
+    "Backup com senha"
    ],
    "premium": [
-    "Produto Google Play: pedreiropro_premium (base plans monthly e yearly; preços só da loja)",
-    "Inclui: clientes, obras e equipe sem limite; até 60 fotos por obra; sem anúncios"
+    "R$ 7,99/mês ou R$ 79,99/ano",
+    "Clientes, obras abertas, orçamentos e equipe sem limite",
+    "Até 60 fotos por obra",
+    "Composição pronta sem limite",
+    "Quanto cobrar: m², diária ou empreitada",
+    "Três opções no orçamento e pagamento por etapa",
+    "Orçado × realizado, com desvio por etapa e lucro final",
+    "Custo e lucro por obra e por m², relatório do mês em PDF e planilha CSV",
+    "Recibo de medição e de recebimento com a sua marca e o saldo",
+    "Fechamento de pagamento da equipe com recibo",
+    "Lista única da obra, por fornecedor e por quem paga",
+    "Relatório da semana para o cliente",
+    "Avisos prontos por WhatsApp, Telegram ou SMS",
+    "Traço em latas e carrinhos",
+    "PDFs sem a linha do app",
+    "Conta e nuvem opcional",
+    "Versão para computador (Windows)",
+    "Telas sem o banner do Premium"
    ],
    "faq": [
     {
      "q": "O Pedreiro Pro é grátis?",
-     "a": "Sim. O Pedreiro Pro é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: 5 clientes; 2 obras abertas ao mesmo tempo; 7 fotos por obra. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. É grátis para baixar e usar no Android. No plano grátis você tem 5 clientes, 2 obras abertas ao mesmo tempo, 3 orçamentos novos por mês, 2 fotos por obra, 2 pessoas na equipe e 3 composições prontas por mês. O limite só vale para criar coisas novas: nada do que você já cadastrou some ou trava."
     },
     {
      "q": "O que o Premium do Pedreiro Pro libera?",
-     "a": "Produto Google Play: pedreiropro_premium (base plans monthly e yearly; preços só da loja); Inclui: clientes, obras e equipe sem limite; até 60 fotos por obra; sem anúncios."
+     "a": "Tudo sem limite, até 60 fotos por obra, três opções no orçamento, quanto cobrar, orçado × realizado, lucro por obra, relatórios, recibos com a sua marca, lista única da obra, avisos ao cliente, conta e nuvem e a versão para computador. Custa R$ 7,99/mês ou R$ 79,99/ano, e você cancela quando quiser."
+    },
+    {
+     "q": "O Pedreiro Pro funciona no computador?",
+     "a": "Sim. Assinantes Premium baixam o programa para Windows nesta página e entram com a mesma conta do celular ou com um backup feito no app."
+    },
+    {
+     "q": "Onde ficam os meus dados?",
+     "a": "No seu aparelho, sem login. A conta e a nuvem são opcionais, para assinantes."
+    },
+    {
+     "q": "O app substitui o projeto ou o responsável técnico?",
+     "a": "Não. Consumos, traços e prazos são referências editáveis: confira com o projeto e o fabricante. O app também não emite nota fiscal."
     },
     {
      "q": "Onde baixo o Pedreiro Pro?",
-     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar. O app é da Nespoli Digital."
     }
    ],
    "print": {
@@ -27862,50 +27910,651 @@
     "checkout": "https://pay.hotmart.com/O109079553B"
    },
    "desktop": {
-    "url": "https://github.com/nespolidigital/downloads/releases/download/pedreiropro-v1.0.10/PedreiroPro-Computador-Portatil-1.0.10.exe",
-    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "url": "https://github.com/nespolidigital/downloads/releases/download/pedreiropro-v1.0.11/PedreiroPro-Computador-Portatil-1.0.11.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, e funciona sem internet.",
     "avisoFigura": {
-     "src": "prints/pedreiropro-pc-aviso-download.webp",
+     "src": "prints/vidracariafacil-pc-aviso-download.webp",
      "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
      "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
      "w": 376,
      "h": 546
     },
-    "notaHtml": "Como usar: no celular, abra <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
-    "tamanho": "82 MB",
+    "notaHtml": "Sem conta, use o backup: 1) No celular, abra o Pedreiro Pro e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Pedreiro Pro no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "86 MB",
     "prints": [
      {
       "src": "prints/pedreiropro-pc-1.webp",
-      "alt": "Tela inicial do Pedreiro Pro para computador, pedindo a importação do backup do assinante",
-      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+      "alt": "Pedreiro Pro: Tela inicial: entre com a conta do celular ou com o backup",
+      "legenda": "Tela inicial: entre com a conta do celular ou com o backup"
      },
      {
       "src": "prints/pedreiropro-pc-2.webp",
-      "alt": "Tela inicial do programa de computador, com as obras em andamento, os orçamentos em aberto, o valor a receber e a agenda dos próximos 7 dias",
-      "legenda": "Resumo: obras, orçamentos, a receber e agenda da semana"
+      "alt": "Pedreiro Pro: Início com obras, orçamentos sem resposta e valores a receber",
+      "legenda": "Início com obras, orçamentos sem resposta e valores a receber"
      },
      {
       "src": "prints/pedreiropro-pc-3.webp",
-      "alt": "Obras no programa de computador, com a situação, o tipo, o endereço e o valor de cada obra",
-      "legenda": "Obras: situação, endereço e valor de cada uma"
+      "alt": "Pedreiro Pro: Andamento da obra por etapa",
+      "legenda": "Andamento da obra por etapa"
      },
      {
       "src": "prints/pedreiropro-pc-4.webp",
-      "alt": "Clientes no programa de computador, com o tipo de cliente, as obras e o telefone de cada um",
-      "legenda": "Clientes por tipo, com obras e telefone"
+      "alt": "Pedreiro Pro: Três opções no orçamento",
+      "legenda": "Três opções no orçamento"
      },
      {
       "src": "prints/pedreiropro-pc-5.webp",
-      "alt": "Cálculos de material no programa de computador, com calculadoras de alvenaria, reboco, concreto, piso e mais, com traços editáveis",
-      "legenda": "Cálculos de material: alvenaria, concreto, piso e mais"
+      "alt": "Pedreiro Pro: Composição pronta: material, horas e preço",
+      "legenda": "Composição pronta: material, horas e preço"
      },
      {
       "src": "prints/pedreiropro-pc-6.webp",
-      "alt": "Detalhe de uma obra no programa de computador, com situação, cliente, valor, prazos, documentos em PDF, diário, cronograma e medições",
-      "legenda": "A obra por dentro: documentos, diário e cronograma"
+      "alt": "Pedreiro Pro: Presença da equipe e diárias",
+      "legenda": "Presença da equipe e diárias"
+     },
+     {
+      "src": "prints/pedreiropro-pc-7.webp",
+      "alt": "Pedreiro Pro: Lucro final da obra e desvio por etapa",
+      "legenda": "Lucro final da obra e desvio por etapa"
+     },
+     {
+      "src": "prints/pedreiropro-pc-8.webp",
+      "alt": "Pedreiro Pro: Orçamento em PDF",
+      "legenda": "Orçamento em PDF"
+     },
+     {
+      "src": "prints/pedreiropro-pc-9.webp",
+      "alt": "Pedreiro Pro: Calculadora de alvenaria",
+      "legenda": "Calculadora de alvenaria"
      }
     ]
-   }
+   },
+   "intl": {
+    "en": {
+     "nome": "Mason Pro: Jobs & Estimates",
+     "nomeCurto": "Mason Pro",
+     "funcao": "Jobs and estimates for masons",
+     "titulo": "Mason Pro: Jobs & Estimates | Free Android app — Nespoli Digital",
+     "metaDescricao": "App for masons and small contractors: estimates in PDF, jobs, job log, crew days and payments, on phone and computer. Free to download.",
+     "privacidade": "https://nespolidigital.github.io/privacy/pedreiropro.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/pedreiropro-termos.html#en",
+     "icone": "icons-intl/pedreiropro-en.webp",
+     "intro": [
+      "Mason Pro runs the day-to-day of masonry and small construction work: from the estimate to the handover, with the job log, the crew and the payments on your phone.",
+      "It works offline and without login, and your data stays on your device. The cloud is optional, for subscribers."
+     ],
+     "publico": "Masons, bricklayers, concrete and tile crews and small contractors.",
+     "recursos": [
+      {
+       "t": "Jobs",
+       "d": "services and measurements with openings deducted, photos and status."
+      },
+      {
+       "t": "Estimates",
+       "d": "items, markup and discount, as a PDF to send to the customer."
+      },
+      {
+       "t": "PDF documents",
+       "d": "contract, receipt, progress billing, change order, job log and handover."
+      },
+      {
+       "t": "Material calculators",
+       "d": "concrete, mortar, block and brick, tile and more, in feet and inches or metric."
+      },
+      {
+       "t": "Crew and day rates",
+       "d": "full and half days, advances and pay period closing."
+      },
+      {
+       "t": "Payments",
+       "d": "installments, late payments and balance due."
+      },
+      {
+       "t": "Materials and purchases",
+       "d": "suppliers and equipment per job."
+      },
+      {
+       "t": "Schedule",
+       "d": "reminders for visits, curing and form stripping."
+      },
+      {
+       "t": "Customers",
+       "d": "job history and quick contact."
+      },
+      {
+       "t": "Ready-made assemblies",
+       "d": "measurements become materials, hours and price."
+      },
+      {
+       "t": "Profit per job",
+       "d": "estimated vs. actual, by stage and per square foot (Premium)."
+      },
+      {
+       "t": "Password-protected backup",
+       "d": "a file with your photos, to keep and restore."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "Mason Pro runs the day-to-day of masonry and small construction work: from the estimate to the handover, with the job log, the crew and the payments on your phone, even without internet.",
+       "For masons, bricklayers, concrete and tile crews and small contractors. No account needed: your data stays on your device."
+      ],
+      "blocos": [
+       {
+        "t": "Jobs and customers",
+        "c": [
+         {
+          "li": [
+           "Jobs with services and measurements (openings deducted), photos and status",
+           "Customers with job history and quick contact by text, WhatsApp or Telegram",
+           "Schedule with reminders for visits, curing and form stripping"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Estimates and documents",
+        "c": [
+         {
+          "li": [
+           "Estimate with items, markup and discount, as a PDF to send to the customer",
+           "Contract, receipt, progress billing, change order, job log and handover in PDF",
+           "Material calculators: concrete, mortar, block and brick, tile and more, in feet and inches or metric"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Crew and money",
+        "c": [
+         {
+          "li": [
+           "Crew attendance with full and half days, advances and pay period closing",
+           "Payments with installments, late payments and balance due",
+           "Materials, purchases, suppliers and equipment per job"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Your data on your phone",
+        "c": [
+         {
+          "li": [
+           "Works offline and without login",
+           "Password-protected backup file (photos included), with a reminder when it is out of date",
+           "Delete all data in Settings"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Free plan",
+        "c": [
+         {
+          "p": "Up to 5 customers, 2 open jobs at a time, 3 new estimates a month, 2 photos per job, 2 crew members and 3 uses of the assemblies a month. The limit only applies to creating new things: nothing you already saved disappears or gets locked."
+         }
+        ]
+       },
+       {
+        "t": "Premium",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Unlimited customers, open jobs, estimates and crew, up to 60 photos per job",
+           "PDFs without the \"Made with\" line",
+           "Assemblies: measurements become materials, hours and price",
+           "How to charge: per area, day rate or fixed price",
+           "Three options in the estimate and payment by stage",
+           "Estimated vs. actual per job, with variance by stage and final profit",
+           "Cost and profit per job and per square foot, monthly PDF report and spreadsheet (CSV)",
+           "Progress and payment receipts with your brand and the remaining balance",
+           "Crew pay closing with receipt",
+           "One shopping list per job, by supplier and by who pays",
+           "Weekly report for the customer and ready-made notices by text, WhatsApp or Telegram",
+           "Account and cloud (optional): the same data on phone and computer",
+           "Computer program",
+           "Screens without the Premium banner"
+          ]
+         },
+         {
+          "p": "Monthly or yearly subscription through Google Play. Cancel anytime."
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "Quantities, mixes and times are editable references: check them against the plans, local code and the manufacturer. The app does not replace an engineer or permit and does not issue tax invoices."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/pedreiropro-cel-en-1.webp",
+       "arq": "1-home.png",
+       "alt": "Mason Pro: home with jobs, estimates with no reply and money to collect",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/pedreiropro-cel-en-2.webp",
+       "arq": "2-progress.png",
+       "alt": "Mason Pro: job progress by stage",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/pedreiropro-cel-en-3.webp",
+       "arq": "3-three-options.png",
+       "alt": "Mason Pro: three options in the estimate (Premium)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/pedreiropro-cel-en-4.webp",
+       "arq": "4-assembly.png",
+       "alt": "Mason Pro: ready-made assemblies with materials, hours and price",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/pedreiropro-cel-en-5.webp",
+       "arq": "5-crew.png",
+       "alt": "Mason Pro: crew attendance and day rates",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/pedreiropro-cel-en-6.webp",
+       "arq": "6-result.png",
+       "alt": "Mason Pro: job final profit and variance by stage (Premium)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/pedreiropro-cel-en-7.webp",
+       "arq": "7-pdf.png",
+       "alt": "Mason Pro: job estimate in PDF",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/pedreiropro-cel-en-8.webp",
+       "arq": "8-calculator.png",
+       "alt": "Mason Pro: masonry calculator",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    },
+    "es": {
+     "nome": "Albañil Pro: Presupuestos",
+     "nomeCurto": "Albañil Pro",
+     "funcao": "Presupuestos y obras",
+     "titulo": "Albañil Pro: Presupuestos | App Android gratis — Nespoli Digital",
+     "metaDescricao": "App para albañiles y contratistas: cotización en PDF, obras, bitácora, cuadrilla y cobros, en el celular y en la computadora. Descarga gratis.",
+     "privacidade": "https://nespolidigital.github.io/privacy/pedreiropro.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/pedreiropro-termos.html#es",
+     "icone": "icons-intl/pedreiropro-es.webp",
+     "intro": [
+      "Albañil Pro organiza el día a día de la obra: de la cotización a la entrega, con la bitácora, la cuadrilla y los cobros en el celular.",
+      "Funciona sin internet y sin iniciar sesión, y tus datos quedan en tu dispositivo. La nube es opcional, para suscriptores."
+     ],
+     "publico": "Albañiles, maestros de obra y pequeños contratistas.",
+     "recursos": [
+      {
+       "t": "Obras",
+       "d": "servicios y medidas descontando vanos, fotos y estado de cada una."
+      },
+      {
+       "t": "Cotizaciones",
+       "d": "partidas, indirectos y descuento, en PDF para el cliente."
+      },
+      {
+       "t": "Documentos en PDF",
+       "d": "contrato, recibo, estimación por etapa, adicional, bitácora y acta de entrega."
+      },
+      {
+       "t": "Calculadoras de material",
+       "d": "concreto, mortero, muros de block y ladrillo, piso y más."
+      },
+      {
+       "t": "Cuadrilla y jornales",
+       "d": "día completo y medio día, adelantos y cierre del periodo."
+      },
+      {
+       "t": "Cobros",
+       "d": "pagos parciales, atrasos y saldo por cobrar."
+      },
+      {
+       "t": "Materiales y compras",
+       "d": "proveedores y equipo por obra."
+      },
+      {
+       "t": "Agenda",
+       "d": "recordatorios de visitas, curado y descimbrado."
+      },
+      {
+       "t": "Clientes",
+       "d": "historial de obras y contacto rápido."
+      },
+      {
+       "t": "Análisis listos",
+       "d": "la medida se convierte en material, horas y precio."
+      },
+      {
+       "t": "Utilidad por obra",
+       "d": "presupuestado contra real, por etapa y por m² (Premium)."
+      },
+      {
+       "t": "Copia con contraseña",
+       "d": "un archivo con las fotos, para guardar y restaurar."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "Albañil Pro organiza el día a día de la obra: de la cotización a la entrega, con la bitácora, la cuadrilla y los cobros en el celular, incluso sin internet.",
+       "Para albañiles, maestros de obra y pequeños contratistas. No necesitas cuenta: los datos se guardan en tu dispositivo."
+      ],
+      "blocos": [
+       {
+        "t": "Obras y clientes",
+        "c": [
+         {
+          "li": [
+           "Obras con servicios y medidas (descontando vanos), fotos y estado de cada una",
+           "Clientes con historial de obras y contacto por WhatsApp o Telegram",
+           "Agenda con recordatorios de visitas, curado y descimbrado"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Cotizaciones y documentos",
+        "c": [
+         {
+          "li": [
+           "Cotización con partidas, indirectos y descuento, en PDF para el cliente",
+           "Contrato, recibo, estimación por etapa, adicional, bitácora y acta de entrega en PDF",
+           "Calculadoras de material: concreto, mortero, muros de block y ladrillo, piso y más"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Cuadrilla y dinero",
+        "c": [
+         {
+          "li": [
+           "Asistencia con día completo y medio día, adelantos y cierre del periodo",
+           "Cobros con pagos parciales, atrasos y saldo por cobrar",
+           "Materiales, compras, proveedores y equipo por obra"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Tus datos en tu celular",
+        "c": [
+         {
+          "li": [
+           "Funciona sin internet y sin iniciar sesión",
+           "Copia de seguridad en archivo con contraseña (con las fotos) y aviso cuando está vieja",
+           "Borra todos los datos en Ajustes"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Plan gratis",
+        "c": [
+         {
+          "p": "Hasta 5 clientes, 2 obras abiertas a la vez, 3 cotizaciones nuevas al mes, 2 fotos por obra, 2 personas en la cuadrilla y 3 usos de los análisis listos al mes. El límite solo vale para crear cosas nuevas: nada de lo que ya registraste desaparece ni se bloquea."
+         }
+        ]
+       },
+       {
+        "t": "Premium",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Clientes, obras abiertas, cotizaciones y cuadrilla sin límite, hasta 60 fotos por obra",
+           "PDF sin la línea \"Hecho con\"",
+           "Análisis listos: la medida se convierte en material, horas y precio",
+           "Cuánto cobrar: por m², por día o precio cerrado",
+           "Tres opciones en la cotización y pago por etapa",
+           "Presupuestado contra real por obra, con desvío por etapa y utilidad final",
+           "Costo y utilidad por obra y por m², informe del mes en PDF y hoja de cálculo (CSV)",
+           "Recibo de estimación y de pago con tu marca y el saldo pendiente",
+           "Cierre de pago de la cuadrilla con recibo",
+           "Lista única de la obra, por proveedor y por quién paga",
+           "Informe semanal para el cliente y avisos listos por WhatsApp, Telegram o SMS",
+           "Cuenta y nube (opcionales): los mismos datos en el celular y la computadora",
+           "Programa para computadora",
+           "Pantallas sin el banner del Premium"
+          ]
+         },
+         {
+          "p": "Suscripción mensual o anual por Google Play. Cancela cuando quieras."
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "Consumos, dosificaciones y tiempos son referencias editables: confírmalos con el proyecto, el reglamento local y el fabricante. La app no sustituye al proyecto ni al responsable técnico y no emite facturas fiscales."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/pedreiropro-cel-es-1.webp",
+       "arq": "1-home.png",
+       "alt": "Albañil Pro: inicio con obras, cotizaciones sin respuesta y saldo por cobrar",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/pedreiropro-cel-es-2.webp",
+       "arq": "2-progress.png",
+       "alt": "Albañil Pro: avance de la obra por etapa",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/pedreiropro-cel-es-3.webp",
+       "arq": "3-three-options.png",
+       "alt": "Albañil Pro: tres opciones en la cotización (Premium)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/pedreiropro-cel-es-4.webp",
+       "arq": "4-assembly.png",
+       "alt": "Albañil Pro: análisis listos con material, horas y precio",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/pedreiropro-cel-es-5.webp",
+       "arq": "5-crew.png",
+       "alt": "Albañil Pro: asistencia del equipo y jornales",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/pedreiropro-cel-es-6.webp",
+       "arq": "6-result.png",
+       "alt": "Albañil Pro: ganancia final de la obra y desvío por etapa (Premium)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/pedreiropro-cel-es-7.webp",
+       "arq": "7-pdf.png",
+       "alt": "Albañil Pro: cotización de obra en PDF",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/pedreiropro-cel-es-8.webp",
+       "arq": "8-calculator.png",
+       "alt": "Albañil Pro: calculadora de mampostería",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    }
+   },
+   "completa": {
+    "intro": [],
+    "blocos": [
+     {
+      "t": "Obras e clientes",
+      "c": [
+       {
+        "li": [
+         "Obras com serviços e medidas (com desconto de vãos), fotos e situação de cada uma",
+         "Clientes com histórico de obras e contato pelo WhatsApp",
+         "Agenda com lembretes de visitas, cura e desforma"
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Orçamento e documentos",
+      "c": [
+       {
+        "li": [
+         "Orçamento com itens, BDI e desconto, em PDF ou pelo WhatsApp",
+         "Contrato, recibo, medição por etapa, aditivo, diário e termo de entrega em PDF",
+         "Calculadoras de material (concreto, argamassa, alvenaria, piso e mais)"
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Equipe e dinheiro",
+      "c": [
+       {
+        "li": [
+         "Presença da equipe com diária e meia diária, vales e fechamento do período",
+         "Recebimentos com parcelas, atrasos e saldo a receber",
+         "Materiais, compras, fornecedores e equipamentos por obra"
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Seus dados no seu celular",
+      "c": [
+       {
+        "li": [
+         "Funciona sem internet e sem login; sem a nuvem ligada, os dados ficam só no aparelho",
+         "Backup em arquivo com senha (com as fotos), com aviso quando estiver desatualizado",
+         "Exclusão de todos os dados em Ajustes"
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Plano grátis",
+      "c": [
+       {
+        "p": "Grátis: até 5 clientes, 2 obras abertas ao mesmo tempo, 3 orçamentos novos por mês, 2 fotos por obra, 2 pessoas na equipe e 3 usos da composição pronta por mês. O limite só vale para criar coisas novas: nada do que você já cadastrou some ou trava."
+       }
+      ]
+     },
+     {
+      "t": "Premium",
+      "premium": true,
+      "c": [
+       {
+        "li": [
+         "Clientes, obras abertas, orçamentos e equipe sem limite, até 60 fotos por obra",
+         "PDFs sem a linha \"Feito com Pedreiro Pro\"",
+         "Composição pronta: a medida vira material, horas e preço",
+         "Quanto cobrar: m², diária ou empreitada",
+         "Três opções no orçamento e pagamento por etapa",
+         "Orçado × realizado por obra, com desvio por etapa e lucro final",
+         "Custo e lucro por obra e por m², relatório do mês em PDF e planilha (CSV)",
+         "Recibo de medição e de recebimento com a sua marca e o saldo restante",
+         "Fechamento de pagamento da equipe com recibo",
+         "Lista única da obra, por fornecedor e por quem paga",
+         "Relatório da semana para o cliente e avisos prontos por WhatsApp, Telegram ou SMS",
+         "Traço em latas e carrinhos",
+         "Conta e nuvem (opcionais): os mesmos dados no celular e no computador",
+         "Programa para computador",
+         "Telas sem o banner do Premium"
+        ]
+       },
+       {
+        "p": "Assinatura mensal ou anual pela Google Play, que você cancela quando quiser."
+       }
+      ]
+     }
+    ],
+    "notas": [
+     "Consumos, traços e prazos são referências editáveis: confira com o projeto e o fabricante. O app não substitui projeto nem responsável técnico e não emite nota fiscal."
+    ]
+   },
+   "printsCelular": [
+    {
+     "src": "prints/pedreiropro-cel-pt-1.webp",
+     "arq": "prints-pt/1-home.png",
+     "alt": "Início do Pedreiro Pro com obras, orçamentos sem resposta e valores a receber",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/pedreiropro-cel-pt-2.webp",
+     "arq": "prints-pt/2-progress.png",
+     "alt": "Andamento da obra por etapa",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/pedreiropro-cel-pt-3.webp",
+     "arq": "prints-pt/3-three-options.png",
+     "alt": "Três opções no orçamento (Premium)",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/pedreiropro-cel-pt-4.webp",
+     "arq": "prints-pt/4-assembly.png",
+     "alt": "Composição pronta com material, horas e preço",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/pedreiropro-cel-pt-5.webp",
+     "arq": "prints-pt/5-crew.png",
+     "alt": "Presença da equipe e diárias",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/pedreiropro-cel-pt-6.webp",
+     "arq": "prints-pt/6-result.png",
+     "alt": "Lucro final da obra e desvio por etapa (Premium)",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/pedreiropro-cel-pt-7.webp",
+     "arq": "prints-pt/7-pdf.png",
+     "alt": "Orçamento de obra em PDF",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/pedreiropro-cel-pt-8.webp",
+     "arq": "prints-pt/8-calculator.png",
+     "alt": "Calculadora de alvenaria",
+     "w": 540,
+     "h": 1170
+    }
+   ]
   },
   {
    "slug": "penaltyroulette",
