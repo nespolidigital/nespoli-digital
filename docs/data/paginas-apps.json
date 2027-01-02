@@ -23017,7 +23017,336 @@
      "w": 540,
      "h": 1079
     }
-   ]
+   ],
+   "intl": {
+    "en": {
+     "nome": "JobEasy: Contractor Estimates",
+     "nomeCurto": "JobEasy",
+     "funcao": "Contractor Estimates",
+     "titulo": "JobEasy: Contractor Estimates | Free Android app — Nespoli Digital",
+     "metaDescricao": "PDF estimates, contracts, daily logs, permits, retainage and job finances for contractors, on your phone and on your Windows computer with the same account.",
+     "privacidade": "https://nespolidigital.github.io/privacy-policies/obra-facil.html",
+     "icone": "icons-intl/obrafacil-en.webp",
+     "intro": [
+      "Run every job from the first estimate to the final walkthrough, without spreadsheets or lost paperwork.",
+      "JobEasy brings estimates, contracts, schedule, daily logs and money together for each job. You sign in with your account, and your data is saved in the cloud."
+     ],
+     "publico": "General contractors, remodelers, handymen, electricians, plumbers, painters and small construction companies.",
+     "recursos": [
+      {
+       "t": "Estimates in PDF",
+       "d": "professional estimates with items, quantities and prices, ready to send."
+      },
+      {
+       "t": "Contracts and change orders",
+       "d": "every agreement and every extra in writing."
+      },
+      {
+       "t": "Daily logs and schedule",
+       "d": "what happened on site and what comes next, job by job."
+      },
+      {
+       "t": "Job financials",
+       "d": "received, to receive and to pay for each job."
+      },
+      {
+       "t": "Permits and inspections",
+       "d": "number, dates and status of each permit (Pro)."
+      },
+      {
+       "t": "Retainage",
+       "d": "how much is held and released on progress billings (Pro)."
+      },
+      {
+       "t": "License and insurance alerts",
+       "d": "a warning before each one expires (Pro)."
+      },
+      {
+       "t": "Your region, your rules",
+       "d": "choose region, language, currency, units and date format in Settings."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "JobEasy helps contractors and remodelers create professional PDF estimates, write contracts and change orders, keep daily logs, and track the money on each job. Your data is saved in the cloud and stays with your account."
+      ],
+      "blocos": [
+       {
+        "t": "On the free plan",
+        "c": [
+         {
+          "li": [
+           "1 new item per month in each module: estimates, clients, calendar, contracts, financials, daily logs, schedule and more",
+           "View and edit what you already created at any time",
+           "Material calculator in feet and inches, with no monthly limit"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "On the Pro plan",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Unlimited use of every module",
+           "Permits and inspections by job",
+           "Retainage tracking for progress billings",
+           "License and insurance expiration alerts",
+           "W-9 and 1099 totals by subcontractor",
+           "Change orders, punch lists and warranty certificates in PDF"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Also on your computer",
+        "c": [
+         {
+          "p": "Download the Windows program on this page and sign in with the same account."
+         }
+        ]
+       },
+       {
+        "t": "Made for",
+        "c": [
+         {
+          "p": "General contractors, remodelers, handymen, electricians, plumbers, painters and small construction companies."
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "Contract templates are general starting points. Have a local attorney review them before use. W-9 and 1099 totals are informational and are not tax advice."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/obrafacil-cel-en-1.webp",
+       "arq": "1-home.png",
+       "alt": "JobEasy home with the company summary and the main modules",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/obrafacil-cel-en-2.webp",
+       "arq": "2-jobs.png",
+       "alt": "List of jobs in JobEasy with address and client",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/obrafacil-cel-en-3.webp",
+       "arq": "3-financials.png",
+       "alt": "Job financials in JobEasy with total, receivables and payables",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/obrafacil-cel-en-4.webp",
+       "arq": "4-permits.png",
+       "alt": "Permits and inspections of a job in JobEasy (Pro)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/obrafacil-cel-en-5.webp",
+       "arq": "5-retainage.png",
+       "alt": "Retainage held on progress billings in JobEasy (Pro)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/obrafacil-cel-en-6.webp",
+       "arq": "6-license-insurance.png",
+       "alt": "License and insurance expiration dates in JobEasy (Pro)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/obrafacil-cel-en-7.webp",
+       "arq": "7-schedule.png",
+       "alt": "Monthly calendar in JobEasy",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/obrafacil-cel-en-8.webp",
+       "arq": "8-estimate-pdf.png",
+       "alt": "Estimate in PDF made with JobEasy",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    },
+    "es": {
+     "nome": "Obra Fácil: Gestión de Obras",
+     "nomeCurto": "Obra Fácil",
+     "funcao": "Gestión de Obras",
+     "titulo": "Obra Fácil: Gestión de Obras | App Android gratis — Nespoli Digital",
+     "metaDescricao": "Presupuestos en PDF, contratos, diario de obra, licencias, retenciones y finanzas de cada obra, en el teléfono y en la computadora con la misma cuenta.",
+     "privacidade": "https://nespolidigital.github.io/privacy-policies/obra-facil.html",
+     "icone": "icons-intl/obrafacil-es.webp",
+     "intro": [
+      "Gestiona cada obra desde el presupuesto hasta la entrega, sin hojas de cálculo ni papeles perdidos.",
+      "Obra Fácil reúne presupuestos, contratos, cronograma, diario de obra y dinero de cada trabajo. Entras con tu cuenta y tus datos se guardan en la nube."
+     ],
+     "publico": "Constructores, contratistas, empresas de reformas, albañiles, electricistas, plomeros y pintores.",
+     "recursos": [
+      {
+       "t": "Presupuestos en PDF",
+       "d": "profesionales, con partidas, cantidades y precios, listos para enviar."
+      },
+      {
+       "t": "Contratos y adicionales",
+       "d": "cada acuerdo y cada extra por escrito."
+      },
+      {
+       "t": "Diario de obra y cronograma",
+       "d": "lo que pasó en la obra y lo que sigue, trabajo por trabajo."
+      },
+      {
+       "t": "Finanzas de la obra",
+       "d": "lo cobrado, lo que falta cobrar y lo que falta pagar."
+      },
+      {
+       "t": "Licencias e inspecciones",
+       "d": "número, fechas y estado de cada licencia de obra (Pro)."
+      },
+      {
+       "t": "Retenciones",
+       "d": "cuánto está retenido y liberado en las certificaciones (Pro)."
+      },
+      {
+       "t": "Avisos de vencimiento",
+       "d": "de licencias y seguros, antes de que venzan (Pro)."
+      },
+      {
+       "t": "Con la moneda de tu país",
+       "d": "elige región, idioma, moneda, medidas y formato de fecha en Configuración."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "Con Obra Fácil creas presupuestos profesionales en PDF, preparas contratos y adicionales, llevas el diario de obra y controlas el dinero de cada trabajo. Tus datos se guardan en la nube, en tu cuenta."
+      ],
+      "blocos": [
+       {
+        "t": "En el plan gratis",
+        "c": [
+         {
+          "li": [
+           "1 registro nuevo al mes en cada módulo: presupuestos, clientes, agenda, contratos, finanzas, diario de obra, cronograma y más",
+           "Consulta y edita cuando quieras lo que ya creaste",
+           "Calculadora de materiales sin límite mensual"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "En el plan Pro",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Uso ilimitado de todos los módulos",
+           "Licencias de obra e inspecciones por obra",
+           "Control de retenciones",
+           "Avisos de vencimiento de licencias y seguros",
+           "Adicionales, inspecciones y certificados de garantía en PDF"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Con la moneda de tu país",
+        "c": [
+         {
+          "p": "España, México, Colombia, Argentina, Chile, Perú y otros países de habla hispana. Cambia país, moneda, medidas y formato de fecha en Configuración."
+         }
+        ]
+       },
+       {
+        "t": "También en el ordenador o la computadora",
+        "c": [
+         {
+          "p": "Descarga el programa para Windows en esta página y entra con la misma cuenta."
+         }
+        ]
+       },
+       {
+        "t": "Para quién es",
+        "c": [
+         {
+          "p": "Constructores, contratistas, empresas de reformas, albañiles, electricistas, plomeros y pintores."
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "Los modelos de contrato son un punto de partida general. Pide a un abogado de tu país que los revise antes de usarlos."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/obrafacil-cel-es-1.webp",
+       "arq": "1-home.png",
+       "alt": "Inicio de Obra Fácil con el resumen de la empresa y los módulos",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/obrafacil-cel-es-2.webp",
+       "arq": "2-jobs.png",
+       "alt": "Lista de obras en Obra Fácil con dirección y cliente",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/obrafacil-cel-es-3.webp",
+       "arq": "3-financials.png",
+       "alt": "Finanzas de la obra en Obra Fácil, con total, por cobrar y por pagar",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/obrafacil-cel-es-4.webp",
+       "arq": "4-permits.png",
+       "alt": "Licencias de obra e inspecciones en Obra Fácil (Pro)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/obrafacil-cel-es-5.webp",
+       "arq": "5-retainage.png",
+       "alt": "Retención en las certificaciones en Obra Fácil (Pro)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/obrafacil-cel-es-6.webp",
+       "arq": "6-license-insurance.png",
+       "alt": "Vencimientos de licencias y seguros en Obra Fácil (Pro)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/obrafacil-cel-es-7.webp",
+       "arq": "7-schedule.png",
+       "alt": "Agenda del mes en Obra Fácil",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/obrafacil-cel-es-8.webp",
+       "arq": "8-estimate-pdf.png",
+       "alt": "Presupuesto en PDF hecho con Obra Fácil",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    }
+   }
   },
   {
    "slug": "mecanicar",
