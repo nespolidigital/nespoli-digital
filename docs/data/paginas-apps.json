@@ -28578,80 +28578,146 @@
    "privacidade": "https://nespolidigital.github.io/privacy/montadordemoveispro.html",
    "noAppsJson": true,
    "titulo": "Montador de Móveis Pro | App Android grátis — Nespoli Digital",
-   "metaDescricao": "App de gestão para montadores de móveis: orçamentos, ordens de serviço com vistoria, agenda com lembretes, lojas parceiras, equipe e financeiro no celular. Os…",
+   "metaDescricao": "App para montador de móveis: orçamento, OS com vistoria e fotos, peça faltante, agenda, lojas parceiras, recibo e lucro do mês. Grátis para baixar.",
    "intro": [
-    "App de gestão para montadores de móveis: orçamentos, ordens de serviço com vistoria, agenda com lembretes, lojas parceiras, equipe e financeiro no celular. Os dados ficam no aparelho (sem conta nem login); a internet só entra na assinatura Premium, no WhatsApp/mapas quando o usuário toca e no banner do plano grátis."
+    "O Montador de Móveis Pro organiza o dia de quem monta móveis: orçamento pela sua tabela, vistoria antes de abrir as caixas, peça que faltou, agenda, termo de entrega assinado e o que cada loja tem para pagar. Funciona sem internet e sem cadastro."
    ],
-   "publico": null,
+   "publico": "montadores de móveis autônomos ou que atendem lojas parceiras.",
    "recursos": [
     {
-     "t": "Orçamentos",
-     "d": "com PDF e envio por WhatsApp."
+     "t": "Orçamento",
+     "d": "por porta, módulo, metro, gaveta, peça ou hora, com taxas extras, deslocamento, desconto e tempo estimado."
     },
     {
-     "t": "Ordens de serviço",
-     "d": "com vistoria, fotos, avarias, assinaturas e termo de entrega."
+     "t": "Ordem de serviço",
+     "d": "botões grandes para avisar que está a caminho, vistoriar, montar e entregar."
+    },
+    {
+     "t": "Vistoria antes de abrir",
+     "d": "fotos das embalagens, avarias de fábrica e assinatura de ciência do cliente."
+    },
+    {
+     "t": "Peça faltante",
+     "d": "mensagem pronta para a loja com a lista e o retorno reagendado."
     },
     {
      "t": "Cronômetro",
-     "d": "de montagem, pagamento e recibo em PDF."
+     "d": "tempo de montagem com pausas."
+    },
+    {
+     "t": "Entrega e recibo",
+     "d": "fotos do móvel pronto, termo assinado, pagamento parcial e recibo em PDF."
     },
     {
      "t": "Agenda",
-     "d": "com lembretes (véspera às 18h ou 1 hora antes)."
+     "d": "semana e dia com soma de horas, alerta de conflito e lembretes."
     },
     {
-     "t": "Clientes",
-     "d": ", lojas parceiras com fechamento e financeiro do mês."
+     "t": "Lojas e ajudantes",
+     "d": "repasse por valor ou percentual, diárias e o que falta pagar."
     },
     {
-     "t": "Backup",
-     "d": "em arquivo, restauração e exclusão de dados pelo próprio app."
+     "t": "Financeiro",
+     "d": "recebimentos, despesas e lucro do mês."
+    },
+    {
+     "t": "Rota do dia",
+     "d": "montagens em ordem, com mapa (Premium)."
+    },
+    {
+     "t": "Ficha do modelo",
+     "d": "manual, ferramentas, tempo real e preço sugerido para a próxima montagem (Premium)."
+    },
+    {
+     "t": "Avisar o cliente",
+     "d": "WhatsApp, Telegram ou outro app, com a mensagem pronta (Premium)."
     }
    ],
    "dores": [
     {
-     "problema": "Avarias de fábrica ou de transporte em móveis novos são frequentemente atribuídas ao montador, que não tem como provar o estado original das peças.",
-     "solucao": "As ordens de serviço do Montador de Móveis Pro têm vistoria com fotos e avarias registradas, assinaturas e termo de entrega."
+     "problema": "O móvel chega riscado de fábrica e o cliente diz que foi você.",
+     "solucao": "A vistoria guarda as fotos das caixas e das avarias, com a assinatura de ciência do cliente, antes de montar."
     },
     {
-     "problema": "Sem medir o tempo real de cada montagem, o montador precifica por estimativa e subestima sistematicamente os móveis mais complexos.",
-     "solucao": "O cronômetro de montagem do Montador de Móveis Pro registra o tempo de cada serviço."
+     "problema": "Falta uma peça e você perde a tarde explicando para a loja.",
+     "solucao": "O app monta a mensagem com a lista de peças e reagenda o retorno."
     },
     {
-     "problema": "Montadores que atendem várias lojas parceiras perdem o controle dos serviços executados e dos valores a receber de cada uma.",
-     "solucao": "O Montador de Móveis Pro organiza lojas parceiras com fechamento por loja."
+     "problema": "No fim do mês, a conta da loja não bate com a sua.",
+     "solucao": "Cada OS guarda o repasse, e o fechamento mostra o que já foi pago e o que falta receber."
     },
     {
-     "problema": "Agendas cheias de montadores autônomos geram esquecimentos que custam o cliente e a reputação.",
-     "solucao": "A agenda do Montador de Móveis Pro envia lembretes na véspera às 18h ou uma hora antes de cada serviço."
+     "problema": "O guarda-roupa era para levar duas horas e levou quatro.",
+     "solucao": "O cronômetro marca o tempo real. No Premium, a ficha do modelo sugere o preço da próxima montagem."
     }
    ],
    "doresFonte": "pesquisa",
    "gratis": [
-    "Até 4 OS em aberto ao mesmo tempo",
-    "Até 8 orçamentos por mês",
-    "Até 1 loja parceira",
-    "Até 1 ajudante na equipe",
-    "Sempre grátis: o uso principal (orçamento com PDF e WhatsApp, OS completa, agenda com lembretes, clientes, fechamento da loja e financeiro); os PDFs grátis levam só a linha \"Feito com Montador de Móveis Pro\" no rodapé.",
-    "Anúncio discreto (banner) só nas listas de Orçamentos, Serviços, Agenda e Clientes — nunca na tela inicial, detalhes, formulários ou caixa."
+    "3 OS abertas",
+    "3 orçamentos por mês",
+    "5 clientes",
+    "2 fotos por OS",
+    "1 loja parceira",
+    "1 ajudante",
+    "Orçamento, termo de entrega e recibo em PDF",
+    "Cronômetro, agenda e lembretes",
+    "Financeiro do mês",
+    "Backup em arquivo com senha",
+    "Com anúncio nas listas"
    ],
    "premium": [
-    "OS, orçamentos, lojas e ajudantes sem limite",
-    "Logomarca: nos PDFs (sem a linha \"Feito com\")"
+    "R$ 7,99/mês ou R$ 79,99/ano (2 meses grátis no anual)",
+    "OS, orçamentos, clientes, fotos, lojas e ajudantes sem limite",
+    "Fechamento da loja por semana, quinzena ou mês, em PDF",
+    "Peça pendente com código, volume e volta agendada",
+    "Rota do dia com mapa",
+    "Volta cobrada ou em garantia, com o total perdido no mês",
+    "Estado do local e das caixas com fotos",
+    "Manual e ficha de cada modelo",
+    "Desmontar, mudar e montar, com sacos de ferragem numerados",
+    "Serviços vizinhos: TV na parede, prateleira, cortina e espelho",
+    "Bairros e lojas que mais pagam por hora",
+    "Orçamento parado: lembrete em 2, 5 e 10 dias",
+    "Avisar o cliente por WhatsApp, Telegram ou outro app",
+    "QR Code Pix no orçamento, no pagamento e no recibo",
+    "Sua logomarca nos PDFs, relatório em PDF e planilha",
+    "Esconder os valores da tela",
+    "Conta e nuvem opcionais",
+    "Programa para computador (Windows), pela conta ou pelo backup",
+    "Sem anúncios"
    ],
    "faq": [
     {
      "q": "O Montador de Móveis Pro é grátis?",
-     "a": "Sim. O Montador de Móveis Pro é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Até 4 OS em aberto ao mesmo tempo; Até 8 orçamentos por mês; Até 1 loja parceira. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. É grátis para baixar e usar no Android. O plano grátis traz 3 OS abertas, 3 orçamentos por mês, 5 clientes, 2 fotos por OS, 1 loja parceira e 1 ajudante. Nada some nem trava: o limite só vale para criar coisa nova."
     },
     {
      "q": "O que o Premium do Montador de Móveis Pro libera?",
-     "a": "OS, orçamentos, lojas e ajudantes sem limite; Logomarca: nos PDFs (sem a linha \"Feito com\")."
+     "a": "Tudo sem limite, fechamento da loja em PDF, rota do dia, ficha de cada modelo, controle de voltas e de peças pendentes, avisos ao cliente, QR Code Pix, logomarca nos PDFs, relatórios, conta e nuvem e o programa para computador. Custa R$ 7,99/mês ou R$ 79,99/ano (2 meses grátis no anual), e você cancela quando quiser."
+    },
+    {
+     "q": "Serve para quem monta para lojas?",
+     "a": "Sim. Você cadastra a loja, define o repasse por valor ou percentual e acompanha o fechamento do mês. O plano grátis traz 1 loja."
+    },
+    {
+     "q": "O cliente assina no celular?",
+     "a": "Sim. Ele assina a vistoria e o termo de entrega na tela."
+    },
+    {
+     "q": "O app emite nota fiscal?",
+     "a": "Não. Os valores são calculados com o que você lança, e a nota é emitida fora do app."
+    },
+    {
+     "q": "O Montador de Móveis Pro funciona no computador?",
+     "a": "Sim. Assinantes Premium baixam o programa para Windows nesta página e entram com a mesma conta do celular, com um código gerado no celular ou com um backup feito no app. Os lembretes ficam só no celular."
+    },
+    {
+     "q": "Onde ficam os meus dados?",
+     "a": "No seu celular, sem cadastro, com backup em arquivo protegido por senha. A conta e a nuvem são opcionais, para assinantes."
     },
     {
      "q": "Onde baixo o Montador de Móveis Pro?",
-     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar. O app é da Nespoli Digital."
     }
    ],
    "print": {
@@ -28660,7 +28726,533 @@
     "h": 910
    },
    "gancho": "Vistoria com foto e avaria registrada: o defeito de fábrica não é sua culpa.",
-   "palavras": 467
+   "palavras": 467,
+   "intl": {
+    "en": {
+     "nome": "Assembler Pro: Furniture Jobs",
+     "nomeCurto": "Assembler Pro",
+     "funcao": "Furniture assembly jobs, estimates and schedule",
+     "titulo": "Assembler Pro: Furniture Jobs | Free Android app — Nespoli Digital",
+     "metaDescricao": "App for furniture assemblers: estimates, jobs with photo inspection, missing parts, schedule, partner stores, receipts and monthly profit. Free to download.",
+     "privacidade": "https://nespolidigital.github.io/privacy/montadordemoveispro.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/montadordemoveispro-termos.html#en",
+     "icone": "icons-intl/montadordemoveispro-en.webp",
+     "intro": [
+      "Assembler Pro organizes your furniture assembly day: estimates from your price list, inspection before opening the boxes, missing parts, schedule, signed delivery statements and what each store still owes you.",
+      "It works offline with no sign-up, and your data stays on your phone. The cloud is optional, for subscribers."
+     ],
+     "publico": "Furniture assemblers working on their own or for partner stores, and handymen who assemble furniture.",
+     "recursos": [
+      {
+       "t": "Estimates",
+       "d": "per door, module, linear foot, drawer, piece or hour, with extra fees, trip charge, discount and estimated time."
+      },
+      {
+       "t": "Jobs",
+       "d": "big buttons to say you're on the way, inspect, assemble and deliver."
+      },
+      {
+       "t": "Inspection before opening",
+       "d": "photos of the packaging, factory damage and the client's signed acknowledgment."
+      },
+      {
+       "t": "Missing parts",
+       "d": "a ready message to the store with the list and a rescheduled return."
+      },
+      {
+       "t": "Timer",
+       "d": "assembly time with pauses."
+      },
+      {
+       "t": "Delivery and receipt",
+       "d": "photos of the finished furniture, signed statement, partial payments and PDF receipt."
+      },
+      {
+       "t": "Schedule",
+       "d": "week and day with total hours, conflict alerts and reminders."
+      },
+      {
+       "t": "Stores and helpers",
+       "d": "fixed or percentage payout, day rates and what is still owed."
+      },
+      {
+       "t": "Finances",
+       "d": "payments received, expenses and the month's profit."
+      },
+      {
+       "t": "Daily route",
+       "d": "jobs in order, with a map (Premium)."
+      },
+      {
+       "t": "Model notes",
+       "d": "manual, tools, actual time and a suggested price for next time (Premium)."
+      },
+      {
+       "t": "Notify the client",
+       "d": "text message, WhatsApp, Telegram or another app, with a ready message (Premium)."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "Assembler Pro organizes the day of a furniture assembler, whether you work on your own or for partner stores, right on your phone. It works offline and needs no sign-up."
+      ],
+      "blocos": [
+       {
+        "t": "Free",
+        "c": [
+         {
+          "li": [
+           "Estimates from your own price list: charge per door, module, linear foot, drawer, piece or hour, add extra fees (wall anchoring, cutouts, stairs), a trip charge with free miles, and a discount, with the estimated assembly time. Send it as a PDF or by message. An approved estimate becomes a job.",
+           "Jobs with big buttons: let the client know you're on the way, inspect before opening the boxes with photos of the packaging, record factory damage and missing parts, and get the client's signed acknowledgment.",
+           "Missing a part? A ready-made message to the store with the list, and a rescheduled return visit.",
+           "Timer with pauses, photos of the finished furniture, signed delivery statement, partial payments (cash, card, bank transfer or paid by the store) and a PDF receipt.",
+           "Weekly and daily schedule with total hours, time-conflict alerts and reminders (2:00 PM style times).",
+           "Clients with phone, address, neighborhood, landmark and job history; buttons to call, message and open the route on the map.",
+           "Partner stores with a fixed or percentage payout and a monthly statement.",
+           "Helpers paid by day rate or a percentage of the job, with what's still owed.",
+           "Finances with payments received, expenses (fuel, tools, materials) and the month's profit.",
+           "Password-protected backup file and delete-all-data option."
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Premium",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Unlimited open jobs, estimates, clients, photos, partner stores and helpers.",
+           "Store statement by week, half-month or month, as a PDF, marking what's already paid.",
+           "Missing parts with part code and box number, a message to the store and the return visit scheduled.",
+           "Daily route: jobs in order, map and \"I'm on my way\".",
+           "Paid or warranty return visits: the reason decides whether you charge, and reports show the total lost each month.",
+           "Site and box condition (wall, floor, dented or wet box) with photos and client acknowledgment before opening.",
+           "Manual (PDF or photo) and notes for each model: actual time, tools, tips and a suggested price next time.",
+           "Disassemble, move and reassemble in three steps, with numbered hardware bags.",
+           "Hide amounts on screen with one tap.",
+           "Related handyman services ready to edit: TV mounting, shelves, curtains, mirrors and anti-tip anchoring.",
+           "Neighborhoods and stores that pay the most per hour, without travel.",
+           "Stalled estimates: reminders at 2, 5 and 10 days with the message ready.",
+           "\"Notify the client\" with a ready, editable message by text, WhatsApp, Telegram or another app.",
+           "Optional account and cloud to use the app on more than one device.",
+           "Computer program (Windows) with the same data as your phone.",
+           "Your logo on PDFs, a 6-month chart, a monthly PDF report and a CSV spreadsheet.",
+           "No Premium banners."
+          ]
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "Free forever: 3 open jobs, 3 estimates per month, 5 clients, 2 photos per job, 1 partner store and 1 helper. Nothing disappears or locks: the limit only applies to creating new things.",
+       "Monthly or yearly subscription through Google Play, renewing automatically until you cancel. If Premium ends, nothing is deleted: only the free plan limits come back for creating new things.",
+       "Amounts are calculated from what you enter in the app. The app does not issue tax invoices."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/montadordemoveispro-cel-en-1.webp",
+       "arq": "1-home.png",
+       "alt": "Assembler Pro: home with today's jobs",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/montadordemoveispro-cel-en-2.webp",
+       "arq": "2-jobs.png",
+       "alt": "Assembler Pro: jobs with filters",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/montadordemoveispro-cel-en-3.webp",
+       "arq": "3-missing-part.png",
+       "alt": "Assembler Pro: missing part with store message and rescheduled return",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/montadordemoveispro-cel-en-4.webp",
+       "arq": "4-estimate.png",
+       "alt": "Assembler Pro: approved estimate with PDF, ready to send",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/montadordemoveispro-cel-en-5.webp",
+       "arq": "5-schedule.png",
+       "alt": "Assembler Pro: weekly schedule with total hours",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/montadordemoveispro-cel-en-6.webp",
+       "arq": "6-delivery.png",
+       "alt": "Assembler Pro: delivery with photos, payment and documents",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/montadordemoveispro-cel-en-7.webp",
+       "arq": "7-stores.png",
+       "alt": "Assembler Pro: partner store statement",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/montadordemoveispro-cel-en-8.webp",
+       "arq": "8-reports.png",
+       "alt": "Assembler Pro: reports with profit and who pays the most per hour",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    },
+    "es": {
+     "nome": "Montaje Pro: Muebles y Citas",
+     "nomeCurto": "Montaje Pro",
+     "funcao": "Montaje de muebles, cotizaciones y agenda",
+     "titulo": "Montaje Pro: Muebles y Citas | App Android gratis — Nespoli Digital",
+     "metaDescricao": "App para armadores de muebles: cotización, órdenes con revisión y fotos, pieza faltante, agenda, tiendas, recibo y ganancia del mes. Descarga gratis.",
+     "privacidade": "https://nespolidigital.github.io/privacy/montadordemoveispro.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/montadordemoveispro-termos.html#es",
+     "icone": "icons-intl/montadordemoveispro-es.webp",
+     "intro": [
+      "Montaje Pro organiza el día de quien arma muebles: cotización con tu lista de precios, revisión antes de abrir las cajas, pieza que faltó, agenda, constancia de entrega firmada y lo que cada tienda te debe.",
+      "Funciona sin internet y sin registro, y los datos quedan en tu celular. La nube es opcional, para suscriptores."
+     ],
+     "publico": "Armadores y montadores de muebles, independientes o que trabajan para tiendas asociadas.",
+     "recursos": [
+      {
+       "t": "Cotización",
+       "d": "por puerta, módulo, metro, cajón, pieza u hora, con cargos extra, traslado, descuento y tiempo estimado."
+      },
+      {
+       "t": "Orden de trabajo",
+       "d": "botones grandes para avisar que vas en camino, revisar, montar y entregar."
+      },
+      {
+       "t": "Revisión antes de abrir",
+       "d": "fotos de los embalajes, daños de fábrica y firma de conformidad del cliente."
+      },
+      {
+       "t": "Pieza faltante",
+       "d": "mensaje listo para la tienda con la lista y el regreso reprogramado."
+      },
+      {
+       "t": "Cronómetro",
+       "d": "tiempo de montaje con pausas."
+      },
+      {
+       "t": "Entrega y recibo",
+       "d": "fotos del mueble terminado, constancia firmada, pagos parciales y recibo en PDF."
+      },
+      {
+       "t": "Agenda",
+       "d": "semana y día con suma de horas, aviso de conflicto y recordatorios."
+      },
+      {
+       "t": "Tiendas y ayudantes",
+       "d": "pago por importe fijo o porcentaje, jornadas y lo que falta pagar."
+      },
+      {
+       "t": "Finanzas",
+       "d": "cobros, gastos y ganancia del mes."
+      },
+      {
+       "t": "Ruta del día",
+       "d": "montajes en orden, con mapa (Premium)."
+      },
+      {
+       "t": "Ficha del modelo",
+       "d": "manual, herramientas, tiempo real y precio sugerido para la próxima vez (Premium)."
+      },
+      {
+       "t": "Avisar al cliente",
+       "d": "WhatsApp, Telegram u otra app, con el mensaje listo (Premium)."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "Montaje Pro organiza el día del armador de muebles, independiente o que trabaja para tiendas asociadas, directo en el celular. Funciona sin internet y no pide registro."
+      ],
+      "blocos": [
+       {
+        "t": "Gratis",
+        "c": [
+         {
+          "li": [
+           "Cotización con tu lista de precios (el presupuesto de siempre): cobro por puerta, módulo, metro, cajón, pieza u hora, cargos extra (fijación a la pared, recorte, escaleras), traslado con kilómetros sin cargo y descuento, con el tiempo estimado de armado. Envíala en PDF o por WhatsApp. La cotización aprobada se vuelve orden de trabajo.",
+           "Órdenes con botones grandes: avisa que vas en camino, revisa antes de abrir las cajas con fotos de los embalajes, registra daños de fábrica y piezas faltantes y obtén la firma de conformidad del cliente.",
+           "¿Faltó una pieza? Mensaje listo para la tienda con la lista y regreso reprogramado.",
+           "Cronómetro con pausas, fotos del mueble terminado, constancia de entrega firmada, pagos parciales (efectivo, tarjeta, transferencia o pago de la tienda) y recibo en PDF.",
+           "Agenda de la semana y del día con suma de horas, aviso de conflicto de horario y recordatorios.",
+           "Clientes con teléfono, dirección, colonia o barrio, punto de referencia e historial; botones para llamar, escribir y abrir la ruta en el mapa.",
+           "Tienda asociada con pago por importe fijo o porcentaje y cierre del mes.",
+           "Ayudantes por jornada o porcentaje de la orden, con lo que falta pagar.",
+           "Finanzas con cobros, gastos (combustible, herramientas, material) y ganancia del mes.",
+           "Copia de seguridad en archivo con contraseña y opción para borrar todos los datos."
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Premium",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Órdenes abiertas, cotizaciones, clientes, fotos, tiendas asociadas y ayudantes sin límite.",
+           "Cierre de la tienda por semana, quincena o mes, en PDF, marcando lo ya pagado.",
+           "Pieza faltante con código y bulto, mensaje a la tienda y el regreso agendado.",
+           "Ruta del día: armados en orden, mapa y \"Voy en camino\".",
+           "Regreso cobrado o por garantía: el motivo decide si se cobra y el informe muestra el total perdido en el mes.",
+           "Estado del lugar y de las cajas (pared, piso, caja abollada o mojada) con fotos y conformidad del cliente antes de abrir.",
+           "Manual (PDF o foto) y ficha de cada modelo: tiempo real, herramientas, consejos y precio sugerido para la próxima vez.",
+           "Desmontar, mudar y montar en tres etapas, con bolsas de herrajes numeradas.",
+           "Ocultar los importes de la pantalla con un toque.",
+           "Servicios afines listos para editar: TV en la pared, repisa, cortina, espejo y fijación antivuelco.",
+           "Barrios y tiendas que más pagan por hora, ya sin el traslado.",
+           "Cotización sin respuesta: recordatorio a los 2, 5 y 10 días con el mensaje listo.",
+           "\"Avisar al cliente\" con mensaje listo y editable por WhatsApp, Telegram u otra app.",
+           "Cuenta y nube opcionales para usar la app en más de un dispositivo.",
+           "Programa para computadora (Windows) con los mismos datos del celular.",
+           "Tu logo en los PDF, gráfico de 6 meses, informe del mes en PDF y hoja CSV.",
+           "Sin avisos de Premium."
+          ]
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "Gratis para siempre: 3 órdenes abiertas, 3 cotizaciones por mes, 5 clientes, 2 fotos por orden, 1 tienda asociada y 1 ayudante. Nada desaparece ni se bloquea: el límite solo vale para crear cosas nuevas.",
+       "Suscripción mensual o anual por Google Play, con renovación automática hasta que canceles. Si Premium termina, no se borra nada: solo vuelven los límites del plan gratis para crear cosas nuevas.",
+       "Los importes se calculan con lo que registras en la app. La app no emite facturas."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/montadordemoveispro-cel-es-1.webp",
+       "arq": "1-home.png",
+       "alt": "Montaje Pro: inicio con los montajes de hoy",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/montadordemoveispro-cel-es-2.webp",
+       "arq": "2-jobs.png",
+       "alt": "Montaje Pro: órdenes de trabajo con filtros",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/montadordemoveispro-cel-es-3.webp",
+       "arq": "3-missing-part.png",
+       "alt": "Montaje Pro: pieza faltante con aviso a la tienda y regreso reprogramado",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/montadordemoveispro-cel-es-4.webp",
+       "arq": "4-estimate.png",
+       "alt": "Montaje Pro: cotización aprobada con PDF y envío",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/montadordemoveispro-cel-es-5.webp",
+       "arq": "5-schedule.png",
+       "alt": "Montaje Pro: agenda de la semana con suma de horas",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/montadordemoveispro-cel-es-6.webp",
+       "arq": "6-delivery.png",
+       "alt": "Montaje Pro: entrega con fotos, pago y documentos",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/montadordemoveispro-cel-es-7.webp",
+       "arq": "7-stores.png",
+       "alt": "Montaje Pro: cierre de la tienda asociada",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/montadordemoveispro-cel-es-8.webp",
+       "arq": "8-reports.png",
+       "alt": "Montaje Pro: informes con ganancia y quién paga más por hora",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    }
+   },
+   "completa": {
+    "intro": [
+     "O Montador de Móveis Pro organiza o dia do montador de móveis, autônomo ou que atende lojas parceiras, direto no celular. Funciona sem internet e não precisa de cadastro."
+    ],
+    "blocos": [
+     {
+      "t": "Grátis",
+      "c": [
+       {
+        "li": [
+         "Orçamento pela sua tabela de preços: cobrança por porta, módulo, metro, gaveta, peça ou hora, taxas extras (fixação na parede, recorte, escada), deslocamento com km isento e desconto, com tempo estimado de montagem. Envie em PDF ou pelo WhatsApp. Orçamento aprovado vira ordem de serviço.",
+         "OS com botões grandes: avise que está a caminho, faça a vistoria antes de abrir as caixas com fotos das embalagens, registre avarias de fábrica e peças faltantes e colha a assinatura de ciência do cliente.",
+         "Faltou peça? Mensagem pronta para a loja com a lista e reagendamento do retorno.",
+         "Cronômetro com pausas, fotos do móvel pronto, termo de entrega assinado, pagamento parcial (Pix, dinheiro, cartão ou repasse da loja) e recibo em PDF.",
+         "Agenda da semana e do dia com soma de horas, alerta de conflito de horário e lembretes.",
+         "Clientes com telefone, endereço, bairro, ponto de referência e histórico; botões para ligar, chamar e abrir a rota no mapa.",
+         "Loja parceira com repasse por valor ou percentual e fechamento do mês.",
+         "Ajudante por diária ou percentual da OS, com o que falta pagar.",
+         "Financeiro com recebimentos, despesas (combustível, ferramentas, material) e lucro do mês.",
+         "Backup em arquivo protegido por senha e exclusão de todos os dados."
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Premium",
+      "premium": true,
+      "c": [
+       {
+        "li": [
+         "OS em aberto, orçamentos, clientes, fotos, lojas parceiras e ajudantes sem limite.",
+         "Fechamento da loja por semana, quinzena ou mês, em PDF, marcando o que já foi pago.",
+         "Pendência de peça com código e volume, mensagem à loja e a volta agendada.",
+         "Rota do dia: montagens em ordem, mapa e \"Estou a caminho\".",
+         "Volta cobrada ou garantia: o motivo decide se cobra, e o relatório mostra o total perdido no mês.",
+         "Estado do local e das caixas (parede, piso, caixa amassada ou molhada) com fotos e ciência do cliente antes de abrir.",
+         "Manual (PDF ou foto) e ficha de cada modelo: tempo real, ferramentas, dicas e preço sugerido na próxima montagem.",
+         "Desmontar, mudar e montar em três etapas, com sacos de ferragem numerados.",
+         "Esconder os valores da tela com um toque.",
+         "Serviços vizinhos prontos para editar: TV na parede, prateleira, cortina, espelho e fixação antitombamento.",
+         "Bairros e lojas que mais pagam por hora, já sem o deslocamento.",
+         "Orçamento parado: lembrete em 2, 5 e 10 dias com a mensagem pronta.",
+         "\"Avisar o cliente\" com mensagem pronta e editável pelo WhatsApp, Telegram ou outro app.",
+         "Conta e nuvem opcionais para usar o app em mais de um aparelho.",
+         "Programa para computador com os mesmos dados do celular (Windows).",
+         "QR Code Pix no orçamento, na tela de pagamento e no recibo.",
+         "Sua logomarca nos PDFs, gráfico de 6 meses, relatório do mês em PDF e planilha CSV.",
+         "Sem anúncios."
+        ]
+       }
+      ]
+     }
+    ],
+    "notas": [
+     "Grátis para sempre: 3 OS abertas, 3 orçamentos por mês, 5 clientes, 2 fotos por OS, 1 loja parceira e 1 ajudante. Nada some nem trava: o limite só vale para criar coisa nova.",
+     "Assinatura mensal ou anual pela Google Play, com renovação automática até você cancelar. Se o Premium acabar, nada é apagado: só voltam os limites do plano grátis para criar coisas novas.",
+     "Os valores são calculados com o que você lança no app. O app não emite nota fiscal."
+    ]
+   },
+   "printsCelular": [
+    {
+     "src": "prints/montadordemoveispro-cel-pt-1.webp",
+     "arq": "prints-pt/1-home.png",
+     "alt": "Início do Montador de Móveis Pro com as montagens de hoje",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/montadordemoveispro-cel-pt-2.webp",
+     "arq": "prints-pt/2-jobs.png",
+     "alt": "Ordens de serviço com filtros",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/montadordemoveispro-cel-pt-3.webp",
+     "arq": "prints-pt/3-missing-part.png",
+     "alt": "Falta de peça com aviso à loja e retorno reagendado",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/montadordemoveispro-cel-pt-4.webp",
+     "arq": "prints-pt/4-estimate.png",
+     "alt": "Orçamento aprovado com PDF e envio",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/montadordemoveispro-cel-pt-5.webp",
+     "arq": "prints-pt/5-schedule.png",
+     "alt": "Agenda da semana com soma de horas",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/montadordemoveispro-cel-pt-6.webp",
+     "arq": "prints-pt/6-delivery.png",
+     "alt": "Entrega com fotos, pagamento e documentos",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/montadordemoveispro-cel-pt-7.webp",
+     "arq": "prints-pt/7-stores.png",
+     "alt": "Fechamento da loja parceira",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/montadordemoveispro-cel-pt-8.webp",
+     "arq": "prints-pt/8-reports.png",
+     "alt": "Relatórios com lucro e quem mais paga por hora",
+     "w": 540,
+     "h": 1170
+    }
+   ],
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/montadordemoveispro-v1.0.2/MontadordeMoveisPro-Computador-Portatil-1.0.2.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, e funciona sem internet.",
+    "avisoFigura": {
+     "src": "prints/vidracariafacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Sem conta, use o backup: 1) No celular, abra o Montador de Móveis Pro e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Montador de Móveis Pro no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "87 MB",
+    "prints": [
+     {
+      "src": "prints/montadordemoveispro-pc-1.webp",
+      "alt": "Montador de Móveis Pro: Tela inicial: entre com a conta do celular ou com o backup",
+      "legenda": "Tela inicial: entre com a conta do celular ou com o backup"
+     },
+     {
+      "src": "prints/montadordemoveispro-pc-2.webp",
+      "alt": "Montador de Móveis Pro: Início com as montagens de hoje e a peça que falta",
+      "legenda": "Início com as montagens de hoje e a peça que falta"
+     },
+     {
+      "src": "prints/montadordemoveispro-pc-3.webp",
+      "alt": "Montador de Móveis Pro: Agenda da semana com as horas de cada dia",
+      "legenda": "Agenda da semana com as horas de cada dia"
+     },
+     {
+      "src": "prints/montadordemoveispro-pc-4.webp",
+      "alt": "Montador de Móveis Pro: Falta de peça: aviso à loja e retorno reagendado",
+      "legenda": "Falta de peça: aviso à loja e retorno reagendado"
+     },
+     {
+      "src": "prints/montadordemoveispro-pc-5.webp",
+      "alt": "Montador de Móveis Pro: Orçamento aprovado, com total e QR Code Pix",
+      "legenda": "Orçamento aprovado, com total e QR Code Pix"
+     },
+     {
+      "src": "prints/montadordemoveispro-pc-6.webp",
+      "alt": "Montador de Móveis Pro: Relatório do mês e quem mais paga por hora",
+      "legenda": "Relatório do mês e quem mais paga por hora"
+     }
+    ]
+   }
   },
   {
    "slug": "motoristafacil",
