@@ -4378,6 +4378,7 @@
     "Checklist próprio e PDF da jornada",
     "Até 15 fotos por frete",
     "Conta e nuvem opcional para usar a mesma conta em outro celular",
+    "Programa para computador (Windows) com os mesmos dados, pela conta ou pelo backup",
     "Sem anúncios"
    ],
    "faq": [
@@ -4387,11 +4388,15 @@
     },
     {
      "q": "O que o Premium do Caminhoneiro Fácil libera?",
-     "a": "Fretes e faturas sem limite, avisos prontos e contraproposta no WhatsApp, vários caminhões e motoristas com acerto em PDF, recibo com QR Code Pix, PDF do piso, relatórios completos, voz sem limite, checklist próprio, PDF da jornada, conta e nuvem opcional e sem anúncios. Custa R$ 7,99/mês ou R$ 79,99/ano."
+     "a": "Fretes e faturas sem limite, avisos prontos e contraproposta no WhatsApp, vários caminhões e motoristas com acerto em PDF, recibo com QR Code Pix, PDF do piso, relatórios completos, voz sem limite, checklist próprio, PDF da jornada, conta e nuvem opcional, programa para computador e sem anúncios. Custa R$ 7,99/mês ou R$ 79,99/ano."
     },
     {
      "q": "O app é da ANTT?",
      "a": "Não. O Caminhoneiro Fácil é da Nespoli Digital e não tem ligação com órgão do governo. A tabela do piso vem da portaria publicada pela ANTT; confira a vigente antes de fechar o frete."
+    },
+    {
+     "q": "O Caminhoneiro Fácil funciona no computador?",
+     "a": "Sim. Assinantes Premium baixam o programa para Windows nesta página e entram com a mesma conta do celular ou com um backup feito no app. Lembretes e lançamento por voz ficam só no celular."
     },
     {
      "q": "Onde ficam os meus dados?",
@@ -4505,6 +4510,7 @@
          "Checklist próprio",
          "PDF da jornada",
          "Conta e nuvem opcional para usar a mesma conta em outro celular",
+         "Programa para computador (Windows) com os mesmos dados",
          "Sem anúncios"
         ]
        }
@@ -4512,7 +4518,7 @@
      }
     ],
     "notas": [
-     "Seus dados ficam no aparelho. Faça backup em arquivo e restaure quando quiser. A Conta e nuvem é opcional, só no Premium.",
+     "Seus dados ficam no aparelho. Faça backup em arquivo e restaure quando quiser. A Conta e nuvem é opcional, só no Premium. Assinante também usa o app no computador: entra com a conta ou abre o backup.",
      "O app não é da ANTT nem de órgão do governo. A tabela do piso vem da portaria publicada em gov.br/antt: confira a vigente antes de fechar o frete. A jornada no app é um registro de apoio e não substitui o controle oficial, o tacógrafo nem orientação jurídica. Os valores são calculados com o que você lança. O app não emite CT-e, MDF-e nem nota fiscal."
     ]
    },
@@ -4749,14 +4755,15 @@
            "Hours log PDF",
            "Hours limits of other countries",
            "Optional Account & cloud to use the same account on another phone",
-           "No ads"
+           "Windows computer program with the same data",
+           "No Premium banners"
           ]
          }
         ]
        }
       ],
       "notas": [
-       "Your data stays on your device. Back up to a file and restore whenever you want. Account & cloud is optional, only in Premium.",
+       "Your data stays on your device. Back up to a file and restore whenever you want. Account & cloud is optional, only in Premium. Subscribers can also use the app on a Windows computer: sign in or open the backup.",
        "The app is not an ELD and does not replace your logbook or legal advice. It does not calculate or file IFTA taxes and does not issue tax invoices. Amounts are calculated from what you enter. Confirm per diem rates and deductions with your accountant."
       ]
      },
@@ -4911,7 +4918,7 @@
            "Anticipo, saldo y lo que falta cobrar, por días de atraso (Premium)",
            "Factura en PDF con número de carga, cargos extra, plazo de pago y comprobante de entrega",
            "Fotos del comprobante y recibo del flete en PDF",
-           "Avisa al cliente por WhatsApp, Telegram o SMS: cargado, en camino, llegué, entregado (Premium)",
+           "Avisa al cliente por WhatsApp o Telegram: cargado, en camino, llegué, entregado (Premium)",
            "México: ficha con los datos para la Carta Porte. Colombia: compara el flete con el costo mínimo del SICE-TAC (Premium)"
           ]
          }
@@ -4970,7 +4977,7 @@
          {
           "li": [
            "Fletes y facturas sin límite",
-           "Avisos al cliente por WhatsApp, Telegram o SMS",
+           "Avisos al cliente por WhatsApp o Telegram",
            "Pegar el flete",
            "Cobros por días de atraso",
            "Ficha de la Carta Porte",
@@ -4983,14 +4990,15 @@
            "PDF de la jornada",
            "Límites de jornada de otros países",
            "Cuenta y nube opcional para usar la misma cuenta en otro celular",
-           "Sin anuncios"
+           "Programa para computadora (Windows) con los mismos datos",
+           "Sin avisos de Premium"
           ]
          }
         ]
        }
       ],
       "notas": [
-       "Tus datos quedan en el dispositivo. Haz una copia en archivo y restaura cuando quieras. La Cuenta y nube es opcional, solo en Premium.",
+       "Tus datos quedan en el dispositivo. Haz una copia en archivo y restaura cuando quieras. La Cuenta y nube es opcional, solo en Premium. Los suscriptores también usan la app en la computadora: entran con la cuenta o abren la copia.",
        "La app no es de ningún gobierno, no emite la Carta Porte, el CFDI ni facturas fiscales y no consulta el SICE-TAC. La jornada en la app es un registro de apoyo y no reemplaza la bitácora, el tacógrafo ni la asesoría legal. Los valores se calculan con lo que registras."
       ]
      },
@@ -5053,6 +5061,61 @@
       }
      ]
     }
+   },
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/caminhoneirofacil-v1.0.3/CaminhoneiroFacil-Computador-Portatil-1.0.3.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, e funciona sem internet.",
+    "avisoFigura": {
+     "src": "prints/vidracariafacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Sem conta, use o backup: 1) No celular, abra o Caminhoneiro Fácil e toque em <strong>Mais &gt; Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Caminhoneiro Fácil no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "87 MB",
+    "prints": [
+     {
+      "src": "prints/caminhoneirofacil-pc-1.webp",
+      "alt": "Caminhoneiro Fácil: Tela inicial: entre com a conta do celular ou com o backup",
+      "legenda": "Tela inicial: entre com a conta do celular ou com o backup"
+     },
+     {
+      "src": "prints/caminhoneirofacil-pc-2.webp",
+      "alt": "Caminhoneiro Fácil: Início com o frete em viagem e o resultado do mês",
+      "legenda": "Início com o frete em viagem e o resultado do mês"
+     },
+     {
+      "src": "prints/caminhoneirofacil-pc-3.webp",
+      "alt": "Caminhoneiro Fácil: Frete com custos, lucro e lucro por km",
+      "legenda": "Frete com custos, lucro e lucro por km"
+     },
+     {
+      "src": "prints/caminhoneirofacil-pc-4.webp",
+      "alt": "Caminhoneiro Fácil: Caminhão com hodômetro, média e custo fixo por km",
+      "legenda": "Caminhão com hodômetro, média e custo fixo por km"
+     },
+     {
+      "src": "prints/caminhoneirofacil-pc-5.webp",
+      "alt": "Caminhoneiro Fácil: A receber por faixa de atraso",
+      "legenda": "A receber por faixa de atraso"
+     },
+     {
+      "src": "prints/caminhoneirofacil-pc-6.webp",
+      "alt": "Caminhoneiro Fácil: Relatório do mês: de cada R$ 100, quanto ficou com você",
+      "legenda": "Relatório do mês: de cada R$ 100, quanto ficou com você"
+     },
+     {
+      "src": "prints/caminhoneirofacil-pc-7.webp",
+      "alt": "Caminhoneiro Fácil: Pneus por posição e custo por km",
+      "legenda": "Pneus por posição e custo por km"
+     },
+     {
+      "src": "prints/caminhoneirofacil-pc-8.webp",
+      "alt": "Caminhoneiro Fácil: Aceito ou recuso? A calculadora do frete",
+      "legenda": "Aceito ou recuso? A calculadora do frete"
+     }
+    ]
    }
   },
   {
