@@ -24796,69 +24796,98 @@
    "privacidade": "https://nespolidigital.github.io/privacy/mecanicar.html",
    "noAppsJson": true,
    "titulo": "Oficina Mecânica Fácil: Gestão | App Android grátis — Nespoli Digital",
-   "metaDescricao": "Gestão de oficina mecânica: orçamentos, ordens de serviço, pátio por etapa, clientes e veículos, checklist com fotos, agenda, peças, caixa do mês e PDFs.",
+   "metaDescricao": "App para oficina mecânica: orçamento, ordem de serviço, pátio, checklist com fotos, inspeção e agenda, no celular e no computador. Grátis para baixar.",
    "intro": [
-    "Gestão de oficina mecânica: orçamentos e ordens de serviço, pátio de veículos por etapa, clientes e veículos, checklist de entrada com fotos de antes e depois, agenda de manutenções e retornos, estoque de peças, caixa do mês, PDFs (orçamento, OS, recibo e ficha do veículo) e backup com senha."
+    "O Oficina Mecânica Fácil organiza a oficina do orçamento à entrega, no celular e no computador: ordem de serviço, pátio, checklist de entrada, inspeção, agenda, peças e dinheiro no mesmo lugar. Funciona sem internet e sem obrigar a criar conta."
    ],
-   "publico": null,
+   "publico": "oficinas mecânicas, auto centers, auto elétricas, funilarias, borracharias, trocas de óleo, oficinas de motos e mecânicos autônomos.",
    "recursos": [
     {
      "t": null,
-     "d": "Orçamentos e ordens de serviço"
+     "d": "Busca por placa e cadastro rápido do veículo e do cliente"
     },
     {
      "t": null,
-     "d": "Pátio de veículos por etapa"
+     "d": "Orçamentos e ordens de serviço com peças, mão de obra, desconto, pagamentos, fotos e aditivos"
     },
     {
      "t": null,
-     "d": "Clientes e veículos"
+     "d": "Pátio com os carros em cada etapa"
     },
     {
      "t": null,
-     "d": "Checklist de entrada com fotos de antes e depois (assinatura do cliente na tela no Premium)"
+     "d": "Checklist de entrada com combustível, avarias, pertences e fotos guiadas"
     },
     {
      "t": null,
-     "d": "Agenda de manutenções e retornos"
+     "d": "Inspeção ponto a ponto em verde, amarelo e vermelho"
     },
     {
      "t": null,
-     "d": "Estoque de peças com custo, fornecedor e aviso de estoque baixo"
+     "d": "Agenda com lembretes e lista de clientes para a próxima manutenção"
     },
     {
      "t": null,
-     "d": "PDFs de orçamento, OS e recibo, e backup com senha"
+     "d": "Catálogo de peças e serviços e estoque com aviso de peça acabando"
+    },
+    {
+     "t": null,
+     "d": "PDF do orçamento, da OS, do recibo e da garantia"
+    },
+    {
+     "t": null,
+     "d": "Backup com senha e bloqueio por PIN"
     }
    ],
    "dores": [],
    "doresFonte": null,
    "gratis": [
     "Até 2 orçamentos ou ordens de serviço novos por mês (aditivos não contam)",
-    "2 fotos de antes e depois por OS",
-    "Sempre grátis: clientes, veículos, checklist, pátio, agenda, estoque de peças e backup"
+    "Até 2 fotos de antes e depois por OS",
+    "Até 5 clientes",
+    "Até 5 veículos",
+    "1 inspeção por mês",
+    "Checklist, pátio, agenda, estoque de peças e backup sempre liberados"
    ],
    "premium": [
-    "Orçamentos, ordens de serviço e fotos sem limite",
-    "Caixa do mês: despesas, contas a receber e comissão de cada mecânico",
-    "Assinatura do cliente na tela",
-    "Ficha do veículo em PDF, com o histórico completo",
-    "PDFs sem o rodapé do app",
+    "R$ 7,99/mês ou R$ 79,99/ano",
+    "Orçamentos, OS, clientes, veículos, fotos e inspeções sem limite",
+    "Inspeção em PDF com fotos para o cliente",
+    "Aprovação item por item, com a resposta do cliente no PDF",
+    "Mensagem pronta por WhatsApp, Telegram ou outro app",
+    "Aviso de orçamento parado, serviço recusado e vistoria a vencer",
+    "Lucro de cada OS, com custo das peças, comissão e taxa do cartão",
+    "Mão de obra pelo valor da hora, com tempo previsto e gasto",
+    "Pacotes de serviço em um toque",
+    "QR Code do Pix com o valor que falta",
+    "Vistoria própria de moto e caminhão",
+    "Etiqueta da próxima troca com QR do telefone",
+    "Assinatura do cliente na tela e ficha do veículo em PDF",
+    "Caixa do mês: despesas, contas a receber e comissões",
+    "Conta e nuvem opcionais",
     "Versão para computador (Windows)",
-    "Telas sem o banner do Premium"
+    "PDF sem o rodapé do app e telas sem o banner do Premium"
    ],
    "faq": [
     {
      "q": "O Oficina Mecânica Fácil é grátis?",
-     "a": "Sim. O Oficina Mecânica Fácil é grátis para baixar e usar no Android. O plano grátis inclui: até 2 orçamentos ou ordens de serviço novos por mês (aditivos não contam); 2 fotos de antes e depois por OS. Sempre grátis: clientes, veículos, checklist, pátio, agenda, estoque de peças e backup. Quem precisa de mais pode assinar o Premium pela Google Play."
+     "a": "Sim. É grátis para baixar e usar no Android. No plano grátis você cria até 2 orçamentos ou ordens de serviço por mês, 2 fotos por OS, 5 clientes, 5 veículos e 1 inspeção por mês. Checklist, pátio, agenda, estoque e backup são sempre liberados, e nada do que já foi cadastrado some."
     },
     {
      "q": "O que o Premium do Oficina Mecânica Fácil libera?",
-     "a": "Orçamentos, ordens de serviço e fotos sem limite; Caixa do mês: despesas, contas a receber e comissão de cada mecânico; Assinatura do cliente na tela; Ficha do veículo em PDF, com o histórico completo; PDFs sem o rodapé do app; Versão para computador (Windows); Telas sem o banner do Premium."
+     "a": "Tudo sem limite, inspeção em PDF com fotos, aprovação item por item, mensagens prontas no WhatsApp ou Telegram, lucro de cada OS, caixa do mês, assinatura do cliente na tela, conta e nuvem e a versão para computador. Custa R$ 7,99/mês ou R$ 79,99/ano."
+    },
+    {
+     "q": "O Oficina Mecânica Fácil funciona no computador?",
+     "a": "Sim. Assinantes Premium baixam o programa para Windows nesta página e abrem com um backup feito no app. A entrada pela conta chega na versão 1.0.5."
+    },
+    {
+     "q": "O app emite nota fiscal?",
+     "a": "Não. O Oficina Mecânica Fácil não emite nota fiscal e não faz diagnóstico do veículo. Os PDFs são documentos da oficina, sem validade fiscal."
     },
     {
      "q": "Onde baixo o Oficina Mecânica Fácil?",
-     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar. O app é da Nespoli Digital."
     }
    ],
    "print": {
@@ -24912,7 +24941,450 @@
       "legenda": "Mais: peças, caixa do mês e ajustes"
      }
     ]
-   }
+   },
+   "intl": {
+    "en": {
+     "nome": "MechanicEasy: Auto Repair",
+     "nomeCurto": "MechanicEasy",
+     "funcao": "Auto Repair Shop App",
+     "titulo": "MechanicEasy: Auto Repair | Free Android app — Nespoli Digital",
+     "metaDescricao": "Auto repair shop app: estimates, work orders, shop board, vehicle check-in with photos, inspections and schedule, on phone and computer.",
+     "privacidade": "https://nespolidigital.github.io/privacy/mecanicar.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/mecanicar-termos.html#en",
+     "icone": "icons-intl/mecanicar-en.webp",
+     "intro": [
+      "MechanicEasy runs your auto repair shop from estimate to pickup: work orders, shop board, vehicle check-in, inspections, schedule, parts and money in one place.",
+      "It works offline, and an account is optional."
+     ],
+     "publico": "Auto repair shops, mobile mechanics, tire and oil change shops, body shops, motorcycle and truck repair.",
+     "recursos": [
+      {
+       "t": "Estimates and work orders",
+       "d": "parts, labor, discounts, payments, photos and change orders."
+      },
+      {
+       "t": "Shop board",
+       "d": "every vehicle by stage."
+      },
+      {
+       "t": "Vehicle check-in",
+       "d": "fuel level, damage marks, belongings and guided photos."
+      },
+      {
+       "t": "Inspections",
+       "d": "point by point, in green, yellow and red."
+      },
+      {
+       "t": "Schedule",
+       "d": "reminders and a list of customers due for service."
+      },
+      {
+       "t": "Parts and labor catalog",
+       "d": "with low-stock warnings."
+      },
+      {
+       "t": "PDF documents",
+       "d": "estimates, work orders, receipts and warranties, with sales tax or VAT."
+      },
+      {
+       "t": "Your units",
+       "d": "miles or kilometers, and your own currency."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "MechanicEasy runs your auto repair shop from estimate to pickup, on your phone and computer. Works offline, and an account is optional."
+      ],
+      "blocos": [
+       {
+        "t": "Features",
+        "c": [
+         {
+          "li": [
+           "Search by license plate and add vehicles and customers fast.",
+           "Estimates and work orders with parts, labor, discounts, payments, photos and change orders.",
+           "Shop board with every vehicle by stage.",
+           "Vehicle check-in with fuel level, damage marks, belongings and guided photos.",
+           "Point-by-point inspection in green, yellow and red.",
+           "Schedule with reminders and a list of customers due for service.",
+           "Parts and labor catalog, with low-stock warnings.",
+           "PDF estimates, work orders, receipts and warranties.",
+           "Sales tax or VAT on your documents, miles or kilometers, your own currency.",
+           "Password-protected backup and PIN lock."
+          ]
+         }
+        ]
+       },
+       {
+        "t": "With Premium",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Unlimited estimates, work orders, customers, vehicles, photos and inspections.",
+           "Inspection PDF with photos for the customer.",
+           "Approval item by item, with the customer's answer printed on the PDF.",
+           "Ready-made messages by text (SMS), WhatsApp, Telegram or any other app.",
+           "Reminders for unanswered estimates, declined work and inspections coming due.",
+           "Profit on each order, after parts cost, commission and card fees.",
+           "Labor from your hourly rate, with estimated and actual time.",
+           "One-tap service packages.",
+           "VIN lookup (US and Canada).",
+           "Check-in made for motorcycles and trucks.",
+           "Next-service sticker with your phone's QR code.",
+           "Customer signature on screen and vehicle history PDF.",
+           "Monthly cash flow: expenses, accounts receivable and commissions.",
+           "Optional account & cloud: sign in on another device and see the same data.",
+           "Windows computer version, with your account or a backup.",
+           "PDFs without the app footer and screens without the Premium banner."
+          ]
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "Free plan: 2 estimates or work orders a month, 2 photos per order, 5 customers, 5 vehicles and 1 inspection a month.",
+       "The app does not issue official tax invoices and does not diagnose vehicles.",
+       "Made for auto repair shops, mobile mechanics, tire and oil change shops, body shops, motorcycle and truck repair: shop management, auto repair estimates, repair orders, invoices for your records, vehicle inspections and inventory."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/mecanicar-cel-en-1.webp",
+       "arq": "1-home.png",
+       "alt": "MechanicEasy: home with the shop's day",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/mecanicar-cel-en-2.webp",
+       "arq": "2-board.png",
+       "alt": "MechanicEasy: shop board by stage",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/mecanicar-cel-en-3.webp",
+       "arq": "3-order.png",
+       "alt": "MechanicEasy: work order with parts and labor",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/mecanicar-cel-en-4.webp",
+       "arq": "4-inspection.png",
+       "alt": "MechanicEasy: inspection in green, yellow and red",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/mecanicar-cel-en-5.webp",
+       "arq": "5-quote-pdf.png",
+       "alt": "MechanicEasy: work order in PDF",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/mecanicar-cel-en-6.webp",
+       "arq": "6-schedule.png",
+       "alt": "MechanicEasy: shop schedule",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/mecanicar-cel-en-7.webp",
+       "arq": "7-customers.png",
+       "alt": "MechanicEasy: customers and vehicles",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/mecanicar-cel-en-8.webp",
+       "arq": "8-cash.png",
+       "alt": "MechanicEasy: monthly cash flow",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    },
+    "es": {
+     "nome": "Mecánica Fácil: Taller",
+     "nomeCurto": "Mecánica Fácil",
+     "funcao": "Gestión para talleres mecánicos",
+     "titulo": "Mecánica Fácil: Taller | App Android gratis — Nespoli Digital",
+     "metaDescricao": "App para taller mecánico: presupuestos, órdenes de trabajo, tablero, revisión con fotos, inspecciones y agenda, en el celular y en la computadora.",
+     "privacidade": "https://nespolidigital.github.io/privacy/mecanicar.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/mecanicar-termos.html#es",
+     "icone": "icons-intl/mecanicar-es.webp",
+     "intro": [
+      "Mecánica Fácil organiza tu taller desde el presupuesto hasta la entrega: órdenes de trabajo, tablero, revisión de ingreso, inspecciones, agenda, repuestos y dinero en un solo lugar.",
+      "Funciona sin internet y la cuenta es opcional."
+     ],
+     "publico": "Talleres mecánicos, autoeléctricos, talleres de chapa y pintura, gomerías, cambio de aceite, talleres de motos y mecánicos a domicilio.",
+     "recursos": [
+      {
+       "t": "Presupuestos y órdenes de trabajo",
+       "d": "repuestos, mano de obra, descuentos, pagos, fotos y adicionales."
+      },
+      {
+       "t": "Tablero del taller",
+       "d": "los vehículos en cada etapa."
+      },
+      {
+       "t": "Revisión de ingreso",
+       "d": "combustible, daños, pertenencias y fotos guiadas."
+      },
+      {
+       "t": "Inspección",
+       "d": "punto por punto, en verde, amarillo y rojo."
+      },
+      {
+       "t": "Agenda",
+       "d": "recordatorios y lista de clientes para el próximo servicio."
+      },
+      {
+       "t": "Catálogo de repuestos y servicios",
+       "d": "con aviso de poco inventario."
+      },
+      {
+       "t": "Documentos en PDF",
+       "d": "presupuesto, orden, recibo y garantía, con IVA u otro impuesto."
+      },
+      {
+       "t": "Tu moneda",
+       "d": "la moneda de tu país en todos los documentos."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "Mecánica Fácil organiza tu taller desde el presupuesto hasta la entrega, en el celular y en la computadora. Funciona sin internet y la cuenta es opcional."
+      ],
+      "blocos": [
+       {
+        "t": "Funciones",
+        "c": [
+         {
+          "li": [
+           "Busca por placa y registra rápido el vehículo y el cliente.",
+           "Presupuestos y órdenes de trabajo con repuestos, mano de obra, descuentos, pagos, fotos y adicionales.",
+           "Tablero del taller con los vehículos en cada etapa.",
+           "Revisión de ingreso con combustible, daños, pertenencias y fotos guiadas.",
+           "Inspección punto por punto en verde, amarillo y rojo.",
+           "Agenda con recordatorios y lista de clientes para el próximo servicio.",
+           "Catálogo de repuestos y servicios, con aviso de poco inventario.",
+           "PDF del presupuesto, la orden, el recibo y la garantía.",
+           "IVA u otro impuesto en los documentos y la moneda de tu país.",
+           "Copia con contraseña y bloqueo con PIN."
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Con Premium",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Presupuestos, órdenes, clientes, vehículos, fotos e inspecciones sin límite.",
+           "Inspección en PDF con fotos para el cliente.",
+           "Aprobación ítem por ítem, con la respuesta del cliente en el PDF.",
+           "Mensajes listos por WhatsApp, Telegram u otra app.",
+           "Avisos de presupuestos sin respuesta, servicios rechazados e inspecciones por vencer.",
+           "Ganancia de cada orden, con costo de repuestos, comisión y cargo de la tarjeta.",
+           "Mano de obra por el valor de tu hora, con tiempo previsto y empleado.",
+           "Paquetes de servicio con un toque.",
+           "Revisión propia para moto y camión.",
+           "Etiqueta del próximo servicio con el QR de tu teléfono.",
+           "Firma del cliente en la pantalla e historial del vehículo en PDF.",
+           "Caja del mes: gastos, cuentas por cobrar y comisiones.",
+           "Cuenta y nube opcionales: entra en otro aparato y ve los mismos datos.",
+           "Versión para computadora (Windows), con la cuenta o con la copia.",
+           "PDF sin el pie de la app y pantallas sin el banner de Premium."
+          ]
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "Gratis: 2 presupuestos u órdenes por mes, 2 fotos por orden, 5 clientes, 5 vehículos y 1 inspección por mes.",
+       "La app no emite facturas fiscales oficiales ni hace diagnósticos del vehículo.",
+       "Para taller mecánico, autoeléctrico, taller de chapa y pintura, llantas y gomería, cambio de aceite, taller de motos y mecánico a domicilio: gestión del taller, presupuestos, órdenes de servicio, inspección vehicular, inventario y caja."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/mecanicar-cel-es-1.webp",
+       "arq": "1-home.png",
+       "alt": "Mecánica Fácil: inicio con el día del taller",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/mecanicar-cel-es-2.webp",
+       "arq": "2-board.png",
+       "alt": "Mecánica Fácil: tablero por etapa",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/mecanicar-cel-es-3.webp",
+       "arq": "3-order.png",
+       "alt": "Mecánica Fácil: orden con repuestos y mano de obra",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/mecanicar-cel-es-4.webp",
+       "arq": "4-inspection.png",
+       "alt": "Mecánica Fácil: inspección en verde, amarillo y rojo",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/mecanicar-cel-es-5.webp",
+       "arq": "5-quote-pdf.png",
+       "alt": "Mecánica Fácil: orden de trabajo en PDF",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/mecanicar-cel-es-6.webp",
+       "arq": "6-schedule.png",
+       "alt": "Mecánica Fácil: agenda del taller",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/mecanicar-cel-es-7.webp",
+       "arq": "7-customers.png",
+       "alt": "Mecánica Fácil: clientes y vehículos",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/mecanicar-cel-es-8.webp",
+       "arq": "8-cash.png",
+       "alt": "Mecánica Fácil: caja del mes",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    }
+   },
+   "completa": {
+    "intro": [
+     "Oficina Mecânica Fácil organiza a oficina do orçamento à entrega, no celular e no computador. Funciona sem internet e sem obrigar a criar conta."
+    ],
+    "blocos": [
+     {
+      "t": "Recursos",
+      "c": [
+       {
+        "li": [
+         "Busca por placa e cadastro rápido do veículo e do cliente.",
+         "Orçamentos e ordens de serviço com peças, mão de obra, desconto, pagamentos, fotos e aditivos.",
+         "Pátio com os carros em cada etapa.",
+         "Checklist de entrada com combustível, avarias, pertences e fotos guiadas.",
+         "Inspeção ponto a ponto em verde, amarelo e vermelho.",
+         "Agenda com lembretes e lista de clientes para a próxima manutenção.",
+         "Catálogo de peças e serviços e estoque com aviso de peça acabando.",
+         "PDF do orçamento, da OS, do recibo e da garantia.",
+         "Backup com senha e bloqueio por PIN."
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Com o Premium",
+      "premium": true,
+      "c": [
+       {
+        "li": [
+         "Orçamentos, OS, clientes, veículos, fotos e inspeções sem limite.",
+         "Inspeção em PDF com fotos para o cliente.",
+         "Aprovação item por item, com a resposta do cliente registrada no PDF.",
+         "Mensagem pronta por WhatsApp, Telegram ou outro app.",
+         "Aviso de orçamento parado, serviço recusado e vistoria a vencer.",
+         "Lucro de cada OS, com custo das peças, comissão e taxa do cartão.",
+         "Mão de obra calculada pelo valor da hora, com tempo previsto e gasto.",
+         "Pacotes de serviço em um toque.",
+         "QR Code do Pix com o valor que falta.",
+         "Vistoria própria de moto e caminhão.",
+         "Etiqueta da próxima troca com QR do telefone.",
+         "Assinatura do cliente na tela e ficha do veículo em PDF.",
+         "Caixa do mês: despesas, contas a receber e comissões.",
+         "Conta e nuvem opcionais: entre em outro aparelho e veja os mesmos dados.",
+         "Versão para computador (Windows), com a conta ou com o backup.",
+         "PDF sem o rodapé do app e telas sem o banner do Premium."
+        ]
+       }
+      ]
+     }
+    ],
+    "notas": [
+     "Grátis: 2 orçamentos ou OS por mês, 2 fotos por OS, 5 clientes, 5 veículos e 1 inspeção por mês.",
+     "Importante: o app não emite nota fiscal e não faz diagnóstico do veículo.",
+     "Para oficina mecânica, auto center, auto elétrica, funilaria, borracharia, troca de óleo, oficina de motos e mecânico autônomo: gestão da oficina, orçamento mecânico, ordem de serviço automotiva, vistoria, controle de estoque e caixa."
+    ]
+   },
+   "printsCelular": [
+    {
+     "src": "prints/mecanicar-cel-pt-1.webp",
+     "arq": "prints-pt/1-home.png",
+     "alt": "Início com o dia da oficina num relance",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/mecanicar-cel-pt-2.webp",
+     "arq": "prints-pt/2-board.png",
+     "alt": "Pátio com os veículos em cada etapa",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/mecanicar-cel-pt-3.webp",
+     "arq": "prints-pt/3-order.png",
+     "alt": "Ordem de serviço com peças e mão de obra",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/mecanicar-cel-pt-4.webp",
+     "arq": "prints-pt/4-inspection.png",
+     "alt": "Inspeção em verde, amarelo e vermelho",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/mecanicar-cel-pt-5.webp",
+     "arq": "prints-pt/5-quote-pdf.png",
+     "alt": "Ordem de serviço em PDF com QR Code do Pix",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/mecanicar-cel-pt-6.webp",
+     "arq": "prints-pt/6-schedule.png",
+     "alt": "Agenda da oficina",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/mecanicar-cel-pt-7.webp",
+     "arq": "prints-pt/7-customers.png",
+     "alt": "Clientes e veículos",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/mecanicar-cel-pt-8.webp",
+     "arq": "prints-pt/8-cash.png",
+     "alt": "Caixa do mês, contas a receber e comissões (Premium)",
+     "w": 540,
+     "h": 1170
+    }
+   ]
   },
   {
    "slug": "optometristapro",
