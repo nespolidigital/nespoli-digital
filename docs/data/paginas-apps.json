@@ -15885,81 +15885,140 @@
    "privacidade": "https://nespolidigital.github.io/privacy/gessofacil.html",
    "noAppsJson": true,
    "titulo": "Gesso Fácil: Gestão | App Android grátis — Nespoli Digital",
-   "metaDescricao": "App de gestão para gesseiros e instaladores de drywall: clientes, obras e ambientes com medição de forro e parede, calculadora de materiais, orçamentos, ordens…",
+   "metaDescricao": "App para gesseiro e instalador de drywall: cálculo de material, orçamento em PDF, obras, pagamentos, agenda e garantia. Grátis para baixar.",
    "intro": [
-    "App de gestão para gesseiros e instaladores de drywall: clientes, obras e ambientes com medição de forro e parede, calculadora de materiais, orçamentos, ordens de serviço, pagamentos, agenda, equipe e estoque — sem conta e sem login, os dados ficam no aparelho."
+    "O Gesso Fácil organiza o trabalho do gesseiro e do instalador de drywall, do orçamento à garantia: calcula o material de cada ambiente, monta a lista de compras, gera os documentos em PDF e mostra quanto falta receber. Funciona no celular, sem internet e sem cadastro."
    ],
-   "publico": "Gesseiros e instaladores de drywall que fazem orçamento no caderno: errar a conta de material, esquecer o saldo da OS, não controlar as diárias da equipe e perder o histórico das obras.",
+   "publico": "gesseiros, instaladores de drywall, quem faz forro de gesso, sanca, moldura e forro PVC, e empresas de reforma e acabamento.",
    "recursos": [
     {
+     "t": "Cálculo de material",
+     "d": "forro de gesso, drywall em parede e forro, sanca, moldura e gesso liso, com desconto de portas e janelas e perda ajustável."
+    },
+    {
+     "t": "Lista de compras",
+     "d": "placas, perfis, parafusos, fita, massa, pendurais e arame, pronta para mandar ao fornecedor."
+    },
+    {
+     "t": "Orçamento em PDF",
+     "d": "serviços, materiais, prazo e forma de pagamento."
+    },
+    {
+     "t": "Ordem de serviço e recibo",
+     "d": "e mais vistoria com assinatura e termo de garantia, tudo em PDF."
+    },
+    {
      "t": "Obras e ambientes",
-     "d": "medição de forro e parede, cálculo de chapas, perfis, pendurais, parafusos, fita, massa, placas e molduras."
+     "d": "medidas, croquis e fotos organizados por cliente."
     },
     {
-     "t": "Calculadora de materiais",
-     "d": "sem limite, nos dois planos."
-    },
-    {
-     "t": "Orçamentos",
-     "d": "por m², diária ou empreitada; ordens de serviço com sinal e saldo; pagamentos."
+     "t": "Pagamentos",
+     "d": "parcelas, valores vencidos e quanto falta receber."
     },
     {
      "t": "Agenda e cronograma",
-     "d": "com tempo de secagem; equipe com diárias/presença; estoque e vistoria."
+     "d": "visitas, etapas e tempo de secagem da massa."
     },
     {
-     "t": "Documentos em PDF",
-     "d": "orçamento, OS, recibo e termo de garantia; envio por WhatsApp."
+     "t": "Equipe e diárias",
+     "d": "presença e custo da equipe em cada obra."
     },
     {
-     "t": "Backup",
-     "d": "em arquivo e exclusão de dados."
+     "t": "Estoque e equipamentos",
+     "d": "o que tem, o que falta e o que está alugado."
+    },
+    {
+     "t": "Ferramentas de campo",
+     "d": "área em L, nível, água da massa e conversões."
+    },
+    {
+     "t": "Paginação das placas",
+     "d": "o desenho das placas no ambiente, o plano de corte dos perfis e o sistema da parede (Premium)."
+    },
+    {
+     "t": "Avisar o cliente",
+     "d": "WhatsApp e Telegram, com a mensagem pronta (Premium)."
     }
    ],
    "dores": [
     {
-     "problema": "Calcular chapas, perfis, pendurais e parafusos de drywall sem método faz faltar material no meio da instalação, custando meio dia de deslocamento para buscar o que faltou.",
-     "solucao": "A medição de forro e parede do Gesso Fácil calcula chapas, perfis, pendurais, parafusos, fita, massa, placas e molduras, e a calculadora de materiais é ilimitada nos dois planos."
+     "problema": "Falta perfil ou parafuso no meio da instalação e você perde meio dia para buscar.",
+     "solucao": "O app calcula placas, perfis, parafusos, fita, massa e pendurais pelas medidas do ambiente e monta a lista de compras."
     },
     {
-     "problema": "Gesseiros trabalham com cobrança por m², por diária e por empreitada, e misturar esses formatos sem registro gera confusão sobre sinal, saldo e valor final.",
-     "solucao": "O Gesso Fácil registra orçamentos por m², diária ou empreitada, com ordens de serviço que acompanham sinal e saldo de cada obra."
+     "problema": "O orçamento foi enviado, o cliente sumiu e você esqueceu de cobrar resposta.",
+     "solucao": "No Premium, o Início mostra os orçamentos sem resposta, com o botão para retomar a conversa."
     },
     {
-     "problema": "Agendar a próxima etapa do drywall sem considerar o tempo de secagem da massa resulta em visitas perdidas e retrabalho.",
-     "solucao": "A agenda e o cronograma do Gesso Fácil consideram o tempo de secagem ao programar cada etapa da obra."
+     "problema": "A etapa seguinte é marcada antes de a massa secar.",
+     "solucao": "A agenda e o cronograma guardam o tempo de secagem junto com as visitas e as etapas da obra."
     },
     {
-     "problema": "Sem um termo de garantia, qualquer trinca ou problema posterior vira uma discussão sobre responsabilidades que o gesseiro não tem como encerrar.",
-     "solucao": "O Gesso Fácil emite orçamento, ordem de serviço, recibo e termo de garantia em PDF, com envio por WhatsApp."
+     "problema": "Aparece uma trinca meses depois e ninguém lembra o que foi combinado.",
+     "solucao": "Orçamento, ordem de serviço, vistoria com assinatura e termo de garantia ficam em PDF, guardados na obra."
     }
    ],
    "doresFonte": "pesquisa",
    "gratis": [
-    "Até 4 obras/orçamentos novos por mês (obra excluída no mês continua contando)",
-    "Até 10 clientes",
-    "Até 2 fotos por ambiente (e 2 fotos gerais por obra)",
-    "1 obra: com controle de equipe/diárias",
-    "Anúncio discreto (banner AdMob) só em Obras e Clientes — nunca no Início. No Início, Calculadora e Ajustes, banner próprio \"Seja Premium\"."
+    "4 obras/orçamentos novos por mês",
+    "10 clientes",
+    "2 fotos por ambiente",
+    "Equipe em 1 obra",
+    "Paginação das placas em 1 ambiente (só na tela)",
+    "Calculadora de materiais",
+    "PDFs de orçamento, OS, recibo, vistoria e garantia",
+    "Backup em arquivo com senha",
+    "Com um anúncio discreto nas listas"
    ],
    "premium": [
-    "Obras, orçamentos, clientes e fotos ilimitados; equipe em todas as obras",
-    "PDF com o logotipo da empresa, sem a linha do app",
-    "Relatório financeiro e exportação em planilha (CSV)",
+    "R$ 7,99/mês ou R$ 79,99/ano (2 meses grátis no anual)",
+    "Obras, orçamentos, clientes e fotos ilimitados",
+    "Equipe e diárias em todas as obras",
+    "PDF com o logotipo da sua empresa, sem a linha do app",
+    "Relatório financeiro e planilha (CSV)",
+    "Paginação das placas em todos os ambientes",
+    "Plano de corte dos perfis e sistema da parede",
+    "Três opções de orçamento para o cliente escolher",
+    "Preço pela produção, sanca e luz por metro e nível de acabamento",
+    "Orçamento parado e extras aprovados",
+    "Reforços e foto antes de fechar",
+    "Avisar o cliente por WhatsApp e Telegram",
+    "Conta e nuvem opcionais",
+    "Programa para computador (Windows), pela conta ou pelo backup",
     "Sem anúncios"
    ],
    "faq": [
     {
      "q": "O Gesso Fácil é grátis?",
-     "a": "Sim. O Gesso Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Até 4 obras/orçamentos novos por mês (obra excluída no mês continua contando); Até 10 clientes; Até 2 fotos por ambiente (e 2 fotos gerais por obra). Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. É grátis para baixar e usar no Android. O plano grátis traz 4 obras/orçamentos novos por mês, 10 clientes, 2 fotos por ambiente, equipe em 1 obra e paginação das placas em 1 ambiente (só na tela). A calculadora, os PDFs e o backup são grátis."
     },
     {
      "q": "O que o Premium do Gesso Fácil libera?",
-     "a": "Obras, orçamentos, clientes e fotos ilimitados; equipe em todas as obras; PDF com o logotipo da empresa, sem a linha do app; Relatório financeiro e exportação em planilha (CSV); Sem anúncios."
+     "a": "Obras, orçamentos, clientes e fotos ilimitados, equipe em todas as obras, PDF com o seu logotipo, relatório financeiro, paginação das placas, plano de corte, três opções de orçamento, avisos ao cliente, conta e nuvem e o programa para computador. Custa R$ 7,99/mês ou R$ 79,99/ano (2 meses grátis no anual), e você cancela quando quiser."
+    },
+    {
+     "q": "Quais serviços o app calcula?",
+     "a": "Forro de gesso, drywall em parede e forro, sanca, moldura e gesso liso. Você informa as medidas, desconta portas e janelas e escolhe a perda."
+    },
+    {
+     "q": "O PDF sai no plano grátis?",
+     "a": "Sim. Orçamento, ordem de serviço, recibo, vistoria e garantia saem em PDF no grátis. O Premium coloca o logotipo da sua empresa e tira a linha do app."
+    },
+    {
+     "q": "Se o Premium acabar, perco alguma coisa?",
+     "a": "Não. Nada é apagado: tudo o que você já criou continua abrindo."
+    },
+    {
+     "q": "O Gesso Fácil funciona no computador?",
+     "a": "Sim. Assinantes Premium baixam o programa para Windows nesta página e entram com a mesma conta do celular, com um código gerado no celular ou com um backup feito no app."
+    },
+    {
+     "q": "Onde ficam os meus dados?",
+     "a": "No seu celular, sem cadastro, com backup em arquivo protegido por senha. A conta e a nuvem são opcionais, para assinantes."
     },
     {
      "q": "Onde baixo o Gesso Fácil?",
-     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar. O app é da Nespoli Digital."
     }
    ],
    "print": {
@@ -15968,7 +16027,606 @@
     "h": 910
    },
    "gancho": "Lista de material de drywall feita na medida, não na adivinhação.",
-   "palavras": 551
+   "palavras": 551,
+   "intl": {
+    "en": {
+     "nome": "DrywallEasy: Estimates & Jobs",
+     "nomeCurto": "DrywallEasy",
+     "funcao": "Drywall estimates, takeoffs and jobs",
+     "titulo": "DrywallEasy: Estimates & Jobs | Free Android app — Nespoli Digital",
+     "metaDescricao": "App for drywall contractors: material takeoff in sq ft, PDF estimates, jobs, payments, schedule and warranty. Works offline. Free to download.",
+     "privacidade": "https://nespolidigital.github.io/privacy/gessofacil.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/gessofacil-termos.html#en",
+     "icone": "icons-intl/gessofacil-en.webp",
+     "intro": [
+      "DrywallEasy runs your drywall jobs from estimate to warranty: it works out the material for each room, builds the shopping list, creates your PDF paperwork and shows the money still due.",
+      "It works offline with no sign-up, and your data stays on your phone. The cloud is optional, for subscribers."
+     ],
+     "publico": "Drywall and sheetrock contractors, hangers, tapers and finishers, framers, plasterers and remodeling handymen.",
+     "recursos": [
+      {
+       "t": "Material takeoff",
+       "d": "walls, ceilings, soffits, crown molding and plaster finishes, with door and window deductions and adjustable waste."
+      },
+      {
+       "t": "Shopping list",
+       "d": "boards, studs, track, furring channel, screws, tape, joint compound and hangers, ready to send to your supplier."
+      },
+      {
+       "t": "PDF estimates",
+       "d": "services, materials, schedule and payment terms."
+      },
+      {
+       "t": "Work orders and receipts",
+       "d": "plus signed inspections and warranty certificates, all in PDF."
+      },
+      {
+       "t": "Jobs and rooms",
+       "d": "measurements in feet and inches, sketches and photos organized by client."
+      },
+      {
+       "t": "Payments",
+       "d": "installments, overdue amounts and balance due."
+      },
+      {
+       "t": "Schedule and timeline",
+       "d": "visits, stages and compound drying time."
+      },
+      {
+       "t": "Crew and day rates",
+       "d": "attendance and crew cost on each job."
+      },
+      {
+       "t": "Stock and equipment",
+       "d": "what you have, what you need and what is rented."
+      },
+      {
+       "t": "Field tools",
+       "d": "L-shaped area, level, mix water and unit conversions."
+      },
+      {
+       "t": "Board layout",
+       "d": "the boards drawn for the room, stud cut plan and wall assembly (Premium)."
+      },
+      {
+       "t": "Notify the client",
+       "d": "SMS, WhatsApp and Telegram, with a ready message (Premium)."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "DrywallEasy is the business app for drywall installers and finishers: from estimate to warranty, all on your phone, even offline."
+      ],
+      "blocos": [
+       {
+        "t": "Material takeoff without mistakes",
+        "c": [
+         {
+          "li": [
+           "Drywall walls and ceilings, soffits, crown molding and plaster finishes",
+           "Boards (4x8, 4x12), studs, track, furring channel, screws, tape, joint compound and hangers",
+           "Measurements per room in feet and inches, with door and window deductions and adjustable waste",
+           "Shopping list ready to send to your supplier",
+           "Field tools: L-shaped area, level, mix water and unit conversions"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Estimates and paperwork",
+        "c": [
+         {
+          "li": [
+           "PDF estimates with services, materials, schedule and payment terms",
+           "Work orders, receipts, signed inspections and warranty certificates",
+           "Jobs, rooms, sketches and photos organized by client",
+           "Payments, installments and balance due",
+           "Schedule, timeline, crew and day rates, stock and equipment",
+           "Backup to a file protected by a password, saved where you choose",
+           "Imperial units (sq ft, ft, in, lb, gal) or metric, your currency, 12-hour time and MM/DD/YYYY dates"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Free",
+        "c": [
+         {
+          "p": "Free: 4 new jobs/quotes per month, 10 clients, 2 photos per room, crew on 1 job and board layout in 1 room (on screen only)."
+         },
+         {
+          "p": "The calculator, PDFs and backup are free."
+         }
+        ]
+       },
+       {
+        "t": "Premium (monthly or yearly subscription through Google Play)",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Unlimited jobs, estimates, clients and photos",
+           "Crew and day-rate tracking on every job",
+           "PDF with your company logo, without the app line",
+           "Financial report and spreadsheet export (CSV)",
+           "Board layout in every room, stud cut plan and wall assembly",
+           "Three-option estimates, pricing by output, soffit and lighting per foot and finish level",
+           "Stalled estimates, approved extras, backing and a photo before closing",
+           "Notify the client with a ready message (SMS, WhatsApp, Telegram)",
+           "Account and cloud (optional): your data on more than one device",
+           "Windows computer program: the same jobs, estimates and clients on a bigger screen",
+           "No Premium banners"
+          ]
+         },
+         {
+          "p": "If Premium ends, nothing is deleted: everything you created keeps opening."
+         }
+        ]
+       },
+       {
+        "t": "Your data is yours",
+        "c": [
+         {
+          "p": "Without an account, everything stays on your device. Account and cloud is optional, for subscribers only, and never erases anything on its own."
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "Made for drywall and sheetrock contractors, hangers, tapers and finishers, framers, plasterers and remodeling handymen."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/gessofacil-cel-en-1.webp",
+       "arq": "1-home.png",
+       "alt": "DrywallEasy: home with new job, quotes with no reply and money to collect",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/gessofacil-cel-en-2.webp",
+       "arq": "2-jobs.png",
+       "alt": "DrywallEasy: jobs with filters by status",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/gessofacil-cel-en-3.webp",
+       "arq": "3-job.png",
+       "alt": "DrywallEasy: a job with rooms, quote, work order, payments and crew days",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/gessofacil-cel-en-4.webp",
+       "arq": "4-materials.png",
+       "alt": "DrywallEasy: shopping list worked out from the measurements",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/gessofacil-cel-en-5.webp",
+       "arq": "5-quote.png",
+       "alt": "DrywallEasy: quote in PDF, ready to share",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/gessofacil-cel-en-6.webp",
+       "arq": "6-payments.png",
+       "alt": "DrywallEasy: payments with deposit, installments and receipt",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/gessofacil-cel-en-7.webp",
+       "arq": "7-schedule.png",
+       "alt": "DrywallEasy: schedule with visits, stages and drying time",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/gessofacil-cel-en-8.webp",
+       "arq": "8-report.png",
+       "alt": "DrywallEasy: financial report for the month and by job",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    },
+    "es": {
+     "nome": "Yesero Fácil: Presupuestos",
+     "nomeCurto": "Yesero Fácil",
+     "funcao": "Presupuestos y obras de tablaroca y yeso",
+     "titulo": "Yesero Fácil: Presupuestos | App Android gratis — Nespoli Digital",
+     "metaDescricao": "App para yeseros e instaladores de tablaroca: cálculo de material, presupuesto en PDF, obras, pagos, agenda y garantía. Descarga gratis.",
+     "privacidade": "https://nespolidigital.github.io/privacy/gessofacil.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/gessofacil-termos.html#es",
+     "icone": "icons-intl/gessofacil-es.webp",
+     "intro": [
+      "Yesero Fácil organiza tus obras de yeso y tablaroca (drywall), del presupuesto a la garantía: calcula el material de cada ambiente, arma la lista de compras, genera los documentos en PDF y muestra lo que falta cobrar.",
+      "Funciona sin internet y sin registro, y los datos quedan en tu celular. La nube es opcional, para suscriptores."
+     ],
+     "publico": "Yeseros, instaladores de tablaroca, drywall y plafón, y contratistas de remodelación y acabados.",
+     "recursos": [
+      {
+       "t": "Cálculo de material",
+       "d": "muros y plafones de tablaroca, cajillos, molduras y acabados de yeso, descontando puertas y ventanas y con desperdicio ajustable."
+      },
+      {
+       "t": "Lista de compras",
+       "d": "placas, postes, canales, tornillos, cinta, compuesto y colgantes, lista para enviar al proveedor."
+      },
+      {
+       "t": "Presupuesto en PDF",
+       "d": "servicios, materiales, plazo y forma de pago."
+      },
+      {
+       "t": "Orden de servicio y recibo",
+       "d": "además de inspección con firma y garantía, todo en PDF."
+      },
+      {
+       "t": "Obras y ambientes",
+       "d": "medidas, croquis y fotos organizados por cliente."
+      },
+      {
+       "t": "Pagos",
+       "d": "cuotas, montos vencidos y saldo por cobrar."
+      },
+      {
+       "t": "Agenda y cronograma",
+       "d": "visitas, etapas y tiempo de secado del compuesto."
+      },
+      {
+       "t": "Equipo y jornales",
+       "d": "asistencia y costo del equipo en cada obra."
+      },
+      {
+       "t": "Inventario y equipos",
+       "d": "lo que tienes, lo que falta y lo que está alquilado."
+      },
+      {
+       "t": "Herramientas de obra",
+       "d": "área en L, nivel, agua de la mezcla y conversiones."
+      },
+      {
+       "t": "Distribución de placas",
+       "d": "el dibujo de las placas en el ambiente, el plan de corte de perfiles y el sistema del muro (Premium)."
+      },
+      {
+       "t": "Avisar al cliente",
+       "d": "WhatsApp y Telegram, con el mensaje listo (Premium)."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "Yesero Fácil es la app de gestión del yesero y del instalador de tablaroca (drywall): del presupuesto a la garantía, todo en el celular, incluso sin internet."
+      ],
+      "blocos": [
+       {
+        "t": "Calcula el material sin errores",
+        "c": [
+         {
+          "li": [
+           "Muros y plafones de tablaroca, cajillos, molduras y acabados de yeso",
+           "Placas, postes, canales, canaleta, tornillos, cinta, compuesto (pasta) y colgantes",
+           "Medidas por ambiente, descontando puertas y ventanas, con desperdicio ajustable",
+           "Lista de compras lista para enviar al proveedor",
+           "Herramientas de obra: área en L, nivel, agua de la mezcla y conversiones"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Presupuestos y documentos",
+        "c": [
+         {
+          "li": [
+           "Presupuesto en PDF con servicios, materiales, plazo y forma de pago",
+           "Orden de servicio, recibo, inspección con firma y garantía",
+           "Obras, ambientes, croquis y fotos organizados por cliente",
+           "Pagos, cuotas y saldo por cobrar",
+           "Agenda, cronograma, equipo y jornales, inventario y equipos",
+           "Copia de seguridad en archivo con contraseña",
+           "Moneda, medidas y fecha de tu país"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Gratis",
+        "c": [
+         {
+          "p": "Gratis: 4 obras/presupuestos nuevos por mes, 10 clientes, 2 fotos por ambiente, equipo en 1 obra y distribución de placas en 1 ambiente (solo en pantalla)."
+         },
+         {
+          "p": "La calculadora, los PDF y la copia de seguridad son gratis."
+         }
+        ]
+       },
+       {
+        "t": "Premium (suscripción mensual o anual por Google Play)",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Obras, presupuestos, clientes y fotos ilimitados",
+           "Control de equipo y jornales en todas las obras",
+           "PDF con el logo de tu empresa, sin la línea de la app",
+           "Informe financiero y exportación a hoja de cálculo (CSV)",
+           "Distribución de placas en todos los ambientes, plan de corte de perfiles y sistema del muro",
+           "Tres opciones de presupuesto, precio por producción, cajillo y luz por metro y nivel de acabado",
+           "Presupuesto detenido, extras aprobados, refuerzos y foto antes de cerrar",
+           "Avisar al cliente con mensaje listo (WhatsApp y Telegram)",
+           "Cuenta y nube (opcional): tus datos en más de un dispositivo",
+           "Programa para computadora (Windows): las mismas obras, presupuestos y clientes en pantalla grande",
+           "Sin avisos de Premium"
+          ]
+         },
+         {
+          "p": "Si Premium termina, no se borra nada: todo lo que creaste sigue abriéndose."
+         }
+        ]
+       },
+       {
+        "t": "Tus datos son tuyos",
+        "c": [
+         {
+          "p": "Sin cuenta, todo queda solo en tu dispositivo. Cuenta y nube es opcional, solo para suscriptores, y nunca borra nada por sí sola."
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "Hecha para yeseros, instaladores de tablaroca, drywall y plafón, y contratistas de remodelación y acabados."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/gessofacil-cel-es-1.webp",
+       "arq": "1-home.png",
+       "alt": "Yesero Fácil: inicio con nueva obra, cotizaciones sin respuesta y lo que falta cobrar",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/gessofacil-cel-es-2.webp",
+       "arq": "2-jobs.png",
+       "alt": "Yesero Fácil: obras con filtros por estado",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/gessofacil-cel-es-3.webp",
+       "arq": "3-job.png",
+       "alt": "Yesero Fácil: la obra con ambientes, cotización, orden, pagos y jornales",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/gessofacil-cel-es-4.webp",
+       "arq": "4-materials.png",
+       "alt": "Yesero Fácil: lista de compras calculada con las medidas",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/gessofacil-cel-es-5.webp",
+       "arq": "5-quote.png",
+       "alt": "Yesero Fácil: cotización en PDF, lista para compartir",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/gessofacil-cel-es-6.webp",
+       "arq": "6-payments.png",
+       "alt": "Yesero Fácil: pagos con anticipo, cuotas y recibo",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/gessofacil-cel-es-7.webp",
+       "arq": "7-schedule.png",
+       "alt": "Yesero Fácil: agenda con visitas, etapas y secado",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/gessofacil-cel-es-8.webp",
+       "arq": "8-report.png",
+       "alt": "Yesero Fácil: informe financiero del mes y por obra",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    }
+   },
+   "completa": {
+    "intro": [
+     "Gesso Fácil é o app de gestão do gesseiro e do instalador de drywall: do orçamento à garantia, tudo no celular, mesmo sem internet."
+    ],
+    "blocos": [
+     {
+      "t": "Calcule o material sem erro",
+      "c": [
+       {
+        "li": [
+         "Forro de gesso, drywall (parede e forro), sanca, moldura e gesso liso",
+         "Placas, perfis (montante, guia, canaleta), parafusos, fita, massa, pendurais e arame",
+         "Medidas por ambiente, com desconto de portas e janelas e perda configurável",
+         "Lista de compras pronta para mandar ao fornecedor",
+         "Ferramentas de campo: área em L, nível, água da massa e conversões"
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Orçamentos e documentos",
+      "c": [
+       {
+        "li": [
+         "Orçamento em PDF com serviços, materiais, prazo e forma de pagamento",
+         "Ordem de serviço, recibo, vistoria com assinatura e termo de garantia",
+         "Obras, ambientes, croquis e fotos organizados por cliente",
+         "Pagamentos, parcelas e quanto falta receber",
+         "Agenda, cronograma, equipe e diárias, estoque e equipamentos",
+         "Backup em arquivo com senha, guardado onde você escolher"
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Grátis",
+      "c": [
+       {
+        "p": "Grátis: 4 obras/orçamentos novos por mês, 10 clientes, 2 fotos por ambiente, equipe em 1 obra e paginação das placas em 1 ambiente (só na tela)."
+       },
+       {
+        "p": "A calculadora, os PDFs e o backup são grátis. O plano grátis mostra um anúncio discreto nas listas."
+       }
+      ]
+     },
+     {
+      "t": "Premium (assinatura mensal ou anual pela Google Play)",
+      "premium": true,
+      "c": [
+       {
+        "li": [
+         "Obras, orçamentos, clientes e fotos ilimitados",
+         "Controle de equipe e diárias em todas as obras",
+         "PDF com o logotipo da sua empresa, sem a linha do app",
+         "Relatório financeiro e exportação em planilha (CSV)",
+         "Paginação das placas em todos os ambientes, plano de corte dos perfis e sistema da parede",
+         "Três opções de orçamento, preço pela produção, sanca e luz por metro e nível de acabamento",
+         "Orçamento parado, extras aprovados, reforços e foto antes de fechar",
+         "Avisar o cliente com mensagem pronta (WhatsApp e Telegram)",
+         "Conta e nuvem (opcional): seus dados em mais de um aparelho",
+         "Programa para computador (Windows): use as mesmas obras, orçamentos e clientes na tela grande",
+         "Sem anúncios"
+        ]
+       },
+       {
+        "p": "Se o Premium acabar, nada é apagado: tudo o que você já criou continua abrindo."
+       }
+      ]
+     },
+     {
+      "t": "Seus dados são seus",
+      "c": [
+       {
+        "p": "Sem conta, tudo fica só no seu aparelho. A Conta e nuvem é opcional, só para assinantes, e nunca apaga nada sozinha."
+       }
+      ]
+     }
+    ],
+    "notas": [
+     "Feito para gesseiros, instaladores de drywall, quem faz forro de gesso, sanca, moldura e forro PVC, e para empresas de reforma e acabamento."
+    ]
+   },
+   "printsCelular": [
+    {
+     "src": "prints/gessofacil-cel-pt-1.webp",
+     "arq": "prints-pt/1-home.png",
+     "alt": "Início do Gesso Fácil com nova obra, orçamentos sem resposta e a receber",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/gessofacil-cel-pt-2.webp",
+     "arq": "prints-pt/2-jobs.png",
+     "alt": "Obras com filtros por situação",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/gessofacil-cel-pt-3.webp",
+     "arq": "prints-pt/3-job.png",
+     "alt": "A obra com ambientes, orçamento, OS, pagamentos e diárias",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/gessofacil-cel-pt-4.webp",
+     "arq": "prints-pt/4-materials.png",
+     "alt": "Lista de compras calculada pelas medidas",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/gessofacil-cel-pt-5.webp",
+     "arq": "prints-pt/5-quote.png",
+     "alt": "Orçamento em PDF pronto para compartilhar",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/gessofacil-cel-pt-6.webp",
+     "arq": "prints-pt/6-payments.png",
+     "alt": "Pagamentos com sinal, parcelas e recibo",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/gessofacil-cel-pt-7.webp",
+     "arq": "prints-pt/7-schedule.png",
+     "alt": "Agenda com visitas, etapas e secagem",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/gessofacil-cel-pt-8.webp",
+     "arq": "prints-pt/8-report.png",
+     "alt": "Relatório financeiro do mês e por obra",
+     "w": 540,
+     "h": 1170
+    }
+   ],
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/gessofacil-v1.0.4/GessoFacil-Computador-Portatil-1.0.4.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, e funciona sem internet.",
+    "avisoFigura": {
+     "src": "prints/vidracariafacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Sem conta, use o backup: 1) No celular, abra o Gesso Fácil e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Gesso Fácil no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "87 MB",
+    "prints": [
+     {
+      "src": "prints/gessofacil-pc-1.webp",
+      "alt": "Gesso Fácil: Tela inicial: entre com a conta do celular ou com o backup",
+      "legenda": "Tela inicial: entre com a conta do celular ou com o backup"
+     },
+     {
+      "src": "prints/gessofacil-pc-2.webp",
+      "alt": "Gesso Fácil: Início com orçamentos sem resposta, obras e valores a receber",
+      "legenda": "Início com orçamentos sem resposta, obras e valores a receber"
+     },
+     {
+      "src": "prints/gessofacil-pc-3.webp",
+      "alt": "Gesso Fácil: Obras por situação, cliente e endereço",
+      "legenda": "Obras por situação, cliente e endereço"
+     },
+     {
+      "src": "prints/gessofacil-pc-4.webp",
+      "alt": "Gesso Fácil: A obra com ambientes, orçamento, OS, cronograma e diárias",
+      "legenda": "A obra com ambientes, orçamento, OS, cronograma e diárias"
+     },
+     {
+      "src": "prints/gessofacil-pc-5.webp",
+      "alt": "Gesso Fácil: Pagamentos: contratado, recebido, a receber e parcelas",
+      "legenda": "Pagamentos: contratado, recebido, a receber e parcelas"
+     },
+     {
+      "src": "prints/gessofacil-pc-6.webp",
+      "alt": "Gesso Fácil: Relatório financeiro do mês e por obra",
+      "legenda": "Relatório financeiro do mês e por obra"
+     }
+    ]
+   }
   },
   {
    "slug": "guinchopro",
