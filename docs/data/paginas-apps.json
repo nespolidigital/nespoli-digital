@@ -5142,96 +5142,137 @@
    "privacidade": "https://nespolidigital.github.io/privacy/chaveirofacil.html",
    "noAppsJson": true,
    "titulo": "Chaveiro Fácil: Gestão | App Android grátis — Nespoli Digital",
-   "metaDescricao": "Chaveiro Fácil: orçamento rápido, ordem de serviço, termo de abertura assinado, agenda, estoque e caixa para chaveiros. Grátis, sem internet.",
+   "metaDescricao": "App para chaveiro: orçamento rápido, ordem de serviço, termo de autorização, agenda, estoque e caixa, no celular e no computador. Grátis para baixar.",
    "intro": [
-    "O Chaveiro Fácil organiza o dia do chaveiro autônomo e da chaveiraria, do chamado ao recibo. Funciona sem internet e sem cadastro: os dados ficam no seu celular."
+    "O Chaveiro Fácil organiza o dia do chaveiro, do chamado ao recibo: orçamento, ordem de serviço, termo de autorização, agenda, estoque e caixa. Funciona sem internet e sem login, e os dados ficam no seu aparelho."
    ],
-   "publico": null,
+   "publico": "chaveiro autônomo, chaveiraria e serviço 24 horas.",
    "recursos": [
     {
      "t": "Orçamento rápido",
-     "d": "some os serviços da sua tabela, o deslocamento por km e os adicionais de noite, fim de semana, feriado e emergência."
+     "d": "a sua tabela de preços, deslocamento por km e adicionais de noite, fim de semana, feriado e emergência."
     },
     {
      "t": "Ordem de serviço",
-     "d": "do agendamento à conclusão, com fotos de antes e depois, pagamentos parciais, garantia e saldo a receber."
+     "d": "pagamentos parciais, fotos de antes e depois e garantia."
     },
     {
-     "t": "Termo de abertura",
-     "d": "nome e CPF de quem pediu, foto do documento e assinatura na tela, com PDF. É um registro de apoio e não substitui a conferência pessoal."
+     "t": "Emergência",
+     "d": "atendimento aberto em poucos toques."
     },
     {
-     "t": "Avisar no WhatsApp",
-     "d": "mensagem pronta e editável para agendamento, a caminho, orçamento, serviço concluído e cobrança; quem envia é você (Premium)."
+     "t": "Termo de autorização",
+     "d": "assinado na tela, com foto do documento e do comprovante. Depois de salvo, não muda."
+    },
+    {
+     "t": "PDF",
+     "d": "orçamento, OS e recibo para compartilhar, com a chave Pix."
     },
     {
      "t": "Agenda",
-     "d": "atendimentos do dia e da semana, com lembrete antes da hora."
+     "d": "lembrete antes do atendimento."
     },
     {
      "t": "Estoque",
-     "d": "chaves, cilindros e fechaduras com baixa automática e lista de compras."
+     "d": "chaves virgens, cilindros e fechaduras com baixa automática."
     },
     {
      "t": "Caixa",
-     "d": "entradas, saídas e contas a receber, com a chave Pix no PDF."
+     "d": "entradas, saídas e valores a receber."
     },
     {
-     "t": "Busca sem acento",
-     "d": "encontra clientes, serviços e peças mesmo sem acento."
+     "t": "Fichas de fechadura",
+     "d": "marca, perfil, chave virgem e segredo escondido."
+    },
+    {
+     "t": "Quanto sobrou",
+     "d": "peças, combustível e taxa do cartão em cada OS (Premium)."
+    },
+    {
+     "t": "Avisar o cliente",
+     "d": "mensagem pronta e editável por WhatsApp, Telegram ou outro app (Premium)."
+    },
+    {
+     "t": "Backup com senha",
+     "d": "arquivo protegido, com aviso quando estiver desatualizado."
     }
    ],
    "dores": [
     {
-     "problema": "A abertura de imóveis e veículos sem autorização formal do proprietário expõe o chaveiro a riscos sérios caso o solicitante não seja quem diz ser.",
-     "solucao": "As ordens de serviço do Chaveiro Fácil incluem termo de autorização assinado, para que cada abertura seja executada com a autorização registrada."
+     "problema": "Abrir porta ou veículo sem autorização registrada deixa o chaveiro exposto se quem pediu não é quem diz ser.",
+     "solucao": "O termo é assinado na tela, com foto do documento, e fica guardado na ordem de serviço."
     },
     {
-     "problema": "Serviços simples de chaveiro não podem esperar orçamentos demorados: enquanto o profissional monta a proposta, o cliente procura outro atendimento.",
-     "solucao": "O Chaveiro Fácil tem orçamento rápido, com QR Code Pix para facilitar o fechamento e o pagamento imediato."
+     "problema": "Enquanto você monta o preço, o cliente chama outro.",
+     "solucao": "O orçamento rápido soma a sua tabela, o deslocamento e os adicionais na hora."
     },
     {
-     "problema": "Descobrir no meio do atendimento que a chave ou a peça daquele modelo acabou custa o serviço e a reputação da chaveiraria.",
-     "solucao": "O estoque de chaves e peças do Chaveiro Fácil fica cadastrado no app, para conferência antes de aceitar o atendimento."
+     "problema": "A chave ou o cilindro certo acabou, e você só descobre no atendimento.",
+     "solucao": "O estoque dá baixa sozinho e avisa o que está acabando. No Premium, ele separa van e loja."
     },
     {
-     "problema": "Com recebimentos em Pix, dinheiro e cartão ao longo do dia, o chaveiro termina o expediente sem saber quanto a operação realmente rendeu.",
-     "solucao": "O caixa do Chaveiro Fácil registra entradas e saídas, e os relatórios mostram o resultado de cada período."
+     "problema": "O dia foi cheio, mas você não sabe quanto sobrou.",
+     "solucao": "O caixa mostra entradas e saídas. No Premium, cada OS mostra o que sobrou depois de peças, combustível e taxa do cartão."
     }
    ],
    "doresFonte": "pesquisa",
    "gratis": [
-    "2 orçamentos e ordens de serviço novos por mês (somados; excluir não devolve a vaga do mês)",
+    "2 orçamentos e ordens de serviço novos por mês (somados)",
     "4 clientes",
     "5 produtos no estoque",
-    "Quem já passou do limite não perde nada: o que já existe continua abrindo e sendo editado; só a criação de item novo acima do limite pede Premium. Backup e exclusão de dados são sempre grátis."
+    "2 fichas de fechadura",
+    "2 fotos por OS",
+    "Termo de autorização assinado na tela",
+    "Agenda com lembrete e caixa",
+    "Orçamento, OS e recibo em PDF",
+    "Backup com senha"
    ],
    "premium": [
+    "R$ 7,99/mês ou R$ 79,99/ano",
     "Orçamentos, OS, clientes e produtos sem limite",
-    "Avisar o cliente no WhatsApp com mensagem pronta e editável: agendamento, a caminho, orçamento, serviço concluído, cobrança e resumo",
-    "Programa para computador (Windows), pelo backup do celular",
-    "PDFs com logotipo e assinatura, sem a linha \"Feito com Chaveiro Fácil\"",
+    "Fichas de fechadura sem limite e repetir o serviço com um toque",
+    "Fotos sem limite em cada OS",
+    "Quanto sobrou em cada OS",
+    "Termo com quem pede a abertura e autorização para abrir com dano",
+    "Registro de atendimentos com busca e planilha (CSV)",
+    "Vários cilindros na mesma OS, com preço por cilindro e mesma chave",
+    "Condomínios, imobiliárias e frotas: vários locais, desconto próprio e fechamento do mês em PDF",
+    "Estoque da van e da loja, com lista de reposição",
+    "Avisos do dia: orçamentos parados e garantias acabando",
+    "Entrega de chaves com assinatura e etiqueta",
+    "Avisar o cliente por WhatsApp, Telegram ou outro app",
+    "Conta e nuvem opcional",
+    "Versão para computador (Windows)",
+    "PDFs com o seu logotipo e assinatura, sem a linha do app",
     "QR Code Pix com o valor, na tela e no PDF",
     "Relatórios com gráficos e PDF do período",
-    "Texto do termo e das mensagens do seu jeito",
-    "Sem banners na tela"
+    "Texto do termo e mensagens do seu jeito",
+    "Telas sem o banner do Premium"
    ],
    "faq": [
     {
      "q": "O Chaveiro Fácil é grátis?",
-     "a": "Sim. O Chaveiro Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: 2 orçamentos e ordens de serviço novos por mês (somados; excluir não devolve a vaga do mês); 4 clientes; 5 produtos no estoque. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. É grátis para baixar e usar no Android. No plano grátis você tem 2 orçamentos e ordens de serviço novos por mês (somados), 4 clientes, 5 produtos no estoque, 2 fichas de fechadura e 2 fotos por OS. Excluir um orçamento ou uma OS não devolve a vaga do mês. Nada do que você já cadastrou some ou fica bloqueado."
     },
     {
      "q": "O que o Premium do Chaveiro Fácil libera?",
-     "a": "Orçamentos, OS, clientes e produtos sem limite; Avisar o cliente no WhatsApp com mensagem pronta e editável: agendamento, a caminho, orçamento, serviço concluído, cobrança e resumo; Programa para computador (Windows), pelo backup do celular; PDFs com logotipo e assinatura, sem a linha \"Feito com Chaveiro Fácil\"; QR Code Pix com o valor, na tela e no PDF; Relatórios com gráficos e PDF do período; Texto do termo e das mensagens do seu jeito; Sem banners na tela."
+     "a": "Tudo sem limite, quanto sobrou em cada OS, vários cilindros, contas de condomínios e frotas, estoque da van e da loja, entrega de chaves, avisos ao cliente, QR Code Pix, relatórios, conta e nuvem e a versão para computador. Custa R$ 7,99/mês ou R$ 79,99/ano, e você cancela quando quiser."
     },
     {
      "q": "O Chaveiro Fácil funciona no computador?",
-     "a": "Sim, para assinantes. No celular, com o Premium ativo, gere o backup com senha. No computador com Windows 10 ou 11, baixe o programa nesta página e importe o backup com a mesma senha."
+     "a": "Sim. Assinantes Premium baixam o programa para Windows nesta página e entram com a mesma conta do celular ou com um backup feito no app."
+    },
+    {
+     "q": "Onde ficam os meus dados?",
+     "a": "No seu aparelho, sem login. A conta e a nuvem são opcionais, para assinantes."
+    },
+    {
+     "q": "O termo de autorização substitui a conferência do cliente?",
+     "a": "Não. É um registro de apoio: confira pessoalmente o documento e a ligação da pessoa com o imóvel ou veículo antes de abrir. O app também não emite nota fiscal."
     },
     {
      "q": "Onde baixo o Chaveiro Fácil?",
-     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar. O app é da Nespoli Digital."
     }
    ],
    "print": {
@@ -5242,60 +5283,69 @@
    "gancho": "Abertura sem termo assinado é risco que nenhum chaveiro deveria correr.",
    "palavras": 700,
    "desktop": {
-    "url": "https://github.com/nespolidigital/downloads/releases/download/chaveirofacil-v1.0.6/ChaveiroFacil-Computador-Portatil-1.0.6.exe",
-    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "url": "https://github.com/nespolidigital/downloads/releases/download/chaveirofacil-v1.0.7/ChaveiroFacil-Computador-Portatil-1.0.7.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, e funciona sem internet.",
     "avisoFigura": {
-     "src": "prints/chaveirofacil-pc-aviso-download.webp",
+     "src": "prints/vidracariafacil-pc-aviso-download.webp",
      "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
      "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
      "w": 376,
      "h": 546
     },
-    "notaHtml": "Como usar: 1) No celular, abra o Chaveiro Fácil e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Chaveiro Fácil no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
-    "tamanho": "83 MB",
+    "notaHtml": "Sem conta, use o backup: 1) No celular, abra o Chaveiro Fácil e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Chaveiro Fácil no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "87 MB",
     "prints": [
      {
       "src": "prints/chaveirofacil-pc-1.webp",
-      "alt": "Tela inicial do Chaveiro Fácil para computador, pedindo a importação do backup do assinante, gerado no celular em arquivo .json",
-      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+      "alt": "Chaveiro Fácil: Tela inicial: entre com a conta do celular ou com o backup",
+      "legenda": "Tela inicial: entre com a conta do celular ou com o backup"
      },
      {
       "src": "prints/chaveirofacil-pc-2.webp",
-      "alt": "Início no programa de computador do Chaveiro Fácil, com os serviços do dia, o recebido, os próximos atendimentos, o estoque baixo e os atalhos de emergência e orçamento",
-      "legenda": "Início: atendimentos do dia, atalhos e estoque baixo"
+      "alt": "Chaveiro Fácil: Início com os atendimentos do dia, avisos e estoque baixo",
+      "legenda": "Início com os atendimentos do dia, avisos e estoque baixo"
      },
      {
       "src": "prints/chaveirofacil-pc-3.webp",
-      "alt": "Serviços no programa de computador do Chaveiro Fácil, com as ordens de serviço e os orçamentos, o cliente, o endereço, a situação e o valor",
-      "legenda": "Serviços: orçamentos e ordens de serviço por situação"
+      "alt": "Chaveiro Fácil: Orçamento rápido com a sua tabela",
+      "legenda": "Orçamento rápido com a sua tabela"
      },
      {
       "src": "prints/chaveirofacil-pc-4.webp",
-      "alt": "Agenda no programa de computador do Chaveiro Fácil, com os atendimentos marcados do dia, o horário, o cliente e o endereço",
-      "legenda": "Agenda: atendimentos do dia e da semana"
+      "alt": "Chaveiro Fácil: Ordem de serviço, com o termo de autorização",
+      "legenda": "Ordem de serviço, com o termo de autorização"
      },
      {
       "src": "prints/chaveirofacil-pc-5.webp",
-      "alt": "Caixa no programa de computador do Chaveiro Fácil, com as entradas, as saídas, o saldo do mês e cada lançamento por forma de pagamento",
-      "legenda": "Caixa: entradas, saídas e saldo do mês"
+      "alt": "Chaveiro Fácil: Fichas de fechadura com código e segredo escondidos",
+      "legenda": "Fichas de fechadura com código e segredo escondidos"
      },
      {
       "src": "prints/chaveirofacil-pc-6.webp",
-      "alt": "Relatórios no programa de computador do Chaveiro Fácil, com as entradas e saídas do período, o ticket médio, o gráfico e os serviços que mais faturaram",
-      "legenda": "Relatórios: gráficos e serviços que mais faturam"
+      "alt": "Chaveiro Fácil: Agenda do dia e da semana",
+      "legenda": "Agenda do dia e da semana"
      },
      {
       "src": "prints/chaveirofacil-pc-7.webp",
-      "alt": "Aviso ao cliente no WhatsApp com a mensagem pronta, no programa de computador do Chaveiro Fácil",
-      "legenda": "Avisar no WhatsApp: mensagem pronta e editável",
-      "w": 1264,
-      "h": 821
+      "alt": "Chaveiro Fácil: Estoque da van e da loja",
+      "legenda": "Estoque da van e da loja"
+     },
+     {
+      "src": "prints/chaveirofacil-pc-8.webp",
+      "alt": "Chaveiro Fácil: Quanto sobrou na OS e entrega de chaves",
+      "legenda": "Quanto sobrou na OS e entrega de chaves"
+     },
+     {
+      "src": "prints/chaveirofacil-pc-9.webp",
+      "alt": "Chaveiro Fácil: Relatórios com gráficos",
+      "legenda": "Relatórios com gráficos"
      }
     ]
    },
    "completa": {
     "intro": [
-     "O Chaveiro Fácil organiza o dia do chaveiro: do chamado ao recibo, direto do celular."
+     "O Chaveiro Fácil organiza o dia do chaveiro: do chamado ao recibo, direto do celular.",
+     "Para chaveiro autônomo, chaveiraria e serviço 24 horas: abertura de porta e de veículo, cópia de chave, troca de segredo, fechaduras e cofres."
     ],
     "blocos": [
      {
@@ -5340,7 +5390,7 @@
       "c": [
        {
         "li": [
-         "Funciona sem internet e sem login; os dados ficam só no aparelho",
+         "Funciona sem internet e sem login; os dados ficam no aparelho",
          "Backup em arquivo protegido por senha, com aviso quando estiver desatualizado",
          "Exclusão de todos os dados em Ajustes"
         ]
@@ -5351,7 +5401,7 @@
       "t": "Plano grátis",
       "c": [
        {
-        "p": "Até 2 orçamentos e ordens de serviço novos por mês (somados), 4 clientes e 5 produtos no estoque. Excluir um orçamento ou uma OS não devolve a vaga do mês. Nada do que você já cadastrou some ou fica bloqueado se passar do limite."
+        "p": "Até 2 orçamentos e ordens de serviço novos por mês (somados), 4 clientes, 5 produtos no estoque, 2 fichas de fechadura e 2 fotos por OS. Excluir um orçamento ou uma OS não devolve a vaga do mês. Nada do que você já cadastrou some ou fica bloqueado se passar do limite."
        }
       ]
      },
@@ -5362,8 +5412,19 @@
        {
         "li": [
          "Orçamentos, OS, clientes e produtos sem limite",
-         "Avisar o cliente no WhatsApp com a mensagem pronta e editável: agendamento, a caminho, orçamento, serviço concluído, cobrança e resumo",
-         "Programa para computador (Windows) com os mesmos dados, pelo backup do celular",
+         "Fichas de fechadura: marca, perfil, chave virgem e segredo escondido; repita o serviço com um toque",
+         "Fotos sem limite em cada OS",
+         "Quanto sobrou em cada OS: peças, combustível e taxa do cartão",
+         "Termo com quem pede a abertura e autorização para abrir com dano",
+         "Registro de atendimentos com busca e planilha (CSV)",
+         "Vários cilindros na mesma OS, com preço por cilindro e mesma chave",
+         "Condomínios, imobiliárias e frotas: vários locais, desconto próprio e fechamento do mês em PDF",
+         "Estoque da van e da loja, com lista de reposição da van",
+         "Avisos do dia: orçamentos parados e garantias acabando",
+         "Entrega de chaves com assinatura e etiqueta para o chaveiro",
+         "Avisar o cliente com a mensagem pronta e editável, por WhatsApp, Telegram ou outro app",
+         "Conta e nuvem (opcional): os mesmos dados em outro aparelho e no computador",
+         "Programa para computador com os mesmos dados",
          "PDFs com o seu logotipo e assinatura, sem a linha \"Feito com Chaveiro Fácil\"",
          "QR Code Pix com o valor, na tela e no PDF",
          "Relatórios com gráficos e PDF do período",
@@ -5384,40 +5445,509 @@
    "printsCelular": [
     {
      "src": "prints/chaveirofacil-cel-pt-1.webp",
-     "arq": "chaveirofacil-01-inicio.png",
-     "alt": "Início do Chaveiro Fácil com o resumo do dia e o botão de emergência",
+     "arq": "prints-pt/1-home.png",
+     "alt": "Início do Chaveiro Fácil com os atendimentos do dia e os avisos",
      "w": 540,
      "h": 1170
     },
     {
      "src": "prints/chaveirofacil-cel-pt-2.webp",
-     "arq": "chaveirofacil-02-servicos.png",
-     "alt": "Lista de orçamentos e ordens de serviço por situação",
+     "arq": "prints-pt/2-quick-quote.png",
+     "alt": "Orçamento rápido com a sua tabela",
      "w": 540,
      "h": 1170
     },
     {
      "src": "prints/chaveirofacil-cel-pt-3.webp",
-     "arq": "chaveirofacil-03-agenda.png",
-     "alt": "Agenda do dia com os atendimentos marcados",
+     "arq": "prints-pt/3-job.png",
+     "alt": "Ordem de serviço com o termo de autorização",
      "w": 540,
      "h": 1170
     },
     {
      "src": "prints/chaveirofacil-cel-pt-4.webp",
-     "arq": "chaveirofacil-04-clientes.png",
-     "alt": "Clientes residenciais, comerciais e de condomínio",
+     "arq": "prints-pt/4-lock-records.png",
+     "alt": "Fichas de fechadura com código e segredo escondidos",
      "w": 540,
      "h": 1170
     },
     {
      "src": "prints/chaveirofacil-cel-pt-5.webp",
-     "arq": "chaveirofacil-05-mais.png",
-     "alt": "Menu com orçamento rápido, estoque, caixa, tabela de preços e relatórios",
+     "arq": "prints-pt/5-schedule.png",
+     "alt": "Agenda do dia e da semana",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/chaveirofacil-cel-pt-6.webp",
+     "arq": "prints-pt/6-van.png",
+     "alt": "Estoque da van e da loja (Premium)",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/chaveirofacil-cel-pt-7.webp",
+     "arq": "prints-pt/7-profit.png",
+     "alt": "Quanto sobrou na OS e entrega de chaves (Premium)",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/chaveirofacil-cel-pt-8.webp",
+     "arq": "prints-pt/8-reports.png",
+     "alt": "Relatórios com gráficos (Premium)",
      "w": 540,
      "h": 1170
     }
-   ]
+   ],
+   "intl": {
+    "en": {
+     "nome": "LockEasy: Locksmith Jobs",
+     "nomeCurto": "LockEasy",
+     "funcao": "Quotes and jobs for locksmiths",
+     "titulo": "LockEasy: Locksmith Jobs | Free Android app — Nespoli Digital",
+     "metaDescricao": "App for locksmiths: quick quotes, work orders, signed lockout authorization, schedule, inventory and cash book, on phone and computer. Free to download.",
+     "privacidade": "https://nespolidigital.github.io/privacy/chaveirofacil.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/chaveirofacil-termos.html#en",
+     "icone": "icons-intl/chaveirofacil-en.webp",
+     "intro": [
+      "LockEasy organizes a locksmith's day, from the call to the receipt: quotes, jobs, authorization form, schedule, inventory and cash book.",
+      "It works offline and without login, and your data stays on your device. The cloud is optional, for subscribers."
+     ],
+     "publico": "Mobile locksmiths, lock shops and 24-hour service.",
+     "recursos": [
+      {
+       "t": "Quick quotes",
+       "d": "your own price list, travel by mile or km, and after-hours, weekend, holiday and emergency surcharges."
+      },
+      {
+       "t": "Work orders",
+       "d": "partial payments, before and after photos and warranty."
+      },
+      {
+       "t": "Emergency",
+       "d": "a lockout job opened in a few taps."
+      },
+      {
+       "t": "Authorization form",
+       "d": "signed on screen, with a photo of the ID and proof of residence or ownership. Once saved, it never changes."
+      },
+      {
+       "t": "PDF",
+       "d": "quote, work order and receipt to share, with your payment details."
+      },
+      {
+       "t": "Schedule",
+       "d": "a reminder before each job."
+      },
+      {
+       "t": "Inventory",
+       "d": "key blanks, cylinders and locks, taken out automatically when used."
+      },
+      {
+       "t": "Cash book",
+       "d": "income, expenses and receivables."
+      },
+      {
+       "t": "Lock records",
+       "d": "brand, keyway, key blank and hidden bitting."
+      },
+      {
+       "t": "What's left",
+       "d": "parts, fuel and card fee on each job (Premium)."
+      },
+      {
+       "t": "Notify the customer",
+       "d": "ready, editable message by SMS, WhatsApp, Telegram or another app (Premium)."
+      },
+      {
+       "t": "Password-protected backup",
+       "d": "a protected file, with a reminder when it is out of date."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "LockEasy organizes a locksmith's day: from the call to the receipt, right from your phone.",
+       "For mobile locksmiths, lock shops and 24-hour service: lockouts, rekeying, key duplication, car keys, lock installation and safes."
+      ],
+      "blocos": [
+       {
+        "t": "Quotes and jobs",
+        "c": [
+         {
+          "li": [
+           "Quick quotes with your own price list",
+           "Travel by mile or km, after-hours, weekend/holiday and emergency surcharges",
+           "Work orders with partial payments, before/after photos and warranty",
+           "Emergency lockout job in a few taps",
+           "Quote, work order and receipt as PDF to share, with your payment details"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Authorization form",
+        "c": [
+         {
+          "li": [
+           "Lockout authorization signed on screen, with a photo of the ID and proof of residence or ownership",
+           "A saved form never changes: to fix it, collect a new one and the old one is kept"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Schedule, inventory and cash book",
+        "c": [
+         {
+          "li": [
+           "Schedule with a reminder before each job",
+           "Inventory of key blanks, cylinders and locks, taken out automatically when used",
+           "Cash book with income, expenses and receivables"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Your data on your phone",
+        "c": [
+         {
+          "li": [
+           "Works offline and without login; your data stays on the device",
+           "Password-protected backup file, with a reminder when it is out of date",
+           "Delete all data in Settings",
+           "Your currency, units, date format and 12-hour time, set in Settings"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Free plan",
+        "c": [
+         {
+          "p": "Up to 2 new quotes and jobs per month (combined), 4 customers, 5 inventory products, 2 lock records and 2 photos per job. Deleting a quote or job does not give back the month's slot. Nothing you have already saved disappears or gets locked if you go over the limit."
+         }
+        ]
+       },
+       {
+        "t": "Premium (monthly or annual subscription)",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Unlimited quotes, jobs, customers and products",
+           "Lock records: brand, keyway, key blank and hidden bitting; repeat the job with one tap",
+           "Unlimited photos on each job",
+           "What's left on each job: parts, fuel and card fee",
+           "Form with who requests the lockout and authorization to open with damage",
+           "Searchable job log and spreadsheet (CSV)",
+           "Several cylinders on the same job, with price per cylinder and keyed alike",
+           "HOAs, property managers and fleets: several sites, own discount and monthly statement PDF",
+           "Van and shop inventory, with a van restock list",
+           "Today's reminders: quotes with no reply and warranties ending",
+           "Key handover with signature and key tag label",
+           "Notify the customer with a ready, editable message by SMS, WhatsApp, Telegram or another app",
+           "Account and cloud (optional): the same data on another device and on your computer",
+           "Computer program with the same data",
+           "PDFs with your logo and signature, without the \"Made with LockEasy\" line",
+           "Reports with charts and period PDF",
+           "Form text and messages your way",
+           "Screens without the Premium banner"
+          ]
+         },
+         {
+          "p": "The subscription renews automatically through Google Play and can be canceled anytime."
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "The app does not issue tax invoices. Amounts are calculated from what you entered: check them before charging."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/chaveirofacil-cel-en-1.webp",
+       "arq": "1-home.png",
+       "alt": "LockEasy: home with today's jobs and reminders",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/chaveirofacil-cel-en-2.webp",
+       "arq": "2-quick-quote.png",
+       "alt": "LockEasy: quick quote with your price list",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/chaveirofacil-cel-en-3.webp",
+       "arq": "3-job.png",
+       "alt": "LockEasy: job with the authorization form",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/chaveirofacil-cel-en-4.webp",
+       "arq": "4-lock-records.png",
+       "alt": "LockEasy: lock records with hidden code and bitting",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/chaveirofacil-cel-en-5.webp",
+       "arq": "5-schedule.png",
+       "alt": "LockEasy: day and week schedule",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/chaveirofacil-cel-en-6.webp",
+       "arq": "6-van.png",
+       "alt": "LockEasy: van and shop inventory (Premium)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/chaveirofacil-cel-en-7.webp",
+       "arq": "7-profit.png",
+       "alt": "LockEasy: what's left on the job and key handover (Premium)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/chaveirofacil-cel-en-8.webp",
+       "arq": "8-reports.png",
+       "alt": "LockEasy: reports with charts (Premium)",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    },
+    "es": {
+     "nome": "Cerrajería Fácil: Presupuestos",
+     "nomeCurto": "Cerrajería Fácil",
+     "funcao": "Presupuestos y órdenes de trabajo",
+     "titulo": "Cerrajería Fácil: Presupuestos | App Android gratis — Nespoli Digital",
+     "metaDescricao": "App para cerrajeros: presupuesto rápido, órdenes de trabajo, autorización firmada, agenda, inventario y caja, en el celular y la computadora. Descarga gratis.",
+     "privacidade": "https://nespolidigital.github.io/privacy/chaveirofacil.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/chaveirofacil-termos.html#es",
+     "icone": "icons-intl/chaveirofacil-es.webp",
+     "intro": [
+      "Cerrajería Fácil organiza el día del cerrajero, del llamado al recibo: presupuestos, órdenes, autorización de apertura, agenda, inventario y caja.",
+      "Funciona sin internet y sin iniciar sesión, y tus datos quedan en tu dispositivo. La nube es opcional, para suscriptores."
+     ],
+     "publico": "Cerrajeros a domicilio, cerrajerías y servicio de 24 horas.",
+     "recursos": [
+      {
+       "t": "Presupuesto rápido",
+       "d": "tu lista de precios, traslado por km y recargos nocturno, de fin de semana, feriado y urgencia."
+      },
+      {
+       "t": "Órdenes de trabajo",
+       "d": "pagos parciales, fotos de antes y después y garantía."
+      },
+      {
+       "t": "Urgencia",
+       "d": "apertura registrada en pocos toques."
+      },
+      {
+       "t": "Autorización de apertura",
+       "d": "firmada en la pantalla, con foto del documento y del comprobante. Una vez guardada, no cambia."
+      },
+      {
+       "t": "PDF",
+       "d": "presupuesto, orden y recibo para compartir, con tus datos de pago."
+      },
+      {
+       "t": "Agenda",
+       "d": "recordatorio antes de cada trabajo."
+      },
+      {
+       "t": "Inventario",
+       "d": "llaves vírgenes, cilindros y cerraduras con baja automática."
+      },
+      {
+       "t": "Caja",
+       "d": "ingresos, gastos y cuentas por cobrar."
+      },
+      {
+       "t": "Fichas de cerradura",
+       "d": "marca, perfil, llave virgen y combinación oculta."
+      },
+      {
+       "t": "Cuánto quedó",
+       "d": "repuestos, combustible y comisión de tarjeta en cada orden (Premium)."
+      },
+      {
+       "t": "Avisar al cliente",
+       "d": "mensaje listo y editable por WhatsApp, Telegram u otra app (Premium)."
+      },
+      {
+       "t": "Copia con contraseña",
+       "d": "archivo protegido, con aviso cuando está desactualizado."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "Cerrajería Fácil organiza el día del cerrajero: del llamado al recibo, directo desde el celular.",
+       "Para cerrajeros a domicilio, cerrajerías y servicio de 24 horas: aperturas de puertas y autos, copia de llaves, cambio de combinación, cerraduras y cajas fuertes."
+      ],
+      "blocos": [
+       {
+        "t": "Presupuestos y órdenes de trabajo",
+        "c": [
+         {
+          "li": [
+           "Presupuesto rápido con tu lista de precios",
+           "Traslado por km, recargos nocturno, fin de semana/feriado y urgencia",
+           "Órdenes de trabajo con pagos parciales, fotos antes/después y garantía",
+           "Apertura de urgencia en pocos toques",
+           "Presupuesto, orden y recibo en PDF para compartir, con tus datos de pago"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Autorización de apertura",
+        "c": [
+         {
+          "li": [
+           "Autorización firmada en la pantalla, con foto del documento y del comprobante de domicilio o propiedad",
+           "La autorización guardada no cambia: para corregir, se toma una nueva y la anterior queda guardada"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Agenda, inventario y caja",
+        "c": [
+         {
+          "li": [
+           "Agenda con recordatorio antes de cada trabajo",
+           "Inventario de llaves vírgenes, cilindros y cerraduras con baja automática",
+           "Caja con ingresos, gastos y cuentas por cobrar"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Tus datos en tu celular",
+        "c": [
+         {
+          "li": [
+           "Funciona sin internet y sin login; los datos quedan en el dispositivo",
+           "Copia de seguridad en archivo con contraseña, con aviso cuando está desactualizada",
+           "Borrado de todos los datos en Ajustes",
+           "Moneda, medidas y formato de fecha de tu país, en Ajustes"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Plan gratis",
+        "c": [
+         {
+          "p": "Hasta 2 presupuestos y órdenes nuevos por mes (sumados), 4 clientes, 5 productos en inventario, 2 fichas de cerradura y 2 fotos por orden. Borrar un presupuesto u orden no devuelve el lugar del mes. Nada de lo que ya cargaste desaparece ni se bloquea si pasas el límite."
+         }
+        ]
+       },
+       {
+        "t": "Premium (suscripción mensual o anual)",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Presupuestos, órdenes, clientes y productos sin límite",
+           "Fichas de cerradura: marca, perfil, llave virgen y combinación oculta; repite el trabajo con un toque",
+           "Fotos sin límite en cada orden",
+           "Cuánto quedó en cada orden: repuestos, combustible y comisión de tarjeta",
+           "Autorización con quién pide la apertura y permiso para abrir con daño",
+           "Registro de trabajos con búsqueda y planilla (CSV)",
+           "Varios cilindros en la misma orden, con precio por cilindro y misma llave",
+           "Condominios, inmobiliarias y flotas: varios lugares, descuento propio y cierre del mes en PDF",
+           "Inventario de la camioneta y del local, con lista de reposición",
+           "Avisos del día: presupuestos sin respuesta y garantías por vencer",
+           "Entrega de llaves con firma y etiqueta para el llavero",
+           "Avisar al cliente con el mensaje listo y editable, por WhatsApp, Telegram u otra app",
+           "Cuenta y nube (opcional): los mismos datos en otro dispositivo y en la computadora",
+           "Programa para computadora con los mismos datos",
+           "PDF con tu logo y firma, sin la línea \"Hecho con Cerrajería Fácil\"",
+           "Informes con gráficos y PDF del período",
+           "Texto de la autorización y mensajes a tu manera",
+           "Pantallas sin el banner de Premium"
+          ]
+         },
+         {
+          "p": "La suscripción se renueva automáticamente por Google Play y se puede cancelar cuando quieras."
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "La app no emite facturas. Los valores se calculan con lo que cargaste: revísalos antes de cobrar."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/chaveirofacil-cel-es-1.webp",
+       "arq": "1-home.png",
+       "alt": "Cerrajería Fácil: inicio con los trabajos del día y avisos",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/chaveirofacil-cel-es-2.webp",
+       "arq": "2-quick-quote.png",
+       "alt": "Cerrajería Fácil: cotización exprés con tu lista de precios",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/chaveirofacil-cel-es-3.webp",
+       "arq": "3-job.png",
+       "alt": "Cerrajería Fácil: orden de trabajo con la autorización de apertura",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/chaveirofacil-cel-es-4.webp",
+       "arq": "4-lock-records.png",
+       "alt": "Cerrajería Fácil: fichas de cerradura con código y combinación ocultos",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/chaveirofacil-cel-es-5.webp",
+       "arq": "5-schedule.png",
+       "alt": "Cerrajería Fácil: agenda del día y de la semana",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/chaveirofacil-cel-es-6.webp",
+       "arq": "6-van.png",
+       "alt": "Cerrajería Fácil: inventario de la camioneta y del local (Premium)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/chaveirofacil-cel-es-7.webp",
+       "arq": "7-profit.png",
+       "alt": "Cerrajería Fácil: cuánto quedó en la orden y entrega de llaves (Premium)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/chaveirofacil-cel-es-8.webp",
+       "arq": "8-reports.png",
+       "alt": "Cerrajería Fácil: informes con gráficos (Premium)",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    }
+   }
   },
   {
    "slug": "chemora",
