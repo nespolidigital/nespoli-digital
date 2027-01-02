@@ -17172,39 +17172,47 @@
    "privacidade": "https://nespolidigital.github.io/privacy/manicurepro.html",
    "noAppsJson": true,
    "titulo": "Manicure Pro: Gestão | App Android grátis — Nespoli Digital",
-   "metaDescricao": "App de gestão para manicures e nail designers: agenda, ficha de clientes com alergias, serviços, pacotes, esmaltes/estoque, biossegurança, portfólio e…",
+   "metaDescricao": "App para manicure e nail designer: agenda, ficha da cliente com alergias, retorno, esmaltes e financeiro, no celular e no computador. Grátis para baixar.",
    "intro": [
-    "App de gestão para manicures e nail designers: agenda, ficha de clientes com alergias, serviços, pacotes, esmaltes/estoque, biossegurança, portfólio e financeiro do mês, direto no celular."
+    "O Manicure Pro é o app de gestão para quem trabalha com unhas: agenda, ficha da cliente com alergias, retorno de manutenção, estoque de esmaltes e financeiro em um só lugar. Funciona sem internet e os dados ficam no seu celular."
    ],
-   "publico": "Manicures e nail designers que controlam agenda e clientes em caderno/WhatsApp: esquecer retorno de manutenção, não saber quais esmaltes estão acabando, perder o histórico da cliente (alergias!) e não fechar o financeiro do mês.",
+   "publico": "manicures, pedicures e nail designers, autônomas ou em salão.",
    "recursos": [
     {
      "t": "Agenda",
-     "d": "duração somada, horários livres, alerta de conflito, almoço e folgas; mensagens prontas no WhatsApp (confirmação, véspera, atraso, reagendamento, aniversário e retorno)."
+     "d": "dia e semana, duração somada, horários livres e aviso de conflito, almoço, folgas e bloqueios."
     },
     {
-     "t": "Clientes",
-     "d": "ficha com alergias em destaque, preferências, cores e fotos de antes e depois; retorno de manutenção e lista de quem está na hora de voltar."
+     "t": "Ficha da cliente",
+     "d": "alergias em destaque, preferências, cores usadas e fotos de antes e depois."
+    },
+    {
+     "t": "Retorno de manutenção",
+     "d": "prazo por serviço e lista de quem está na hora de voltar."
+    },
+    {
+     "t": "Mensagens prontas",
+     "d": "confirmação, véspera, atraso, reagendamento, aniversário e retorno no WhatsApp, editáveis."
     },
     {
      "t": "Checkout",
-     "d": "desconto, extras, pagamento parcial, pacote e comissão do salão; Pix (Premium)."
+     "d": "desconto, extras, pagamento parcial, pacotes e comissão do salão."
     },
     {
-     "t": "Estoque e esmaltes",
-     "d": "catálogo com lista de compras; biossegurança com prazos."
+     "t": "Financeiro do mês",
+     "d": "faturado, recebido, custo de material, despesas e lucro."
     },
     {
-     "t": "Portfólio",
-     "d": "fotos dos trabalhos, com compartilhamento."
+     "t": "Esmaltes e estoque",
+     "d": "catálogo de cores, materiais e lista de compras."
     },
     {
-     "t": "Financeiro",
-     "d": "mês com entradas/saídas, recibo e ficha em PDF, relatórios."
+     "t": "Biossegurança",
+     "d": "autoclave ou estufa, lote e foto do indicador."
     },
     {
-     "t": "Backup",
-     "d": "dos dados em arquivo .json, com restauração."
+     "t": "PDF, portfólio e backup",
+     "d": "recibo e ficha em PDF, fotos dos trabalhos e backup com senha."
     }
    ],
    "dores": [
@@ -17227,29 +17235,54 @@
    ],
    "doresFonte": "pesquisa",
    "gratis": [
-    "Até 25 clientes",
-    "Até 2 modelos de pacote",
-    "Até 20 esmaltes no catálogo",
-    "Até 15 fotos no portfólio",
-    "Anúncio discreto (banner AdMob) só em Clientes, Serviços, Esmaltes e Portfólio — nunca na Agenda (tela inicial), formulários ou paywall. Nas outras telas, banner próprio \"Seja Premium\"."
+    "Até 4 clientes",
+    "1 modelo de pacote",
+    "Até 5 esmaltes no catálogo",
+    "Até 4 fotos no portfólio",
+    "2 fotos por cliente",
+    "1 imagem de horários livres por mês",
+    "Agenda, mensagens no WhatsApp, retorno, financeiro do mês, biossegurança, PDF e backup sempre liberados"
    ],
    "premium": [
-    "Sem limites de clientes, pacotes, esmaltes e fotos",
-    "Sem anúncios",
-    "Pix no checkout e relatórios completos"
+    "R$ 7,99/mês ou R$ 79,99/ano",
+    "Clientes, pacotes, esmaltes e fotos sem limite",
+    "QR Code do Pix com o valor certo no checkout e no recibo",
+    "Relatórios completos, relatório do mês em PDF e planilha CSV",
+    "Calculadora de preço do serviço",
+    "Vale-presente com controle de saldo",
+    "Reativação de clientes sumidas com mensagem pronta",
+    "Anamnese digital com assinatura da cliente na tela",
+    "Ranking de serviços e clientes, e meta do mês",
+    "Horários livres em imagem para Stories e status",
+    "Horário fixo, lista de espera e confirmação do dia seguinte",
+    "Avisar pelo WhatsApp, Telegram, SMS ou outro app",
+    "Cartão fidelidade, política de falta e aviso para pedir sinal",
+    "Taxas da maquininha, gorjeta e lucro líquido",
+    "Tabela de preços em imagem e passo a passo do set",
+    "Conta e nuvem opcional",
+    "Versão para computador (Windows)",
+    "PDF sem a linha do app e telas sem o banner do Premium"
    ],
    "faq": [
     {
      "q": "O Manicure Pro é grátis?",
-     "a": "Sim. O Manicure Pro é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Até 25 clientes; Até 2 modelos de pacote; Até 20 esmaltes no catálogo. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. É grátis para baixar e usar no Android. No plano grátis você tem até 4 clientes, 1 modelo de pacote, 5 esmaltes, 4 fotos no portfólio, 2 fotos por cliente e 1 imagem de horários livres por mês. O limite só bloqueia criar: nada do que já foi cadastrado some ou trava."
     },
     {
      "q": "O que o Premium do Manicure Pro libera?",
-     "a": "Sem limites de clientes, pacotes, esmaltes e fotos; Sem anúncios; Pix no checkout e relatórios completos."
+     "a": "Tudo sem limite, Pix no checkout, relatórios completos, calculadora de preço, vale-presente, anamnese com assinatura, lista de espera, horário fixo, horários livres em imagem, taxas da maquininha, conta e nuvem e a versão para computador. Custa R$ 7,99/mês ou R$ 79,99/ano."
+    },
+    {
+     "q": "O Manicure Pro funciona no computador?",
+     "a": "Sim. Assinantes Premium baixam o programa para Windows nesta página e entram com a mesma conta do celular ou com um backup feito no app."
+    },
+    {
+     "q": "Onde ficam os dados das clientes?",
+     "a": "No seu celular. A conta e a nuvem são opcionais, para assinantes. As alergias são anotações suas e nunca aparecem nas notificações."
     },
     {
      "q": "Onde baixo o Manicure Pro?",
-     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar. O app é da Nespoli Digital."
     }
    ],
    "print": {
@@ -17260,7 +17293,7 @@
    "gancho": "Manutenção de unha tem data. Quem lembra a cliente, mantém a agenda cheia.",
    "palavras": 507,
    "desktop": {
-    "url": "https://github.com/nespolidigital/downloads/releases/download/manicurepro-v1.0.7/ManicurePro-Computador-Portatil-1.0.7.exe",
+    "url": "https://github.com/nespolidigital/downloads/releases/download/manicurepro-v1.0.8/ManicurePro-Computador-Portatil-1.0.8.exe",
     "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
     "avisoFigura": {
      "src": "prints/manicurepro-pc-aviso-download.webp",
@@ -17269,41 +17302,525 @@
      "w": 376,
      "h": 546
     },
-    "notaHtml": "Como usar: no celular, abra <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
-    "tamanho": "83 MB",
+    "notaHtml": "Sem conta, use o backup: 1) No celular, abra o Manicure Pro e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Manicure Pro no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "87 MB",
     "prints": [
      {
       "src": "prints/manicurepro-pc-1.webp",
-      "alt": "Tela inicial do Manicure Pro para computador, pedindo a importação do backup do assinante",
-      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+      "alt": "Manicure Pro: Tela inicial: entre com a conta do celular ou com o backup",
+      "legenda": "Tela inicial: entre com a conta do celular ou com o backup"
      },
      {
       "src": "prints/manicurepro-pc-2.webp",
-      "alt": "Agenda no programa de computador, com os atendimentos do dia, as clientes na hora de voltar, a aniversariante do dia e o valor a receber",
-      "legenda": "Agenda do dia, com horários livres e encaixes"
+      "alt": "Manicure Pro: Agenda do dia com alergias em destaque",
+      "legenda": "Agenda do dia com alergias em destaque"
      },
      {
       "src": "prints/manicurepro-pc-3.webp",
-      "alt": "Clientes no programa de computador, com a última visita e a data de retorno de cada cliente",
-      "legenda": "Clientes: última visita e retorno marcado"
+      "alt": "Manicure Pro: Ficha da cliente",
+      "legenda": "Ficha da cliente"
      },
      {
       "src": "prints/manicurepro-pc-4.webp",
-      "alt": "Serviços no programa de computador, com preço, duração, retorno e custo de cada serviço, e a calculadora de preço",
-      "legenda": "Serviços com preço, duração e custo"
+      "alt": "Manicure Pro: Esmaltes e estoque",
+      "legenda": "Esmaltes e estoque"
      },
      {
       "src": "prints/manicurepro-pc-5.webp",
-      "alt": "Financeiro no programa de computador, com faturamento, recebido, a receber, lucro, custos, comissões e ticket médio do mês",
-      "legenda": "Financeiro do mês: lucro, comissões e meta"
+      "alt": "Manicure Pro: Portfólio dos trabalhos",
+      "legenda": "Portfólio dos trabalhos"
      },
      {
       "src": "prints/manicurepro-pc-6.webp",
-      "alt": "Esmaltes e estoque no programa de computador, com a cor, a marca e a quantidade de cada esmalte, além de materiais e compras",
-      "legenda": "Estoque de esmaltes, cor a cor"
+      "alt": "Manicure Pro: Financeiro do mês",
+      "legenda": "Financeiro do mês"
+     },
+     {
+      "src": "prints/manicurepro-pc-7.webp",
+      "alt": "Manicure Pro: Lista de espera",
+      "legenda": "Lista de espera"
+     },
+     {
+      "src": "prints/manicurepro-pc-8.webp",
+      "alt": "Manicure Pro: Serviços com preço, duração, retorno e custo",
+      "legenda": "Serviços com preço, duração, retorno e custo"
+     },
+     {
+      "src": "prints/manicurepro-pc-9.webp",
+      "alt": "Manicure Pro: Relatórios: faturamento e horários mais cheios",
+      "legenda": "Relatórios: faturamento e horários mais cheios"
      }
     ]
-   }
+   },
+   "intl": {
+    "en": {
+     "nome": "Manicure Pro: Nail Tech App",
+     "nomeCurto": "Manicure Pro",
+     "funcao": "Nail Tech App",
+     "titulo": "Manicure Pro: Nail Tech App | Free Android app — Nespoli Digital",
+     "metaDescricao": "Nail tech app: appointment book, client profiles with allergies, fill reminders, polish inventory and income, on phone and computer. Free to download.",
+     "privacidade": "https://nespolidigital.github.io/privacy/manicurepro.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/manicurepro-termos.html#en",
+     "icone": "icons-intl/manicurepro-en.webp",
+     "intro": [
+      "Manicure Pro is the business app for nail techs: appointment book, client profiles with allergies, fill reminders, polish inventory and finances in one place.",
+      "It works offline and your data stays on your phone. The cloud is optional, for subscribers."
+     ],
+     "publico": "Nail techs, manicurists and pedicurists, working solo or in a salon.",
+     "recursos": [
+      {
+       "t": "Schedule",
+       "d": "daily and weekly, with total time, open slots and warnings for overlaps, lunch and days off."
+      },
+      {
+       "t": "Client profile",
+       "d": "allergies highlighted, preferences, colors used and before/after photos."
+      },
+      {
+       "t": "Fill reminders",
+       "d": "interval per service and a list of who is due."
+      },
+      {
+       "t": "Ready-made messages",
+       "d": "confirmation, day-before reminder, running late, reschedule and birthday, all editable."
+      },
+      {
+       "t": "Checkout",
+       "d": "discounts, add-ons, partial payments, packages and salon commission."
+      },
+      {
+       "t": "Monthly finances",
+       "d": "billed, received, supply costs, expenses and profit."
+      },
+      {
+       "t": "Polish and supplies",
+       "d": "color catalog, inventory and shopping list."
+      },
+      {
+       "t": "Sanitation log",
+       "d": "autoclave or dry heat, batch and indicator photo."
+      },
+      {
+       "t": "PDF, portfolio and backup",
+       "d": "receipts and client profiles in PDF, photos of your work and a password-protected backup."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "Manicure Pro is the business app for nail techs, manicurists and pedicurists, working solo or in a salon. Appointment book, client profiles with allergies, fill reminders and finances in one place. Works offline and your data stays on your phone."
+      ],
+      "blocos": [
+       {
+        "t": "Free, forever",
+        "c": [
+         {
+          "li": [
+           "Daily and weekly schedule: pick the services and the app adds up the time",
+           "Open slots and next openings, with warnings for overlaps, lunch, buffer time, days off and blocked time",
+           "Status: scheduled, confirmed, completed, no-show, canceled",
+           "Client profile: allergies (toluene, HEMA, formaldehyde and more) highlighted when booking and at the appointment; preferred shape, length and finish, colors used and before/after photos",
+           "Ready-made messages via WhatsApp or another app: confirmation, day-before reminder, running late, reschedule, birthday and time for a fill, all editable",
+           "Fill/rebook reminder per service (e.g. 21 days) and a list of who is due",
+           "Checkout with $ or % discounts, add-ons, partial payments and balances due",
+           "Packages and monthly plans with automatic session tracking; salon commission per service",
+           "Monthly finances: billed, received, supply costs, expenses and profit",
+           "Polish catalog, supply inventory and shopping list",
+           "Sanitation log: autoclave/dry heat, batch and indicator photo",
+           "Receipts, client profiles and sanitation log as PDF (Letter size); phone reminders; portfolio",
+           "Password-protected backup file and dark mode"
+          ]
+         },
+         {
+          "p": "Free: up to 4 clients, 1 package template, 5 polishes, 4 portfolio photos, 2 photos per client and 1 open-slots image per month. Limits only block adding new items; nothing you already saved disappears or gets locked."
+         }
+        ]
+       },
+       {
+        "t": "Premium (monthly or yearly subscription through Google Play)",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Unlimited clients, packages, polishes and photos",
+           "PDFs without the \"Made with Manicure Pro\" line",
+           "Reports: average ticket, busiest hours, top services, no-shows and a monthly PDF report",
+           "CSV spreadsheet of appointments, payments and expenses",
+           "Service price calculator (supplies, your time and margin)",
+           "Gift cards with balance tracking",
+           "Win-back list for clients who stopped coming, with a ready message",
+           "Digital intake form with the client's on-screen signature",
+           "Services ranked by profit and clients by revenue; monthly goal with forecast",
+           "Open slots as an image for Stories and status",
+           "Recurring appointments, waitlist and next-day confirmation queue",
+           "Notify clients by text (SMS), Telegram, WhatsApp or another app",
+           "Loyalty card, no-show policy and deposit reminder",
+           "Card processing fees per payment method, tips and net profit",
+           "Price list image with portfolio photos and step-by-step set notes",
+           "Optional account and cloud: your data on a new phone and on your computer",
+           "Desktop version and screens without the Premium banner"
+          ]
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "Amounts are calculated from what you enter; the app does not issue tax invoices. Allergies are your own notes and never show in notifications."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/manicurepro-cel-en-1.webp",
+       "arq": "1-schedule.png",
+       "alt": "Manicure Pro: daily schedule",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/manicurepro-cel-en-2.webp",
+       "arq": "2-client.png",
+       "alt": "Manicure Pro: client profile with allergies",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/manicurepro-cel-en-3.webp",
+       "arq": "3-polishes.png",
+       "alt": "Manicure Pro: polishes and stock",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/manicurepro-cel-en-4.webp",
+       "arq": "4-portfolio.png",
+       "alt": "Manicure Pro: portfolio",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/manicurepro-cel-en-5.webp",
+       "arq": "5-finances.png",
+       "alt": "Manicure Pro: monthly finances",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/manicurepro-cel-en-6.webp",
+       "arq": "6-waitlist.png",
+       "alt": "Manicure Pro: waitlist",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/manicurepro-cel-en-7.webp",
+       "arq": "7-services.png",
+       "alt": "Manicure Pro: services with price and duration",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/manicurepro-cel-en-8.webp",
+       "arq": "8-reports.png",
+       "alt": "Manicure Pro: reports",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    },
+    "es": {
+     "nome": "Manicura Pro: Agenda de Uñas",
+     "nomeCurto": "Manicura Pro",
+     "funcao": "Agenda de uñas",
+     "titulo": "Manicura Pro: Agenda de Uñas | App Android gratis — Nespoli Digital",
+     "metaDescricao": "App para manicuristas: agenda, ficha de la clienta con alergias, regreso, inventario de esmaltes y finanzas, en el celular y en la computadora.",
+     "privacidade": "https://nespolidigital.github.io/privacy/manicurepro.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/manicurepro-termos.html#es",
+     "icone": "icons-intl/manicurepro-es.webp",
+     "intro": [
+      "Manicura Pro es la app de gestión para quien trabaja con uñas: agenda, ficha de la clienta con alergias, regreso de mantenimiento, inventario de esmaltes y finanzas en un solo lugar.",
+      "Funciona sin internet y tus datos quedan en tu celular. La nube es opcional, para suscriptoras."
+     ],
+     "publico": "Manicuristas, pedicuristas y nail artists, independientes o en salón.",
+     "recursos": [
+      {
+       "t": "Agenda",
+       "d": "día y semana, duración sumada, horarios libres y aviso de choque de citas, almuerzo y días libres."
+      },
+      {
+       "t": "Ficha de la clienta",
+       "d": "alergias destacadas, preferencias, colores usados y fotos de antes y después."
+      },
+      {
+       "t": "Regreso de mantenimiento",
+       "d": "plazo por servicio y lista de quién ya debe volver."
+      },
+      {
+       "t": "Mensajes listos",
+       "d": "confirmación, día anterior, retraso, cambio de cita y cumpleaños, editables."
+      },
+      {
+       "t": "Cobro",
+       "d": "descuento, extras, pago parcial, paquetes y comisión del salón."
+      },
+      {
+       "t": "Finanzas del mes",
+       "d": "facturado, cobrado, costo de materiales, gastos y ganancia."
+      },
+      {
+       "t": "Esmaltes e inventario",
+       "d": "catálogo de colores, materiales y lista de compras."
+      },
+      {
+       "t": "Bioseguridad",
+       "d": "autoclave o estufa, lote y foto del indicador."
+      },
+      {
+       "t": "PDF, portafolio y copia",
+       "d": "recibo y ficha en PDF, fotos de tus trabajos y copia de seguridad con contraseña."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "Manicura Pro es la app de gestión para manicuristas, pedicuristas y nail artists, independientes o en salón. Agenda, ficha de la clienta con alergias, regreso de mantenimiento y finanzas en un solo lugar. Funciona sin internet y tus datos quedan en tu celular."
+      ],
+      "blocos": [
+       {
+        "t": "Gratis, para siempre",
+        "c": [
+         {
+          "li": [
+           "Agenda del día y de la semana: elige los servicios y la app suma la duración",
+           "Horarios libres y próximos espacios, con aviso de choque de citas, almuerzo, intervalo, días libres y bloqueos",
+           "Estados: agendada, confirmada, completada, no asistió, cancelada",
+           "Ficha de la clienta: alergias (tolueno, HEMA, formol y otras) destacadas al agendar y en la cita; forma, largo y acabado preferidos, colores usados y fotos de antes y después",
+           "Mensajes listos por WhatsApp u otra app: confirmación, recordatorio del día anterior, retraso, cambio de cita, cumpleaños y hora de volver, editables",
+           "Regreso de mantenimiento por servicio (ej.: 21 días) y lista de quién ya debe volver",
+           "Cobro con descuento en dinero o %, extras, pago parcial y saldos por cobrar",
+           "Paquetes y planes mensuales con descuento automático de sesiones; comisión del salón por servicio",
+           "Finanzas del mes: facturado, cobrado, costo de materiales, gastos y ganancia",
+           "Catálogo de esmaltes, inventario de materiales y lista de compras",
+           "Bioseguridad: autoclave/estufa, lote y foto del indicador",
+           "Recibo, ficha y bioseguridad en PDF; recordatorios en el celular; portafolio",
+           "Copia de seguridad en archivo con contraseña y modo oscuro"
+          ]
+         },
+         {
+          "p": "Gratis: hasta 4 clientas, 1 modelo de paquete, 5 esmaltes, 4 fotos en el portafolio, 2 fotos por clienta y 1 imagen de horarios libres por mes. El límite solo impide crear; nada de lo que ya guardaste desaparece ni se bloquea."
+         }
+        ]
+       },
+       {
+        "t": "Premium (suscripción mensual o anual por Google Play)",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Clientas, paquetes, esmaltes y fotos sin límite",
+           "PDF sin la línea \"Hecho con Manicura Pro\"",
+           "Informes: ticket promedio, horarios más llenos, servicios más vendidos, inasistencias e informe del mes en PDF",
+           "Hoja de cálculo CSV de citas, pagos y gastos",
+           "Calculadora de precio del servicio (material, tiempo y margen)",
+           "Tarjetas de regalo con control de saldo",
+           "Reactivación de clientas que dejaron de venir, con mensaje listo",
+           "Ficha de salud digital con firma de la clienta en pantalla",
+           "Ranking de servicios por ganancia y de clientas por facturación; meta del mes con proyección",
+           "Horarios libres en imagen para historias y estados",
+           "Cita fija que se repite, lista de espera y confirmación del día siguiente en fila",
+           "Avisar a la clienta por WhatsApp, Telegram, SMS u otra app",
+           "Tarjeta de fidelidad, política de inasistencia y aviso para pedir anticipo",
+           "Comisiones de la terminal por forma de pago, propinas y ganancia neta",
+           "Lista de precios en imagen con fotos del portafolio y paso a paso del set",
+           "Cuenta y nube opcional: tus datos en el celular nuevo y en la computadora",
+           "Versión para computadora y pantallas sin el banner de Premium"
+          ]
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "Los valores se calculan con lo que registras; la app no emite facturas. Las alergias son tus notas y nunca aparecen en las notificaciones."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/manicurepro-cel-es-1.webp",
+       "arq": "1-schedule.png",
+       "alt": "Manicura Pro: agenda del día",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/manicurepro-cel-es-2.webp",
+       "arq": "2-client.png",
+       "alt": "Manicura Pro: ficha de la clienta con alergias",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/manicurepro-cel-es-3.webp",
+       "arq": "3-polishes.png",
+       "alt": "Manicura Pro: esmaltes e inventario",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/manicurepro-cel-es-4.webp",
+       "arq": "4-portfolio.png",
+       "alt": "Manicura Pro: portafolio",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/manicurepro-cel-es-5.webp",
+       "arq": "5-finances.png",
+       "alt": "Manicura Pro: finanzas del mes",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/manicurepro-cel-es-6.webp",
+       "arq": "6-waitlist.png",
+       "alt": "Manicura Pro: lista de espera",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/manicurepro-cel-es-7.webp",
+       "arq": "7-services.png",
+       "alt": "Manicura Pro: servicios con precio y duración",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/manicurepro-cel-es-8.webp",
+       "arq": "8-reports.png",
+       "alt": "Manicura Pro: informes",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    }
+   },
+   "completa": {
+    "intro": [
+     "Manicure Pro é o app de gestão para manicure, pedicure e nail designer, autônoma ou em salão. Agenda, ficha da cliente com alergias, retorno de manutenção e financeiro em um só lugar. Funciona offline e os dados ficam no seu celular."
+    ],
+    "blocos": [
+     {
+      "t": "Grátis, para sempre",
+      "c": [
+       {
+        "li": [
+         "Agenda do dia e da semana: escolha os serviços e o app soma a duração",
+         "Horários livres e próximas vagas, com aviso de conflito, almoço, intervalo, folgas e bloqueios",
+         "Status: agendado, confirmado, concluído, faltou, cancelado",
+         "Ficha da cliente: alergias (tolueno, HEMA, formol e outras) em destaque ao agendar e no atendimento; formato, tamanho e acabamento preferidos, cores usadas e fotos de antes e depois",
+         "Mensagens prontas no WhatsApp: confirmação, véspera, atraso, reagendamento, aniversário e hora de voltar, editáveis",
+         "Retorno de manutenção por serviço (ex.: 21 dias) e lista de quem está na hora de voltar",
+         "Checkout com desconto em reais ou %, extras, pagamento parcial e valores a receber",
+         "Pacotes e planos mensais com baixa automática das sessões; comissão do salão por serviço",
+         "Financeiro do mês: faturado, recebido, custo de material, despesas e lucro",
+         "Catálogo de esmaltes, estoque de materiais e lista de compras",
+         "Biossegurança: autoclave/estufa, lote e foto do indicador",
+         "Recibo, ficha e biossegurança em PDF; lembretes no celular; portfólio",
+         "Backup em arquivo protegido por senha e modo escuro"
+        ]
+       },
+       {
+        "p": "Grátis: até 4 clientes, 1 modelo de pacote, 5 esmaltes, 4 fotos no portfólio, 2 fotos por cliente e 1 imagem de horários livres por mês. O limite só bloqueia criar; nada do que você já cadastrou some ou trava."
+       }
+      ]
+     },
+     {
+      "t": "Premium (assinatura mensal ou anual pela Google Play)",
+      "premium": true,
+      "c": [
+       {
+        "li": [
+         "Clientes, pacotes, esmaltes e fotos sem limite",
+         "QR Code Pix com o valor certo no checkout e no recibo",
+         "PDFs sem a linha \"Feito com Manicure Pro\"",
+         "Relatórios: ticket médio, horários mais cheios, serviços mais vendidos, faltas e relatório do mês em PDF",
+         "Planilha CSV dos atendimentos, pagamentos e despesas",
+         "Calculadora de preço do serviço (material, tempo e margem)",
+         "Vale-presente com controle de saldo",
+         "Reativação de clientes sumidas com mensagem pronta",
+         "Anamnese digital com termo e assinatura da cliente na tela",
+         "Ranking de serviços por lucro e de clientes por faturamento; meta do mês com projeção",
+         "Horários livres em imagem para Stories e status",
+         "Horário fixo que se repete, lista de espera e confirmação do dia seguinte em fila",
+         "Avisar a cliente pelo WhatsApp, Telegram, SMS ou outro app",
+         "Cartão fidelidade, política de falta e aviso para pedir sinal",
+         "Taxas da maquininha por forma de pagamento, gorjeta e lucro líquido",
+         "Tabela de preços em imagem com fotos do portfólio e passo a passo do set",
+         "Conta e nuvem opcional: seus dados no celular novo e no computador",
+         "Versão para computador e telas sem o banner do Premium"
+        ]
+       }
+      ]
+     }
+    ],
+    "notas": [
+     "Os valores são calculados com o que você lança; o app não emite nota fiscal. As alergias são anotações suas e nunca aparecem em notificações."
+    ]
+   },
+   "printsCelular": [
+    {
+     "src": "prints/manicurepro-cel-pt-1.webp",
+     "arq": "prints-pt/1-schedule.png",
+     "alt": "Agenda do dia com os atendimentos confirmados",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/manicurepro-cel-pt-2.webp",
+     "arq": "prints-pt/2-client.png",
+     "alt": "Ficha da cliente com as alergias em destaque",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/manicurepro-cel-pt-3.webp",
+     "arq": "prints-pt/3-polishes.png",
+     "alt": "Catálogo de esmaltes e estoque",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/manicurepro-cel-pt-4.webp",
+     "arq": "prints-pt/4-portfolio.png",
+     "alt": "Portfólio dos trabalhos",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/manicurepro-cel-pt-5.webp",
+     "arq": "prints-pt/5-finances.png",
+     "alt": "Financeiro do mês com lucro e valores a receber",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/manicurepro-cel-pt-6.webp",
+     "arq": "prints-pt/6-waitlist.png",
+     "alt": "Lista de espera (Premium)",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/manicurepro-cel-pt-7.webp",
+     "arq": "prints-pt/7-services.png",
+     "alt": "Serviços com preço, duração, retorno e custo",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/manicurepro-cel-pt-8.webp",
+     "arq": "prints-pt/8-reports.png",
+     "alt": "Relatórios do mês (Premium)",
+     "w": 540,
+     "h": 1170
+    }
+   ]
   },
   {
    "slug": "manutencaofacil",
