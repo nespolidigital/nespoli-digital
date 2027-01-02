@@ -3874,39 +3874,43 @@
    "privacidade": "https://nespolidigital.github.io/privacy/chaveirofacil.html",
    "noAppsJson": true,
    "titulo": "Chaveiro Fácil: Gestão | App Android grátis — Nespoli Digital",
-   "metaDescricao": "O Chaveiro Fácil organiza o dia a dia do chaveiro autônomo e da chaveiraria, sem internet e sem cadastro: os dados ficam no seu celular. - Orçamento rápido:…",
+   "metaDescricao": "Chaveiro Fácil: orçamento rápido, ordem de serviço, termo de abertura assinado, agenda, estoque e caixa para chaveiros. Grátis, sem internet.",
    "intro": [
-    "O Chaveiro Fácil organiza o dia a dia do chaveiro autônomo e da chaveiraria, sem internet e sem cadastro: os dados ficam no seu celular. - Orçamento rápido: toque nos serviços da sua tabela, informe a distância e o app soma o deslocamento (com km incluídos na taxa) e os adicionais de horário noturno, fim de semana ou feriado e emergência, em percentual ou valor fixo; desconto em reais ou em % - Ordens de serviço: da agenda à conclusão (Agendado, A caminho, Em execução, Concluído), com fotos de antes e depois, pagamentos parciais e saldo a receber - Termo de autorização de abertura: nome e CPF do solicitante (com conferência dos dígitos), foto do documento e do comprovante de vínculo e assinatura na tela, com PDF; é um registro de apoio e não substitui a conferência pessoal do documento e do vínculo - PDFs de orçamento, OS, recibo e termo para enviar pelo WhatsApp - Clientes com veículos, agenda com lembretes, estoque com baixa automática e lista de compras, caixa com entradas, saídas e contas a receber - Backup em arquivo, que você guarda onde quiser - Premium: tudo sem limites, logotipo no PDF, QR Code Pix, relatórios e sem anúncios; não emite nota fiscal"
+    "O Chaveiro Fácil organiza o dia do chaveiro autônomo e da chaveiraria, do chamado ao recibo. Funciona sem internet e sem cadastro: os dados ficam no seu celular."
    ],
    "publico": null,
    "recursos": [
     {
-     "t": null,
-     "d": "Orçamento rápido"
+     "t": "Orçamento rápido",
+     "d": "some os serviços da sua tabela, o deslocamento por km e os adicionais de noite, fim de semana, feriado e emergência."
     },
     {
-     "t": null,
-     "d": "Ordens de serviço com termo de autorização assinado"
+     "t": "Ordem de serviço",
+     "d": "do agendamento à conclusão, com fotos de antes e depois, pagamentos parciais, garantia e saldo a receber."
     },
     {
-     "t": null,
-     "d": "Agenda de atendimentos"
+     "t": "Termo de abertura",
+     "d": "nome e CPF de quem pediu, foto do documento e assinatura na tela, com PDF. É um registro de apoio e não substitui a conferência pessoal."
     },
     {
-     "t": null,
-     "d": "Clientes"
+     "t": "Avisar no WhatsApp",
+     "d": "mensagem pronta e editável para agendamento, a caminho, orçamento, serviço concluído e cobrança; quem envia é você (Premium)."
     },
     {
-     "t": null,
-     "d": "Estoque de chaves e peças"
+     "t": "Agenda",
+     "d": "atendimentos do dia e da semana, com lembrete antes da hora."
     },
     {
-     "t": null,
-     "d": "Caixa (entradas e saídas)"
+     "t": "Estoque",
+     "d": "chaves, cilindros e fechaduras com baixa automática e lista de compras."
     },
     {
-     "t": null,
-     "d": "QR Code Pix e relatórios. Os dados ficam guardados no aparelho"
+     "t": "Caixa",
+     "d": "entradas, saídas e contas a receber, com a chave Pix no PDF."
+    },
+    {
+     "t": "Busca sem acento",
+     "d": "encontra clientes, serviços e peças mesmo sem acento."
     }
    ],
    "dores": [
@@ -3935,7 +3939,14 @@
     "Quem já passou do limite não perde nada: o que já existe continua abrindo e sendo editado; só a criação de item novo acima do limite pede Premium. Backup e exclusão de dados são sempre grátis."
    ],
    "premium": [
-    "Orçamentos e OS sem limite por mês; clientes e produtos sem limite; PDFs com logotipo e assinatura, sem a linha \"Feito com Chaveiro Fácil\"; QR Code Pix com valor na tela e no PDF; relatórios com gráficos e PDF do período; texto do termo e mensagens personalizados; sem anúncios"
+    "Orçamentos, OS, clientes e produtos sem limite",
+    "Avisar o cliente no WhatsApp com mensagem pronta e editável: agendamento, a caminho, orçamento, serviço concluído, cobrança e resumo",
+    "Programa para computador (Windows), pelo backup do celular",
+    "PDFs com logotipo e assinatura, sem a linha \"Feito com Chaveiro Fácil\"",
+    "QR Code Pix com o valor, na tela e no PDF",
+    "Relatórios com gráficos e PDF do período",
+    "Texto do termo e das mensagens do seu jeito",
+    "Sem banners na tela"
    ],
    "faq": [
     {
@@ -3944,7 +3955,11 @@
     },
     {
      "q": "O que o Premium do Chaveiro Fácil libera?",
-     "a": "Orçamentos e OS sem limite por mês; clientes e produtos sem limite; PDFs com logotipo e assinatura, sem a linha \"Feito com Chaveiro Fácil\"; QR Code Pix com valor na tela e no PDF; relatórios com gráficos e PDF do período; texto do termo e mensagens personalizados; sem anúncios."
+     "a": "Orçamentos, OS, clientes e produtos sem limite; Avisar o cliente no WhatsApp com mensagem pronta e editável: agendamento, a caminho, orçamento, serviço concluído, cobrança e resumo; Programa para computador (Windows), pelo backup do celular; PDFs com logotipo e assinatura, sem a linha \"Feito com Chaveiro Fácil\"; QR Code Pix com o valor, na tela e no PDF; Relatórios com gráficos e PDF do período; Texto do termo e das mensagens do seu jeito; Sem banners na tela."
+    },
+    {
+     "q": "O Chaveiro Fácil funciona no computador?",
+     "a": "Sim, para assinantes. No celular, com o Premium ativo, gere o backup com senha. No computador com Windows 10 ou 11, baixe o programa nesta página e importe o backup com a mesma senha."
     },
     {
      "q": "Onde baixo o Chaveiro Fácil?",
@@ -3959,7 +3974,7 @@
    "gancho": "Abertura sem termo assinado é risco que nenhum chaveiro deveria correr.",
    "palavras": 700,
    "desktop": {
-    "url": "https://github.com/nespolidigital/downloads/releases/download/chaveirofacil-v1.0.5/ChaveiroFacil-Computador-Portatil-1.0.5.exe",
+    "url": "https://github.com/nespolidigital/downloads/releases/download/chaveirofacil-v1.0.6/ChaveiroFacil-Computador-Portatil-1.0.6.exe",
     "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
     "avisoFigura": {
      "src": "prints/chaveirofacil-pc-aviso-download.webp",
@@ -4000,6 +4015,13 @@
       "src": "prints/chaveirofacil-pc-6.webp",
       "alt": "Relatórios no programa de computador do Chaveiro Fácil, com as entradas e saídas do período, o ticket médio, o gráfico e os serviços que mais faturaram",
       "legenda": "Relatórios: gráficos e serviços que mais faturam"
+     },
+     {
+      "src": "prints/chaveirofacil-pc-7.webp",
+      "alt": "Aviso ao cliente no WhatsApp com a mensagem pronta, no programa de computador do Chaveiro Fácil",
+      "legenda": "Avisar no WhatsApp: mensagem pronta e editável",
+      "w": 1264,
+      "h": 821
      }
     ]
    }
