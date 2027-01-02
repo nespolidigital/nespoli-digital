@@ -27589,6 +27589,14 @@
      "a": "Sim. O Obra Fácil é grátis para baixar e usar, no Android e no computador. No plano grátis, cada módulo profissional pode ser usado 1 vez por mês. O Pro libera o uso sem limite."
     },
     {
+     "q": "Preciso criar conta para usar o Obra Fácil?",
+     "a": "Não. A partir da versão 1.0.8 do app, dá para usar o plano grátis no celular sem criar conta. Quando quiser, crie a conta e leve tudo o que já fez para a nuvem. A conta é pedida para assinar o Pro, para usar o programa de computador e para o que liga você a outra pessoa, como o marketplace e os convites."
+    },
+    {
+     "q": "Onde ficam os meus dados?",
+     "a": "Sem conta, só no seu celular: nada vai para a nuvem. Se o aparelho for perdido ou o app for desinstalado, os dados se perdem, então faça backup em Ajustes com frequência. Com conta, os dados ficam na nuvem e aparecem no celular e no computador. Nos pedidos do marketplace, a foto de capa aparece desfocada para quem ainda não desbloqueou o pedido. Ao excluir a conta, os dados e os arquivos enviados são apagados."
+    },
+    {
      "q": "Onde baixo o Obra Fácil?",
      "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
     },
@@ -27605,7 +27613,7 @@
    "gancho": "Orçamento de obra no caderno é prejuízo esperando acontecer. Veja como emitir em PDF profissional direto do celular.",
    "palavras": 419,
    "desktop": {
-    "url": "https://github.com/nespolidigital/downloads/releases/download/obrafacil-v1.0.7/ObraFacil-Computador-Portatil-1.0.7.exe",
+    "url": "https://github.com/nespolidigital/downloads/releases/download/obrafacil-v1.0.8/ObraFacil-Computador-Portatil-1.0.8.exe",
     "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital e usa a sua própria conta do app.",
     "avisoFigura": {
      "src": "prints/obrafacil-pc-aviso-download.webp",
@@ -27614,8 +27622,8 @@
      "w": 376,
      "h": 546
     },
-    "notaHtml": "Como usar: 1) No computador, clique no botão de download desta página. 2) Abra o programa Obra Fácil. 3) Entre com o <strong>mesmo e-mail e senha do app</strong>. Pronto: seus dados aparecem no computador, e o que você muda em um aparece no outro. Quem ainda não tem conta pode criar pelo próprio programa.",
-    "tamanho": "83 MB",
+    "notaHtml": "Como usar: 1) No computador, clique no botão de download desta página. 2) Abra o programa Obra Fácil. 3) Entre com o <strong>mesmo e-mail e senha do app</strong>. Pronto: seus dados aparecem no computador, e o que você muda em um aparece no outro. No computador, o acesso é sempre pela conta: quem usa o celular sem conta cria uma, leva para ela tudo o que já fez e entra no programa com o mesmo e-mail e senha.",
+    "tamanho": "87 MB",
     "prints": [
      {
       "src": "prints/obrafacil-pc-1.webp",
@@ -27663,7 +27671,7 @@
    },
    "completa": {
     "intro": [
-     "Gerencie sua obra do orçamento à entrega, sem planilha e sem papelada perdida, com os dados salvos na nuvem da sua conta."
+     "Gerencie sua obra do orçamento à entrega, sem planilha e sem papelada perdida. Use grátis sem criar conta, com os dados só no seu celular, ou entre com a sua conta e guarde tudo na nuvem."
     ],
     "blocos": [
      {
@@ -27804,7 +27812,7 @@
      "icone": "icons-intl/obrafacil-en.webp",
      "intro": [
       "Run every job from the first estimate to the final walkthrough, without spreadsheets or lost paperwork.",
-      "JobEasy brings estimates, contracts, schedule, daily logs and money together for each job. You sign in with your account, and your data is saved in the cloud."
+      "JobEasy brings estimates, contracts, schedule, daily logs and money together for each job. Start free without an account, with your data only on your phone, or sign in and keep everything in the cloud."
      ],
      "publico": "General contractors, remodelers, handymen, electricians, plumbers, painters and small construction companies.",
      "recursos": [
@@ -27843,7 +27851,7 @@
      ],
      "completa": {
       "intro": [
-       "JobEasy helps contractors and remodelers create professional PDF estimates, write contracts and change orders, keep daily logs, and track the money on each job. Your data is saved in the cloud and stays with your account."
+       "JobEasy helps contractors and remodelers create professional PDF estimates, write contracts and change orders, keep daily logs, and track the money on each job. Use it free without an account and your data stays on your phone; create an account anytime and take everything to the cloud."
       ],
       "blocos": [
        {
@@ -27878,7 +27886,7 @@
         "t": "Also on your computer",
         "c": [
          {
-          "p": "Download the Windows program on this page and sign in with the same account."
+          "p": "Download the Windows program on this page and sign in with your account, the same one as on your phone."
          }
         ]
        },
@@ -27964,7 +27972,7 @@
      "icone": "icons-intl/obrafacil-es.webp",
      "intro": [
       "Gestiona cada obra desde el presupuesto hasta la entrega, sin hojas de cálculo ni papeles perdidos.",
-      "Obra Fácil reúne presupuestos, contratos, cronograma, diario de obra y dinero de cada trabajo. Entras con tu cuenta y tus datos se guardan en la nube."
+      "Obra Fácil reúne presupuestos, contratos, cronograma, diario de obra y dinero de cada trabajo. Empieza gratis sin crear cuenta, con los datos solo en tu teléfono, o entra con tu cuenta y guarda todo en la nube."
      ],
      "publico": "Constructores, contratistas, empresas de reformas, albañiles, electricistas, plomeros y pintores.",
      "recursos": [
@@ -28003,7 +28011,7 @@
      ],
      "completa": {
       "intro": [
-       "Con Obra Fácil creas presupuestos profesionales en PDF, preparas contratos y adicionales, llevas el diario de obra y controlas el dinero de cada trabajo. Tus datos se guardan en la nube, en tu cuenta."
+       "Con Obra Fácil creas presupuestos profesionales en PDF, preparas contratos y adicionales, llevas el diario de obra y controlas el dinero de cada trabajo. Puedes usarla gratis sin cuenta, con los datos solo en tu teléfono; crea la cuenta cuando quieras y lleva todo a la nube."
       ],
       "blocos": [
        {
@@ -28045,7 +28053,7 @@
         "t": "También en el ordenador o la computadora",
         "c": [
          {
-          "p": "Descarga el programa para Windows en esta página y entra con la misma cuenta."
+          "p": "Descarga el programa para Windows en esta página y entra con tu cuenta, la misma del teléfono."
          }
         ]
        },
