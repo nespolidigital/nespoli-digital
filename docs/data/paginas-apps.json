@@ -3710,7 +3710,7 @@
    "intro": [
     "O Caminhoneiro Fácil organiza a vida de quem vive da estrada, no celular e sem internet. Antes de aceitar a carga, você vê se o frete paga a viagem e quanto pedir. Depois, acompanha adiantamento, saldo, diesel, gastos e o lucro por km de cada viagem. Os dados ficam no aparelho, com backup em arquivo."
    ],
-   "publico": "Caminhoneiros autônomos, agregados e pequenas frotas.",
+   "publico": "caminhoneiros autônomos, agregados e pequenas frotas.",
    "recursos": [
     {
      "t": null,
@@ -3727,6 +3727,10 @@
     {
      "t": null,
      "d": "Adiantamento, saldo e cobrança no WhatsApp"
+    },
+    {
+     "t": null,
+     "d": "Fatura em PDF com número da carga, acréscimos e prazo"
     },
     {
      "t": null,
@@ -3782,6 +3786,7 @@
    "doresFonte": "pesquisa",
    "gratis": [
     "3 fretes novos por mês",
+    "1 fatura nova por mês",
     "1 caminhão",
     "4 documentos",
     "4 itens de manutenção por caminhão",
@@ -3791,7 +3796,8 @@
     "Calculadora, piso do frete, gastos e abastecimentos sem limite"
    ],
    "premium": [
-    "Fretes, documentos, manutenção, pneus e contas sem limite",
+    "R$ 7,99/mês ou R$ 79,99/ano",
+    "Fretes, faturas, documentos, manutenção, pneus e contas sem limite",
     "Avisos prontos e contraproposta no WhatsApp",
     "Vários caminhões e motoristas, com comissão e acerto em PDF",
     "Recibo com QR Code Pix e sem a linha do app",
@@ -3800,24 +3806,29 @@
     "Lançamento por voz sem limite",
     "Checklist próprio e PDF da jornada",
     "Até 15 fotos por frete",
+    "Conta e nuvem opcional para usar a mesma conta em outro celular",
     "Sem anúncios"
    ],
    "faq": [
     {
      "q": "O Caminhoneiro Fácil é grátis?",
-     "a": "Sim. O Caminhoneiro Fácil é grátis para baixar e usar no Android. O plano grátis traz 3 fretes novos por mês, 1 caminhão e 4 documentos, com calculadora, piso do frete, gastos e abastecimentos sem limite. Nada do que você cadastrou some se passar do limite. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. É grátis para baixar e usar no Android. O plano grátis traz 3 fretes novos e 1 fatura nova por mês, 1 caminhão, 4 documentos, 4 itens de manutenção por caminhão, 2 fotos por frete, 6 pneus, 3 contas do caminhão e 5 lançamentos por voz por mês. Gastos, abastecimentos, calculadora e piso do frete são sem limite. Nada do que você cadastrou é apagado."
     },
     {
      "q": "O que o Premium do Caminhoneiro Fácil libera?",
-     "a": "Fretes, documentos, manutenção, pneus e contas sem limite; Avisos prontos e contraproposta no WhatsApp; Vários caminhões e motoristas, com comissão e acerto em PDF; Recibo com QR Code Pix e sem a linha do app; PDF do piso do frete para negociar; Relatórios por rota, contratante e caminhão, com PDF e planilha; Lançamento por voz sem limite; Checklist próprio e PDF da jornada; Até 15 fotos por frete; Sem anúncios. O preço é o da Google Play: R$ 7,99 por mês ou R$ 79,99 por ano no Brasil."
+     "a": "Fretes e faturas sem limite, avisos prontos e contraproposta no WhatsApp, vários caminhões e motoristas com acerto em PDF, recibo com QR Code Pix, PDF do piso, relatórios completos, voz sem limite, checklist próprio, PDF da jornada, conta e nuvem opcional e sem anúncios. Custa R$ 7,99/mês ou R$ 79,99/ano."
     },
     {
      "q": "O app é da ANTT?",
      "a": "Não. O Caminhoneiro Fácil é da Nespoli Digital e não tem ligação com órgão do governo. A tabela do piso vem da portaria publicada pela ANTT; confira a vigente antes de fechar o frete."
     },
     {
+     "q": "Onde ficam os meus dados?",
+     "a": "No seu aparelho, com backup em arquivo. A conta e a nuvem são opcionais, para assinantes."
+    },
+    {
      "q": "Onde baixo o Caminhoneiro Fácil?",
-     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar. O app é da Nespoli Digital."
     }
    ],
    "print": {
@@ -3854,7 +3865,8 @@
          "Vale-pedágio e CIOT anotados no frete",
          "Lucro do frete e lucro por km, com gastos e diesel da viagem",
          "Fotos do canhoto e recibo do frete em PDF",
-         "Cobrança pelo WhatsApp"
+         "Cobrança pelo WhatsApp",
+         "Fatura em PDF com número da carga, acréscimos e prazo"
         ]
        }
       ]
@@ -3901,7 +3913,7 @@
       "t": "Plano grátis",
       "c": [
        {
-        "p": "3 fretes novos por mês, 1 caminhão, 4 documentos, 4 itens de manutenção por caminhão, 2 fotos por frete, 6 pneus, 3 contas do caminhão e 5 lançamentos por voz por mês. Gastos, abastecimentos, calculadora e piso são sem limite. Os limites só valem para itens novos: nada do que você cadastrou é apagado."
+        "p": "3 fretes novos por mês, 1 caminhão, 4 documentos, 4 itens de manutenção por caminhão, 2 fotos por frete, 6 pneus, 3 contas do caminhão e 5 lançamentos por voz por mês. 1 fatura nova por mês. Gastos, abastecimentos, calculadora e piso são sem limite. Os limites só valem para itens novos: nada do que você cadastrou é apagado."
        }
       ]
      },
@@ -3916,52 +3928,561 @@
          "Vários caminhões e motoristas com comissão e acerto em PDF",
          "Recibo com QR Code Pix e sem a linha do app",
          "PDF do piso para negociar",
-         "Relatórios por rota",
-         "Contratante e caminhão com PDF e planilha",
+         "Relatórios por rota, contratante e caminhão com PDF e planilha",
          "Todos os pneus e contas",
          "Voz sem limite",
          "Checklist próprio",
-         "PDF da jornada e sem anúncios"
+         "PDF da jornada",
+         "Conta e nuvem opcional para usar a mesma conta em outro celular",
+         "Sem anúncios"
         ]
        }
       ]
      }
     ],
     "notas": [
-     "Seus dados ficam no aparelho. Faça backup em arquivo e restaure quando quiser.",
+     "Seus dados ficam no aparelho. Faça backup em arquivo e restaure quando quiser. A Conta e nuvem é opcional, só no Premium.",
      "O app não é da ANTT nem de órgão do governo. A tabela do piso vem da portaria publicada em gov.br/antt: confira a vigente antes de fechar o frete. A jornada no app é um registro de apoio e não substitui o controle oficial, o tacógrafo nem orientação jurídica. Os valores são calculados com o que você lança. O app não emite CT-e, MDF-e nem nota fiscal."
     ]
    },
    "printsCelular": [
     {
      "src": "prints/caminhoneirofacil-cel-pt-1.webp",
-     "arq": "caminhoneirofacil-1-inicio.png",
-     "alt": "Início do Caminhoneiro Fácil com atalhos, frete em viagem e média de consumo",
+     "arq": "prints-pt/1-home.png",
+     "alt": "Início do Caminhoneiro Fácil com atalhos e o frete em viagem",
      "w": 540,
      "h": 1170
     },
     {
      "src": "prints/caminhoneirofacil-cel-pt-2.webp",
-     "arq": "caminhoneirofacil-2-fretes.png",
-     "alt": "Lista de fretes com valor líquido, lucro e valor por km",
+     "arq": "prints-pt/2-load.png",
+     "alt": "Frete com custos, lucro e lucro por km",
      "w": 540,
      "h": 1170
     },
     {
      "src": "prints/caminhoneirofacil-cel-pt-3.webp",
-     "arq": "caminhoneirofacil-3-caminhao.png",
-     "alt": "Tela do caminhão com hodômetro, média e custo fixo por km",
+     "arq": "prints-pt/3-truck.png",
+     "alt": "Caminhão com hodômetro, média e custo fixo por km",
      "w": 540,
      "h": 1170
     },
     {
      "src": "prints/caminhoneirofacil-cel-pt-4.webp",
-     "arq": "caminhoneirofacil-4-relatorios.png",
-     "alt": "Relatório do mês com fretes, custos, lucro e gastos por categoria",
+     "arq": "prints-pt/4-owed.png",
+     "alt": "A receber por faixa de atraso",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/caminhoneirofacil-cel-pt-5.webp",
+     "arq": "prints-pt/5-reports.png",
+     "alt": "Relatório do mês com custos e lucro",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/caminhoneirofacil-cel-pt-6.webp",
+     "arq": "prints-pt/6-bills.png",
+     "alt": "Contas do caminhão",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/caminhoneirofacil-cel-pt-7.webp",
+     "arq": "prints-pt/7-tires.png",
+     "alt": "Pneus por posição e custo por km",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/caminhoneirofacil-cel-pt-8.webp",
+     "arq": "prints-pt/8-hours.png",
+     "alt": "Jornada com o limite de direção",
      "w": 540,
      "h": 1170
     }
-   ]
+   ],
+   "intl": {
+    "en": {
+     "nome": "TruckerEasy: Load & Fuel Log",
+     "nomeCurto": "TruckerEasy",
+     "funcao": "Load and fuel log for truckers",
+     "titulo": "TruckerEasy: Load & Fuel Log | Free Android app — Nespoli Digital",
+     "metaDescricao": "Trucking app for owner-operators: loads, fuel, expenses, IFTA miles, per diem, tires and profit per mile on your phone. Free to download.",
+     "privacidade": "https://nespolidigital.github.io/privacy/caminhoneirofacil.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/caminhoneirofacil-termos.html#en",
+     "icone": "icons-intl/caminhoneirofacil-en.webp",
+     "intro": [
+      "TruckerEasy keeps the numbers of owner-operators, leased drivers and small fleets on your phone, even with no signal. Before you take a load, you see if it pays and how much to ask for. Then you track advances, balances, fuel, expenses and profit per mile.",
+      "Your data stays on your device, with file backup. The cloud is optional, for subscribers."
+     ],
+     "publico": "Owner-operators, leased drivers and small fleets.",
+     "recursos": [
+      {
+       "t": "Take it or pass?",
+       "d": "profit of the load and the least you should ask for."
+      },
+      {
+       "t": "Loads",
+       "d": "flat rate, per mile or per ton, with load number, detention, lumper and other extras."
+      },
+      {
+       "t": "Invoice PDF",
+       "d": "load number, extras, payment terms and proof of delivery."
+      },
+      {
+       "t": "Fuel",
+       "d": "diesel and DEF fill-ups with MPG from full tank to full tank."
+      },
+      {
+       "t": "Voice entry",
+       "d": "say \"120 gallons at 3.89\", check it and save."
+      },
+      {
+       "t": "Where the money went",
+       "d": "of every $100 that came in, how much you kept."
+      },
+      {
+       "t": "IFTA by state",
+       "d": "miles and fuel by state or province, with a quarter summary (Premium)."
+      },
+      {
+       "t": "Per diem",
+       "d": "days away from home and a year package for your accountant (Premium)."
+      },
+      {
+       "t": "Tires and maintenance",
+       "d": "rotation, retreads, cost per mile and service by miles or date."
+      },
+      {
+       "t": "Truck bills",
+       "d": "due dates and how many miles to go to pay the month."
+      },
+      {
+       "t": "Checklist and documents",
+       "d": "pre-trip with photos and reminders for CDL, medical card, registration, insurance and permits."
+      },
+      {
+       "t": "Hours",
+       "d": "support log of driving, breaks, waiting and rest, with limit alerts."
+      }
+     ],
+     "completa": {
+      "intro": [],
+      "blocos": [
+       {
+        "t": "Take it or pass?",
+        "c": [
+         {
+          "li": [
+           "Enter the offered rate, loaded and deadhead miles, MPG and diesel price: the app shows the profit and says if the load pays",
+           "\"Ask at least\": the rate that covers your costs and leaves the profit you want",
+           "Rate per mile, cost per mile and profit per mile (CPM/RPM)"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Loads",
+        "c": [
+         {
+          "li": [
+           "Pickup, delivery, customer, commodity, load number and rate (flat, per mile or per ton)",
+           "Paste the load details from the broker's message and the app fills in the form (Premium)",
+           "Detention, lumper and other extras",
+           "Advances, balances and what is still owed, with aging by days past due (Premium)",
+           "Invoice PDF with load number, extras, payment terms and proof of delivery",
+           "Photos of the POD and load receipt in PDF",
+           "Notify the customer by text, WhatsApp or Telegram: loaded, on the way, arrived, delivered (Premium)"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Fuel and expenses",
+        "c": [
+         {
+          "li": [
+           "Diesel and DEF fill-ups with MPG from full tank to full tank",
+           "Tolls, meals, lodging, tire shop, lumper, repairs and other expenses",
+           "Voice entry: say \"120 gallons at 3.89\", check it and save",
+           "Where the money went: of every $100 that came in, how much you kept"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "IFTA and per diem (Premium)",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Miles by state or province: write down the odometer at each state line. No GPS",
+           "Fuel bought by state, quarter summary in PDF and spreadsheet for the return",
+           "Days away from home (3/4 on departure and return days) and a year package for your accountant"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Truck",
+        "c": [
+         {
+          "li": [
+           "Odometer and preventive maintenance by miles or date",
+           "Tires by position: rotation, retreads and cost per mile",
+           "Truck bills with due dates and how many miles to go to pay the month",
+           "Pre-trip checklist with photos",
+           "Documents with expiration dates (CDL, medical card, registration, insurance, permits) and reminders"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Hours and reports",
+        "c": [
+         {
+          "li": [
+           "Support log of driving, breaks, waiting and rest, with limit alerts. References for US HOS, Canada, EU/UK, Mexico and Australia (Premium for other countries' limits)",
+           "Loads, costs, profit per mile, best and worst trip of the month"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Free plan",
+        "c": [
+         {
+          "p": "3 new loads per month, 1 truck, 4 documents, 4 maintenance items per truck, 2 photos per load, 6 tires, 3 truck bills and 5 voice entries per month. 1 new invoice per month. Expenses, fill-ups and the calculator are unlimited. Limits only apply to new items: nothing you added is deleted."
+         }
+        ]
+       },
+       {
+        "t": "Premium",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Unlimited loads and invoices",
+           "Customer messages by text, WhatsApp or Telegram",
+           "Paste a load",
+           "IFTA by state",
+           "Per diem",
+           "Aging of money owed",
+           "Several trucks and drivers with commission and settlement PDF",
+           "Reports by route, customer and truck with PDF and spreadsheet",
+           "All tires and bills",
+           "Unlimited voice",
+           "Your own checklists",
+           "Hours log PDF",
+           "Hours limits of other countries",
+           "Optional Account & cloud to use the same account on another phone",
+           "No ads"
+          ]
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "Your data stays on your device. Back up to a file and restore whenever you want. Account & cloud is optional, only in Premium.",
+       "The app is not an ELD and does not replace your logbook or legal advice. It does not calculate or file IFTA taxes and does not issue tax invoices. Amounts are calculated from what you enter. Confirm per diem rates and deductions with your accountant."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/caminhoneirofacil-cel-en-1.webp",
+       "arq": "1-home.png",
+       "alt": "TruckerEasy: home with shortcuts and the load in transit",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/caminhoneirofacil-cel-en-2.webp",
+       "arq": "2-load.png",
+       "alt": "TruckerEasy: load with costs, profit and profit per mile",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/caminhoneirofacil-cel-en-3.webp",
+       "arq": "3-ifta.png",
+       "alt": "TruckerEasy: IFTA miles and fuel by state (Premium)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/caminhoneirofacil-cel-en-4.webp",
+       "arq": "4-owed.png",
+       "alt": "TruckerEasy: money owed by days past due (Premium)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/caminhoneirofacil-cel-en-5.webp",
+       "arq": "5-reports.png",
+       "alt": "TruckerEasy: monthly report with costs and profit",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/caminhoneirofacil-cel-en-6.webp",
+       "arq": "6-perdiem.png",
+       "alt": "TruckerEasy: per diem days and total (Premium)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/caminhoneirofacil-cel-en-7.webp",
+       "arq": "7-truck.png",
+       "alt": "TruckerEasy: truck with odometer, MPG and fixed cost per mile",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/caminhoneirofacil-cel-en-8.webp",
+       "arq": "8-hours.png",
+       "alt": "TruckerEasy: hours with the driving limit",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    },
+    "es": {
+     "nome": "Camionero Fácil: Fletes",
+     "nomeCurto": "Camionero Fácil",
+     "funcao": "Fletes, diésel y gastos",
+     "titulo": "Camionero Fácil: Fletes | App Android gratis — Nespoli Digital",
+     "metaDescricao": "App para camioneros: fletes, diésel, gastos, llantas, cuentas y documentos del camión, con la ganancia por km de cada viaje. Descarga gratis.",
+     "privacidade": "https://nespolidigital.github.io/privacy/caminhoneirofacil.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/caminhoneirofacil-termos.html#es",
+     "icone": "icons-intl/caminhoneirofacil-es.webp",
+     "intro": [
+      "Camionero Fácil organiza las cuentas del camionero en el celular y sin internet. Antes de aceptar la carga, ves si el flete paga el viaje y cuánto pedir. Después controlas anticipo, saldo, diésel, gastos y la ganancia por km.",
+      "Tus datos quedan en el dispositivo, con copia en archivo. La nube es opcional, para suscriptores."
+     ],
+     "publico": "Camioneros independientes, subcontratados y flotas pequeñas.",
+     "recursos": [
+      {
+       "t": "¿Aceptar o no?",
+       "d": "ganancia del viaje y cuánto pedir al menos."
+      },
+      {
+       "t": "Fletes",
+       "d": "valor cerrado, por km o por tonelada, con número de carga, espera, maniobras y otros cargos."
+      },
+      {
+       "t": "Factura en PDF",
+       "d": "número de carga, cargos extra, plazo de pago y comprobante de entrega."
+      },
+      {
+       "t": "Diésel",
+       "d": "cargas de diésel y AdBlue con rendimiento de tanque lleno a tanque lleno."
+      },
+      {
+       "t": "Registro por voz",
+       "d": "di \"300 litros a 24.50\", revisa y guarda."
+      },
+      {
+       "t": "A dónde fue el dinero",
+       "d": "de cada $100 que entraron, cuánto quedó contigo."
+      },
+      {
+       "t": "Carta Porte (México)",
+       "d": "ficha con los datos para la Carta Porte (Premium)."
+      },
+      {
+       "t": "SICE-TAC (Colombia)",
+       "d": "compara el flete con el costo mínimo (Premium)."
+      },
+      {
+       "t": "Llantas y mantenimiento",
+       "d": "rotación, renovado, costo por km y servicio por km o fecha."
+      },
+      {
+       "t": "Cuentas del camión",
+       "d": "vencimientos y cuántos km faltan recorrer para pagar el mes."
+      },
+      {
+       "t": "Checklist y documentos",
+       "d": "salida con foto y avisos de licencia, examen médico, tarjeta de circulación, seguro y permisos."
+      },
+      {
+       "t": "Jornada",
+       "d": "registro de apoyo de manejo, descanso y espera, con aviso de límite."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "Camionero Fácil organiza las cuentas del camionero independiente, del subcontratado y de la flota pequeña, en el celular y sin internet."
+      ],
+      "blocos": [
+       {
+        "t": "¿Aceptar o no?",
+        "c": [
+         {
+          "li": [
+           "Indica el valor ofrecido, los km cargado y en vacío, el rendimiento y el diésel: la app muestra la ganancia y dice si conviene",
+           "\"Pide al menos\": el valor que cubre los costos y deja la ganancia que quieres",
+           "Flete por km, costo por km y ganancia por km"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Fletes",
+        "c": [
+         {
+          "li": [
+           "Origen, destino, cliente, mercancía, número de carga y valor (cerrado, por km o por tonelada)",
+           "Pega el mensaje del flete y la app llena el formulario (Premium)",
+           "Espera, maniobras y otros cargos extra",
+           "Anticipo, saldo y lo que falta cobrar, por días de atraso (Premium)",
+           "Factura en PDF con número de carga, cargos extra, plazo de pago y comprobante de entrega",
+           "Fotos del comprobante y recibo del flete en PDF",
+           "Avisa al cliente por WhatsApp, Telegram o SMS: cargado, en camino, llegué, entregado (Premium)",
+           "México: ficha con los datos para la Carta Porte. Colombia: compara el flete con el costo mínimo del SICE-TAC (Premium)"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Diésel y gastos",
+        "c": [
+         {
+          "li": [
+           "Cargas de diésel y AdBlue con rendimiento de tanque lleno a tanque lleno",
+           "Casetas y peajes, comida, hospedaje, llantas, maniobras, taller y otros gastos",
+           "Registro por voz: di \"300 litros a 24.50\", revisa y guarda",
+           "A dónde fue el dinero: de cada $100 que entraron, cuánto quedó contigo"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Camión",
+        "c": [
+         {
+          "li": [
+           "Odómetro y mantenimiento preventivo por km o fecha",
+           "Llantas por posición: rotación, renovado y costo por km",
+           "Cuentas del camión con vencimiento y cuántos km faltan recorrer para pagar el mes",
+           "Checklist de salida con foto",
+           "Documentos con vencimiento (licencia, examen médico, tarjeta de circulación, seguro, permisos) y recordatorios"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Jornada e informes",
+        "c": [
+         {
+          "li": [
+           "Registro de apoyo de manejo, descanso y espera, con aviso de límite. Referencias de México, EE. UU., Canadá, UE y Australia (límites de otros países en Premium)",
+           "Fletes, costos, ganancia por km, mejor y peor viaje del mes"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Plan gratis",
+        "c": [
+         {
+          "p": "3 fletes nuevos por mes, 1 camión, 4 documentos, 4 ítems de mantenimiento por camión, 2 fotos por flete, 6 llantas, 3 cuentas del camión y 5 registros por voz por mes. 1 factura nueva por mes. Gastos, cargas de combustible y calculadora sin límite. Los límites solo valen para ítems nuevos: nada de lo que registraste se borra."
+         }
+        ]
+       },
+       {
+        "t": "Premium",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Fletes y facturas sin límite",
+           "Avisos al cliente por WhatsApp, Telegram o SMS",
+           "Pegar el flete",
+           "Cobros por días de atraso",
+           "Ficha de la Carta Porte",
+           "Comparación con el SICE-TAC",
+           "Varios camiones y choferes con comisión y rendición en PDF",
+           "Informes por ruta, cliente y camión con PDF y planilla",
+           "Todas las llantas y cuentas",
+           "Voz sin límite",
+           "Checklists propios",
+           "PDF de la jornada",
+           "Límites de jornada de otros países",
+           "Cuenta y nube opcional para usar la misma cuenta en otro celular",
+           "Sin anuncios"
+          ]
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "Tus datos quedan en el dispositivo. Haz una copia en archivo y restaura cuando quieras. La Cuenta y nube es opcional, solo en Premium.",
+       "La app no es de ningún gobierno, no emite la Carta Porte, el CFDI ni facturas fiscales y no consulta el SICE-TAC. La jornada en la app es un registro de apoyo y no reemplaza la bitácora, el tacógrafo ni la asesoría legal. Los valores se calculan con lo que registras."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/caminhoneirofacil-cel-es-1.webp",
+       "arq": "1-home.png",
+       "alt": "Camionero Fácil: inicio con accesos y el flete en viaje",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/caminhoneirofacil-cel-es-2.webp",
+       "arq": "2-load.png",
+       "alt": "Camionero Fácil: flete con costos, ganancia y ganancia por km",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/caminhoneirofacil-cel-es-3.webp",
+       "arq": "3-truck.png",
+       "alt": "Camionero Fácil: camión con odómetro, rendimiento y costo fijo por km",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/caminhoneirofacil-cel-es-4.webp",
+       "arq": "4-owed.png",
+       "alt": "Camionero Fácil: por cobrar según los días de atraso (Premium)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/caminhoneirofacil-cel-es-5.webp",
+       "arq": "5-reports.png",
+       "alt": "Camionero Fácil: informe del mes con costos y ganancia",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/caminhoneirofacil-cel-es-6.webp",
+       "arq": "6-bills.png",
+       "alt": "Camionero Fácil: cuentas del camión",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/caminhoneirofacil-cel-es-7.webp",
+       "arq": "7-tires.png",
+       "alt": "Camionero Fácil: llantas por posición y costo por km",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/caminhoneirofacil-cel-es-8.webp",
+       "arq": "8-hours.png",
+       "alt": "Camionero Fácil: jornada con el límite de manejo",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    }
+   }
   },
   {
    "slug": "cardapify",
