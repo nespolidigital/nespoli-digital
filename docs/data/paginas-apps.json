@@ -21503,7 +21503,11 @@
     },
     {
      "t": "Andamento",
-     "d": "recebido → em conserto → pronto → entregue, com atualização de várias ordens de uma vez e aviso de pronto no WhatsApp (número do ticket, saldo e horário da oficina)."
+     "d": "recebido → em conserto → pronto → entregue, com atualização de várias ordens de uma vez."
+    },
+    {
+     "t": "Avisar no WhatsApp",
+     "d": "mensagem pronta e editável para item recebido, orçamento, pronto, cobrança do saldo e não retirado; quem envia é você (Premium)."
     },
     {
      "t": "Entrega conferida",
@@ -21511,7 +21515,7 @@
     },
     {
      "t": "Não retirados",
-     "d": "lista há quantos dias cada item pronto está parado e avisa o cliente."
+     "d": "lista há quantos dias cada item pronto está parado na prateleira."
     },
     {
      "t": "Caixa e vendas",
@@ -21519,7 +21523,7 @@
     },
     {
      "t": "Backup",
-     "d": "em arquivo, restauração e exclusão de dados pelo próprio app."
+     "d": "em arquivo protegido por senha, restauração e exclusão de dados pelo próprio app."
     }
    ],
    "dores": [
@@ -21529,11 +21533,11 @@
     },
     {
      "problema": "Clientes ligam repetidamente para saber se o conserto ficou pronto, interrompendo o trabalho da bancada ao longo de todo o dia.",
-     "solucao": "O andamento das ordens no Sapataria Fácil (recebido, em conserto, pronto, entregue) dispara o aviso de pronto no WhatsApp com número do ticket e saldo."
+     "solucao": "O andamento das ordens no Sapataria Fácil (recebido, em conserto, pronto, entregue) fica registrado e, com o Premium, o aviso de pronto sai no WhatsApp com número do ticket e saldo."
     },
     {
      "problema": "Itens consertados e nunca retirados ocupam prateleiras por meses, sem que a sapataria tenha um controle sistemático de cobrança da retirada.",
-     "solucao": "A lista de não retirados do Sapataria Fácil mostra há quantos dias cada item pronto está parado e permite avisar o cliente."
+     "solucao": "A lista de não retirados do Sapataria Fácil mostra há quantos dias cada item pronto está parado e, com o Premium, leva a mensagem pronta ao WhatsApp do cliente."
     },
     {
      "problema": "Tickets de papel se perdem e dificultam a identificação do item na retirada, gerando filas e constrangimento no balcão.",
@@ -21542,26 +21546,33 @@
    ],
    "doresFonte": "pesquisa",
    "gratis": [
-    "Até 30 ordens por mês",
-    "Até 15 serviços na tabela",
+    "Até 3 ordens por mês",
+    "Até 5 serviços na tabela",
     "Até 8 produtos à venda",
-    "Sempre grátis: ticket com QR, fotos de entrada, aviso de pronto, entrega pelo QR ou número, não retirados, lembretes, caixa com fechamento cego, venda de produtos, PDFs (com a linha \"Feito com Sapataria Fácil\"), backup e exclusão.",
-    "Anúncio discreto (banner) só nas listas — nunca no balcão, caixa, ticket ou formulários."
+    "Sempre grátis: ticket com QR por imagem, fotos de entrada, entrega pelo QR ou número, não retirados, lembretes, caixa com fechamento cego, venda de produtos, PDFs (com a linha \"Feito com Sapataria Fácil\"), backup com senha e exclusão.",
+    "Com anúncios discretos, nunca no balcão, caixa, ticket ou formulários."
    ],
    "premium": [
     "Ordens, serviços e produtos sem limite",
-    "Logotipo da oficina: no ticket e nos PDFs, sem a linha \"Feito com\"",
+    "Avisar o cliente no WhatsApp com mensagem pronta e editável: recebido, orçamento, pronto, cobrança e não retirado",
+    "Programa para computador (Windows), pelo backup do celular",
+    "Logotipo da oficina no ticket e nos PDFs, sem a linha \"Feito com\"",
     "Relatórios completos: serviços mais feitos, tipos de item, prazo médio, melhores clientes",
-    "Planilha CSV: das ordens"
+    "Planilha CSV das ordens",
+    "Sem anúncios"
    ],
    "faq": [
     {
      "q": "O Sapataria Fácil é grátis?",
-     "a": "Sim. O Sapataria Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Até 30 ordens por mês; Até 15 serviços na tabela; Até 8 produtos à venda. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. O Sapataria Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Até 3 ordens por mês; Até 5 serviços na tabela; Até 8 produtos à venda. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
     },
     {
      "q": "O que o Premium do Sapataria Fácil libera?",
-     "a": "Ordens, serviços e produtos sem limite; Logotipo da oficina: no ticket e nos PDFs, sem a linha \"Feito com\"; Relatórios completos: serviços mais feitos, tipos de item, prazo médio, melhores clientes; Planilha CSV: das ordens."
+     "a": "Ordens, serviços e produtos sem limite; Avisar o cliente no WhatsApp com mensagem pronta e editável: recebido, orçamento, pronto, cobrança e não retirado; Programa para computador (Windows), pelo backup do celular; Logotipo da oficina no ticket e nos PDFs, sem a linha \"Feito com\"; Relatórios completos: serviços mais feitos, tipos de item, prazo médio, melhores clientes; Planilha CSV das ordens; Sem anúncios."
+    },
+    {
+     "q": "O Sapataria Fácil funciona no computador?",
+     "a": "Sim, para assinantes. No celular, com o Premium ativo, gere o backup com senha. No computador com Windows 10 ou 11, baixe o programa nesta página e importe o backup com a mesma senha."
     },
     {
      "q": "Onde baixo o Sapataria Fácil?",
@@ -21574,7 +21585,50 @@
     "h": 910
    },
    "gancho": "Foto de entrada com data e hora: o risco que já existia não é seu.",
-   "palavras": 671
+   "palavras": 671,
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/sapatariafacil-v1.0.3/SapatariaFacil-Computador-Portatil-1.0.3.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoFigura": {
+     "src": "prints/meuestacionamento-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Como usar: no celular, abra <strong>Mais &gt; Ajustes &gt; Backup</strong>, gere o backup e crie uma senha (mínimo 8 caracteres). Leve o arquivo .json ao computador, abra o programa e importe com a mesma senha.",
+    "tamanho": "87 MB",
+    "prints": [
+     {
+      "src": "prints/sapatariafacil-pc-1.webp",
+      "alt": "Tela inicial do Sapataria Fácil para computador, pedindo o backup do assinante",
+      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante",
+      "w": 1264,
+      "h": 821
+     },
+     {
+      "src": "prints/sapatariafacil-pc-2.webp",
+      "alt": "Balcão no programa de computador, com receber, entregar e vender, e as ordens da oficina",
+      "legenda": "Balcão: receber, entregar, vender e as ordens em andamento",
+      "w": 1264,
+      "h": 821
+     },
+     {
+      "src": "prints/sapatariafacil-pc-3.webp",
+      "alt": "Aviso ao cliente no WhatsApp com a mensagem pronta, no programa de computador",
+      "legenda": "Avisar no WhatsApp: mensagem pronta e editável",
+      "w": 1264,
+      "h": 821
+     },
+     {
+      "src": "prints/sapatariafacil-pc-4.webp",
+      "alt": "Ticket numerado com QR Code e QR do Pix no programa de computador",
+      "legenda": "Ticket numerado com QR Code",
+      "w": 1264,
+      "h": 821
+     }
+    ]
+   }
   },
   {
    "slug": "segurancapro",
