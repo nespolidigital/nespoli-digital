@@ -3554,75 +3554,135 @@
    "privacidade": "https://nespolidigital.github.io/privacy/calheirofacil.html",
    "noAppsJson": true,
    "titulo": "Calheiro Fácil: Gestão | App Android grátis — Nespoli Digital",
-   "metaDescricao": "gestão para calheiros: orçamentos (com aprovação e virada em obra), obras com parcelas/pagamentos e garantias, clientes e imóveis, croqui e medição…",
+   "metaDescricao": "App para calheiro: croqui do telhado, orçamento de calhas e rufos em PDF, obras, corte e dobra, estoque e lucro, no celular e no computador. Grátis para baixar.",
    "intro": [
-    "gestão para calheiros: orçamentos (com aprovação e virada em obra), obras com parcelas/pagamentos e garantias, clientes e imóveis, croqui e medição, calculadoras, lista de corte e dobra, estoque, manutenções, equipe, fornecedores, agenda, relatórios de custo/lucro, portfólio antes/depois e PDFs. App trilíngue (pt/en/es, fixo em pt-BR por enquanto) com PIN de bloqueio e backup manual.",
-    "Organiza o dia a dia de calheiros e empresas de calhas direto no celular: clientes e imóveis, orçamentos e projetos com croquis de medição, calculadoras de calhas e materiais, agenda e manutenções planejadas, estoque e custo e lucro por projeto, com orçamentos e documentos em PDF; funciona offline e sem conta."
+    "O Calheiro Fácil acompanha o serviço do calheiro do croqui do telhado ao orçamento em PDF, da obra ao lucro. Funciona sem internet e sem cadastro, e os dados ficam no seu celular."
    ],
-   "publico": null,
+   "publico": "calheiro autônomo, funilaria e empresa de telhado.",
    "recursos": [
     {
-     "t": null,
-     "d": "Orçamentos (com aprovação e virada em obra)"
+     "t": "Croqui do telhado",
+     "d": "desenhe as águas e o app calcula calhas, rufos, condutores e peças."
     },
     {
-     "t": null,
-     "d": "Obras com parcelas/pagamentos e garantias"
+     "t": "Orçamento em PDF",
+     "d": "até três opções para o cliente, com a sua logo."
     },
     {
-     "t": null,
-     "d": "Clientes e imóveis"
+     "t": "Kit automático",
+     "d": "suportes, emendas, cabeceiras e rebites a partir do croqui."
     },
     {
-     "t": null,
-     "d": "Croqui e medição"
+     "t": "Obras",
+     "d": "etapas, fotos, aditivos, contrato e recibo."
     },
     {
-     "t": null,
-     "d": "Calculadoras"
+     "t": "Pagamentos",
+     "d": "parcelas e o que falta receber."
     },
     {
-     "t": null,
-     "d": "Lista de corte e dobra"
+     "t": "Agenda e garantia",
+     "d": "compromissos, garantias e contratos de manutenção."
     },
     {
-     "t": null,
-     "d": "Estoque"
+     "t": "Estoque e compras",
+     "d": "fornecedores, histórico de preço e pedido de compra."
     },
     {
-     "t": null,
-     "d": "Manutenções"
+     "t": "Equipe",
+     "d": "diárias e fechamento."
+    },
+    {
+     "t": "Dimensionamento",
+     "d": "calhas e condutores com a chuva que você digita."
+    },
+    {
+     "t": "Corte e dobra",
+     "d": "lista da obra e aproveitamento das sobras do estoque (Premium)."
+    },
+    {
+     "t": "Limpeza de calhas",
+     "d": "metros, andares e acesso viram preço (Premium)."
+    },
+    {
+     "t": "Custo e lucro",
+     "d": "por obra, por cliente e no relatório do mês (Premium)."
     }
    ],
    "dores": [
     {
-     "problema": "Medir um telhado sem método e cortar a calha a partir de medidas imprecisas gera falta ou sobra de material, e os dois casos custam caro.",
-     "solucao": "O Calheiro Fácil oferece croqui e medição por imóvel e calculadoras do ofício, para sair da visita com as medidas certas."
+     "problema": "Medida no olho faz faltar calha ou sobrar chapa, e os dois custam caro.",
+     "solucao": "Você desenha as águas do telhado e o app calcula calhas, rufos, condutores e peças."
     },
     {
-     "problema": "Listas de corte e dobra anotadas em papel são uma fonte frequente de peças produzidas erradas, descobertas apenas na instalação.",
-     "solucao": "A lista de corte e dobra do Calheiro Fácil organiza as peças de cada obra da medição até a produção, com o recurso completo no plano Premium."
+     "problema": "Lista de corte no papel vira peça errada, descoberta só na instalação.",
+     "solucao": "No Premium, a lista de corte e dobra sai do croqui e vira ordem da oficina em PDF."
     },
     {
-     "problema": "Depois que o cliente aprova o orçamento, muitos calheiros perdem o controle das parcelas e pagamentos, e o acerto final vira confusão.",
-     "solucao": "No Calheiro Fácil, o orçamento aprovado se transforma em obra acompanhada, com parcelas, pagamentos e garantias registrados."
+     "problema": "Depois do orçamento aprovado, as parcelas se perdem.",
+     "solucao": "O orçamento vira obra, com etapas, pagamentos e o que falta receber."
     },
     {
-     "problema": "Calhas exigem manutenção periódica, mas quem instalou raramente lembra de oferecer a manutenção — e o cliente acaba chamando um concorrente.",
-     "solucao": "O Calheiro Fácil registra manutenções planejadas e contratos de manutenção, com agenda para retornar ao cliente na época certa."
+     "problema": "O cliente precisa de limpeza e chama outro.",
+     "solucao": "Os contratos de manutenção ficam na agenda. No Premium, o app avisa quem está há mais de 1 ano sem limpeza."
     }
    ],
    "doresFonte": "pesquisa",
-   "gratis": [],
-   "premium": [],
+   "gratis": [
+    "3 orçamentos novos por mês",
+    "5 clientes",
+    "10 itens de estoque",
+    "1 contrato de manutenção",
+    "1 pessoa na equipe",
+    "3 fornecedores",
+    "2 fotos por registro",
+    "1 perfil desenhado",
+    "Croqui, orçamento em PDF, obras, agenda e pagamentos",
+    "Backup em arquivo com senha"
+   ],
+   "premium": [
+    "R$ 7,99/mês ou R$ 79,99/ano (2 meses grátis no anual)",
+    "Orçamentos, clientes, estoque, manutenções, equipe e fornecedores sem limite",
+    "Até 30 fotos por registro",
+    "Custo e lucro das obras e relatório do mês em PDF",
+    "Lista de corte e dobra, aproveitando as sobras do estoque",
+    "Ordem da oficina em PDF, sem preço",
+    "Desenhe o perfil: desenvolvimento, tiras por chapa e desenho para a dobradeira",
+    "Material, cor e espessura com preço: troca uma vez e o orçamento recalcula",
+    "Medir os beirais sobre uma foto ou print do mapa",
+    "Cor da calha pintada na foto da casa",
+    "Itens opcionais que o cliente aceita ou não",
+    "Limpeza de calhas e preço mínimo da visita",
+    "Orçamentos parados há 3, 7 e 15 dias, com mensagem pronta",
+    "Alerta de manutenção e campanha antes das chuvas",
+    "Avisar o cliente por WhatsApp, Telegram ou outro app",
+    "QR Code do Pix na entrada, na parcela e no recibo",
+    "Imagem antes e depois do portfólio",
+    "PDFs sem a linha do app e com layout compacto",
+    "Conta e nuvem opcionais",
+    "Versão para computador (Windows)",
+    "Telas sem o banner do Premium"
+   ],
    "faq": [
     {
      "q": "O Calheiro Fácil é grátis?",
-     "a": "Sim. O Calheiro Fácil é grátis para baixar e usar no Android."
+     "a": "Sim. É grátis para baixar e usar no Android. No plano grátis você tem 3 orçamentos novos por mês, 5 clientes, 10 itens de estoque, 1 contrato de manutenção, 1 pessoa na equipe, 3 fornecedores, 2 fotos por registro e 1 perfil desenhado. Excluir um orçamento não devolve a vaga do mês. O que já está salvo nunca é apagado."
+    },
+    {
+     "q": "O que o Premium do Calheiro Fácil libera?",
+     "a": "Tudo sem limite, até 30 fotos por registro, custo e lucro das obras, corte e dobra, ordem da oficina, desenho de perfil, limpeza de calhas, avisos ao cliente, QR Code do Pix, conta e nuvem e a versão para computador. Custa R$ 7,99/mês ou R$ 79,99/ano (2 meses grátis no anual), e você cancela quando quiser."
+    },
+    {
+     "q": "O Calheiro Fácil funciona no computador?",
+     "a": "Sim. Assinantes Premium baixam o programa para Windows nesta página e entram com a mesma conta do celular ou com um backup feito no app."
+    },
+    {
+     "q": "Onde ficam os meus dados?",
+     "a": "No seu celular, sem cadastro. A conta e a nuvem são opcionais, para assinantes."
     },
     {
      "q": "Onde baixo o Calheiro Fácil?",
-     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar. O app é da Nespoli Digital."
     }
    ],
    "print": {
@@ -3642,50 +3702,561 @@
     "checkout": "https://pay.hotmart.com/N109079576T"
    },
    "desktop": {
-    "url": "https://github.com/nespolidigital/downloads/releases/download/calheirofacil-v1.0.7/CalheiroFacil-Computador-Portatil-1.0.7.exe",
-    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "url": "https://github.com/nespolidigital/downloads/releases/download/calheirofacil-v1.0.8/CalheiroFacil-Computador-Portatil-1.0.8.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, e funciona sem internet.",
     "avisoFigura": {
-     "src": "prints/calheirofacil-pc-aviso-download.webp",
+     "src": "prints/vidracariafacil-pc-aviso-download.webp",
      "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
      "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
      "w": 376,
      "h": 546
     },
-    "notaHtml": "Como usar: no celular, abra <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
-    "tamanho": "83 MB",
+    "notaHtml": "Sem conta, use o backup: 1) No celular, abra o Calheiro Fácil e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Calheiro Fácil no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "87 MB",
     "prints": [
      {
       "src": "prints/calheirofacil-pc-1.webp",
-      "alt": "Tela inicial do Calheiro Fácil para computador, pedindo a importação do backup do assinante",
-      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+      "alt": "Calheiro Fácil: Tela inicial: entre com a conta do celular ou com o backup",
+      "legenda": "Tela inicial: entre com a conta do celular ou com o backup"
      },
      {
       "src": "prints/calheirofacil-pc-2.webp",
-      "alt": "Resumo no programa de computador, com os compromissos de hoje, as obras em andamento, os orçamentos aguardando, o valor a receber e os avisos de garantia e estoque",
-      "legenda": "Resumo: compromissos, obras, a receber e avisos"
+      "alt": "Calheiro Fácil: Início com compromissos, obras, orçamentos e valores a receber",
+      "legenda": "Início com compromissos, obras, orçamentos e valores a receber"
      },
      {
       "src": "prints/calheirofacil-pc-3.webp",
-      "alt": "Obras no programa de computador, com a situação de cada obra, o cliente, o endereço e o valor, além dos pagamentos e garantias",
-      "legenda": "Obras, pagamentos e garantias num lugar só"
+      "alt": "Calheiro Fácil: Orçamento com opções para o cliente escolher",
+      "legenda": "Orçamento com opções para o cliente escolher"
      },
      {
       "src": "prints/calheirofacil-pc-4.webp",
-      "alt": "Clientes no programa de computador, com o tipo de cliente, os imóveis e o WhatsApp de cada um",
-      "legenda": "Clientes por tipo, com imóveis e WhatsApp"
+      "alt": "Calheiro Fácil: Obra por etapas, com contrato e ordem de serviço em PDF",
+      "legenda": "Obra por etapas, com contrato e ordem de serviço em PDF"
      },
      {
       "src": "prints/calheirofacil-pc-5.webp",
-      "alt": "Estoque e compras no programa de computador, com chapas e materiais, quantidades, mínimos, custos e alertas de estoque baixo",
-      "legenda": "Estoque: chapas, mínimos e lista de compras"
+      "alt": "Calheiro Fácil: Lista de corte e dobra da obra",
+      "legenda": "Lista de corte e dobra da obra"
      },
      {
       "src": "prints/calheirofacil-pc-6.webp",
-      "alt": "Orçamentos no programa de computador, com a situação de cada um (rascunho, enviado, aprovado), o valor e a margem",
-      "legenda": "Orçamentos: situação, valor e margem de cada um"
+      "alt": "Calheiro Fácil: Custo e lucro das obras e relatório do mês",
+      "legenda": "Custo e lucro das obras e relatório do mês"
      }
     ]
-   }
+   },
+   "intl": {
+    "en": {
+     "nome": "GutterEasy: Gutter Estimates",
+     "nomeCurto": "GutterEasy",
+     "funcao": "Estimates and jobs for gutter installers",
+     "titulo": "GutterEasy: Gutter Estimates | Free Android app — Nespoli Digital",
+     "metaDescricao": "App for gutter installers: roof sketch, gutter estimates in PDF, jobs, cut and bend list, stock and profit, on phone and computer. Free to download.",
+     "privacidade": "https://nespolidigital.github.io/privacy/calheirofacil.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/calheirofacil-termos.html#en",
+     "icone": "icons-intl/calheirofacil-en.webp",
+     "intro": [
+      "GutterEasy follows the gutter installer's work from the roof sketch to a PDF estimate, and from the job to real profit.",
+      "It works offline with no sign-up, and your data stays on your phone. The cloud is optional, for subscribers."
+     ],
+     "publico": "Solo installers, gutter companies and roofing crews.",
+     "recursos": [
+      {
+       "t": "Roof sketch",
+       "d": "draw the slopes and the app works out gutters, flashing, downspouts and parts."
+      },
+      {
+       "t": "PDF quotes",
+       "d": "up to three options for the client, with your logo."
+      },
+      {
+       "t": "Automatic parts kit",
+       "d": "hangers, joints, end caps and rivets from the sketch."
+      },
+      {
+       "t": "Jobs",
+       "d": "stages, photos, change orders, contract and receipt."
+      },
+      {
+       "t": "Payments",
+       "d": "installments and what is still due."
+      },
+      {
+       "t": "Schedule and warranty",
+       "d": "appointments, warranties and maintenance plans."
+      },
+      {
+       "t": "Stock and purchases",
+       "d": "suppliers, price history and purchase orders."
+      },
+      {
+       "t": "Team",
+       "d": "day rates and settlements."
+      },
+      {
+       "t": "Sizing",
+       "d": "gutters and downspouts with the rainfall you enter."
+      },
+      {
+       "t": "Cut and bend",
+       "d": "job list and use of stock leftovers (Premium)."
+      },
+      {
+       "t": "Gutter cleaning",
+       "d": "length, stories and access become a price (Premium)."
+      },
+      {
+       "t": "Cost and profit",
+       "d": "per job, per client and in the monthly report (Premium)."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "GutterEasy is the app for gutter installers: from the roof sketch to a PDF estimate, from the job to real profit. Made for seamless gutters, K-style and half round, downspouts, flashing, fascia and gutter guards: gutter estimates, gutter cleaning prices, job costing, schedule and payments for solo installers, gutter companies and roofing crews."
+      ],
+      "blocos": [
+       {
+        "t": "Free",
+        "c": [
+         {
+          "li": [
+           "Roof sketch: draw the slopes and the app works out gutters, flashing, downspouts and parts",
+           "Quotes with up to three options for the client, as a PDF with your logo",
+           "Automatic parts kit (hangers, joints, end caps, rivets) from the sketch",
+           "Catalog of services and materials with your own prices",
+           "Clients and properties with history, photos and address",
+           "Jobs with stages, photos, change orders, contract and receipt",
+           "Payments and installments, with what is still due",
+           "Warranty, schedule and maintenance plans",
+           "Stock, suppliers, price history and purchase orders",
+           "Team with day rates and settlements",
+           "Gutter and downspout sizing with the rainfall you enter",
+           "Safety checklist for work at height",
+           "Password-protected backup file, PIN lock and dark theme",
+           "Works offline with no sign-up: your data stays on your phone"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Premium (monthly or yearly subscription)",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Unlimited quotes every month",
+           "Unlimited clients, stock, maintenance plans, team and suppliers",
+           "Up to 30 photos per record",
+           "Job cost and profit report",
+           "Monthly report in PDF, with profit per job and per client",
+           "Cut and bend list for jobs",
+           "Cut and bend plan using stock leftovers",
+           "Maintenance alerts in the schedule, with a ready WhatsApp message",
+           "Before-and-after portfolio image",
+           "PDFs without the \"Made with GutterEasy\" line and with a compact layout",
+           "Notify clients by WhatsApp, Telegram, SMS or another app, with ready messages",
+           "Windows computer program, subscribers only: sign in with your account or your backup",
+           "Optional account and cloud: the same data on your phone and computer",
+           "Material, color and gauge with pricing: change once and the quote recalculates",
+           "Draw your own profile: girth, strips per sheet and a drawing for the brake",
+           "Measure eaves on a photo or map screenshot",
+           "Quotes with no reply after 3, 7 and 15 days, with a ready message",
+           "Pre-season campaign: clients with no cleaning for over a year",
+           "Gutter cleaning: length, stories and access become a price",
+           "Optional items (gutter guards, accessories) the client accepts or declines",
+           "Shop order PDF: cut, bend, color and quantity, no prices",
+           "Gutter color painted on the house photo for the client to choose",
+           "Minimum visit charge: small jobs never go below the cost of the trip",
+           "Screens without the Premium banner"
+          ]
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "Free plan: up to 3 new quotes per month (counted by numbers used in the month: deleting does not give the slot back), 5 clients, 10 stock items, 1 maintenance plan, 1 team member, 3 suppliers, 2 photos per record and 1 drawn profile. Nothing you already saved is ever deleted.",
+       "No ads in Premium. Account and cloud are optional: without them, everything stays on your phone."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/calheirofacil-cel-en-1.webp",
+       "arq": "1-home.png",
+       "alt": "GutterEasy: home with appointments, jobs and quotes",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/calheirofacil-cel-en-2.webp",
+       "arq": "2-sketch.png",
+       "alt": "GutterEasy: roof sketch with measured runs",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/calheirofacil-cel-en-3.webp",
+       "arq": "3-quote.png",
+       "alt": "GutterEasy: quote with options and parts kit",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/calheirofacil-cel-en-4.webp",
+       "arq": "4-quotes.png",
+       "alt": "GutterEasy: quotes with no reply (Premium)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/calheirofacil-cel-en-5.webp",
+       "arq": "5-job.png",
+       "alt": "GutterEasy: job by stages",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/calheirofacil-cel-en-6.webp",
+       "arq": "6-cut.png",
+       "alt": "GutterEasy: cut and bend list (Premium)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/calheirofacil-cel-en-7.webp",
+       "arq": "7-profit.png",
+       "alt": "GutterEasy: job cost and profit (Premium)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/calheirofacil-cel-en-8.webp",
+       "arq": "8-schedule.png",
+       "alt": "GutterEasy: schedule with upcoming maintenance",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    },
+    "es": {
+     "nome": "Canalones Fácil: Presupuestos",
+     "nomeCurto": "Canalones Fácil",
+     "funcao": "Cotizaciones y obras de canalones",
+     "titulo": "Canalones Fácil: Presupuestos | App Android gratis — Nespoli Digital",
+     "metaDescricao": "App para instaladores de canalones: croquis del techo, cotización en PDF, obras, corte y plegado, inventario y ganancia, en celular y computadora. Descarga gratis.",
+     "privacidade": "https://nespolidigital.github.io/privacy/calheirofacil.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/calheirofacil-termos.html#es",
+     "icone": "icons-intl/calheirofacil-es.webp",
+     "intro": [
+      "Canalones Fácil acompaña el trabajo del instalador: del croquis del techo a la cotización en PDF, y de la obra a la ganancia real.",
+      "Funciona sin internet y sin registro, y los datos quedan en el celular. La nube es opcional, para suscriptores."
+     ],
+     "publico": "Zingueros, hojalateros y empresas de techos.",
+     "recursos": [
+      {
+       "t": "Croquis del techo",
+       "d": "dibuje las aguas y la app calcula canalones, remates, bajantes y piezas."
+      },
+      {
+       "t": "Cotización en PDF",
+       "d": "hasta tres opciones para el cliente, con su logo."
+      },
+      {
+       "t": "Kit automático",
+       "d": "soportes, uniones, tapas y remaches desde el croquis."
+      },
+      {
+       "t": "Obras",
+       "d": "etapas, fotos, adicionales, contrato y recibo."
+      },
+      {
+       "t": "Pagos",
+       "d": "cuotas y lo que falta cobrar."
+      },
+      {
+       "t": "Agenda y garantía",
+       "d": "citas, garantías y contratos de mantenimiento."
+      },
+      {
+       "t": "Inventario y compras",
+       "d": "proveedores, historial de precios y orden de compra."
+      },
+      {
+       "t": "Equipo",
+       "d": "jornales y liquidación."
+      },
+      {
+       "t": "Dimensionamiento",
+       "d": "canalones y bajantes con la lluvia que usted escribe."
+      },
+      {
+       "t": "Corte y plegado",
+       "d": "lista de la obra y uso de los sobrantes del inventario (Premium)."
+      },
+      {
+       "t": "Limpieza de canalones",
+       "d": "metros, pisos y acceso se vuelven precio (Premium)."
+      },
+      {
+       "t": "Costo y ganancia",
+       "d": "por obra, por cliente y en el informe del mes (Premium)."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "Canalones Fácil es la app del instalador de canalones: del croquis del techo a la cotización en PDF, de la obra a la ganancia real. Para canalones, canaletas, bajadas pluviales, botaguas, babetas y zinguería: cotización de canalones, lista de corte y plegado de lámina, limpieza de canaletas y cobros, para el zinguero, el hojalatero y la empresa de techos."
+      ],
+      "blocos": [
+       {
+        "t": "Gratis",
+        "c": [
+         {
+          "li": [
+           "Croquis del techo: dibuje las aguas y la app calcula canalones, remates, bajantes y piezas",
+           "Cotización con hasta tres opciones para el cliente, en PDF con su logo",
+           "Kit automático de piezas (soportes, uniones, tapas, remaches) desde el croquis",
+           "Catálogo de servicios y materiales con sus precios",
+           "Clientes e inmuebles con historial, fotos y dirección",
+           "Obras con etapas, fotos, adicionales, contrato y recibo",
+           "Pagos y cuotas, con lo que falta cobrar",
+           "Garantía, agenda y contratos de mantenimiento",
+           "Inventario, proveedores, historial de precios y orden de compra",
+           "Equipo con jornales y liquidación",
+           "Dimensionamiento de canalones y bajantes con la lluvia que usted escribe",
+           "Checklist de seguridad para trabajo en altura",
+           "Copia de seguridad en archivo con contraseña, PIN y tema oscuro",
+           "Funciona sin internet y sin registro: los datos quedan en el celular"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Premium (suscripción mensual o anual)",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Cotizaciones sin límite cada mes",
+           "Clientes, inventario, mantenimientos, equipo y proveedores ilimitados",
+           "Hasta 30 fotos por registro",
+           "Informe de costo y ganancia de las obras",
+           "Informe del mes en PDF, con ganancia por obra y por cliente",
+           "Lista de corte y plegado de las obras",
+           "Corte y plegado aprovechando los sobrantes del inventario",
+           "Alerta de mantenimiento en la agenda, con mensaje listo en WhatsApp",
+           "Imagen de antes y después del portafolio",
+           "PDFs sin la línea \"Hecho con Canalones Fácil\" y con diseño compacto",
+           "Avisar al cliente por WhatsApp, Telegram u otra app, con mensaje listo",
+           "Programa para computadora (Windows), solo para suscriptores: entre con la cuenta o con la copia",
+           "Cuenta y nube opcionales: los mismos datos en el celular y la computadora",
+           "Material, color y espesor con precio: cambia una vez y la cotización se recalcula",
+           "Dibuje el perfil: desarrollo, tiras por chapa y dibujo para la plegadora",
+           "Medir los aleros sobre una foto o captura del mapa",
+           "Cotizaciones sin respuesta a los 3, 7 y 15 días, con mensaje listo",
+           "Campaña antes de las lluvias: clientes con más de 1 año sin limpieza",
+           "Limpieza de canalones: metros, pisos y acceso se vuelven precio",
+           "Ítems opcionales (protector de hojas, accesorios) que el cliente acepta o no",
+           "Orden de taller en PDF: corte, doblez, color y cantidad, sin precio",
+           "Color del canalón pintado en la foto de la casa para que el cliente elija",
+           "Precio mínimo de la visita: un trabajo chico nunca sale por debajo del costo de ir",
+           "Pantallas sin el banner de Premium"
+          ]
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "Plan gratis: hasta 3 cotizaciones nuevas por mes (cuenta el número usado en el mes: eliminar no devuelve el cupo), 5 clientes, 10 artículos de inventario, 1 contrato de mantenimiento, 1 persona en el equipo, 3 proveedores, 2 fotos por registro y 1 perfil dibujado. Lo que ya guardó nunca se borra.",
+       "Sin anuncios en Premium. La cuenta y la nube son opcionales: sin ellas, todo queda en el celular."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/calheirofacil-cel-es-1.webp",
+       "arq": "1-home.png",
+       "alt": "Canalones Fácil: inicio con citas, obras y cotizaciones",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/calheirofacil-cel-es-2.webp",
+       "arq": "2-sketch.png",
+       "alt": "Canalones Fácil: croquis del techo con los tramos medidos",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/calheirofacil-cel-es-3.webp",
+       "arq": "3-quote.png",
+       "alt": "Canalones Fácil: cotización con opciones y kit de piezas",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/calheirofacil-cel-es-4.webp",
+       "arq": "4-quotes.png",
+       "alt": "Canalones Fácil: cotizaciones sin respuesta (Premium)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/calheirofacil-cel-es-5.webp",
+       "arq": "5-job.png",
+       "alt": "Canalones Fácil: obra por etapas",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/calheirofacil-cel-es-6.webp",
+       "arq": "6-cut.png",
+       "alt": "Canalones Fácil: lista de corte y plegado (Premium)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/calheirofacil-cel-es-7.webp",
+       "arq": "7-profit.png",
+       "alt": "Canalones Fácil: costo y ganancia de las obras (Premium)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/calheirofacil-cel-es-8.webp",
+       "arq": "8-schedule.png",
+       "alt": "Canalones Fácil: agenda con mantenimientos próximos",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    }
+   },
+   "completa": {
+    "intro": [
+     "O Calheiro Fácil é o app do calheiro: do croqui do telhado ao orçamento em PDF, da obra ao lucro. Feito para quem instala calha, rufo, pingadeira, condutor e água furtada, em galvanizado, alumínio ou pintado: orçamento de calhas, lista de corte e dobra de chapa, limpeza de calhas e cobrança, para o calheiro autônomo, a funilaria e a empresa de telhado."
+    ],
+    "blocos": [
+     {
+      "t": "Grátis",
+      "c": [
+       {
+        "li": [
+         "Croqui do telhado: desenhe as águas e o app calcula calhas, rufos, condutores e peças",
+         "Orçamento com até três opções para o cliente, em PDF com a sua logo",
+         "Kit automático de peças (suportes, emendas, cabeceiras, rebites) pelo croqui",
+         "Catálogo de serviços e materiais com os seus preços",
+         "Clientes e imóveis com histórico, fotos e endereço",
+         "Obras com etapas, fotos, aditivos, contrato e recibo",
+         "Pagamentos e parcelas, com o que falta receber",
+         "Garantia, agenda e contratos de manutenção",
+         "Estoque, fornecedores, histórico de preço e pedido de compra",
+         "Equipe com diárias e fechamento",
+         "Dimensionamento de calhas e condutores com a chuva que você digita",
+         "Checklist de segurança para trabalho em altura",
+         "Backup em arquivo com senha, PIN e tema escuro",
+         "Funciona sem internet e sem cadastro: os dados ficam no celular"
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Premium (assinatura mensal ou anual)",
+      "premium": true,
+      "c": [
+       {
+        "li": [
+         "Orçamentos sem limite por mês",
+         "Clientes, estoque, manutenções, equipe e fornecedores sem limite",
+         "Até 30 fotos por registro",
+         "Relatório de custo e lucro das obras",
+         "Relatório do mês em PDF, com lucro por obra e por cliente",
+         "Lista de corte e dobra das obras",
+         "Corte e dobra aproveitando as sobras do estoque",
+         "Alerta de manutenção na agenda, com mensagem pronta no WhatsApp",
+         "Imagem antes e depois do portfólio",
+         "PDFs sem a linha \"Feito com Calheiro Fácil\" e com layout compacto",
+         "Avisar o cliente pelo WhatsApp, Telegram ou outro app, com mensagem pronta",
+         "Programa para computador (Windows), só para assinante: entre com a conta ou com o backup",
+         "Conta e nuvem opcionais: os mesmos dados no celular e no computador",
+         "Material, cor e espessura com preço: troca uma vez e o orçamento recalcula",
+         "Desenhe o perfil: desenvolvimento, tiras por chapa e desenho para a dobradeira",
+         "Medir os beirais sobre uma foto ou print do mapa",
+         "Orçamentos parados há 3, 7 e 15 dias, com mensagem pronta",
+         "Campanha antes das chuvas: clientes há mais de 1 ano sem limpeza",
+         "Limpeza de calhas: metros, andares e acesso viram preço",
+         "Itens opcionais (protetor de folhas, acessórios) que o cliente aceita ou não",
+         "Ordem da oficina em PDF: corte, dobra, cor e quantidade, sem preço",
+         "Cor da calha pintada na foto da casa para o cliente escolher",
+         "Preço mínimo da visita: serviço pequeno nunca sai abaixo do custo de ir",
+         "QR Code do Pix na entrada, na parcela e no recibo",
+         "Telas sem o banner do Premium"
+        ]
+       }
+      ]
+     }
+    ],
+    "notas": [
+     "Plano grátis: até 3 orçamentos novos por mês (contados pelo número usado no mês: excluir não devolve a vaga), 5 clientes, 10 itens de estoque, 1 contrato de manutenção, 1 pessoa na equipe, 3 fornecedores, 2 fotos por registro e 1 perfil desenhado. O que já está salvo nunca é apagado.",
+     "Sem anúncio no Premium. A conta e a nuvem são opcionais: sem elas, tudo fica só no celular."
+    ]
+   },
+   "printsCelular": [
+    {
+     "src": "prints/calheirofacil-cel-pt-1.webp",
+     "arq": "prints-pt/1-home.png",
+     "alt": "Início do Calheiro Fácil com compromissos, obras e orçamentos",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/calheirofacil-cel-pt-2.webp",
+     "arq": "prints-pt/2-sketch.png",
+     "alt": "Croqui do telhado com os trechos medidos",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/calheirofacil-cel-pt-3.webp",
+     "arq": "prints-pt/3-quote.png",
+     "alt": "Orçamento com opções e kit de peças",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/calheirofacil-cel-pt-4.webp",
+     "arq": "prints-pt/4-quotes.png",
+     "alt": "Orçamentos sem resposta (Premium)",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/calheirofacil-cel-pt-5.webp",
+     "arq": "prints-pt/5-job.png",
+     "alt": "Obra por etapas",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/calheirofacil-cel-pt-6.webp",
+     "arq": "prints-pt/6-cut.png",
+     "alt": "Lista de corte e dobra (Premium)",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/calheirofacil-cel-pt-7.webp",
+     "arq": "prints-pt/7-profit.png",
+     "alt": "Custo e lucro das obras (Premium)",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/calheirofacil-cel-pt-8.webp",
+     "arq": "prints-pt/8-schedule.png",
+     "alt": "Agenda com as manutenções próximas",
+     "w": 540,
+     "h": 1170
+    }
+   ]
   },
   {
    "slug": "caminhoneirofacil",
