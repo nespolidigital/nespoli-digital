@@ -23460,6 +23460,26 @@
    "publico": "Vidraceiros autônomos e pequenas vidraçarias.",
    "recursos": [
     {
+     "t": "Conta e nuvem",
+     "d": "opcional: os mesmos dados no celular e no computador, com a mesma conta (Premium)."
+    },
+    {
+     "t": "Projeto em 3D",
+     "d": "gire o projeto com a cor do vidro e do alumínio e leve a imagem no PDF (Premium)."
+    },
+    {
+     "t": "Até 3 opções de vidro",
+     "d": "o cliente compara o total de cada uma no mesmo orçamento (Premium)."
+    },
+    {
+     "t": "Barras, têmpera e etiquetas",
+     "d": "corte das barras de alumínio, pedido para a têmpera e etiqueta de cada peça em PDF (Premium)."
+    },
+    {
+     "t": "Caixa do mês",
+     "d": "contas a pagar, a receber e saldo (Premium)."
+    },
+    {
      "t": null,
      "d": "Medição"
     },
@@ -23519,6 +23539,11 @@
     "Mostra banner do AdMob (não personalizado) em Obras, Agenda e Clientes; banner Premium no Início e em outras telas"
    ],
    "premium": [
+    "Conta e nuvem: celular e computador com os mesmos dados",
+    "Projeto em 3D",
+    "Até 3 opções de vidro",
+    "Barras, têmpera e etiquetas",
+    "Caixa do mês",
     "Obras, clientes e fotos sem os limites do grátis",
     "Relatórios financeiros",
     "Exportação em planilha (CSV)",
@@ -23549,7 +23574,7 @@
    "palavras": 681,
    "desktop": {
     "url": "https://github.com/nespolidigital/downloads/releases/download/vidracariafacil-v1.0.10/VidracariaFacil-Computador-Portatil-1.0.10.exe",
-    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, e funciona sem internet.",
     "avisoFigura": {
      "src": "prints/vidracariafacil-pc-aviso-download.webp",
      "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
@@ -23562,8 +23587,8 @@
     "prints": [
      {
       "src": "prints/vidracariafacil-pc-1.webp",
-      "alt": "Tela inicial do Vidraçaria Fácil para computador, pedindo a importação do backup do assinante, gerado no celular em Ajustes, Backup, em arquivo .json",
-      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+      "alt": "Tela inicial do Vidraçaria Fácil para computador, com a entrada do assinante, gerado no celular em Ajustes, Backup, em arquivo .json",
+      "legenda": "Tela inicial: entre com a conta do celular ou com o backup"
      },
      {
       "src": "prints/vidracariafacil-pc-2.webp",
@@ -23604,10 +23629,30 @@
      "icone": "icons-intl/vidracariafacil-en.webp",
      "intro": [
       "Measure, quote, cut, install and get paid, all from your phone, even with no signal on site.",
-      "GlassEasy keeps customers, quotes, work orders, cut plans, production and inventory in one place. There is no account to create, and your data stays on your phone."
+      "GlassEasy keeps customers, quotes, work orders, cut plans, production and inventory in one place. Your data stays on your phone; the cloud account is optional, for subscribers."
      ],
      "publico": "Glaziers and small glass shops.",
      "recursos": [
+      {
+       "t": "Account & cloud",
+       "d": "optional: the same data on your phone and computer, with one account (Premium)."
+      },
+      {
+       "t": "3D project view",
+       "d": "rotate the project with glass and metal colors and add the image to the PDF (Premium)."
+      },
+      {
+       "t": "Up to 3 glass options",
+       "d": "the client compares each total in the same quote (Premium)."
+      },
+      {
+       "t": "Bars, tempering and labels",
+       "d": "aluminum bar cut plan, tempering order and a PDF label for each piece (Premium)."
+      },
+      {
+       "t": "Monthly cash",
+       "d": "bills to pay, money to collect and balance (Premium)."
+      },
       {
        "t": "Measurements and sketches",
        "d": "opening size, gaps and cut size in inches with fractions, with a sketch of each piece and job photos."
@@ -23653,10 +23698,30 @@
      "icone": "icons-intl/vidracariafacil-es.webp",
      "intro": [
       "Mide, presupuesta, corta, instala y cobra desde tu celular, incluso sin internet en la obra.",
-      "Cristalería Fácil reúne clientes, presupuestos, órdenes, plan de corte, producción e inventario en un solo lugar. No hace falta crear una cuenta y tus datos se quedan en tu celular."
+      "Cristalería Fácil reúne clientes, presupuestos, órdenes, plan de corte, producción e inventario en un solo lugar. Tus datos se quedan en tu celular; la cuenta en la nube es opcional, para suscriptores."
      ],
      "publico": "Vidrieros y cristalerías pequeñas.",
      "recursos": [
+      {
+       "t": "Cuenta y nube",
+       "d": "opcional: los mismos datos en el teléfono y en la computadora, con la misma cuenta (Premium)."
+      },
+      {
+       "t": "Proyecto en 3D",
+       "d": "gira el proyecto con el color del vidrio y del aluminio y lleva la imagen al PDF (Premium)."
+      },
+      {
+       "t": "Hasta 3 opciones de vidrio",
+       "d": "el cliente compara el total de cada una en el mismo presupuesto (Premium)."
+      },
+      {
+       "t": "Barras, templado y etiquetas",
+       "d": "corte de barras de aluminio, pedido de templado y etiqueta de cada pieza en PDF (Premium)."
+      },
+      {
+       "t": "Caja del mes",
+       "d": "cuentas por pagar, por cobrar y saldo (Premium)."
+      },
       {
        "t": "Medición y croquis",
        "d": "medida del vano, holguras y medida de corte, con el croquis de cada pieza y fotos de la obra."
