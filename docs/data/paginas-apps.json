@@ -3179,7 +3179,7 @@
    "gancho": "Contrato assinado com aditivo: mudança de festa se registra, não se discute.",
    "palavras": 700,
    "desktop": {
-    "url": "https://github.com/nespolidigital/downloads/releases/download/buffetfacil-v1.0.4/BuffetFacil-Computador-Portatil-1.0.4.exe",
+    "url": "https://github.com/nespolidigital/downloads/releases/download/buffetfacil-v1.0.5/BuffetFacil-Computador-Portatil-1.0.5.exe",
     "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
     "avisoFigura": {
      "src": "prints/buffetfacil-pc-aviso-download.webp",
@@ -9229,43 +9229,43 @@
    "privacidade": "https://nespolidigital.github.io/privacy/eletricafacil.html",
    "noAppsJson": true,
    "titulo": "Elétrica Fácil: Gestão | App Android grátis — Nespoli Digital",
-   "metaDescricao": "gestão para eletricistas — orçamentos e ordens de serviço, clientes e imóveis, calculadoras NBR 5410, quadro de carga, inspeções e laudos, agenda, estoque…",
+   "metaDescricao": "Orçamento elétrico e OS em PDF, cálculo de bitola e disjuntor, quadro de carga e laudo para eletricista, no celular e no computador. Grátis para baixar.",
    "intro": [
-    "gestão para eletricistas — orçamentos e ordens de serviço, clientes e imóveis, calculadoras NBR 5410, quadro de carga, inspeções e laudos, agenda, estoque, contratos de manutenção, obras e equipe, financeiro e PDFs personalizados."
+    "O Elétrica Fácil organiza o trabalho do eletricista, do chamado ao recibo: orçamento e ordem de serviço em PDF, cálculo de bitola e disjuntor, quadro de carga, laudo, agenda, estoque e dinheiro no mesmo lugar. O cadastro não é obrigatório, os dados ficam no aparelho e a nuvem é opcional para assinantes."
    ],
-   "publico": null,
+   "publico": "eletricistas autônomos, prediais e residenciais, e pequenas empresas de instalação elétrica.",
    "recursos": [
     {
      "t": null,
-     "d": "Gestão para eletricistas — orçamentos e ordens de serviço"
+     "d": "Orçamento, ordem de serviço e recibo em PDF, com fotos, cronômetro e assinatura do cliente"
     },
     {
      "t": null,
-     "d": "Clientes e imóveis"
+     "d": "Bitola do cabo, disjuntor e queda de tensão pela ABNT NBR 5410"
     },
     {
      "t": null,
-     "d": "Calculadoras NBR 5410"
+     "d": "Quadro de carga com circuitos, demanda e equilíbrio das fases"
     },
     {
      "t": null,
-     "d": "Quadro de carga"
+     "d": "Inspeção e laudo com checklist, medições, fotos e PDF"
     },
     {
      "t": null,
-     "d": "Inspeções e laudos"
+     "d": "Clientes e imóveis com fotos do padrão, do medidor e do quadro"
     },
     {
      "t": null,
-     "d": "Agenda"
+     "d": "Agenda com lembretes, rota e aviso de choque de horário"
     },
     {
      "t": null,
-     "d": "Estoque"
+     "d": "Estoque, lista de compras, fornecedores e ferramentas com calibração"
     },
     {
      "t": null,
-     "d": "Contratos de manutenção"
+     "d": "Contratos de manutenção preventiva"
     }
    ],
    "dores": [
@@ -9288,19 +9288,43 @@
    ],
    "doresFonte": "pesquisa",
    "gratis": [
-    "até 3 ordens de serviço/orçamentos novos por mês (a OS excluída continua contando no mês), 6 clientes, 2 fotos por OS, 1 quadro de carga e 1 contrato de manutenção ativo. Calculadoras, laudos, agenda, estoque e backup sempre liberados. Quem já passou do limite não perde nada."
+    "Até 2 ordens de serviço ou orçamentos novos por mês",
+    "Até 4 clientes",
+    "Até 2 fotos por ordem de serviço",
+    "1 quadro de carga",
+    "1 laudo novo por mês",
+    "1 contrato de manutenção ativo",
+    "Calculadoras básicas, agenda, estoque e backup sempre liberados"
    ],
    "premium": [
-    "(produto eletricafacil_premium, base plans monthly/yearly — R$ 7,99/mês e R$ 79,99/ano no Console): sem anúncios, sem os limites do grátis, PDF personalizado com o logotipo, relatório financeiro, exportação CSV, medição de obras e comissão da equipe."
+    "R$ 7,99/mês ou R$ 79,99/ano",
+    "OS, orçamentos, clientes, fotos, laudos, quadros e contratos sem limite",
+    "Três opções de preço e aviso dos orçamentos sem resposta",
+    "Pontos por cômodo: lista de material e orçamento prontos",
+    "Cálculo de quanto cobrar e catálogo com mais de 100 serviços",
+    "Esquema do quadro e etiquetas dos circuitos em PDF",
+    "Laudo com foto em cada item, gravidade e resultado final",
+    "Carregador de carro elétrico, eletroduto e Zs máximo",
+    "Mensagens prontas no WhatsApp ou Telegram e revisão periódica com lembrete",
+    "Caixa do mês, contas a pagar, relatório financeiro e planilha (CSV)",
+    "QR Code do Pix com o valor pronto",
+    "Obras com medição por etapas e equipe com comissão",
+    "PDF com o logotipo da empresa",
+    "Programa para computador, conta e nuvem",
+    "Sem anúncios"
    ],
    "faq": [
     {
      "q": "O Elétrica Fácil é grátis?",
-     "a": "Sim. O Elétrica Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: até 3 ordens de serviço/orçamentos novos por mês (a OS excluída continua contando no mês), 6 clientes, 2 fotos por OS, 1 quadro de carga e 1 contrato de manutenção ativo. Calculadoras, laudos, agenda, estoque e backup sempre liberados. Quem já passou do limite não perde nada.. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. O Elétrica Fácil é grátis para baixar e usar no Android. No plano grátis você cria até 2 ordens de serviço ou orçamentos por mês, 4 clientes, 2 fotos por ordem, 1 quadro de carga, 1 laudo por mês e 1 contrato de manutenção. Calculadoras básicas, agenda, estoque e backup são sempre liberados, e nada do que já foi cadastrado some."
     },
     {
      "q": "O que o Premium do Elétrica Fácil libera?",
-     "a": "(produto eletricafacil_premium, base plans monthly/yearly — R$ 7,99/mês e R$ 79,99/ano no Console): sem anúncios, sem os limites do grátis, PDF personalizado com o logotipo, relatório financeiro, exportação CSV, medição de obras e comissão da equipe.."
+     "a": "Tudo sem limite, orçamento com três opções de preço, lista de material por cômodo, cálculo de quanto cobrar, esquema do quadro e etiquetas em PDF, laudo com foto em cada item, caixa do mês, mensagens prontas no WhatsApp ou Telegram, PDF com o seu logotipo, conta e nuvem e o programa para computador. Custa R$ 7,99/mês ou R$ 79,99/ano."
+    },
+    {
+     "q": "O Elétrica Fácil funciona no computador?",
+     "a": "Sim. Assinantes Premium baixam o programa para Windows nesta página e entram com a mesma conta do celular ou com um backup feito no app."
     },
     {
      "q": "Onde baixo o Elétrica Fácil?",
@@ -9313,7 +9337,624 @@
     "h": 910
    },
    "gancho": "Eletricista profissional não dimensiona de cabeça: calcula pela NBR 5410.",
-   "palavras": 486
+   "palavras": 486,
+   "intl": {
+    "en": {
+     "nome": "ElectricEasy: Electrician App",
+     "nomeCurto": "ElectricEasy",
+     "funcao": "Electrician App",
+     "titulo": "ElectricEasy: Electrician App | Free Android app — Nespoli Digital",
+     "metaDescricao": "Electrical estimates and work orders in PDF, wire size calculator, panel schedules and inspection reports for electricians, on phone and computer.",
+     "privacidade": "https://nespolidigital.github.io/privacy/eletricafacil.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/eletricafacil-termos.html#en",
+     "icone": "icons-intl/eletricafacil-en.webp",
+     "intro": [
+      "ElectricEasy organizes an electrician's work from the first call to the receipt: estimates and work orders in PDF, wire and breaker size, panel schedules, inspection reports, schedule, stock and money in one place.",
+      "No account is required and your data stays on your phone. The cloud is optional, for subscribers."
+     ],
+     "publico": "Electricians, electrical contractors and small electrical companies.",
+     "recursos": [
+      {
+       "t": "Estimates and work orders",
+       "d": "price, photos, job timer, customer signature and warranty, with quote, order and receipt in PDF."
+      },
+      {
+       "t": "Electrical calculators",
+       "d": "wire size, breaker, voltage drop, current and energy use."
+      },
+      {
+       "t": "Your country's code as reference",
+       "d": "NEC, CEC, BS 7671, AS/NZS 3000 and SANS 10142."
+      },
+      {
+       "t": "Panel schedule",
+       "d": "circuits, demand and phase balance."
+      },
+      {
+       "t": "Inspection reports",
+       "d": "checklist, readings, photos and PDF."
+      },
+      {
+       "t": "Ready-to-send messages",
+       "d": "by SMS, WhatsApp or Telegram, filled in with the job details (Premium)."
+      },
+      {
+       "t": "Cash and bills",
+       "d": "money in, bills to pay and unbilled material (Premium)."
+      },
+      {
+       "t": "Your units",
+       "d": "feet and AWG or meters and mm², with your currency and date format."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "Electrical estimates, work orders, wire size calculator, panel schedules and inspection reports in one electrician app. Price the job, do the work and get paid, all from your phone, even with no signal.",
+       "ElectricEasy is made for electricians, electrical contractors and small electrical companies. It works with no account, and your data stays on your phone."
+      ],
+      "blocos": [
+       {
+        "t": "Estimates and work orders",
+        "c": [
+         {
+          "li": [
+           "Services and materials, travel, emergency fee, discount, deposit, installments and balance",
+           "Service call fee you can credit to the job",
+           "Before, during and after photos, job timer and on-screen customer signature",
+           "Warranty counted from the day the job is completed",
+           "Quote, work order and receipt in PDF"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Electrical calculators",
+        "c": [
+         {
+          "li": [
+           "Wire size (AWG or mm²) and breaker size",
+           "Voltage drop, current and wire ampacity",
+           "Energy use in kWh and conversions (hp, BTU/h, kVA)",
+           "Reference for your country: NEC, CEC, BS 7671, AS/NZS 3000 and SANS 10142"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Panel schedule and reports",
+        "c": [
+         {
+          "li": [
+           "Circuits, demand and phase balance",
+           "Inspection with checklist, readings, photos and PDF"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Stay organized",
+        "c": [
+         {
+          "li": [
+           "Customers and properties with photos of the service, meter and panel",
+           "Schedule with reminders, directions and time conflict alerts",
+           "Stock, shopping list, suppliers and tools with calibration dates",
+           "Preventive maintenance contracts",
+           "Password-protected file backup"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Free plan",
+        "c": [
+         {
+          "p": "2 new work orders or quotes per month, 4 customers, 2 photos per order, 1 panel schedule, 1 new inspection report per month and 1 active maintenance contract. Basic calculators, schedule, stock and backup are always free. Nothing you have saved disappears."
+         }
+        ]
+       },
+       {
+        "t": "Premium",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Unlimited work orders, quotes, customers, photos, reports, panel schedules and contracts",
+           "Ready-to-send customer messages by SMS, WhatsApp, Telegram or another app",
+           "Room-by-room points: the material list and quote come out ready",
+           "What to charge: cost, tax and profit become the right price",
+           "Three price options on the same quote",
+           "Alerts for quotes with no reply",
+           "Catalog with 100+ services and search by symptom",
+           "Panel diagram and circuit labels in PDF",
+           "Reports with photos on each item, severity and final result",
+           "EV charger circuit, conduit fill and conduit bending",
+           "Monthly cash flow, bills to pay and unbilled material",
+           "Periodic checks in 1, 3 or 5 years with a reminder",
+           "Financial report and spreadsheet export (CSV)",
+           "Projects with stage billing and team commissions",
+           "Account & cloud: the same data on more than one device",
+           "Computer program",
+           "PDFs with your company logo"
+          ]
+         },
+         {
+          "p": "Monthly or yearly subscription through Google Play. Cancel anytime."
+         }
+        ]
+       },
+       {
+        "t": "Also on your computer",
+        "c": [
+         {
+          "p": "With Premium, use the same app on a Windows computer. Sign in with your account or open your backup."
+         }
+        ]
+       },
+       {
+        "t": "Your units and currency",
+        "c": [
+         {
+          "p": "Feet and AWG or meters and mm². Change region, units, currency and date format in Settings."
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "Calculations and reports are a reference and do not replace the design, your local code or a licensed electrician. The app does not process payments and does not issue tax invoices or official certificates."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/eletricafacil-cel-en-1.webp",
+       "arq": "1-home.png",
+       "alt": "ElectricEasy: home with open jobs and quotes",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/eletricafacil-cel-en-2.webp",
+       "arq": "2-orders.png",
+       "alt": "ElectricEasy: quotes and work orders by status",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/eletricafacil-cel-en-3.webp",
+       "arq": "3-order.png",
+       "alt": "ElectricEasy: work order with price and profit",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/eletricafacil-cel-en-4.webp",
+       "arq": "4-quote-pdf.png",
+       "alt": "ElectricEasy: quote in PDF",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/eletricafacil-cel-en-5.webp",
+       "arq": "5-panel.png",
+       "alt": "ElectricEasy: panel schedule with circuits and phases",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/eletricafacil-cel-en-6.webp",
+       "arq": "6-calculators.png",
+       "alt": "ElectricEasy: wire size and breaker calculators",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/eletricafacil-cel-en-7.webp",
+       "arq": "7-cash.png",
+       "alt": "ElectricEasy: monthly cash and bills",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/eletricafacil-cel-en-8.webp",
+       "arq": "8-customers.png",
+       "alt": "ElectricEasy: customers",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    },
+    "es": {
+     "nome": "Electricidad Fácil: Órdenes",
+     "nomeCurto": "Electricidad Fácil",
+     "funcao": "Presupuestos y órdenes para electricistas",
+     "titulo": "Electricidad Fácil: Órdenes | App Android gratis — Nespoli Digital",
+     "metaDescricao": "Presupuesto eléctrico y órdenes en PDF, calibre de cable y disyuntor, tablero de cargas e informes, en el celular y en la computadora.",
+     "privacidade": "https://nespolidigital.github.io/privacy/eletricafacil.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/eletricafacil-termos.html#es",
+     "icone": "icons-intl/eletricafacil-es.webp",
+     "intro": [
+      "Electricidad Fácil organiza el trabajo del electricista, del llamado al recibo: presupuestos y órdenes en PDF, calibre de cable y disyuntor, tablero de cargas, informes, agenda, stock y dinero en un solo lugar.",
+      "La cuenta no es obligatoria y los datos se guardan en tu celular. La nube es opcional, para suscriptores."
+     ],
+     "publico": "Electricistas independientes, instaladores y pequeñas empresas de instalaciones eléctricas.",
+     "recursos": [
+      {
+       "t": "Presupuestos y órdenes",
+       "d": "precio, fotos, cronómetro, firma del cliente y garantía, con presupuesto, orden y recibo en PDF."
+      },
+      {
+       "t": "Calculadora eléctrica",
+       "d": "calibre del cable, disyuntor, caída de tensión, corriente y consumo."
+      },
+      {
+       "t": "La norma de tu país como referencia",
+       "d": "los cálculos siguen la norma del país que eliges en Ajustes."
+      },
+      {
+       "t": "Tablero de cargas",
+       "d": "circuitos, demanda y equilibrio de fases."
+      },
+      {
+       "t": "Informes de inspección",
+       "d": "lista de control, mediciones, fotos y PDF."
+      },
+      {
+       "t": "Mensajes listos",
+       "d": "por WhatsApp o Telegram, con los datos del trabajo (Premium)."
+      },
+      {
+       "t": "Caja y cuentas",
+       "d": "ingresos, cuentas por pagar y material no cobrado (Premium)."
+      },
+      {
+       "t": "Tu moneda y tus medidas",
+       "d": "elige región, moneda, medidas y formato de fecha en Ajustes."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "Presupuesto eléctrico, orden de servicio, cálculo de calibre de cable y disyuntor, tablero de cargas e informe de inspección en una sola app. Del llamado al recibo, desde tu celular, incluso sin internet.",
+       "Electricidad Fácil está hecha para electricistas independientes, instaladores y pequeñas empresas de instalaciones eléctricas. Funciona sin cuenta: tus datos quedan en tu celular."
+      ],
+      "blocos": [
+       {
+        "t": "Presupuestos y órdenes",
+        "c": [
+         {
+          "li": [
+           "Servicios y materiales, desplazamiento, urgencia, descuento, anticipo, cuotas y saldo",
+           "Visita técnica que puedes descontar del trabajo",
+           "Fotos de antes, durante y después, cronómetro y firma del cliente en la pantalla",
+           "Garantía contada desde el día en que terminas",
+           "PDF del presupuesto, de la orden y del recibo"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Calculadora eléctrica",
+        "c": [
+         {
+          "li": [
+           "Calibre del cable (mm² o AWG) y disyuntor",
+           "Caída de tensión, corriente y corriente admisible",
+           "Consumo en kWh y conversiones (cv, hp, BTU/h, kVA)",
+           "Referencia según la norma de tu país"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Tablero de cargas e informes",
+        "c": [
+         {
+          "li": [
+           "Circuitos, demanda y equilibrio de fases",
+           "Inspección con lista de control, mediciones, fotos y PDF"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Organiza el trabajo",
+        "c": [
+         {
+          "li": [
+           "Clientes e inmuebles con fotos de la acometida, del medidor y del tablero",
+           "Agenda con recordatorios, ruta y aviso de choque de horarios",
+           "Stock, lista de compras, proveedores y herramientas con calibración",
+           "Contratos de mantenimiento preventivo",
+           "Copia de seguridad en archivo con contraseña"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Plan gratis",
+        "c": [
+         {
+          "p": "2 órdenes o presupuestos nuevos por mes, 4 clientes, 2 fotos por orden, 1 tablero de cargas, 1 informe nuevo por mes y 1 contrato de mantenimiento activo. Calculadoras básicas, agenda, stock y copia de seguridad siempre libres. Nada de lo que registraste desaparece."
+         }
+        ]
+       },
+       {
+        "t": "Premium",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Órdenes, presupuestos, clientes, fotos, informes, tableros y contratos sin límite",
+           "Mensajes listos para el cliente por WhatsApp, Telegram u otra app",
+           "Puntos por ambiente: la lista de material y el presupuesto salen listos",
+           "Cuánto cobrar: costo, impuesto y ganancia se vuelven el precio correcto",
+           "Tres opciones de precio en el mismo presupuesto",
+           "Aviso de presupuestos sin respuesta",
+           "Catálogo con más de 100 servicios y búsqueda por falla",
+           "Esquema del tablero y etiquetas de los circuitos en PDF",
+           "Informe con foto en cada punto, gravedad y resultado final",
+           "Cargador de auto eléctrico, ocupación y curva de tubo",
+           "Caja del mes, cuentas por pagar y material no cobrado",
+           "Revisión periódica en 1, 3 o 5 años con recordatorio",
+           "Informe financiero y planilla (CSV)",
+           "Obras con medición por etapas y equipo con comisión",
+           "Cuenta y nube: los mismos datos en más de un dispositivo",
+           "Programa para computadora",
+           "PDF con el logotipo de tu empresa"
+          ]
+         },
+         {
+          "p": "Suscripción mensual o anual por Google Play. Cancela cuando quieras."
+         }
+        ]
+       },
+       {
+        "t": "También en la computadora",
+        "c": [
+         {
+          "p": "Con Premium, usa la misma app en una computadora con Windows. Entra con tu cuenta o abre tu copia de seguridad."
+         }
+        ]
+       },
+       {
+        "t": "Tu moneda y tus medidas",
+        "c": [
+         {
+          "p": "Cambia región, moneda, medidas y formato de fecha en Ajustes."
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "Los cálculos e informes son una referencia y no reemplazan el proyecto, la norma local ni al profesional habilitado. La app no procesa pagos ni emite facturas fiscales o certificados oficiales."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/eletricafacil-cel-es-1.webp",
+       "arq": "1-home.png",
+       "alt": "Electricidad Fácil: inicio con las órdenes y los presupuestos",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/eletricafacil-cel-es-2.webp",
+       "arq": "2-orders.png",
+       "alt": "Electricidad Fácil: presupuestos y órdenes por estado",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/eletricafacil-cel-es-3.webp",
+       "arq": "3-order.png",
+       "alt": "Electricidad Fácil: orden con el precio y la ganancia",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/eletricafacil-cel-es-4.webp",
+       "arq": "4-quote-pdf.png",
+       "alt": "Electricidad Fácil: presupuesto en PDF",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/eletricafacil-cel-es-5.webp",
+       "arq": "5-panel.png",
+       "alt": "Electricidad Fácil: tablero de cargas con circuitos y fases",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/eletricafacil-cel-es-6.webp",
+       "arq": "6-calculators.png",
+       "alt": "Electricidad Fácil: calculadoras de calibre y disyuntor",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/eletricafacil-cel-es-7.webp",
+       "arq": "7-cash.png",
+       "alt": "Electricidad Fácil: caja del mes y cuentas",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/eletricafacil-cel-es-8.webp",
+       "arq": "8-customers.png",
+       "alt": "Electricidad Fácil: clientes",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    }
+   },
+   "completa": {
+    "intro": [
+     "Orçamento elétrico, ordem de serviço, cálculo de bitola e disjuntor, quadro de carga e laudo em um só app. Do chamado ao recibo, direto do celular, mesmo sem internet.",
+     "O Elétrica Fácil é feito para eletricista autônomo, eletricista predial e residencial e pequenas empresas de instalação elétrica. Funciona sem conta: seus dados ficam no seu celular."
+    ],
+    "blocos": [
+     {
+      "t": "Orçamento e ordem de serviço",
+      "c": [
+       {
+        "li": [
+         "Serviços e materiais, deslocamento, urgência, desconto, sinal, parcelas e saldo",
+         "Visita técnica que pode ser abatida do serviço",
+         "Fotos de antes, durante e depois, cronômetro e assinatura do cliente na tela",
+         "Garantia contada a partir da conclusão",
+         "PDF do orçamento, da ordem de serviço e do recibo"
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Calculadora elétrica",
+      "c": [
+       {
+        "li": [
+         "Bitola do cabo e disjuntor pela ABNT NBR 5410",
+         "Queda de tensão, corrente e capacidade do condutor",
+         "Consumo em kWh e conversões (cv, hp, BTU/h, kVA)"
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Quadro de carga e laudo",
+      "c": [
+       {
+        "li": [
+         "Circuitos, demanda e equilíbrio das fases R, S e T",
+         "Inspeção com checklist, medições, fotos e PDF"
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Organize o trabalho",
+      "c": [
+       {
+        "li": [
+         "Clientes e imóveis com fotos do padrão, do medidor e do quadro",
+         "Agenda com lembretes, rota e aviso de choque de horário",
+         "Estoque, lista de compras, fornecedores e ferramentas com calibração",
+         "Contratos de manutenção preventiva",
+         "Backup em arquivo com senha"
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Plano grátis",
+      "c": [
+       {
+        "p": "2 ordens de serviço ou orçamentos novos por mês, 4 clientes, 2 fotos por OS, 1 quadro de carga, 1 laudo novo por mês e 1 contrato de manutenção ativo. Calculadoras básicas, agenda, estoque e backup sempre liberados. Nada do que você cadastrou some."
+       }
+      ]
+     },
+     {
+      "t": "Premium",
+      "premium": true,
+      "c": [
+       {
+        "li": [
+         "Ordens de serviço, orçamentos, clientes, fotos, laudos, quadros e contratos sem limite",
+         "Mensagem pronta para o cliente no WhatsApp, no Telegram ou em outro app",
+         "Pontos por cômodo: a lista de material e o orçamento saem prontos",
+         "Quanto cobrar: custo, imposto e lucro viram o preço certo",
+         "Três opções de preço no mesmo orçamento",
+         "Aviso de orçamentos sem resposta",
+         "Catálogo com mais de 100 serviços e busca pelo defeito",
+         "Esquema do quadro e etiquetas dos circuitos em PDF",
+         "Laudo com foto em cada item, gravidade e resultado final",
+         "Carregador de carro elétrico, ocupação e curva de eletroduto e Zs máximo",
+         "Caixa do mês, contas a pagar e material não cobrado",
+         "QR Code do Pix com o valor pronto",
+         "Revisão periódica em 1, 3 ou 5 anos com lembrete",
+         "Relatório financeiro e planilha (CSV)",
+         "Obras com medição por etapas e equipe com comissão",
+         "Conta e nuvem: os mesmos dados em mais de um aparelho",
+         "Programa para computador",
+         "PDF com o logotipo da sua empresa e sem anúncios"
+        ]
+       },
+       {
+        "p": "Assinatura mensal ou anual pela Google Play. Cancele quando quiser."
+       }
+      ]
+     },
+     {
+      "t": "Também no computador",
+      "c": [
+       {
+        "p": "Com o Premium, use o mesmo app no computador com Windows, entrando com a sua conta ou com o backup."
+       }
+      ]
+     }
+    ],
+    "notas": [
+     "Importante: cálculos e laudos são uma referência e não substituem o projeto nem o profissional habilitado. O app não emite nota fiscal, ART nem TRT."
+    ]
+   },
+   "printsCelular": [
+    {
+     "src": "prints/eletricafacil-cel-pt-1.webp",
+     "arq": "prints-pt/1-home.png",
+     "alt": "Início do Elétrica Fácil com os serviços em aberto e os orçamentos sem resposta",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/eletricafacil-cel-pt-2.webp",
+     "arq": "prints-pt/2-orders.png",
+     "alt": "Orçamentos e ordens de serviço por situação",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/eletricafacil-cel-pt-3.webp",
+     "arq": "prints-pt/3-order.png",
+     "alt": "Ordem de serviço com o valor e o lucro",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/eletricafacil-cel-pt-4.webp",
+     "arq": "prints-pt/4-quote-pdf.png",
+     "alt": "Orçamento elétrico em PDF",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/eletricafacil-cel-pt-5.webp",
+     "arq": "prints-pt/5-panel.png",
+     "alt": "Quadro de carga com circuitos e equilíbrio das fases",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/eletricafacil-cel-pt-6.webp",
+     "arq": "prints-pt/6-calculators.png",
+     "alt": "Calculadoras de bitola, disjuntor e queda de tensão",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/eletricafacil-cel-pt-7.webp",
+     "arq": "prints-pt/7-cash.png",
+     "alt": "Caixa do mês e contas a pagar (Premium)",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/eletricafacil-cel-pt-8.webp",
+     "arq": "prints-pt/8-customers.png",
+     "alt": "Clientes cadastrados",
+     "w": 540,
+     "h": 1170
+    }
+   ]
   },
   {
    "slug": "empreitafacil",
