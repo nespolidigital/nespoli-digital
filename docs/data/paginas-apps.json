@@ -10551,94 +10551,143 @@
    "privacidade": "https://nespolidigital.github.io/privacy/dedetizadorafacil.html",
    "noAppsJson": true,
    "titulo": "Dedetizadora Fácil | App Android grátis — Nespoli Digital",
-   "metaDescricao": "Gestão para empresas de controle de pragas e dedetização: clientes e locais, ordens de serviço com vistoria, orçamento, execução com fotos e assinatura…",
+   "metaDescricao": "App para dedetizadora e controle de pragas: ordem de serviço, certificado em PDF, iscas com QR Code, contratos e produtos com lote. Grátis para baixar.",
    "intro": [
-    "Gestão para empresas de controle de pragas e dedetização: clientes e locais, ordens de serviço com vistoria, orçamento, execução com fotos e assinatura, pagamentos, contratos com visitas programadas, monitoramento de pontos de isca com QR, certificados de execução em PDF, estoque de produtos com lotes e validade, documentos, licenças, EPI e relatórios."
+    "O Dedetizadora Fácil organiza a empresa de controle de pragas da vistoria ao certificado: clientes, ordens de serviço, iscas com QR Code, contratos, produtos com lote e o que falta receber. Funciona no celular, sem internet e sem cadastro."
    ],
-   "publico": null,
+   "publico": "dedetizadoras, dedetizadores autônomos, desratização, descupinização e limpeza de caixa d'água.",
    "recursos": [
     {
-     "t": null,
-     "d": "Clientes, locais e ambientes, com croquis"
+     "t": "Clientes e locais",
+     "d": "ambientes, fotos, planta, acesso e cuidados com crianças e animais."
     },
     {
-     "t": null,
-     "d": "Vistorias e ordens de serviço com fotos"
+     "t": "Ordem de serviço",
+     "d": "vistoria com fotos anotadas, orçamento detalhado ou por m² e execução com produtos, lotes e EPI."
     },
     {
-     "t": null,
-     "d": "Monitoramento de iscas e armadilhas, com leitura de QR por foto"
+     "t": "Certificado em PDF",
+     "d": "responsável técnico, licenças, produtos e garantia por praga, a partir da OS."
     },
     {
-     "t": null,
-     "d": "Registro dos produtos aplicados e calculadoras de calda e área"
+     "t": "Garantia e reforço",
+     "d": "prazo por serviço e praga, com OS de reforço quando o cliente aciona."
     },
     {
-     "t": null,
-     "d": "Certificado de execução e garantia do serviço em PDF"
+     "t": "Iscas e armadilhas",
+     "d": "pontos na planta, etiqueta QR, leitura por foto e tendências."
     },
     {
-     "t": null,
-     "d": "Segurança e controle de EPI"
+     "t": "Produtos",
+     "d": "registro, lote, validade, FDS e aviso de estoque mínimo."
     },
     {
-     "t": null,
-     "d": "Contratos com mensalidade automática, orçamentos e a lista de quem falta pagar"
+     "t": "Contratos",
+     "d": "visitas automáticas, mensalidades e retornos de 1, 3 e 6 meses."
     },
     {
-     "t": null,
-     "d": "Tudo funciona sem internet e sem conta; dados ficam só no aparelho, com backup protegido por senha"
+     "t": "A receber",
+     "d": "parcelas, atrasados e recibo em PDF."
+    },
+    {
+     "t": "Rota do dia",
+     "d": "próxima parada e aviso de que você está a caminho (Premium)."
+    },
+    {
+     "t": "Pacote de auditoria",
+     "d": "os documentos do local e do período em um PDF (Premium)."
+    },
+    {
+     "t": "Croqui de cupim",
+     "d": "ataque, perfuração e barreira no desenho (Premium)."
+    },
+    {
+     "t": "Avisar o cliente",
+     "d": "WhatsApp, Telegram ou outro app, com a mensagem pronta (Premium)."
     }
    ],
    "dores": [
     {
-     "problema": "Estabelecimentos como restaurantes e indústrias de alimentos precisam apresentar certificados de dedetização à vigilância sanitária, e montar esses documentos manualmente, sob pressão, é fonte de erros.",
-     "solucao": "O Dedetizadora Fácil gera certificados de execução em PDF diretamente a partir da ordem de serviço executada."
+     "problema": "A vigilância pede o certificado do restaurante e você monta o documento às pressas.",
+     "solucao": "O certificado em PDF sai da própria ordem de serviço, com produtos, lotes, responsável técnico e garantia."
     },
     {
-     "problema": "Contratos de controle de pragas exigem o monitoramento periódico de pontos de isca, mas sem registro não há como comprovar ao cliente que cada ponto foi efetivamente conferido.",
-     "solucao": "O monitoramento de pontos de isca com QR do Dedetizadora Fácil registra a conferência de cada ponto no local do cliente."
+     "problema": "O cliente pergunta se todas as iscas foram mesmo conferidas.",
+     "solucao": "Cada ponto tem etiqueta QR e a leitura da visita fica registrada. No Premium, sai o relatório de monitoramento em PDF."
     },
     {
-     "problema": "Empresas de dedetização com vários contratos de visitas recorrentes perdem clientes quando uma visita programada é esquecida por falha de controle.",
-     "solucao": "Os contratos com visitas programadas do Dedetizadora Fácil organizam a agenda recorrente de cada cliente e local."
+     "problema": "Uma visita do contrato é esquecida e o cliente troca de empresa.",
+     "solucao": "O contrato gera as visitas na agenda e mostra as mensalidades e a hora de renovar."
     },
     {
-     "problema": "Produtos químicos aplicados sem controle de lote e validade impedem a rastreabilidade do serviço e expõem a empresa em caso de qualquer incidente no local.",
-     "solucao": "O Dedetizadora Fácil controla o estoque de produtos com lotes e validade, junto de documentos, licenças e registros de segurança e EPI."
+     "problema": "Acontece um problema no local e ninguém sabe qual lote foi usado.",
+     "solucao": "A OS guarda produto, lote e aplicador, e o estoque avisa o que está para vencer."
     }
    ],
    "doresFonte": "pesquisa",
    "gratis": [
     "4 clientes",
-    "2 OS novas por mês (OS de contrato e reforços de garantia não contam)",
+    "2 OS novas por mês",
     "1 contrato ativo",
     "3 pontos de monitoramento por local",
     "2 fotos por OS",
     "1 pessoa na equipe",
-    "Sempre grátis: PDFs da OS, do certificado e do orçamento"
+    "PDFs da OS, do certificado e do orçamento",
+    "Agenda, calculadoras de calda e área, produtos e a receber",
+    "Backup em arquivo com senha",
+    "Com anúncios em algumas listas"
    ],
    "premium": [
-    "Ordens de serviço, clientes, contratos, pontos de monitoramento e equipe sem limite",
+    "R$ 7,99/mês ou R$ 79,99/ano (2 meses grátis no anual)",
+    "OS, clientes, contratos, pontos e equipe sem limite",
     "Até 60 fotos por OS",
-    "PDFs com as cores da sua empresa",
+    "PDFs com a cor da sua empresa e sem a linha \"Feito com\"",
     "Relatório de monitoramento em PDF",
-    "Relatório financeiro e planilha",
-    "Rota sugerida do dia",
-    "Versão para computador (Windows)"
+    "Relatório financeiro com planilha",
+    "Rota do dia com próxima parada e aviso “a caminho”",
+    "Pacote de auditoria em PDF por local e período",
+    "Praga vista fora do ponto e croqui de cupim",
+    "Modelos por tipo de cliente: restaurante, condomínio, escola e silo",
+    "Preparo do cliente com confirmação e horário de volta ao local",
+    "Registro de aplicação do mês",
+    "Caixa d'água com comprovante",
+    "Avisar o cliente por WhatsApp, Telegram ou outro app",
+    "Conta e nuvem opcionais",
+    "Programa para computador (Windows), pela conta ou pelo backup",
+    "Sem anúncios"
    ],
    "faq": [
     {
      "q": "O Dedetizadora Fácil é grátis?",
-     "a": "Sim. O Dedetizadora Fácil é grátis para baixar e usar no Android. No plano grátis, os limites são: 4 clientes; 2 OS novas por mês (OS de contrato e reforços de garantia não contam); 1 contrato ativo; 3 pontos de monitoramento por local; 2 fotos por OS; 1 pessoa na equipe. Sempre grátis: PDFs da OS, do certificado e do orçamento. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. É grátis para baixar e usar no Android. O plano grátis traz 4 clientes, 2 OS novas por mês, 1 contrato ativo, 3 pontos de monitoramento por local, 2 fotos por OS e 1 pessoa na equipe. Quem passou do limite não perde nada: tudo continua abrindo, só não cria mais."
     },
     {
      "q": "O que o Premium do Dedetizadora Fácil libera?",
-     "a": "Ordens de serviço, clientes, contratos, pontos de monitoramento e equipe sem limite; Até 60 fotos por OS; PDFs com as cores da sua empresa; Relatório de monitoramento em PDF; Relatório financeiro e planilha; Rota sugerida do dia; Versão para computador (Windows)."
+     "a": "Tudo sem limite, até 60 fotos por OS, rota do dia, pacote de auditoria, croqui de cupim, relatórios de monitoramento e financeiro, preparo do cliente, registro de aplicação, avisos ao cliente, conta e nuvem e o programa para computador. Custa R$ 7,99/mês ou R$ 79,99/ano (2 meses grátis no anual), e você cancela quando quiser."
+    },
+    {
+     "q": "O certificado sai no plano grátis?",
+     "a": "Sim. Os PDFs da OS, do certificado e do orçamento são sempre liberados. O Premium coloca a cor da sua empresa e tira a linha \"Feito com\"."
+    },
+    {
+     "q": "Como funciona o QR dos pontos de isca?",
+     "a": "Você marca os pontos na planta do local e imprime as etiquetas. Na visita, tira uma foto do QR e registra a leitura daquele ponto."
+    },
+    {
+     "q": "O app diz a dose do produto?",
+     "a": "As calculadoras de calda e área fazem a conta com o que você informa. Dose, diluição e procedimento seguem sempre o rótulo, a FDS e a legislação."
+    },
+    {
+     "q": "O Dedetizadora Fácil funciona no computador?",
+     "a": "Sim. Assinantes Premium baixam o programa para Windows nesta página e entram com a mesma conta do celular, com um código gerado no celular ou com um backup feito no app."
+    },
+    {
+     "q": "Onde ficam os meus dados?",
+     "a": "No seu celular, sem cadastro, com backup em arquivo protegido por senha. A conta e a nuvem são opcionais, para assinantes."
     },
     {
      "q": "Onde baixo o Dedetizadora Fácil?",
-     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar. O app é da Nespoli Digital."
     }
    ],
    "print": {
@@ -10649,50 +10698,512 @@
    "gancho": "Certificado em PDF direto da OS: sem retrabalho e sem erro de digitação.",
    "palavras": 511,
    "desktop": {
-    "url": "https://github.com/nespolidigital/downloads/releases/download/dedetizadorafacil-v1.0.5/DedetizadoraFacil-Computador-Portatil-1.0.5.exe",
-    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "url": "https://github.com/nespolidigital/downloads/releases/download/dedetizadorafacil-v1.0.6/DedetizadoraFacil-Computador-Portatil-1.0.6.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, e funciona sem internet.",
     "avisoFigura": {
-     "src": "prints/dedetizadorafacil-pc-aviso-download.webp",
+     "src": "prints/vidracariafacil-pc-aviso-download.webp",
      "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
      "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
      "w": 376,
      "h": 546
     },
-    "notaHtml": "Como usar: 1) No celular, abra o Dedetizadora Fácil e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Dedetizadora Fácil no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
-    "tamanho": "83 MB",
+    "notaHtml": "Sem conta, use o backup: 1) No celular, abra o Dedetizadora Fácil e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Dedetizadora Fácil no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "87 MB",
     "prints": [
      {
       "src": "prints/dedetizadorafacil-pc-1.webp",
-      "alt": "Tela inicial do Dedetizadora Fácil para computador, pedindo a importação do backup do assinante, gerado no celular em arquivo .json",
-      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+      "alt": "Dedetizadora Fácil: Tela inicial: entre com a conta do celular ou com o backup",
+      "legenda": "Tela inicial: entre com a conta do celular ou com o backup"
      },
      {
       "src": "prints/dedetizadorafacil-pc-2.webp",
-      "alt": "Início no programa de computador do Dedetizadora Fácil, com os serviços do dia, os orçamentos aguardando, a receita mensal e o que falta receber",
-      "legenda": "Início: o resumo da operação num relance"
+      "alt": "Dedetizadora Fácil: Início com o resumo do dia e da operação",
+      "legenda": "Início com o resumo do dia e da operação"
      },
      {
       "src": "prints/dedetizadorafacil-pc-3.webp",
-      "alt": "Ordens de serviço no programa de computador do Dedetizadora Fácil, com o cliente, o local, a data, a situação e o valor de cada uma",
-      "legenda": "Ordens: serviços por cliente, data e situação"
+      "alt": "Dedetizadora Fácil: Ordens de serviço por cliente, data e situação",
+      "legenda": "Ordens de serviço por cliente, data e situação"
      },
      {
       "src": "prints/dedetizadorafacil-pc-4.webp",
-      "alt": "Clientes no programa de computador do Dedetizadora Fácil, com o tipo de cada cliente, os locais e o botão do WhatsApp",
-      "legenda": "Clientes: cadastro com locais e contato rápido"
+      "alt": "Dedetizadora Fácil: Monitoramento: os pontos marcados na planta",
+      "legenda": "Monitoramento: os pontos marcados na planta"
      },
      {
       "src": "prints/dedetizadorafacil-pc-5.webp",
-      "alt": "Produtos no programa de computador do Dedetizadora Fácil, com o princípio ativo, os lotes, a validade e o aviso de estoque baixo",
-      "legenda": "Produtos: lotes, validade e estoque"
+      "alt": "Dedetizadora Fácil: Contratos com mensalidades e visitas",
+      "legenda": "Contratos com mensalidades e visitas"
      },
      {
       "src": "prints/dedetizadorafacil-pc-6.webp",
-      "alt": "A receber no programa de computador do Dedetizadora Fácil, com o total, o atrasado e os botões para cobrar e dar baixa",
-      "legenda": "A receber: quem deve, cobrança e baixa"
+      "alt": "Dedetizadora Fácil: Custo e lucro por contrato e por ordem de serviço",
+      "legenda": "Custo e lucro por contrato e por ordem de serviço"
      }
     ]
-   }
+   },
+   "intl": {
+    "en": {
+     "nome": "PestEasy: Pest Control Jobs",
+     "nomeCurto": "PestEasy",
+     "funcao": "Pest control jobs and contracts",
+     "titulo": "PestEasy: Pest Control Jobs | Free Android app — Nespoli Digital",
+     "metaDescricao": "App for pest control companies and exterminators: work orders, PDF certificates, bait stations with QR codes, contracts and product lots. Free to download.",
+     "privacidade": "https://nespolidigital.github.io/privacy/dedetizadorafacil.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/dedetizadorafacil-termos.html#en",
+     "icone": "icons-intl/dedetizadorafacil-en.webp",
+     "intro": [
+      "PestEasy runs your pest control business from inspection to certificate: customers, work orders, bait stations with QR codes, contracts, product lots and the money still due.",
+      "It works offline with no sign-up, and your data stays on your phone. The cloud is optional, for subscribers."
+     ],
+     "publico": "Pest control companies, independent exterminators, termite inspectors and rodent control crews.",
+     "recursos": [
+      {
+       "t": "Customers and sites",
+       "d": "rooms, photos, floor plan, access notes and cautions for children and pets."
+      },
+      {
+       "t": "Work orders",
+       "d": "inspection with annotated photos, detailed or per-area estimate, and service record with products, lots and PPE."
+      },
+      {
+       "t": "PDF certificate",
+       "d": "technical manager, licenses, products and warranty per pest, straight from the work order."
+      },
+      {
+       "t": "Warranty and callbacks",
+       "d": "a period for each service and pest, with a follow-up work order."
+      },
+      {
+       "t": "Bait stations and traps",
+       "d": "points on the floor plan, QR labels, photo scan and trends."
+      },
+      {
+       "t": "Products",
+       "d": "registration number, lot, expiry date, SDS and low stock alerts."
+      },
+      {
+       "t": "Contracts",
+       "d": "automatic visits, monthly fees and 1, 3 and 6-month follow-ups."
+      },
+      {
+       "t": "Receivables",
+       "d": "installments, overdue amounts and PDF receipts."
+      },
+      {
+       "t": "Route of the day",
+       "d": "next stop and an \"on my way\" message (Premium)."
+      },
+      {
+       "t": "Audit package",
+       "d": "the documents for a site and period in one PDF (Premium)."
+      },
+      {
+       "t": "Termite map",
+       "d": "attack, drilling and barrier on the drawing (Premium)."
+      },
+      {
+       "t": "Notify the customer",
+       "d": "SMS, WhatsApp, Telegram or another app, with a ready message (Premium)."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "PestEasy runs the daily work of pest control companies and independent exterminators: from inspection to certificate, offline and with no sign-up."
+      ],
+      "blocos": [
+       {
+        "t": "Free, forever",
+        "c": [
+         {
+          "li": [
+           "Customers and sites with rooms, photos, floor plan/map, access notes and cautions (children, pets).",
+           "Complete work orders: inspection checklist and annotated photos, detailed or per-area estimate, service record with products, lots (first to expire goes out first), applicators, PPE, target pests and methods.",
+           "Service certificate (PDF) with technical manager, licenses, products, chemical group, warranty period per pest and emergency phones. Treatment notice for shared buildings.",
+           "Warranty and callbacks: period per service and pest, callback request and follow-up work order.",
+           "Products with registration number, lot, expiry date, SDS and label; expiry and minimum stock alerts.",
+           "Bait station and trap monitoring (IPM): points on the floor plan, QR labels, scan from a photo, trends.",
+           "Preventive contracts with automatic visits and monthly fees; 1, 3 and 6-month follow-ups.",
+           "Receivables, payments, installments and PDF receipts.",
+           "Schedule, mix and area calculators, non-conformities and action plan, safety/PPE, training, container disposal, company documents with expiry, team, before/after portfolio, customer relationship (reviews, referrals, birthdays, seasonality).",
+           "Password-protected backup file. Works offline: data stays on your device."
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Premium",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Unlimited work orders, customers, contracts, points and team; up to 60 photos per work order.",
+           "PDFs with your company color and without the \"Made with\" line.",
+           "IPM monitoring report in PDF and financial report with CSV spreadsheet.",
+           "Daily route with next stop and \"on my way\" message.",
+           "Audit package in PDF by site and period.",
+           "Pests seen outside points, termite map (attack, drilling, barrier) and templates by customer type (restaurant, condo, school, silo).",
+           "Customer prep checklist with confirmation, re-entry time from the label and monthly applications log.",
+           "Notify customers by SMS, WhatsApp, Telegram or another app.",
+           "Account and cloud (optional): your data on more than one device.",
+           "Computer version (Windows).",
+           "Screens without the Premium banner."
+          ]
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "Free plan limits: up to 4 customers, 2 new work orders per month, 1 active contract, 3 monitoring points per site, 2 photos per work order and 1 team member. Going over the limit never locks your data: everything still opens; you just can't create more.",
+       "The app records what the professional enters. Doses, dilutions and procedures always follow the label, the SDS and local law.",
+       "Made for exterminators, termite inspectors, rodent control crews and pest control companies that want service reports, recurring contracts, bait station records and applicator logs (EPA registration, SDS, lot) in one place."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/dedetizadorafacil-cel-en-1.webp",
+       "arq": "1-home.png",
+       "alt": "PestEasy: home with new work order, daily summary and alerts",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/dedetizadorafacil-cel-en-2.webp",
+       "arq": "2-orders.png",
+       "alt": "PestEasy: work orders with filters and status",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/dedetizadorafacil-cel-en-3.webp",
+       "arq": "3-quote.png",
+       "alt": "PestEasy: estimate inside the work order",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/dedetizadorafacil-cel-en-4.webp",
+       "arq": "4-route.png",
+       "alt": "PestEasy: route of the day with the next stop (Premium)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/dedetizadorafacil-cel-en-5.webp",
+       "arq": "5-monitoring.png",
+       "alt": "PestEasy: monitoring points on the floor plan",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/dedetizadorafacil-cel-en-6.webp",
+       "arq": "6-contracts.png",
+       "alt": "PestEasy: contracts with monthly fees and renewal",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/dedetizadorafacil-cel-en-7.webp",
+       "arq": "7-receivables.png",
+       "alt": "PestEasy: money to collect, with what is overdue",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/dedetizadorafacil-cel-en-8.webp",
+       "arq": "8-products.png",
+       "alt": "PestEasy: products with lot, expiry date and minimum stock",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    },
+    "es": {
+     "nome": "Fumigación Fácil: Servicios",
+     "nomeCurto": "Fumigación Fácil",
+     "funcao": "Servicios y contratos de control de plagas",
+     "titulo": "Fumigación Fácil: Servicios | App Android gratis — Nespoli Digital",
+     "metaDescricao": "App para fumigadores y control de plagas: orden de servicio, certificado en PDF, cebaderos con código QR, contratos y productos con lote. Descarga gratis.",
+     "privacidade": "https://nespolidigital.github.io/privacy/dedetizadorafacil.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/dedetizadorafacil-termos.html#es",
+     "icone": "icons-intl/dedetizadorafacil-es.webp",
+     "intro": [
+      "Fumigación Fácil organiza tu empresa de control de plagas de la inspección al certificado: clientes, órdenes de servicio, cebaderos con código QR, contratos, productos con lote y lo que falta cobrar.",
+      "Funciona sin internet y sin registro, y los datos quedan en tu celular. La nube es opcional, para suscriptores."
+     ],
+     "publico": "Empresas de control de plagas, fumigadores independientes, desratización y tratamiento de termitas.",
+     "recursos": [
+      {
+       "t": "Clientes y locales",
+       "d": "ambientes, fotos, plano, acceso y cuidados con niños y mascotas."
+      },
+      {
+       "t": "Orden de servicio",
+       "d": "inspección con fotos anotadas, presupuesto detallado o por m² y ejecución con productos, lotes y EPP."
+      },
+      {
+       "t": "Certificado en PDF",
+       "d": "responsable técnico, licencias, productos y garantía por plaga, a partir de la orden."
+      },
+      {
+       "t": "Garantía y refuerzos",
+       "d": "plazo por servicio y plaga, con orden de refuerzo cuando el cliente reclama."
+      },
+      {
+       "t": "Cebaderos y trampas",
+       "d": "puntos en el plano, etiquetas QR, lectura por foto y tendencias."
+      },
+      {
+       "t": "Productos",
+       "d": "registro, lote, vencimiento, FDS y aviso de stock mínimo."
+      },
+      {
+       "t": "Contratos",
+       "d": "visitas automáticas, mensualidades y retornos de 1, 3 y 6 meses."
+      },
+      {
+       "t": "Cobros",
+       "d": "cuotas, atrasados y recibo en PDF."
+      },
+      {
+       "t": "Ruta del día",
+       "d": "próxima parada y aviso de que vas en camino (Premium)."
+      },
+      {
+       "t": "Paquete de auditoría",
+       "d": "los documentos del local y del período en un PDF (Premium)."
+      },
+      {
+       "t": "Croquis de termitas",
+       "d": "ataque, perforación y barrera en el dibujo (Premium)."
+      },
+      {
+       "t": "Avisar al cliente",
+       "d": "WhatsApp, Telegram u otra app, con el mensaje listo (Premium)."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "Fumigación Fácil organiza el día a día de la empresa de control de plagas y del fumigador independiente: de la inspección al certificado, sin internet y sin registro."
+      ],
+      "blocos": [
+       {
+        "t": "Gratis, para siempre",
+        "c": [
+         {
+          "li": [
+           "Clientes y locales con ambientes, fotos, croquis/plano, acceso y cuidados (niños, mascotas).",
+           "Orden de servicio completa: inspección con lista y fotos anotadas, presupuesto detallado o por m², ejecución con productos, lotes (primero sale lo que vence antes), aplicadores, EPP, plagas objetivo y métodos.",
+           "Certificado de servicio en PDF con responsable técnico, licencias, productos, grupo químico, garantía por plaga y teléfonos de emergencia. Cartel para edificios.",
+           "Garantía y refuerzos: plazo por servicio y plaga, reclamo y orden de refuerzo.",
+           "Productos con registro, lote, vencimiento, FDS y etiqueta; alertas de vencimiento y stock mínimo.",
+           "Monitoreo de cebaderos y trampas (MIP): puntos en el croquis, etiquetas QR, lectura por foto del QR, tendencias.",
+           "Contratos preventivos con visitas automáticas y mensualidades; retornos de 1, 3 y 6 meses.",
+           "Cobros, pagos, cuotas y recibo en PDF.",
+           "Agenda, calculadoras de mezcla y área, no conformidades y plan de acción, seguridad/EPP, capacitaciones, descarte de envases, documentos de la empresa con vencimiento, equipo, portafolio antes/después, relación con clientes (reseñas, referidos, cumpleaños, estacionalidad).",
+           "Copia de seguridad en archivo con contraseña. Funciona sin conexión: los datos quedan en tu celular."
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Premium",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Órdenes, clientes, contratos, puntos y equipo sin límite; hasta 60 fotos por orden.",
+           "PDF con el color de tu empresa y sin la línea \"Hecho con\".",
+           "Informe de monitoreo (MIP) en PDF e informe financiero con planilla CSV.",
+           "Ruta del día con próxima parada y aviso \"en camino\".",
+           "Paquete de auditoría en PDF por local y período.",
+           "Plaga vista fuera del punto, croquis de termitas (ataque, perforación, barrera) y modelos por tipo de cliente (restaurante, condominio, escuela, silo).",
+           "Preparación del cliente con confirmación, horario de reingreso según la etiqueta y registro de aplicaciones del mes. Tanque de agua con comprobante (México y Colombia).",
+           "Avisar al cliente por WhatsApp, Telegram u otra app.",
+           "Cuenta y nube (opcional): tus datos en más de un aparato.",
+           "Versión para computadora (Windows).",
+           "Pantallas sin el banner de Premium."
+          ]
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "Límites del plan gratis: hasta 4 clientes, 2 órdenes nuevas por mes, 1 contrato activo, 3 puntos de monitoreo por local, 2 fotos por orden y 1 persona en el equipo. Pasar el límite no bloquea tus datos: todo sigue abriendo; solo no creas más.",
+       "La app registra lo que informa el profesional. Dosis, diluciones y procedimientos siguen siempre la etiqueta, la FDS y la legislación local.",
+       "Hecha para fumigadores, empresas de control de plagas, desratización y tratamiento de termitas que quieren certificado de servicio, contratos preventivos, control de cebaderos y registro de aplicaciones (FDS, lote, licencia sanitaria) en un solo lugar."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/dedetizadorafacil-cel-es-1.webp",
+       "arq": "1-home.png",
+       "alt": "Fumigación Fácil: inicio con nueva orden, resumen del día y avisos",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/dedetizadorafacil-cel-es-2.webp",
+       "arq": "2-orders.png",
+       "alt": "Fumigación Fácil: órdenes de servicio con filtros y estado",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/dedetizadorafacil-cel-es-3.webp",
+       "arq": "3-quote.png",
+       "alt": "Fumigación Fácil: presupuesto dentro de la orden de servicio",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/dedetizadorafacil-cel-es-4.webp",
+       "arq": "4-route.png",
+       "alt": "Fumigación Fácil: ruta del día con la próxima parada (Premium)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/dedetizadorafacil-cel-es-5.webp",
+       "arq": "5-monitoring.png",
+       "alt": "Fumigación Fácil: puntos de monitoreo en el plano",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/dedetizadorafacil-cel-es-6.webp",
+       "arq": "6-contracts.png",
+       "alt": "Fumigación Fácil: contratos con mensualidades y renovación",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/dedetizadorafacil-cel-es-7.webp",
+       "arq": "7-receivables.png",
+       "alt": "Fumigación Fácil: por cobrar, con lo que está atrasado",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/dedetizadorafacil-cel-es-8.webp",
+       "arq": "8-products.png",
+       "alt": "Fumigación Fácil: productos con lote, vencimiento y stock mínimo",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    }
+   },
+   "completa": {
+    "intro": [
+     "O Dedetizadora Fácil organiza o dia a dia da empresa de controle de pragas e do dedetizador autônomo: da vistoria ao certificado, sem internet e sem cadastro."
+    ],
+    "blocos": [
+     {
+      "t": "Grátis, para sempre",
+      "c": [
+       {
+        "li": [
+         "Clientes e locais com ambientes, fotos, croqui/planta, acesso e cuidados (crianças, animais).",
+         "Ordem de serviço completa: vistoria com checklist e fotos anotadas, orçamento detalhado ou por m², execução com produtos, lotes (o que vence antes sai primeiro), aplicadores, EPI, pragas-alvo e métodos.",
+         "Certificado de execução em PDF com responsável técnico, licenças, produtos, grupo químico, prazo de garantia por praga e telefones de emergência. Cartaz para prédio coletivo.",
+         "Garantia e reforço: prazo por serviço e praga, acionamento e OS de reforço.",
+         "Produtos com registro, lote, validade, FDS e rótulo; alerta de vencimento e estoque mínimo.",
+         "Monitoramento de iscas e armadilhas (PGIP): pontos no croqui, etiqueta QR, leitura pela foto do QR, tendências.",
+         "Contratos preventivos com visitas automáticas e mensalidades; retornos de 1, 3 e 6 meses.",
+         "A receber, pagamentos, parcelas e recibo em PDF.",
+         "Agenda, calculadoras de calda e área, não conformidades e plano de ação, segurança/EPI, treinamentos, descarte de embalagens, documentos da empresa com vencimento, equipe, portfólio antes/depois, relacionamento (avaliações, indicações, aniversários, sazonalidade).",
+         "Backup em arquivo com senha. Funciona offline: os dados ficam no aparelho."
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Premium",
+      "premium": true,
+      "c": [
+       {
+        "li": [
+         "OS, clientes, contratos, pontos e equipe sem limite; até 60 fotos por OS.",
+         "PDFs com a cor da sua empresa e sem a linha \"Feito com\".",
+         "Relatório de monitoramento (PGIP) em PDF e relatório financeiro com planilha CSV.",
+         "Rota do dia com próxima parada e aviso \"a caminho\".",
+         "Pacote de auditoria em PDF por local e período.",
+         "Praga vista fora do ponto, croqui de cupim (ataque, perfuração, barreira) e modelos por tipo de cliente (restaurante, condomínio, escola, silo).",
+         "Preparo do cliente com confirmação, horário de volta ao local pelo rótulo e registro de aplicação do mês. Caixa d'água com comprovante.",
+         "Avisar o cliente por WhatsApp, Telegram ou outro app.",
+         "Conta e nuvem (opcional): seus dados em mais de um aparelho.",
+         "Versão para computador (Windows).",
+         "Telas sem o banner do Premium."
+        ]
+       }
+      ]
+     }
+    ],
+    "notas": [
+     "Limites do grátis: até 4 clientes, 2 OS novas por mês, 1 contrato ativo, 3 pontos de monitoramento por local, 2 fotos por OS e 1 pessoa na equipe. Quem passou do limite não perde nada: tudo continua abrindo; só não cria mais.",
+     "O app registra os dados informados pelo profissional. Doses, diluições e procedimentos seguem sempre o rótulo, a FDS e a legislação.",
+     "Feito para dedetizadora, controlador de pragas, desratização, descupinização e limpeza de caixa d'água que querem certificado de dedetização, contratos preventivos, controle de pontos de isca e registro de aplicação (FDS, lote, responsável técnico) num só lugar."
+    ]
+   },
+   "printsCelular": [
+    {
+     "src": "prints/dedetizadorafacil-cel-pt-1.webp",
+     "arq": "prints-pt/1-home.png",
+     "alt": "Início do Dedetizadora Fácil com nova OS, resumo do dia e avisos",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/dedetizadorafacil-cel-pt-2.webp",
+     "arq": "prints-pt/2-orders.png",
+     "alt": "Ordens de serviço com filtros e situação",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/dedetizadorafacil-cel-pt-3.webp",
+     "arq": "prints-pt/3-quote.png",
+     "alt": "Orçamento dentro da ordem de serviço",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/dedetizadorafacil-cel-pt-4.webp",
+     "arq": "prints-pt/4-route.png",
+     "alt": "Rota do dia com a próxima parada (Premium)",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/dedetizadorafacil-cel-pt-5.webp",
+     "arq": "prints-pt/5-monitoring.png",
+     "alt": "Pontos de monitoramento marcados na planta",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/dedetizadorafacil-cel-pt-6.webp",
+     "arq": "prints-pt/6-contracts.png",
+     "alt": "Contratos com mensalidades e renovação",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/dedetizadorafacil-cel-pt-7.webp",
+     "arq": "prints-pt/7-receivables.png",
+     "alt": "A receber, com o que está atrasado",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/dedetizadorafacil-cel-pt-8.webp",
+     "arq": "prints-pt/8-products.png",
+     "alt": "Produtos com lote, validade e estoque mínimo",
+     "w": 540,
+     "h": 1170
+    }
+   ]
   },
   {
    "slug": "dens",
