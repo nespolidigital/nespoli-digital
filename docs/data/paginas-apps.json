@@ -28503,89 +28503,130 @@
    "privacidade": "https://nespolidigital.github.io/privacy/pintorpro.html",
    "noAppsJson": true,
    "titulo": "Pintor Pro: Gestão para Pintor | App Android grátis — Nespoli Digital",
-   "metaDescricao": "gestão para pintores profissionais, do orçamento à garantia: clientes, obras e cômodos com medição de paredes/teto, cálculo de área e tinta (rendimento do…",
+   "metaDescricao": "App para pintor: orçamento de pintura, cálculo de tinta, obras, clientes, cores e pagamentos, no celular e no computador. Grátis para baixar.",
    "intro": [
-    "gestão para pintores profissionais, do orçamento à garantia: clientes, obras e cômodos com medição de paredes/teto, cálculo de área e tinta (rendimento do fabricante), orçamentos, ordens de serviço, pagamentos, cores e sobras de tinta, vistoria com assinatura, termo de garantia, agenda com lembretes, estoque e equipamentos. Offline, sem conta: os dados ficam só no aparelho (IndexedDB), com backup em arquivo."
+    "O Pintor Pro é o app do pintor profissional: orçamento de pintura, cálculo de tinta, obras, clientes, cores, fotos, equipe e pagamentos num lugar só. Funciona sem internet e sem cadastro, e os dados ficam no seu aparelho."
    ],
-   "publico": "pintores autônomos e pequenas equipes de pintura.",
+   "publico": "pintores residenciais e prediais e empreiteiros de pintura.",
    "recursos": [
     {
-     "t": null,
-     "d": "Clientes"
+     "t": "Cálculo de tinta",
+     "d": "paredes e teto sem portas e janelas, demãos, perda e rendimento da lata."
     },
     {
-     "t": null,
-     "d": "Obras e cômodos com medição de paredes/teto"
+     "t": "Orçamento de pintura",
+     "d": "por m², diária ou empreitada, com materiais, deslocamento, andaime e desconto."
     },
     {
-     "t": null,
-     "d": "Cálculo de área e tinta (rendimento do fabricante)"
+     "t": "Documentos em PDF",
+     "d": "orçamento, ordem de serviço, recibo e termo de garantia."
     },
     {
-     "t": null,
-     "d": "Orçamentos"
+     "t": "Obras",
+     "d": "cômodos, medidas, fotos e status."
     },
     {
-     "t": null,
-     "d": "Ordens de serviço"
+     "t": "Clientes",
+     "d": "telefone, endereço e histórico."
     },
     {
-     "t": null,
-     "d": "Pagamentos"
+     "t": "Cores",
+     "d": "marca, código e acabamento por cômodo."
     },
     {
-     "t": null,
-     "d": "Cores e sobras de tinta"
+     "t": "Agenda e estoque",
+     "d": "visitas, tintas, equipamentos e garantias."
     },
     {
-     "t": null,
-     "d": "Vistoria com assinatura"
+     "t": "Pagamentos",
+     "d": "sinal, parcelas e o que falta receber."
+    },
+    {
+     "t": "Três opções de preço",
+     "d": "o cliente escolhe a que prefere (Premium)."
+    },
+    {
+     "t": "Simular a cor na foto",
+     "d": "e ficha de cores da casa em PDF (Premium)."
+    },
+    {
+     "t": "Caixa da obra",
+     "d": "recebido, gastos e lucro real (Premium)."
+    },
+    {
+     "t": "Backup com senha",
+     "d": "arquivo para guardar e restaurar quando precisar."
     }
    ],
    "dores": [
     {
-     "problema": "Comprar tinta por estimativa faz faltar material no meio da pintura ou sobrar latas caras, e os dois erros saem do bolso do pintor ou do cliente.",
-     "solucao": "O Pintor Pro mede paredes e teto por cômodo e calcula a área e a tinta a partir do rendimento informado pelo fabricante."
+     "problema": "Comprar tinta no olho faz faltar no meio da pintura ou sobrar lata cara.",
+     "solucao": "O Pintor Pro mede cada cômodo, desconta portas e janelas e calcula as latas que sobram menos."
     },
     {
-     "problema": "Sobras de tinta de um serviço poderiam ser aproveitadas em outro, mas sem registro de cor e quantidade elas acabam secando e sendo descartadas.",
-     "solucao": "O Pintor Pro registra cores e sobras de tinta, para reaproveitar o que já foi comprado em serviços futuros."
+     "problema": "O cliente contesta a cor depois da pintura pronta.",
+     "solucao": "O registro de cor guarda marca, código e acabamento de cada cômodo."
     },
     {
-     "problema": "Quando a escolha da cor não fica registrada, o cliente pode contestar a cor aplicada depois de a pintura pronta, gerando retrabalho e conflito.",
-     "solucao": "Os registros de cor do Pintor Pro ficam vinculados à obra e ao cômodo, documentando a escolha do cliente antes da aplicação."
+     "problema": "O orçamento fica sem resposta e a obra não fecha.",
+     "solucao": "Orçamento em PDF na hora. No Premium, três opções de preço e aviso dos orçamentos parados."
     },
     {
-     "problema": "Sem vistoria formal de entrega, o pintor fica sujeito a pedidos de retoque ilimitados sobre itens que não faziam parte do serviço contratado.",
-     "solucao": "O Pintor Pro oferece vistoria com assinatura e termo de garantia em PDF, formalizando a entrega e o que está coberto."
+     "problema": "Na entrega, aparecem pedidos de retoque que não estavam combinados.",
+     "solucao": "Termo de garantia em PDF. No Premium, o cliente assina o orçamento, a vistoria inicial e a entrega na tela."
     }
    ],
    "doresFonte": "pesquisa",
    "gratis": [
-    "4 obras novas por mês",
-    "10 clientes cadastrados",
+    "3 obras novas por mês",
+    "5 clientes",
+    "3 registros de cor",
     "2 fotos por cômodo",
-    "5 registros de cor",
-    "1 obra com controle de equipe (diárias/presença)",
-    "Calculadora de área e tinta, orçamentos, OS, recibos e garantia em PDF e backup: sempre grátis"
+    "Equipe em 1 obra",
+    "Calculadora de área e tinta",
+    "Orçamento por m², diária ou empreitada",
+    "Orçamento, ordem de serviço, recibo e garantia em PDF",
+    "Agenda, estoque de tintas e equipamentos, garantias e pagamentos",
+    "Backup com senha"
    ],
    "premium": [
-    "Assinatura pintorpro_premium (planos básicos monthly e yearly, sem teste grátis)",
-    "Tudo ilimitado, controle de equipe em todas as obras, PDF com o logotipo da empresa e sem a linha do app, relatório financeiro, exportação CSV e sem anúncios",
-    "Preços: os da Google Play (padrão da Nespoli Digital: R$ 7,99/mês e R$ 79,99/ano — conferir os base plans ativos na subida)"
+    "R$ 7,99/mês ou R$ 79,99/ano",
+    "Obras, clientes, fotos e registros de cor sem limite",
+    "Equipe e diárias em todas as obras",
+    "PDF com o logotipo da sua empresa, sem a linha do app",
+    "Relatório financeiro e planilha CSV",
+    "Tempo e preço pela produção, com margem e preço sugerido",
+    "Três opções de preço para o cliente escolher",
+    "Assinatura do cliente na tela: orçamento, vistoria inicial e entrega",
+    "Cômodos prontos, área externa e preparo pelo estado da parede",
+    "Simular a cor na foto e ficha de cores da casa em PDF",
+    "Caixa da obra, orçamentos parados e lembrete de repintura",
+    "Avisar pelo WhatsApp, Telegram ou SMS",
+    "QR Code do Pix no orçamento",
+    "Conta e nuvem opcional",
+    "Versão para computador (Windows)",
+    "Sem anúncios"
    ],
    "faq": [
     {
      "q": "O Pintor Pro é grátis?",
-     "a": "Sim. O Pintor Pro é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: 4 obras novas por mês; 10 clientes cadastrados; 2 fotos por cômodo. Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. É grátis para baixar e usar no Android. No plano grátis você tem 3 obras novas por mês, 5 clientes, 3 registros de cor, 2 fotos por cômodo e equipe em 1 obra. Calculadora de tinta, orçamentos, PDFs e backup são sempre liberados."
     },
     {
      "q": "O que o Premium do Pintor Pro libera?",
-     "a": "Assinatura pintorpro_premium (planos básicos monthly e yearly, sem teste grátis); Tudo ilimitado, controle de equipe em todas as obras, PDF com o logotipo da empresa e sem a linha do app, relatório financeiro, exportação CSV e sem anúncios; Preços: os da Google Play (padrão da Nespoli Digital: R$ 7,99/mês e R$ 79,99/ano — conferir os base plans ativos na subida)."
+     "a": "Tudo sem limite, três opções de preço, assinatura do cliente, simular a cor na foto, caixa da obra, relatório financeiro, PDF com o seu logotipo, avisos ao cliente, QR Code do Pix, conta e nuvem e a versão para computador. Custa R$ 7,99/mês ou R$ 79,99/ano. Se o Premium acabar, nada é apagado."
+    },
+    {
+     "q": "O Pintor Pro funciona no computador?",
+     "a": "Sim. Assinantes Premium baixam o programa para Windows nesta página e entram com a mesma conta do celular ou com um backup feito no app."
+    },
+    {
+     "q": "Onde ficam os meus dados?",
+     "a": "No seu aparelho, sem cadastro. A conta e a nuvem são opcionais, para assinantes."
     },
     {
      "q": "Onde baixo o Pintor Pro?",
-     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar. O app é da Nespoli Digital."
     }
    ],
    "print": {
@@ -28594,7 +28635,548 @@
     "h": 910
    },
    "gancho": "Tinta se calcula pelo rendimento da lata, não pelo chute. Faça a conta por cômodo.",
-   "palavras": 528
+   "palavras": 528,
+   "intl": {
+    "en": {
+     "nome": "Painter Pro: Paint Estimates",
+     "nomeCurto": "Painter Pro",
+     "funcao": "Paint estimates and jobs",
+     "titulo": "Painter Pro: Paint Estimates | Free Android app — Nespoli Digital",
+     "metaDescricao": "App for painters: painting estimates, paint calculator, jobs, customers, colors and payments, on phone and computer. Free to download.",
+     "privacidade": "https://nespolidigital.github.io/privacy/pintorpro.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/pintorpro-termos.html#en",
+     "icone": "icons-intl/pintorpro-en.webp",
+     "intro": [
+      "Painter Pro is the app for professional painters: painting estimates, paint calculator, jobs, customers, colors, photos, crew and payments in one place.",
+      "It works offline, with no sign-up, and your data stays on your device. The cloud is optional, for subscribers."
+     ],
+     "publico": "House painters and painting contractors.",
+     "recursos": [
+      {
+       "t": "Paint calculator",
+       "d": "walls and ceiling minus doors and windows, coats, waste and coverage from the can."
+      },
+      {
+       "t": "Painting estimates",
+       "d": "by sq ft, day rate or fixed price, with materials, travel, scaffolding and discount."
+      },
+      {
+       "t": "PDF documents",
+       "d": "estimate, work order, receipt and warranty."
+      },
+      {
+       "t": "Jobs",
+       "d": "rooms, measurements, photos and status."
+      },
+      {
+       "t": "Customers",
+       "d": "phone, address and history."
+      },
+      {
+       "t": "Colors",
+       "d": "brand, code and finish per room."
+      },
+      {
+       "t": "Schedule and stock",
+       "d": "visits, paint, equipment and warranties."
+      },
+      {
+       "t": "Payments",
+       "d": "deposits, installments and what is still owed."
+      },
+      {
+       "t": "Three price options",
+       "d": "good, better, best for the customer to choose (Premium)."
+      },
+      {
+       "t": "Preview the color on a photo",
+       "d": "plus a house color sheet in PDF (Premium)."
+      },
+      {
+       "t": "Job cash flow",
+       "d": "received, expenses and real profit (Premium)."
+      },
+      {
+       "t": "Password-protected backup",
+       "d": "a file to keep and restore whenever you need it."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "Painter Pro is the app for professional painters: painting estimates, paint calculator, jobs, customers, colors, photos, crew and payments in one place. Works offline, no sign-up needed."
+      ],
+      "blocos": [
+       {
+        "t": "Free",
+        "c": [
+         {
+          "li": [
+           "Area and paint calculator: walls and ceiling minus doors and windows, coats, waste and coverage from the can, with the paint cans that leave the least over",
+           "Painting estimates by sq ft, day rate or fixed price, with materials, travel, scaffolding and discount",
+           "Estimate, work order, receipt and warranty in PDF",
+           "Jobs with rooms, measurements, photos and status",
+           "Customers with phone, address and history",
+           "Color records (brand, code and finish) per room",
+           "Schedule, paint and equipment stock, warranties and payments",
+           "Password-protected backup file"
+          ]
+         },
+         {
+          "p": "Free: 3 new jobs per month, 5 customers, 2 photos per room, 3 color records and crew on 1 job."
+         }
+        ]
+       },
+       {
+        "t": "Premium",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Unlimited jobs, customers, photos and color records",
+           "Crew and day-rate tracking on every job",
+           "PDF with your company logo, without the app line",
+           "Financial report and spreadsheet export (CSV)",
+           "Time and price from production rates, with margin and suggested price",
+           "Three price options (good, better, best) for the customer to choose",
+           "Customer signature on screen: estimate, initial walkthrough and handover",
+           "One-tap room presets, exterior (fence, facade, gate) and prep by wall condition (sanding, sealer, spackle, primer)",
+           "Preview the color on a photo and a house color sheet in PDF",
+           "Job cash box, follow-up on pending estimates and repaint reminder",
+           "Message the customer by SMS, WhatsApp or Telegram with a ready text",
+           "Account & cloud (optional): same data on phone and computer",
+           "Computer version",
+           "No Premium banner"
+          ]
+         },
+         {
+          "p": "Monthly or yearly subscription through Google Play, cancel anytime. If Premium ends, nothing is deleted."
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "Your data stays on your device. The account and cloud are optional and Premium only.",
+       "Made for house painters and painting contractors: interior and exterior painting, trim, drywall prep and repaints, with a clear bid by the sq ft for every customer."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/pintorpro-cel-en-1.webp",
+       "arq": "1-home.png",
+       "alt": "Painter Pro: home with jobs, estimates and reminders",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/pintorpro-cel-en-2.webp",
+       "arq": "2-room.png",
+       "alt": "Painter Pro: room with measurements, doors and windows",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/pintorpro-cel-en-3.webp",
+       "arq": "3-three-prices.png",
+       "alt": "Painter Pro: three price options in the estimate (Premium)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/pintorpro-cel-en-4.webp",
+       "arq": "4-signature.png",
+       "alt": "Painter Pro: customer signature and house color sheet (Premium)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/pintorpro-cel-en-5.webp",
+       "arq": "5-color-preview.png",
+       "alt": "Painter Pro: preview the color on a photo (Premium)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/pintorpro-cel-en-6.webp",
+       "arq": "6-job-cash.png",
+       "alt": "Painter Pro: job cash flow with the real profit (Premium)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/pintorpro-cel-en-7.webp",
+       "arq": "7-colors.png",
+       "alt": "Painter Pro: colors and leftover paint",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/pintorpro-cel-en-8.webp",
+       "arq": "8-payments.png",
+       "alt": "Painter Pro: payments and installments",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    },
+    "es": {
+     "nome": "Pintor Pro: Presupuestos",
+     "nomeCurto": "Pintor Pro",
+     "funcao": "Presupuestos de pintura",
+     "titulo": "Pintor Pro: Presupuestos | App Android gratis — Nespoli Digital",
+     "metaDescricao": "App para pintores: presupuestos, cálculo de pintura, obras, clientes, colores y pagos, en el celular y en la computadora. Descarga gratis.",
+     "privacidade": "https://nespolidigital.github.io/privacy/pintorpro.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/pintorpro-termos.html#es",
+     "icone": "icons-intl/pintorpro-es.webp",
+     "intro": [
+      "Pintor Pro es la app del pintor profesional: presupuestos de pintura, cálculo de pintura, obras, clientes, colores, fotos, equipo y pagos en un solo lugar.",
+      "Funciona sin internet y sin registro, y tus datos quedan en tu dispositivo. La nube es opcional, para suscriptores."
+     ],
+     "publico": "Pintores de casas y edificios y contratistas de pintura.",
+     "recursos": [
+      {
+       "t": "Cálculo de pintura",
+       "d": "paredes y techo sin puertas ni ventanas, manos, desperdicio y rendimiento del envase."
+      },
+      {
+       "t": "Presupuesto de pintura",
+       "d": "por m², jornal o precio cerrado, con materiales, traslado, andamio y descuento."
+      },
+      {
+       "t": "Documentos en PDF",
+       "d": "presupuesto, orden de trabajo, recibo y garantía."
+      },
+      {
+       "t": "Obras",
+       "d": "ambientes, medidas, fotos y estado."
+      },
+      {
+       "t": "Clientes",
+       "d": "teléfono, dirección e historial."
+      },
+      {
+       "t": "Colores",
+       "d": "marca, código y acabado por ambiente."
+      },
+      {
+       "t": "Agenda e inventario",
+       "d": "visitas, pinturas, equipos y garantías."
+      },
+      {
+       "t": "Pagos",
+       "d": "anticipo, cuotas y lo que falta cobrar."
+      },
+      {
+       "t": "Tres opciones de precio",
+       "d": "para que el cliente elija (Premium)."
+      },
+      {
+       "t": "Simular el color en la foto",
+       "d": "y ficha de colores de la casa en PDF (Premium)."
+      },
+      {
+       "t": "Caja de la obra",
+       "d": "cobrado, gastos y ganancia real (Premium)."
+      },
+      {
+       "t": "Copia con contraseña",
+       "d": "un archivo para guardar y restaurar cuando lo necesites."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "Pintor Pro es la app del pintor profesional: presupuestos de pintura, cálculo de pintura, obras, clientes, colores, fotos, equipo y pagos en un solo lugar. Funciona sin internet y sin registro."
+      ],
+      "blocos": [
+       {
+        "t": "Gratis",
+        "c": [
+         {
+          "li": [
+           "Calculadora de área y pintura: paredes y techo descontando puertas y ventanas, manos, desperdicio y rendimiento del envase, con los envases que dejan menos sobrante",
+           "Presupuesto de pintura por m², jornal o precio cerrado, con materiales, traslado, andamio y descuento",
+           "Presupuesto, orden de trabajo, recibo y garantía en PDF",
+           "Obras con ambientes, medidas, fotos y estado",
+           "Clientes con teléfono, dirección e historial",
+           "Registro de colores (marca, código y acabado) por ambiente",
+           "Agenda, inventario de pinturas y equipos, garantías y pagos",
+           "Copia de seguridad en archivo con contraseña"
+          ]
+         },
+         {
+          "p": "Gratis: 3 obras nuevas por mes, 5 clientes, 2 fotos por ambiente, 3 registros de color y equipo en 1 obra."
+         }
+        ]
+       },
+       {
+        "t": "Premium",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Obras, clientes, fotos y registros de color ilimitados",
+           "Control de equipo y jornales en todas las obras",
+           "PDF con el logo de tu empresa, sin la línea de la app",
+           "Informe financiero y exportación a hoja de cálculo (CSV)",
+           "Tiempo y precio por rendimiento, con margen y precio sugerido",
+           "Tres opciones de precio para que el cliente elija",
+           "Firma del cliente en pantalla: presupuesto, inspección inicial y entrega",
+           "Ambientes listos con un toque, exterior (muro, fachada, portón) y preparación según el estado de la pared (lija, sellador, masilla, fondo)",
+           "Simular el color en la foto y ficha de colores de la casa en PDF",
+           "Caja de la obra, presupuestos sin respuesta y recordatorio de repintado",
+           "Avisar al cliente por WhatsApp, Telegram o SMS con el mensaje listo",
+           "Cuenta y nube (opcional): celular y computadora con los mismos datos",
+           "Versión para computadora",
+           "Sin el banner de Premium"
+          ]
+         },
+         {
+          "p": "Suscripción mensual o anual por Google Play, cancela cuando quieras. Si el Premium termina, no se borra nada."
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "Tus datos quedan en tu dispositivo. La cuenta y la nube son opcionales y solo de Premium.",
+       "Hecho para el pintor de casas y edificios y para el contratista de pintura: pintura interior y exterior, texturas y masilla, con la cotización por m² clara para el cliente."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/pintorpro-cel-es-1.webp",
+       "arq": "1-home.png",
+       "alt": "Pintor Pro: inicio con obras, cotizaciones y avisos",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/pintorpro-cel-es-2.webp",
+       "arq": "2-room.png",
+       "alt": "Pintor Pro: ambiente con medidas, puertas y ventanas",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/pintorpro-cel-es-3.webp",
+       "arq": "3-three-prices.png",
+       "alt": "Pintor Pro: tres opciones de precio en la cotización (Premium)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/pintorpro-cel-es-4.webp",
+       "arq": "4-signature.png",
+       "alt": "Pintor Pro: firma del cliente y ficha de colores de la casa (Premium)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/pintorpro-cel-es-5.webp",
+       "arq": "5-color-preview.png",
+       "alt": "Pintor Pro: simular el color en la foto (Premium)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/pintorpro-cel-es-6.webp",
+       "arq": "6-job-cash.png",
+       "alt": "Pintor Pro: caja de la obra con la ganancia real (Premium)",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/pintorpro-cel-es-7.webp",
+       "arq": "7-colors.png",
+       "alt": "Pintor Pro: colores y sobrantes de pintura",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/pintorpro-cel-es-8.webp",
+       "arq": "8-payments.png",
+       "alt": "Pintor Pro: pagos y cuotas",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    }
+   },
+   "completa": {
+    "intro": [
+     "O Pintor Pro é o app do pintor profissional: orçamento de pintura, cálculo de tinta, obras, clientes, cores, fotos, equipe e pagamentos num lugar só, funcionando sem internet e sem cadastro."
+    ],
+    "blocos": [
+     {
+      "t": "Grátis",
+      "c": [
+       {
+        "li": [
+         "Calculadora de área e tinta: paredes e teto descontando portas e janelas, demãos, perda e rendimento da lata, com as latas comerciais que sobram menos",
+         "Orçamento de pintura por m², diária ou empreitada, com materiais, deslocamento, andaime e desconto",
+         "Orçamento, ordem de serviço, recibo e termo de garantia em PDF",
+         "Obras com cômodos, medidas, fotos e status",
+         "Clientes com telefone, endereço e histórico",
+         "Registro de cores (marca, código e acabamento) por cômodo",
+         "Agenda, estoque de tintas e equipamentos, garantias e pagamentos",
+         "Backup em arquivo protegido por senha"
+        ]
+       },
+       {
+        "p": "Grátis: 3 obras novas por mês, 5 clientes, 2 fotos por cômodo, 3 registros de cor e equipe em 1 obra."
+       }
+      ]
+     },
+     {
+      "t": "Premium",
+      "premium": true,
+      "c": [
+       {
+        "li": [
+         "Obras, clientes, fotos e registros de cor ilimitados",
+         "Controle de equipe e diárias em todas as obras",
+         "PDF com o logotipo da sua empresa, sem a linha do app",
+         "Relatório financeiro e exportação em planilha (CSV)",
+         "Tempo e preço pela produção, com margem e preço sugerido",
+         "Três opções de preço para o cliente escolher",
+         "Assinatura do cliente na tela: orçamento, vistoria inicial e entrega",
+         "Cômodos prontos com um toque, área externa (muro, fachada, portão) e preparo pelo estado da parede (lixa, selador, massa, fundo)",
+         "Simular a cor na foto e ficha de cores da casa em PDF",
+         "Caixa da obra, orçamentos parados e lembrete de repintura",
+         "Avisar o cliente pelo WhatsApp, Telegram ou SMS com a mensagem pronta",
+         "Conta e nuvem (opcional): celular e computador com os mesmos dados",
+         "Versão para computador",
+         "QR Code do Pix no orçamento",
+         "Sem anúncios"
+        ]
+       },
+       {
+        "p": "Assinatura mensal ou anual pela Google Play, cancele quando quiser. Se o Premium acabar, nada é apagado."
+       }
+      ]
+     }
+    ],
+    "notas": [
+     "Sem cadastro: seus dados ficam no seu aparelho. A conta e a nuvem são opcionais e só do Premium.",
+     "Feito para o pintor residencial e predial e para o empreiteiro de pintura: pintura interna e externa, textura, grafiato e massa corrida, com o preço por m² de parede na ponta do lápis."
+    ]
+   },
+   "printsCelular": [
+    {
+     "src": "prints/pintorpro-cel-pt-1.webp",
+     "arq": "prints-pt/1-home.png",
+     "alt": "Início do Pintor Pro com obras, orçamentos e avisos",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/pintorpro-cel-pt-2.webp",
+     "arq": "prints-pt/2-room.png",
+     "alt": "Cômodo com medidas, portas e janelas",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/pintorpro-cel-pt-3.webp",
+     "arq": "prints-pt/3-three-prices.png",
+     "alt": "Três opções de preço no orçamento (Premium)",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/pintorpro-cel-pt-4.webp",
+     "arq": "prints-pt/4-signature.png",
+     "alt": "Assinatura do cliente e ficha de cores da casa (Premium)",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/pintorpro-cel-pt-5.webp",
+     "arq": "prints-pt/5-color-preview.png",
+     "alt": "Simular a cor na foto (Premium)",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/pintorpro-cel-pt-6.webp",
+     "arq": "prints-pt/6-job-cash.png",
+     "alt": "Caixa da obra com o lucro real (Premium)",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/pintorpro-cel-pt-7.webp",
+     "arq": "prints-pt/7-colors.png",
+     "alt": "Cores e sobras de tinta",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/pintorpro-cel-pt-8.webp",
+     "arq": "prints-pt/8-payments.png",
+     "alt": "Pagamentos e parcelas",
+     "w": 540,
+     "h": 1170
+    }
+   ],
+   "desktop": {
+    "url": "https://github.com/nespolidigital/downloads/releases/download/pintorpro-v1.0.2/PintorPro-Computador-Portatil-1.0.2.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, e funciona sem internet.",
+    "avisoFigura": {
+     "src": "prints/vidracariafacil-pc-aviso-download.webp",
+     "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
+     "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
+     "w": 376,
+     "h": 546
+    },
+    "notaHtml": "Sem conta, use o backup: 1) No celular, abra o Pintor Pro e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Pintor Pro no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "87 MB",
+    "prints": [
+     {
+      "src": "prints/pintorpro-pc-1.webp",
+      "alt": "Pintor Pro: Tela inicial: entre com a conta do celular ou com o backup",
+      "legenda": "Tela inicial: entre com a conta do celular ou com o backup"
+     },
+     {
+      "src": "prints/pintorpro-pc-2.webp",
+      "alt": "Pintor Pro: Início com obras, orçamentos e valores a receber",
+      "legenda": "Início com obras, orçamentos e valores a receber"
+     },
+     {
+      "src": "prints/pintorpro-pc-3.webp",
+      "alt": "Pintor Pro: Cômodo com medidas, portas e janelas",
+      "legenda": "Cômodo com medidas, portas e janelas"
+     },
+     {
+      "src": "prints/pintorpro-pc-4.webp",
+      "alt": "Pintor Pro: Três opções de preço no orçamento",
+      "legenda": "Três opções de preço no orçamento"
+     },
+     {
+      "src": "prints/pintorpro-pc-5.webp",
+      "alt": "Pintor Pro: Assinatura do cliente, ficha de cores e garantia",
+      "legenda": "Assinatura do cliente, ficha de cores e garantia"
+     },
+     {
+      "src": "prints/pintorpro-pc-6.webp",
+      "alt": "Pintor Pro: Simular a cor na foto",
+      "legenda": "Simular a cor na foto"
+     },
+     {
+      "src": "prints/pintorpro-pc-7.webp",
+      "alt": "Pintor Pro: Caixa da obra com o lucro real",
+      "legenda": "Caixa da obra com o lucro real"
+     },
+     {
+      "src": "prints/pintorpro-pc-8.webp",
+      "alt": "Pintor Pro: Cores e sobras de tinta",
+      "legenda": "Cores e sobras de tinta"
+     },
+     {
+      "src": "prints/pintorpro-pc-9.webp",
+      "alt": "Pintor Pro: Pagamentos e parcelas",
+      "legenda": "Pagamentos e parcelas"
+     }
+    ]
+   }
   },
   {
    "slug": "piscineiropro",
