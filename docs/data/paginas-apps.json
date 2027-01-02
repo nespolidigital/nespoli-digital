@@ -3096,7 +3096,7 @@
    "titulo": "Buffet Fácil: Gestão | App Android grátis — Nespoli Digital",
    "metaDescricao": "Buffet Fácil: funil de clientes, orçamento por pessoa, contrato assinado na tela, pagamentos, convidados, cardápio e estoque. Android e computador.",
    "intro": [
-    "Buffet Fácil organiza o seu buffet do primeiro contato ao dia da festa, direto no celular e sem internet. - Funil de clientes: contato, degustação, proposta, fechado ou perdido, com lembretes de retorno - Orçamento por pessoa: faixas de convidados do pacote, preço de criança (percentual ou fixo), adicionais, taxa de serviço e desconto, com opções A e B para comparar; aprovou, vira evento - Contrato com assinatura na tela, aditivos e regras de cancelamento do próprio buffet - Pagamentos: sinal, parcelas e saldo somando o total, recibo e cobrança pelo WhatsApp - Eventos com data, horário, montagem e desmontagem, aviso de conflito de agenda e reservas provisórias com validade - Convidados, confirmações, mesas e lugares; checklist por fase e cronograma do evento - Cardápio, pacotes, fichas técnicas com custo por porção e margem, estimativa de consumo por convidado e lista de compras - Estoque com baixa e devolução por evento, acervo de mesas e louças, equipe com escalas e fornecedores - PDFs: orçamento, contrato assinado, cardápio, cronograma, lista de compras, convidados e mesas, recibo e fechamento do evento - Lembretes no celular de eventos, degustações e pagamentos - Dados ficam só no aparelho; backup em arquivo quando quiser; não emite nota fiscal"
+    "O Buffet Fácil organiza o seu buffet do primeiro contato ao dia da festa: clientes, orçamento por pessoa, contrato assinado na tela, pagamentos, convidados, cardápio, estoque e equipe. Os dados ficam no aparelho, com backup em arquivo quando você quiser."
    ],
    "publico": null,
    "recursos": [
@@ -3149,6 +3149,7 @@
     "Quem já passou de algum limite não perde nada: só não cria itens novos"
    ],
    "premium": [
+    "R$ 7,99/mês ou R$ 79,99/ano",
     "Eventos, clientes, pacotes, convidados e fotos sem limite",
     "Aditivos de contrato com assinatura",
     "PDFs com a sua cor, sem a linha \"Feito com Buffet Fácil\"",
@@ -3163,7 +3164,7 @@
     },
     {
      "q": "O que o Premium do Buffet Fácil libera?",
-     "a": "Eventos, clientes, pacotes, convidados e fotos sem limite; Aditivos de contrato com assinatura; PDFs com a sua cor, sem a linha \"Feito com Buffet Fácil\"; Exportação de relatórios em planilha (CSV); Versão para computador (Windows); Telas sem anúncios."
+     "a": "Eventos, clientes, pacotes, convidados e fotos sem limite; Aditivos de contrato com assinatura; PDFs com a sua cor, sem a linha \"Feito com Buffet Fácil\"; Exportação de relatórios em planilha (CSV); Versão para computador (Windows); Telas sem anúncios. Custa R$ 7,99/mês ou R$ 79,99/ano."
     },
     {
      "q": "Onde baixo o Buffet Fácil?",
@@ -3221,7 +3222,173 @@
       "legenda": "Estoque: quantidade, validade e estoque baixo"
      }
     ]
-   }
+   },
+   "completa": {
+    "intro": [
+     "O Buffet Fácil organiza o seu buffet do primeiro contato ao pós-festa, direto no celular. Não precisa criar conta e os dados ficam no seu aparelho."
+    ],
+    "blocos": [
+     {
+      "t": "Clientes e funil",
+      "c": [
+       {
+        "li": [
+         "Etapas do primeiro contato ao fechamento: pediu orçamento, visita ou degustação, proposta enviada, fechado ou perdido",
+         "Origem do contato, motivos de perda e lembrete de retorno",
+         "Chamada no WhatsApp com mensagens que você edita",
+         "Registro das degustações"
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Orçamento por pessoa",
+      "c": [
+       {
+        "li": [
+         "Pacote com preço por faixa de convidados",
+         "Regra de preço para crianças, adicionais, taxa de serviço e desconto",
+         "Opções para o cliente comparar",
+         "Orçamento em PDF; aprovou, vira evento"
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Contrato e pagamentos",
+      "c": [
+       {
+        "li": [
+         "Contrato com assinatura na tela e regras de cancelamento do seu buffet",
+         "Sinal, parcelas e saldo, com recibo em PDF",
+         "Cobrança pelo WhatsApp com a mensagem pronta",
+         "Recebimentos em atraso e devoluções"
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Eventos",
+      "c": [
+       {
+        "li": [
+         "Data, horário, montagem e desmontagem, com aviso de conflito na agenda",
+         "Reserva provisória com validade",
+         "Lista de convidados, confirmação de presença, mesas e lugares",
+         "Checklist por fase e cronograma do evento",
+         "Fotos, avaliação do cliente e portfólio depois da festa"
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Cardápio e produção",
+      "c": [
+       {
+        "li": [
+         "Itens do cardápio e pacotes, com alergias e restrições anotadas",
+         "Ficha técnica com custo por porção e margem",
+         "Estimativa de consumo por adulto e por criança",
+         "Lista de compras que desconta o que já está no estoque"
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Estoque, equipe e logística",
+      "c": [
+       {
+        "li": [
+         "Estoque com validade, aviso de estoque baixo, baixa e devolução por evento",
+         "Mesas, louças e equipamentos usados em cada evento",
+         "Equipe com escalas e aviso de conflito de horário",
+         "Fornecedores e logística"
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Relatórios e segurança",
+      "c": [
+       {
+        "li": [
+         "Resultado de cada evento, desempenho do funil e recebimentos",
+         "PDFs de orçamento, contrato, cardápio, cronograma, lista de compras, convidados e mesas, recibo e fechamento",
+         "Lembretes de eventos, degustações, pagamentos e reservas",
+         "Backup em arquivo com senha"
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Plano grátis",
+      "c": [
+       {
+        "p": "2 eventos ativos (realizados e cancelados não contam), 4 clientes, 1 pacote, 20 convidados e 2 fotos por evento. Os PDFs levam a linha \"Feito com Buffet Fácil\". Quem passa do limite não perde nada do que já cadastrou."
+       }
+      ]
+     },
+     {
+      "t": "Premium",
+      "premium": true,
+      "c": [
+       {
+        "li": [
+         "Eventos, clientes, pacotes, convidados e fotos sem limite",
+         "Aditivos de contrato com assinatura",
+         "PDFs com a sua cor, sem a linha \"Feito com Buffet Fácil\"",
+         "Exportação de relatórios em planilha (CSV)",
+         "Programa para computador (Windows), que abre o backup do celular",
+         "Sem anúncios"
+        ]
+       },
+       {
+        "p": "R$ 7,99 por mês ou R$ 79,99 por ano, pela Google Play."
+       }
+      ]
+     }
+    ],
+    "notas": [
+     "O app não emite nota fiscal e não garante a ausência de alérgenos nos pratos."
+    ]
+   },
+   "printsCelular": [
+    {
+     "src": "prints/buffetfacil-cel-pt-1.webp",
+     "arq": "buffetfacil-01-inicio.png",
+     "alt": "Início do Buffet Fácil com os atalhos e os avisos de hoje e amanhã",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/buffetfacil-cel-pt-2.webp",
+     "arq": "buffetfacil-02-eventos.png",
+     "alt": "Eventos com data, horário, convidados, local e pacote",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/buffetfacil-cel-pt-3.webp",
+     "arq": "buffetfacil-03-clientes.png",
+     "alt": "Clientes por etapa do funil, com o botão do WhatsApp",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/buffetfacil-cel-pt-4.webp",
+     "arq": "buffetfacil-04-cardapio.png",
+     "alt": "Cardápio e pacotes por categoria",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/buffetfacil-cel-pt-5.webp",
+     "arq": "buffetfacil-05-ajustes.png",
+     "alt": "Ajustes com o perfil, as regras e os textos do buffet",
+     "w": 540,
+     "h": 1170
+    }
+   ]
   },
   {
    "slug": "caderneta",
@@ -9282,23 +9449,23 @@
    "privacidade": "https://nespolidigital.github.io/privacy/encanadorpro.html",
    "noAppsJson": true,
    "titulo": "Encanador Pro: Gestão | App Android grátis — Nespoli Digital",
-   "metaDescricao": "gestão para encanadores, do chamado à garantia: chamados e ordens de serviço/orçamentos, clientes e imóveis, agenda, calculadoras hidráulicas, estoque…",
+   "metaDescricao": "Orçamento de encanador em PDF, ordem de serviço, agenda e calculadora hidráulica no celular e no computador. Grátis para baixar.",
    "intro": [
-    "gestão para encanadores, do chamado à garantia: chamados e ordens de serviço/orçamentos, clientes e imóveis, agenda, calculadoras hidráulicas, estoque, contratos de manutenção, registro de limpeza de caixa d'água, obras com etapas e medição, relatórios e PDFs com prévia, backup em arquivo. Sem conta: os dados ficam no aparelho (IndexedDB local)."
+    "O Encanador Pro organiza o trabalho do encanador, do chamado à garantia: orçamento em PDF, ordem de serviço, agenda, calculadora hidráulica, estoque e dinheiro no mesmo lugar. O cadastro não é obrigatório, os dados ficam no aparelho e a nuvem é opcional para assinantes."
    ],
    "publico": "encanadores autônomos e pequenas equipes de hidráulica/manutenção predial.",
    "recursos": [
     {
      "t": null,
-     "d": "Chamados com prioridade de urgência"
+     "d": "Chamados com prioridade de urgência e alerta de cheiro de gás"
     },
     {
      "t": null,
-     "d": "Ordens de serviço do chamado ao pagamento, com cronômetro de horas"
+     "d": "Ordem de serviço do chamado ao pagamento, com fotos, cronômetro e assinatura"
     },
     {
      "t": null,
-     "d": "Orçamentos e OS em PDF com o seu logotipo, enviados pelo WhatsApp"
+     "d": "Orçamento, OS e recibo em PDF"
     },
     {
      "t": null,
@@ -9310,15 +9477,15 @@
     },
     {
      "t": null,
-     "d": "Calculadoras: caixa d'água, bitola pela vazão, perda de carga, pressão, caimento de esgoto e tubos"
+     "d": "Calculadoras: caixa d'água, bitola, perda de carga, pressão, caimento e tubos"
     },
     {
      "t": null,
-     "d": "Contratos de manutenção com próxima visita"
+     "d": "Contrato de manutenção e limpeza de caixa d'água com a próxima data"
     },
     {
      "t": null,
-     "d": "Limpeza de caixa d'água com próxima limpeza em 6 meses"
+     "d": "Agenda, estoque, lista de compras, fornecedores e ferramentas"
     }
    ],
    "dores": [
@@ -9341,29 +9508,40 @@
    ],
    "doresFonte": "pesquisa",
    "gratis": [
-    "Até 5 ordens de serviço novas por mês (chamados de urgência/plantão sempre liberados)",
-    "Até 10 clientes cadastrados",
-    "Até 2 fotos por OS (antes, durante e depois somadas)",
-    "Até 1 contrato de manutenção ativo",
-    "Até 1 limpeza de caixa d'água por mês",
-    "Até 1 obra com etapas"
+    "Até 3 ordens de serviço novas por mês (urgência sempre liberada)",
+    "Até 5 clientes",
+    "Até 2 fotos por ordem de serviço",
+    "1 contrato de manutenção e 1 obra",
+    "1 limpeza de caixa d'água por mês",
+    "Calculadoras hidráulicas sem limite",
+    "Orçamento, OS e recibo em PDF"
    ],
    "premium": [
-    "Planos: mensal e anual (preços exibidos vêm da Google Play; referência R$ 7,99/mês e R$ 79,99/ano)",
-    "OS, clientes, fotos, contratos, limpezas e obras ilimitados",
-    "PDF com o logotipo da empresa e sem a linha do app",
-    "Relatório financeiro e exportação em planilha (CSV)",
-    "Comissões da equipe",
+    "R$ 7,99/mês ou R$ 79,99/ano",
+    "OS, clientes, fotos, contratos, limpezas e obras sem limite",
+    "Orçamento com três opções de preço e aviso dos que ficaram sem resposta",
+    "Lista de material por cômodo, cálculo de quanto cobrar e bitola pelos aparelhos da casa",
+    "Caixa do mês, contas a pagar, relatório financeiro e planilha (CSV)",
+    "QR Code do Pix com o valor pronto",
+    "Mensagens prontas no WhatsApp ou Telegram e lembretes",
+    "Laudo de vazamento com fotos",
+    "PDF com o logotipo da empresa",
+    "Comissões da equipe e obras com etapas",
+    "Programa para computador, conta e nuvem",
     "Sem anúncios"
    ],
    "faq": [
     {
      "q": "O Encanador Pro é grátis?",
-     "a": "Sim. O Encanador Pro é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: Até 5 ordens de serviço novas por mês (chamados de urgência/plantão sempre liberados); Até 10 clientes cadastrados; Até 2 fotos por OS (antes, durante e depois somadas). Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. O Encanador Pro é grátis para baixar e usar no Android. No plano grátis você cria até 3 ordens de serviço por mês, 5 clientes e 2 fotos por ordem. Urgência nunca é bloqueada, e nada do que já foi cadastrado some. O Premium tira os limites."
     },
     {
      "q": "O que o Premium do Encanador Pro libera?",
-     "a": "Planos: mensal e anual (preços exibidos vêm da Google Play; referência R$ 7,99/mês e R$ 79,99/ano); OS, clientes, fotos, contratos, limpezas e obras ilimitados; PDF com o logotipo da empresa e sem a linha do app; Relatório financeiro e exportação em planilha (CSV)."
+     "a": "Tudo sem limite, orçamento com três opções de preço, caixa do mês e contas a pagar, mensagens prontas no WhatsApp ou Telegram, lembretes, laudo de vazamento, PDF com o seu logotipo, conta e nuvem e o programa para computador. Custa R$ 7,99/mês ou R$ 79,99/ano."
+    },
+    {
+     "q": "O Encanador Pro funciona no computador?",
+     "a": "Sim. Assinantes Premium baixam o programa para Windows nesta página e entram com a mesma conta do celular ou com um backup feito no app."
     },
     {
      "q": "Onde baixo o Encanador Pro?",
@@ -9376,7 +9554,617 @@
     "h": 910
    },
    "gancho": "Vazamento não espera. Chamado de urgência organizado é serviço ganho.",
-   "palavras": 568
+   "palavras": 568,
+   "intl": {
+    "en": {
+     "nome": "Plumber Pro: Plumbing Manager",
+     "nomeCurto": "Plumber Pro",
+     "funcao": "Plumbing Manager",
+     "titulo": "Plumber Pro: Plumbing Manager | Free Android app — Nespoli Digital",
+     "metaDescricao": "Plumbing estimates in PDF, work orders, schedule and pipe calculators for plumbers, on your phone and Windows computer.",
+     "privacidade": "https://nespolidigital.github.io/privacy/encanadorpro.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/encanadorpro-termos.html#en",
+     "icone": "icons-intl/encanadorpro-en.webp",
+     "intro": [
+      "Plumber Pro organizes a plumber's work from the first call to the warranty: estimates in PDF, work orders, schedule, calculators, stock and money in one place.",
+      "No account is required and your data stays on your phone. The cloud is optional, for subscribers."
+     ],
+     "publico": "Plumbers, plumbing contractors and small plumbing companies.",
+     "recursos": [
+      {
+       "t": "Service calls",
+       "d": "emergencies go to the top, with a gas smell safety alert."
+      },
+      {
+       "t": "Work orders",
+       "d": "call, visit, quote, job, warranty and payment together, with photos and signature."
+      },
+      {
+       "t": "Quotes and receipts in PDF",
+       "d": "with your own services, prices and materials."
+      },
+      {
+       "t": "Plumbing calculators",
+       "d": "tank volume, drain slope, flow, pressure, friction loss and pipe size."
+      },
+      {
+       "t": "Three price options",
+       "d": "your customer picks one, and you see which quotes had no reply (Premium)."
+      },
+      {
+       "t": "Ready-to-send messages",
+       "d": "by SMS, WhatsApp or Telegram, filled in with the job details (Premium)."
+      },
+      {
+       "t": "Cash and bills",
+       "d": "money in, bills to pay and the financial report (Premium)."
+      },
+      {
+       "t": "Your units",
+       "d": "inches, gallons and psi or metric, with your currency and date format."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "Plumbing estimates, work orders, schedule and pipe calculators in one app. Take the call, price the job, do the work and get paid, all from your phone, even with no signal.",
+       "Plumber Pro is made for plumbers, plumbing contractors and small plumbing companies. No account is required, and your data stays on your phone."
+      ],
+      "blocos": [
+       {
+        "t": "Calls and work orders",
+        "c": [
+         {
+          "li": [
+           "Service call, visit, quote, job, warranty and payment in the same work order",
+           "Emergency priority, with a gas smell safety alert",
+           "Before, during and after photos, job timer and customer signature",
+           "Customers and properties with a technical sheet: shut-off valves, tank and water heater"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Quotes and receipts",
+        "c": [
+         {
+          "li": [
+           "Quote, work order and receipt in PDF to send to your customer",
+           "Service catalog with your own prices and the materials for each job",
+           "Visit fee, travel, emergency fee, discount and installments",
+           "Warranty counted from the day the job is completed"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Plumbing calculators",
+        "c": [
+         {
+          "li": [
+           "Tank volume and tank size for the home",
+           "Drain slope, pipes and fittings",
+           "Flow rate, pressure, friction loss and pipe size by flow"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Stay organized",
+        "c": [
+         {
+          "li": [
+           "Schedule, stock with low-stock alerts, shopping list, suppliers and tools",
+           "Maintenance contracts and tank cleanings with the next date",
+           "Pressure test, gas inspection and leak records",
+           "Password-protected file backup"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Free plan",
+        "c": [
+         {
+          "p": "3 new work orders per month, 5 customers, 2 photos per work order, 1 maintenance contract, 1 tank cleaning per month and 1 project. Calculators have no limit. Emergency calls are never blocked, and nothing you have saved disappears."
+         }
+        ]
+       },
+       {
+        "t": "Premium",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Unlimited work orders, customers, photos, contracts, tank cleanings and projects",
+           "Quotes with up to three price options for the customer to choose",
+           "Alerts for quotes with no reply",
+           "PDFs with your company logo",
+           "Material list by room, ready for the quote",
+           "What to charge: cost, tax and profit become the right price",
+           "Water and drain pipe sizing from the fixtures in the home",
+           "Monthly cash, bills to pay and financial report",
+           "Ready-to-send customer messages by SMS, WhatsApp or Telegram",
+           "Reminders for visits, follow-ups and maintenance",
+           "Leak report with photos",
+           "Team commissions and projects with stages",
+           "Spreadsheet export (CSV)",
+           "Account & cloud: the same data on more than one device",
+           "Computer program"
+          ]
+         },
+         {
+          "p": "Monthly or yearly subscription through Google Play. Cancel anytime."
+         }
+        ]
+       },
+       {
+        "t": "Also on your computer",
+        "c": [
+         {
+          "p": "Premium subscribers can use the Windows program on this page. Sign in with the same account as your phone, or open a backup made in the app."
+         }
+        ]
+       },
+       {
+        "t": "Your units and currency",
+        "c": [
+         {
+          "p": "Inches, feet, gallons and psi by default. Metric is available too: change region, units, currency and date format in Settings."
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "Calculations are estimates and do not replace a design, your local plumbing code or the manufacturer. Gas work requires a licensed professional. The app does not process payments and does not issue tax invoices."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/encanadorpro-cel-en-1.webp",
+       "arq": "1-home.png",
+       "alt": "Plumber Pro: home with today's jobs",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/encanadorpro-cel-en-2.webp",
+       "arq": "2-orders.png",
+       "alt": "Plumber Pro: work orders by status",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/encanadorpro-cel-en-3.webp",
+       "arq": "3-order.png",
+       "alt": "Plumber Pro: work order with its steps",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/encanadorpro-cel-en-4.webp",
+       "arq": "4-quote-pdf.png",
+       "alt": "Plumber Pro: quote in PDF",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/encanadorpro-cel-en-5.webp",
+       "arq": "5-calculators.png",
+       "alt": "Plumber Pro: plumbing calculators",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/encanadorpro-cel-en-6.webp",
+       "arq": "6-schedule.png",
+       "alt": "Plumber Pro: weekly schedule",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/encanadorpro-cel-en-7.webp",
+       "arq": "7-cash.png",
+       "alt": "Plumber Pro: monthly cash and bills",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/encanadorpro-cel-en-8.webp",
+       "arq": "8-customers.png",
+       "alt": "Plumber Pro: customers",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    },
+    "es": {
+     "nome": "Plomero Pro: Presupuestos",
+     "nomeCurto": "Plomero Pro",
+     "funcao": "Presupuestos y órdenes de trabajo",
+     "titulo": "Plomero Pro: Presupuestos | App Android gratis — Nespoli Digital",
+     "metaDescricao": "Presupuestos de plomería en PDF, órdenes de trabajo, agenda y calculadora hidráulica, en el celular y en la computadora.",
+     "privacidade": "https://nespolidigital.github.io/privacy/encanadorpro.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/encanadorpro-termos.html#es",
+     "icone": "icons-intl/encanadorpro-es.webp",
+     "intro": [
+      "Plomero Pro organiza el trabajo del plomero, del llamado a la garantía: presupuestos en PDF, órdenes de trabajo, agenda, calculadoras, inventario y dinero en un solo lugar.",
+      "La cuenta no es obligatoria y los datos se guardan en tu celular. La nube es opcional, para suscriptores."
+     ],
+     "publico": "Plomeros, fontaneros, gasfíteres y pequeñas empresas de plomería.",
+     "recursos": [
+      {
+       "t": "Llamados",
+       "d": "las urgencias van primero, con alerta de olor a gas."
+      },
+      {
+       "t": "Órdenes de trabajo",
+       "d": "llamado, visita, presupuesto, trabajo, garantía y pago, con fotos y firma."
+      },
+      {
+       "t": "Presupuestos y recibos en PDF",
+       "d": "con tus servicios, precios y materiales."
+      },
+      {
+       "t": "Calculadora hidráulica",
+       "d": "tanque, pendiente del desagüe, caudal, presión, pérdida de carga y diámetro."
+      },
+      {
+       "t": "Tres opciones de precio",
+       "d": "el cliente elige, y ves qué presupuestos no tuvieron respuesta (Premium)."
+      },
+      {
+       "t": "Mensajes listos",
+       "d": "por WhatsApp o Telegram, con los datos del trabajo (Premium)."
+      },
+      {
+       "t": "Caja y cuentas",
+       "d": "ingresos, cuentas por pagar e informe financiero (Premium)."
+      },
+      {
+       "t": "La moneda de tu país",
+       "d": "elige país, moneda, medidas y formato de fecha en Ajustes."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "Presupuestos de plomería en PDF, órdenes de trabajo, agenda y calculadora hidráulica en una sola app. Atiende el llamado, arma el precio, haz el trabajo y cobra, todo desde el celular y sin internet.",
+       "Plomero Pro es para plomeros, fontaneros, gasfíteres y pequeñas empresas de plomería. La cuenta no es obligatoria y los datos se guardan en tu dispositivo."
+      ],
+      "blocos": [
+       {
+        "t": "Llamados y órdenes de trabajo",
+        "c": [
+         {
+          "li": [
+           "Llamado, visita, presupuesto, trabajo, garantía y pago en la misma orden",
+           "Urgencias con prioridad y alerta de olor a gas",
+           "Fotos de antes, durante y después, cronómetro y firma del cliente",
+           "Clientes e inmuebles con ficha técnica: llaves de paso, tanque y calentador"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Presupuestos y recibos",
+        "c": [
+         {
+          "li": [
+           "Presupuesto, orden y recibo en PDF para enviar al cliente",
+           "Catálogo de servicios con tus precios y los materiales de cada uno",
+           "Visita, traslado, cargo por urgencia, descuento y cuotas",
+           "Garantía contada desde que terminas el trabajo"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Calculadora hidráulica",
+        "c": [
+         {
+          "li": [
+           "Volumen del tanque y tamaño del tanque para la casa",
+           "Pendiente del desagüe, tubos y conexiones",
+           "Caudal, presión, pérdida de carga y diámetro según el caudal"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Organización",
+        "c": [
+         {
+          "li": [
+           "Agenda, inventario con alerta, lista de compras, proveedores y herramientas",
+           "Contratos de mantenimiento y limpieza de tanques con la próxima fecha",
+           "Prueba de presión, inspección de gas y registro de fugas",
+           "Copia de seguridad en archivo con contraseña"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Plan gratis",
+        "c": [
+         {
+          "p": "3 órdenes nuevas por mes, 5 clientes, 2 fotos por orden, 1 contrato de mantenimiento, 1 limpieza de tanque por mes y 1 obra. Calculadoras sin límite. Las urgencias nunca se bloquean y nada de lo que guardaste desaparece."
+         }
+        ]
+       },
+       {
+        "t": "Premium",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Órdenes, clientes, fotos, contratos, limpiezas y obras sin límite",
+           "Presupuesto con hasta tres opciones de precio para que el cliente elija",
+           "Aviso de los presupuestos sin respuesta",
+           "PDF con el logotipo de tu empresa",
+           "Lista de materiales por ambiente, lista para el presupuesto",
+           "Cuánto cobrar: costo, impuesto y ganancia dan el precio correcto",
+           "Diámetro del agua y del desagüe según los aparatos de la casa",
+           "Caja del mes, cuentas por pagar e informe financiero",
+           "Mensajes listos para el cliente por WhatsApp o Telegram",
+           "Recordatorios de visitas, seguimientos y mantenimientos",
+           "Informe de fuga con fotos",
+           "Comisiones del equipo y obras por etapas",
+           "Exportación a planilla (CSV)",
+           "Cuenta y nube: los mismos datos en más de un dispositivo",
+           "Programa para computadora"
+          ]
+         },
+         {
+          "p": "Suscripción mensual o anual por Google Play. Cancela cuando quieras."
+         }
+        ]
+       },
+       {
+        "t": "También en la computadora",
+        "c": [
+         {
+          "p": "Los suscriptores Premium pueden usar el programa para Windows de esta página. Entra con la misma cuenta del celular o abre una copia hecha en la app."
+         }
+        ]
+       },
+       {
+        "t": "Con la moneda de tu país",
+        "c": [
+         {
+          "p": "México, Colombia, Argentina, Chile, Perú y otros países de habla hispana. Cambia país, moneda, medidas y formato de fecha en Ajustes."
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "Los cálculos son estimaciones y no sustituyen el proyecto, las normas locales ni al fabricante. El trabajo de gas exige un profesional habilitado. La app no procesa pagos ni emite facturas fiscales."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/encanadorpro-cel-es-1.webp",
+       "arq": "1-home.png",
+       "alt": "Plomero Pro: inicio con los trabajos de hoy",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/encanadorpro-cel-es-2.webp",
+       "arq": "2-orders.png",
+       "alt": "Plomero Pro: órdenes por estado",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/encanadorpro-cel-es-3.webp",
+       "arq": "3-order.png",
+       "alt": "Plomero Pro: orden con las etapas",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/encanadorpro-cel-es-4.webp",
+       "arq": "4-quote-pdf.png",
+       "alt": "Plomero Pro: presupuesto en PDF",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/encanadorpro-cel-es-5.webp",
+       "arq": "5-calculators.png",
+       "alt": "Plomero Pro: calculadoras hidráulicas",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/encanadorpro-cel-es-6.webp",
+       "arq": "6-schedule.png",
+       "alt": "Plomero Pro: agenda de la semana",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/encanadorpro-cel-es-7.webp",
+       "arq": "7-cash.png",
+       "alt": "Plomero Pro: caja del mes y cuentas",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/encanadorpro-cel-es-8.webp",
+       "arq": "8-customers.png",
+       "alt": "Plomero Pro: clientes",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    }
+   },
+   "completa": {
+    "intro": [
+     "Orçamento de encanador em PDF, ordem de serviço, agenda e calculadora hidráulica no mesmo app. Você atende o chamado, monta o preço, faz o serviço e recebe, tudo pelo celular e sem precisar de internet.",
+     "O Encanador Pro é feito para encanadores, bombeiros hidráulicos e pequenas empresas de hidráulica. O cadastro não é obrigatório e os dados ficam no seu aparelho."
+    ],
+    "blocos": [
+     {
+      "t": "Chamados e ordem de serviço",
+      "c": [
+       {
+        "li": [
+         "Chamado, visita técnica, orçamento, execução, garantia e pagamento na mesma OS",
+         "Urgência com prioridade e alerta de cheiro de gás",
+         "Fotos de antes, durante e depois, cronômetro e assinatura do cliente",
+         "Clientes e imóveis com ficha técnica: registros, caixa d’água e aquecedor"
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Orçamento e recibo",
+      "c": [
+       {
+        "li": [
+         "Orçamento, OS e recibo em PDF para mandar ao cliente",
+         "Catálogo de serviços com os seus preços e os materiais de cada um",
+         "Visita, deslocamento, taxa de urgência, desconto e parcelas",
+         "Garantia contada a partir da conclusão do serviço"
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Calculadora hidráulica",
+      "c": [
+       {
+        "li": [
+         "Volume da caixa d’água e tamanho da caixa para a casa",
+         "Caimento do esgoto, tubos e conexões",
+         "Vazão, pressão, perda de carga e bitola pela vazão"
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Organização",
+      "c": [
+       {
+        "li": [
+         "Agenda, estoque com alerta, lista de compras, fornecedores e ferramentas",
+         "Contrato de manutenção e limpeza de caixa d’água com a próxima data",
+         "Teste de pressão, vistoria de gás e registro de vazamento",
+         "Backup em arquivo com senha"
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Plano grátis",
+      "c": [
+       {
+        "p": "3 ordens de serviço novas por mês, 5 clientes, 2 fotos por OS, 1 contrato de manutenção, 1 limpeza de caixa d’água por mês e 1 obra. Calculadoras sem limite. Chamado de urgência nunca é bloqueado, e nada do que você já cadastrou some."
+       }
+      ]
+     },
+     {
+      "t": "Premium",
+      "premium": true,
+      "c": [
+       {
+        "li": [
+         "OS, clientes, fotos, contratos, limpezas e obras sem limite",
+         "Orçamento com até três opções de preço para o cliente escolher",
+         "Aviso dos orçamentos que ficaram sem resposta",
+         "PDF com o logotipo da sua empresa",
+         "Lista de material por cômodo, pronta para o orçamento",
+         "Quanto cobrar: custo, imposto e lucro viram o preço certo",
+         "Bitola da água e do esgoto pelos aparelhos da casa",
+         "Caixa do mês, contas a pagar e relatório financeiro",
+         "QR Code do Pix com o valor pronto",
+         "Mensagens prontas para o cliente no WhatsApp ou Telegram",
+         "Lembretes de visitas, retornos e manutenções",
+         "Laudo de vazamento com fotos",
+         "Comissões da equipe e obras com etapas",
+         "Exportação em planilha (CSV)",
+         "Conta e nuvem: os mesmos dados em mais de um aparelho",
+         "Programa para computador",
+         "Sem anúncios"
+        ]
+       },
+       {
+        "p": "Assinatura mensal ou anual pela Google Play. Cancele quando quiser."
+       }
+      ]
+     },
+     {
+      "t": "Também no computador",
+      "c": [
+       {
+        "p": "Assinantes Premium usam o programa para Windows do site nespolidigital.com. Entre com a mesma conta do celular ou abra um backup feito no app."
+       }
+      ]
+     }
+    ],
+    "notas": [
+     "Os cálculos são estimativas e não substituem projeto, normas nem o fabricante. Serviço de gás exige profissional habilitado. O app não processa pagamentos e não emite nota fiscal."
+    ]
+   },
+   "printsCelular": [
+    {
+     "src": "prints/encanadorpro-cel-pt-1.webp",
+     "arq": "prints-pt/1-home.png",
+     "alt": "Início do Encanador Pro com os atendimentos do dia e os valores a receber",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/encanadorpro-cel-pt-2.webp",
+     "arq": "prints-pt/2-orders.png",
+     "alt": "Ordens de serviço por situação",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/encanadorpro-cel-pt-3.webp",
+     "arq": "prints-pt/3-order.png",
+     "alt": "Ordem de serviço com as etapas",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/encanadorpro-cel-pt-4.webp",
+     "arq": "prints-pt/4-quote-pdf.png",
+     "alt": "Orçamento de encanador em PDF",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/encanadorpro-cel-pt-5.webp",
+     "arq": "prints-pt/5-calculators.png",
+     "alt": "Calculadoras hidráulicas",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/encanadorpro-cel-pt-6.webp",
+     "arq": "prints-pt/6-schedule.png",
+     "alt": "Agenda da semana",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/encanadorpro-cel-pt-7.webp",
+     "arq": "prints-pt/7-cash.png",
+     "alt": "Caixa do mês e contas a pagar (Premium)",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/encanadorpro-cel-pt-8.webp",
+     "arq": "prints-pt/8-customers.png",
+     "alt": "Clientes cadastrados",
+     "w": 540,
+     "h": 1170
+    }
+   ]
   },
   {
    "slug": "engenhariafacil",
