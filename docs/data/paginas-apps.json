@@ -9730,90 +9730,143 @@
    "privacidade": "https://nespolidigital.github.io/privacy/decorafacil.html",
    "noAppsJson": true,
    "titulo": "Decora Fácil: Gestão | App Android grátis — Nespoli Digital",
-   "metaDescricao": "gestão para decoradores de festas e eventos: acervo de peças com disponibilidade por data, orçamentos, contratos com assinatura na tela, agenda de…",
+   "metaDescricao": "App para decoração de festas, locação de peças e pegue e monte: orçamento, agenda, acervo por data, contrato e caixa, no celular e no computador. Grátis para baixar.",
    "intro": [
-    "gestão para decoradores de festas e eventos: acervo de peças com disponibilidade por data, orçamentos, contratos com assinatura na tela, agenda de montagens/devoluções, pegue e monte com caução e atraso, kits, moodboards, clientes, consumíveis, equipe, calculadora de balões e financeiro. Offline, sem conta: dados só no aparelho, com backup .json."
+    "O Decora Fácil organiza quem decora festas, aluga peças ou trabalha com pegue e monte: orçamento, agenda, acervo, contrato e caixa no mesmo lugar. Cada peça mostra quantas estão livres em cada data, para você não alugar em dobro. Funciona sem internet e sem cadastro."
    ],
-   "publico": "decoradores de festas e eventos e empresas de locação de peças/decoração.",
+   "publico": "decoradores de festas, locação de peças e pegue e monte.",
    "recursos": [
     {
-     "t": null,
-     "d": "Acervo com fotos: cadastre peças com medidas, cores, local no depósito, valor de locação e de reposição, e as unidades em manutenção"
+     "t": "Disponibilidade por data",
+     "d": "cada peça mostra quantas estão livres, e a agenda soma o que sai, o que volta e o que está atrasado."
     },
     {
-     "t": null,
-     "d": "Disponibilidade por período: veja quantas unidades estão livres considerando montagem e desmontagem, retirada e devolução, e o intervalo entre eventos; o app avisa quando falta peça"
+     "t": "Eventos e orçamentos",
+     "d": "sinal, saldo, caução e forma de pagamento."
     },
     {
-     "t": null,
-     "d": "Orçamentos com kits: monte kits com peças e consumíveis, some peças avulsas, frete e serviços, aplique desconto e defina sinal e saldo"
+     "t": "Agenda",
+     "d": "montagem, retirada e devolução no calendário do mês."
     },
     {
-     "t": null,
-     "d": "PDFs prontos para enviar: orçamento com fotos, contrato com assinatura do cliente na tela, termo de retirada do pegue e monte, checklist de saída e retorno e recibo, com a sua chave Pix"
+     "t": "Acervo",
+     "d": "fotos, quantidade, valor e disponibilidade."
     },
     {
-     "t": null,
-     "d": "Pegue e monte: datas de retirada e devolução, caução, cálculo de atraso e retenção por avaria"
+     "t": "Kits e pacotes",
+     "d": "peças reunidas com preço combinado."
     },
     {
-     "t": null,
-     "d": "Checklists: confira cada peça na saída e no retorno e registre avarias com foto"
+     "t": "Documentos em PDF",
+     "d": "orçamento, contrato, termo de retirada, checklist e recibo com o seu logotipo."
     },
     {
-     "t": null,
-     "d": "Consumíveis: estoque de balões, fitas e flores, com baixa no evento, devolução de sobras e lista de compras"
+     "t": "Pegue e monte",
+     "d": "o que sai, o que volta e a conferência na volta, com avaria."
     },
     {
-     "t": null,
-     "d": "Calculadora de balões: estimativa de balões e pacotes para arcos, colunas e painéis"
+     "t": "Moodboard e equipe",
+     "d": "o visual do tema e quem trabalha no evento."
+    },
+    {
+     "t": "Caixa do mês",
+     "d": "entradas, saídas e o que falta receber."
+    },
+    {
+     "t": "Calculadora de balões",
+     "d": "quantidade por tamanho, cor e tipo de estrutura."
+    },
+    {
+     "t": "Montar a cena",
+     "d": "as fotos do acervo sobre o salão, com a soma do aluguel."
+    },
+    {
+     "t": "Quanto sobrou",
+     "d": "lucro de cada festa e peças que já se pagaram (Premium)."
     }
    ],
    "dores": [
     {
-     "problema": "Retrabalho que toma o dia inteiro — Obra desorganizada gera improviso no canteiro, e o arquiteto passa o dia apagando incêndio em vez de projetar.",
-     "solucao": "acervo com fotos e disponibilidade por período evitam prometer a mesma peça para dois eventos, e os checklists de saída e retorno conferem cada peça com registro de avarias com foto."
+     "problema": "A mesma peça é prometida para duas festas no mesmo dia.",
+     "solucao": "O acervo mostra quantas estão livres em cada data, contando montagem, retirada e devolução."
     },
     {
-     "problema": "Cliente que muda de ideia sem fim — Sem limite de revisões no contrato, o projeto entra em loop e o escritório trabalha de graça.",
-     "solucao": "orçamento com fotos e contrato com assinatura do cliente na tela registram o combinado."
+     "problema": "A peça volta quebrada ou nem volta, e ninguém sabe quem levou.",
+     "solucao": "O checklist confere a saída e a volta e registra a avaria. No Premium, as fotos dos dois momentos ficam lado a lado no termo."
     },
     {
-     "problema": "Orçamento da obra que estoura — Sem controle de custos e fornecedores, a obra sai mais cara que o previsto e o cliente associa o atraso ao nome do arquiteto.",
-     "solucao": "orçamentos com kits somam peças avulsas, frete e serviços, com desconto, sinal e saldo, e o financeiro mostra o lucro estimado de cada evento."
+     "problema": "O cliente não consegue imaginar a decoração e demora a fechar.",
+     "solucao": "Você monta a cena com as fotos do seu acervo e manda a imagem."
     },
     {
-     "problema": "Projeto que não sai do papel como desenhado — Projeto executivo incompleto faz as dúvidas se resolverem no improviso da obra, com perda de qualidade.",
-     "solucao": "moodboards e portfólio ajudam a alinhar com o cliente o visual combinado."
+     "problema": "A festa termina e você não sabe quanto sobrou.",
+     "solucao": "No Premium, o app mostra o que sobrou em cada festa e quais peças já se pagaram."
     }
    ],
    "doresFonte": "pasta",
    "gratis": [
-    "20 peças: no acervo",
-    "Clientes, consumíveis e equipe sem limite",
-    "Disponibilidade por data, agenda, checklists de saída e retorno, pegue e monte, calculadora de balões, financeiro, contrato com assinatura e todos os PDFs do evento (com a linha \"Feito com Decora Fácil\")",
-    "Com anúncios (banner nas listas Eventos, Agenda e Acervo; nunca na tela inicial)"
+    "5 eventos por mês",
+    "20 peças no acervo",
+    "2 kits",
+    "5 clientes",
+    "2 fotos por peça",
+    "1 cena montada",
+    "1 moodboard",
+    "Agenda, caixa do mês e calculadora de balões",
+    "Orçamento, contrato, termo, checklist e recibo em PDF",
+    "Backup em arquivo com senha"
    ],
    "premium": [
-    "Assinatura decorafacil_premium (planos básicos monthly e yearly, sem teste grátis)",
-    "Preços: R$ 7,99/mês e R$ 79,99/ano: (conferir os base plans ativos na subida)",
-    "Eventos, peças, kits e moodboards sem limite",
+    "R$ 7,99/mês ou R$ 79,99/ano (2 meses grátis no anual)",
+    "Eventos, orçamentos, peças, kits, clientes, fotos e moodboards sem limite",
+    "Montar cenas sem limite, com a soma do aluguel",
+    "Quanto sobrou em cada festa e peças que já se pagaram",
+    "Balões até a compra, em metros ou pés, descontando o estoque",
+    "Lista de carga por caixa e etiquetas com QR Code",
+    "Fotos da saída e da volta lado a lado no termo",
+    "Avisos de orçamento parado e de data disputada",
+    "Festa do ano que vem com a foto da última festa",
+    "Rota do dia com o mapa das paradas",
+    "Avisar o cliente por WhatsApp ou Telegram, com mensagem pronta",
+    "Catálogo de temas em imagem e em PDF",
     "Variações de cor com estoque separado por peça",
     "QR Code Pix com o valor nos PDFs",
-    "Catálogo dos kits em PDF"
+    "Relatórios com gráficos, em PDF e planilha",
+    "Conta e nuvem opcionais",
+    "Versão para computador (Windows)"
    ],
    "faq": [
     {
      "q": "O Decora Fácil é grátis?",
-     "a": "Sim. O Decora Fácil é grátis para baixar e usar no Android. No plano grátis, os limites atuais são: 20 peças: no acervo; Clientes, consumíveis e equipe sem limite; Disponibilidade por data, agenda, checklists de saída e retorno, pegue e monte, calculadora de balões, financeiro, contrato com assinatura e todos os PDFs do evento (com a linha \"Feito com Decora Fácil\"). Quem precisa de mais pode assinar o Premium, que libera os recursos completos do app."
+     "a": "Sim. É grátis para baixar e usar no Android. No plano grátis você tem 5 eventos por mês, 20 peças, 2 kits, 5 clientes, 2 fotos por peça, 1 cena montada e 1 moodboard."
     },
     {
      "q": "O que o Premium do Decora Fácil libera?",
-     "a": "Assinatura decorafacil_premium (planos básicos monthly e yearly, sem teste grátis); Preços: R$ 7,99/mês e R$ 79,99/ano: (conferir os base plans ativos na subida); Eventos, peças, kits e moodboards sem limite; Variações de cor com estoque separado por peça."
+     "a": "Tudo sem limite, quanto sobrou em cada festa, balões até a compra, lista de carga e etiquetas, fotos da saída e da volta, rota do dia, avisos ao cliente, catálogo de temas, relatórios, conta e nuvem e a versão para computador. Custa R$ 7,99/mês ou R$ 79,99/ano (2 meses grátis no anual), e você cancela quando quiser."
+    },
+    {
+     "q": "Como o app evita alugar a mesma peça duas vezes?",
+     "a": "Cada peça tem a quantidade que você possui. Ao escolher a data, o app desconta o que já está reservado em outras festas e mostra quantas estão livres."
+    },
+    {
+     "q": "Como monto uma cena?",
+     "a": "Dê um nome à cena, escolha a foto do salão ou uma cor de fundo e coloque por cima as peças do acervo. O app soma o aluguel e exporta a imagem para você mandar ao cliente."
+    },
+    {
+     "q": "Como calculo os balões?",
+     "a": "Na calculadora de balões, informe o tipo de estrutura, o tamanho, a densidade e as cores. O app estima o total e os pacotes. No Premium, ele desconta o seu estoque e monta a lista de compra."
+    },
+    {
+     "q": "O Decora Fácil funciona no computador?",
+     "a": "Sim. Assinantes Premium baixam o programa para Windows nesta página e entram com a mesma conta do celular ou com um backup feito no app."
+    },
+    {
+     "q": "Onde ficam os meus dados?",
+     "a": "No seu celular, sem cadastro. A conta e a nuvem são opcionais, para assinantes."
     },
     {
      "q": "Onde baixo o Decora Fácil?",
-     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar — o app é da Nespoli Digital."
+     "a": "Na Google Play, para celulares Android. É só tocar no botão \"Baixar na Google Play\" desta página e instalar. O app é da Nespoli Digital."
     }
    ],
    "print": {
@@ -9824,50 +9877,597 @@
    "gancho": "Post \"dor e solução\": Retrabalho que toma o dia inteiro — Obra desorganizada gera improviso no canteiro, e o arquiteto passa o dia…",
    "palavras": 675,
    "desktop": {
-    "url": "https://github.com/nespolidigital/downloads/releases/download/decorafacil-v1.0.4/DecoraFacil-Computador-Portatil-1.0.4.exe",
-    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, funciona sem internet e os dados ficam só no seu computador.",
+    "url": "https://github.com/nespolidigital/downloads/releases/download/decorafacil-v1.0.5/DecoraFacil-Computador-Portatil-1.0.5.exe",
+    "avisoHtml": "Ao baixar, o navegador pode mostrar um aviso de segurança — é normal em programas novos, ainda sem assinatura digital. No painel de downloads, clique na <strong>setinha ao lado do arquivo</strong> e escolha <strong>Manter mesmo assim</strong>. Ao abrir o programa, clique em <strong>Mais informações → Executar assim mesmo</strong>. O programa é da Nespoli Digital, e funciona sem internet.",
     "avisoFigura": {
-     "src": "prints/decorafacil-pc-aviso-download.webp",
+     "src": "prints/vidracariafacil-pc-aviso-download.webp",
      "alt": "Painel de downloads do navegador com o aviso de segurança ao baixar o programa para computador: botões Cancelar e Excluir, com a setinha ao lado de Excluir e o menu aberto na opção Manter mesmo assim",
      "legendaHtml": "No aviso, clique na setinha ao lado de Excluir e depois em <strong>Manter mesmo assim</strong>.",
      "w": 376,
      "h": 546
     },
-    "notaHtml": "Como usar: no celular, abra <strong>Mais &gt; Ajustes &gt; Backup &gt; Fazer backup agora</strong>, crie uma senha (mínimo 6 caracteres), leve o arquivo .json ao computador e abra o programa com a mesma senha.",
-    "tamanho": "83 MB",
+    "notaHtml": "Sem conta, use o backup: 1) No celular, abra o Decora Fácil e toque em <strong>Ajustes &gt; Backup &gt; Fazer backup agora</strong>; crie a senha do backup (mínimo 6 caracteres) e guarde o arquivo .json gerado. 2) Passe o arquivo para o computador (WhatsApp, e-mail ou cabo USB). 3) Abra o programa Decora Fácil no computador, escolha o arquivo de backup e digite a mesma senha. Pronto: seus dados aparecem no computador. O programa funciona sem internet e os dados ficam salvos no seu computador.",
+    "tamanho": "87 MB",
     "prints": [
      {
       "src": "prints/decorafacil-pc-1.webp",
-      "alt": "Tela inicial do Decora Fácil para computador, pedindo a importação do backup do assinante",
-      "legenda": "Tela inicial: o programa abre com o backup gerado no celular do assinante"
+      "alt": "Decora Fácil: Tela inicial: entre com a conta do celular ou com o backup",
+      "legenda": "Tela inicial: entre com a conta do celular ou com o backup"
      },
      {
       "src": "prints/decorafacil-pc-2.webp",
-      "alt": "Início no programa de computador, com os eventos da semana, o valor a receber, as entradas do mês, os avisos e os lembretes de recontratação",
-      "legenda": "Início: eventos, a receber e lembretes"
+      "alt": "Decora Fácil: Início com eventos, lembretes e orçamentos esperando resposta",
+      "legenda": "Início com eventos, lembretes e orçamentos esperando resposta"
      },
      {
       "src": "prints/decorafacil-pc-3.webp",
-      "alt": "Eventos no programa de computador, com a situação de cada festa (orçamento, reservado, confirmado, concluído), a data e o valor",
-      "legenda": "Eventos: situação, data e valor de cada festa"
+      "alt": "Decora Fácil: Evento com etapas, checklist e mensagens ao cliente",
+      "legenda": "Evento com etapas, checklist e mensagens ao cliente"
      },
      {
       "src": "prints/decorafacil-pc-4.webp",
-      "alt": "Agenda no programa de computador, com o calendário do mês e os compromissos de montagem e retirada",
-      "legenda": "Agenda do mês, com montagens e retiradas"
+      "alt": "Decora Fácil: Acervo com as peças livres hoje",
+      "legenda": "Acervo com as peças livres hoje"
      },
      {
       "src": "prints/decorafacil-pc-5.webp",
-      "alt": "Acervo no programa de computador, com as peças para locação, a disponibilidade de cada uma e o valor, com filtro por categoria e cor",
-      "legenda": "Acervo: peças, disponibilidade e valores"
+      "alt": "Decora Fácil: Cena montada com as fotos do acervo",
+      "legenda": "Cena montada com as fotos do acervo"
      },
      {
       "src": "prints/decorafacil-pc-6.webp",
-      "alt": "Financeiro no programa de computador, com as entradas, as saídas e o saldo do mês, lançamento a lançamento",
-      "legenda": "Financeiro: entradas, saídas e saldo do mês"
+      "alt": "Decora Fácil: Kits com preço, custo e margem",
+      "legenda": "Kits com preço, custo e margem"
+     },
+     {
+      "src": "prints/decorafacil-pc-7.webp",
+      "alt": "Decora Fácil: Agenda com montagem, evento e desmontagem",
+      "legenda": "Agenda com montagem, evento e desmontagem"
+     },
+     {
+      "src": "prints/decorafacil-pc-8.webp",
+      "alt": "Decora Fácil: Calculadora de balões",
+      "legenda": "Calculadora de balões"
+     },
+     {
+      "src": "prints/decorafacil-pc-9.webp",
+      "alt": "Decora Fácil: Relatórios com gráficos",
+      "legenda": "Relatórios com gráficos"
      }
     ]
-   }
+   },
+   "intl": {
+    "en": {
+     "nome": "Decor Easy: Party Decor Rental",
+     "nomeCurto": "Decor Easy",
+     "funcao": "Party decor and rental business",
+     "titulo": "Decor Easy: Party Decor Rental | Free Android app — Nespoli Digital",
+     "metaDescricao": "App for party decorators, prop rental and DIY party kits: quotes, calendar, inventory by date, contracts and cash, on phone and computer. Free to download.",
+     "privacidade": "https://nespolidigital.github.io/privacy/decorafacil.html#en",
+     "termos": "https://nespolidigital.github.io/privacy/decorafacil-termos.html#en",
+     "icone": "icons-intl/decorafacil-en.webp",
+     "intro": [
+      "Decor Easy runs a party decor business: quotes, calendar, inventory, contracts and cash in one place. Every piece shows how many are free on each date, so you don't double-book.",
+      "It works offline with no sign-up, and your data stays on your phone. The cloud is optional, for subscribers."
+     ],
+     "publico": "Party decorators, prop and decor rental, and DIY party kits.",
+     "recursos": [
+      {
+       "t": "Availability by date",
+       "d": "each piece shows how many are free, and the calendar adds up what goes out, what comes back and what is late."
+      },
+      {
+       "t": "Events and quotes",
+       "d": "deposit, balance, security deposit and payment method."
+      },
+      {
+       "t": "Calendar",
+       "d": "setup, pickup and return on the monthly view."
+      },
+      {
+       "t": "Inventory",
+       "d": "photos, quantity, price and availability."
+      },
+      {
+       "t": "Kits and packages",
+       "d": "pieces grouped with a set price."
+      },
+      {
+       "t": "PDF documents",
+       "d": "quote, contract, pickup agreement, checklist and receipt with your logo."
+      },
+      {
+       "t": "DIY party kits",
+       "d": "what goes out, what comes back and the return check, with damage."
+      },
+      {
+       "t": "Moodboard and crew",
+       "d": "the look of the theme and who works the event."
+      },
+      {
+       "t": "Monthly cash",
+       "d": "income, expenses and what is still due."
+      },
+      {
+       "t": "Balloon calculator",
+       "d": "quantity by size, color and structure type."
+      },
+      {
+       "t": "Build the scene",
+       "d": "your inventory photos over the venue, with the rental total."
+      },
+      {
+       "t": "What you kept",
+       "d": "profit of each party and pieces that paid for themselves (Premium)."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "Decor Easy is the business app for party decorators, prop rental and DIY party kits. Quotes, calendar, inventory, contracts and cash in one place, offline and with no sign-up."
+      ],
+      "blocos": [
+       {
+        "t": "The same piece never at two parties",
+        "c": [
+         {
+          "p": "Every inventory piece shows how many are free on each date. The calendar adds up what goes out, what comes back and what is late, so you never double-book."
+         }
+        ]
+       },
+       {
+        "t": "Free, forever",
+        "c": [
+         {
+          "li": [
+           "Events and quotes with deposit, balance, security deposit and payment method",
+           "Monthly calendar with setup, pickup and return",
+           "Inventory with photos, quantity, price and availability by date",
+           "Kits and packages with a set price",
+           "Customers with phone and party history",
+           "Quote, contract, pickup agreement, checklist and receipt as PDF with your logo",
+           "DIY party kits: what goes out, what comes back and the return check, with damage",
+           "Theme moodboard and event crew",
+           "Monthly cash: income, expenses and what is still due",
+           "Balloon calculator",
+           "Phone reminders",
+           "Password-protected backup file"
+          ]
+         },
+         {
+          "p": "Free forever: up to 5 events a month, 20 pieces, 2 kits, 5 customers, 2 photos per piece, 1 scene and 1 moodboard. Premium unlocks everything with no limits."
+         }
+        ]
+       },
+       {
+        "t": "Premium",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Unlimited events, quotes, pieces, kits, customers, photos and moodboards",
+           "Build the scene with your inventory photos over the venue, with the rental total",
+           "What you kept from each party and pieces that paid for themselves",
+           "Balloons to the shopping list, in feet or meters, minus your stock",
+           "Load list by box and QR code labels",
+           "Check-out and return photos side by side on the agreement",
+           "Alerts for stalled quotes and contested dates",
+           "Next year's party with a photo of the last party",
+           "Route of the day with a map of the stops",
+           "Notify the customer by SMS, WhatsApp or Telegram with a ready, editable message",
+           "Theme catalog as images for your status and as a PDF",
+           "Color variations with separate stock per piece",
+           "Reports with charts and PDF and spreadsheet export",
+           "Optional account and cloud: same data on phone and computer",
+           "Computer program"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Offline, no sign-up",
+        "c": [
+         {
+          "p": "Everything stays on your phone. The account and cloud are optional and for subscribers only."
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "For party decorators, event styling, party rentals, prop hire, balloon garlands and arches, backdrops, kids' birthdays, baby showers, gender reveals, weddings, sweet sixteen and dessert tables."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/decorafacil-cel-en-1.webp",
+       "arq": "1-home.png",
+       "alt": "Decor Easy: home with events and reminders",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/decorafacil-cel-en-2.webp",
+       "arq": "2-event.png",
+       "alt": "Decor Easy: event with stages and contract",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/decorafacil-cel-en-3.webp",
+       "arq": "3-inventory.png",
+       "alt": "Decor Easy: inventory with the pieces free today",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/decorafacil-cel-en-4.webp",
+       "arq": "4-scenes.png",
+       "alt": "Decor Easy: scene built with inventory photos",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/decorafacil-cel-en-5.webp",
+       "arq": "5-kits.png",
+       "alt": "Decor Easy: kits with price, cost and margin",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/decorafacil-cel-en-6.webp",
+       "arq": "6-calendar.png",
+       "alt": "Decor Easy: schedule with setup, event and teardown",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/decorafacil-cel-en-7.webp",
+       "arq": "7-balloons.png",
+       "alt": "Decor Easy: balloon calculator",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/decorafacil-cel-en-8.webp",
+       "arq": "8-reports.png",
+       "alt": "Decor Easy: reports with charts (Premium)",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    },
+    "es": {
+     "nome": "Decoración Fácil: Fiestas",
+     "nomeCurto": "Decoración Fácil",
+     "funcao": "Decoración y renta para fiestas",
+     "titulo": "Decoración Fácil: Fiestas | App Android gratis — Nespoli Digital",
+     "metaDescricao": "App para decoración de fiestas, renta de mobiliario y kits: cotización, agenda, inventario por fecha, contrato y caja, en celular y computadora. Descarga gratis.",
+     "privacidade": "https://nespolidigital.github.io/privacy/decorafacil.html#es",
+     "termos": "https://nespolidigital.github.io/privacy/decorafacil-termos.html#es",
+     "icone": "icons-intl/decorafacil-es.webp",
+     "intro": [
+      "Decoración Fácil organiza tu negocio de fiestas: cotización, agenda, inventario, contrato y caja en un solo lugar. Cada pieza muestra cuántas están libres en cada fecha, para que no rentes dos veces lo mismo.",
+      "Funciona sin internet y sin registro, y los datos quedan en tu celular. La nube es opcional, para suscriptores."
+     ],
+     "publico": "Decoradores de fiestas, renta de mobiliario y kits para armar.",
+     "recursos": [
+      {
+       "t": "Disponibilidad por fecha",
+       "d": "cada pieza muestra cuántas están libres, y la agenda suma lo que sale, lo que vuelve y lo que está atrasado."
+      },
+      {
+       "t": "Eventos y cotizaciones",
+       "d": "anticipo, saldo, depósito en garantía y forma de pago."
+      },
+      {
+       "t": "Agenda",
+       "d": "montaje, retiro y devolución en el calendario del mes."
+      },
+      {
+       "t": "Inventario",
+       "d": "fotos, cantidad, precio y disponibilidad."
+      },
+      {
+       "t": "Kits y paquetes",
+       "d": "piezas reunidas con precio acordado."
+      },
+      {
+       "t": "Documentos en PDF",
+       "d": "cotización, contrato, acta de retiro, lista de control y recibo con tu logo."
+      },
+      {
+       "t": "Kits para armar",
+       "d": "lo que sale, lo que vuelve y la revisión al regreso, con daños."
+      },
+      {
+       "t": "Moodboard y equipo",
+       "d": "el estilo del tema y quién trabaja en el evento."
+      },
+      {
+       "t": "Caja del mes",
+       "d": "ingresos, gastos y lo que falta cobrar."
+      },
+      {
+       "t": "Calculadora de globos",
+       "d": "cantidad por tamaño, color y tipo de estructura."
+      },
+      {
+       "t": "Armar la escena",
+       "d": "las fotos del inventario sobre el salón, con la suma de la renta."
+      },
+      {
+       "t": "Cuánto te quedó",
+       "d": "ganancia de cada fiesta y piezas que ya se pagaron (Premium)."
+      }
+     ],
+     "completa": {
+      "intro": [
+       "Decoración Fácil es la app de gestión para decoración de fiestas, renta de mobiliario y kits de fiesta. Cotización, agenda, inventario, contrato y caja en un solo lugar, sin internet y sin registro."
+      ],
+      "blocos": [
+       {
+        "t": "La misma pieza nunca en dos fiestas",
+        "c": [
+         {
+          "p": "Cada pieza del inventario muestra cuántas están libres en cada fecha. La agenda suma lo que sale, lo que vuelve y lo que está atrasado, para que nunca rentes dos veces lo mismo."
+         }
+        ]
+       },
+       {
+        "t": "Gratis, para siempre",
+        "c": [
+         {
+          "li": [
+           "Eventos y cotizaciones con anticipo, saldo, depósito en garantía y forma de pago",
+           "Agenda del mes con montaje, retiro y devolución",
+           "Inventario con fotos, cantidad, precio y disponibilidad por fecha",
+           "Kits y paquetes con precio acordado",
+           "Clientes con teléfono e historial de fiestas",
+           "Cotización, contrato, acta de retiro, lista de control y recibo en PDF con tu logo",
+           "Kits para armar: lo que sale, lo que vuelve y la revisión al regreso, con daños",
+           "Moodboard del tema y equipo del evento",
+           "Caja del mes: ingresos, gastos y lo que falta cobrar",
+           "Calculadora de globos",
+           "Recordatorios en el celular",
+           "Copia de seguridad en archivo con contraseña"
+          ]
+         },
+         {
+          "p": "Gratis para siempre: hasta 5 eventos al mes, 20 piezas, 2 kits, 5 clientes, 2 fotos por pieza, 1 escena y 1 moodboard. Premium lo libera todo sin límites."
+         }
+        ]
+       },
+       {
+        "t": "Premium",
+        "premium": true,
+        "c": [
+         {
+          "li": [
+           "Eventos, cotizaciones, piezas, kits, clientes, fotos y moodboards sin límite",
+           "Armar la escena con las fotos del inventario sobre el salón, con la suma de la renta",
+           "Cuánto te quedó de cada fiesta y piezas que ya se pagaron",
+           "Globos hasta la compra, en metros o pies, descontando el stock",
+           "Lista de carga por caja y etiquetas con código QR",
+           "Fotos de salida y regreso lado a lado en el documento",
+           "Avisos de cotización sin respuesta y de fecha disputada",
+           "La fiesta del año que viene con la foto de la última fiesta",
+           "Ruta del día con el mapa de las paradas",
+           "Avisar al cliente por WhatsApp o Telegram con mensaje listo y editable",
+           "Catálogo de temas en imagen para tus estados y en PDF",
+           "Variaciones de color con stock separado por pieza",
+           "Informes con gráficos y exportación en PDF y hoja de cálculo",
+           "Cuenta y nube opcionales: celular y computadora con los mismos datos",
+           "Programa para computadora"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "Sin internet y sin registro",
+        "c": [
+         {
+          "p": "Todo queda en tu celular. La cuenta y la nube son opcionales y solo para suscriptores."
+         }
+        ]
+       }
+      ],
+      "notas": [
+       "Para decoración con globos, arcos de globos, renta de mobiliario, mesa de dulces, candy bar, XV años, baby shower, revelación de género, bautizo, primera comunión, cumpleaños infantil y bodas."
+      ]
+     },
+     "printsCelular": [
+      {
+       "src": "prints/decorafacil-cel-es-1.webp",
+       "arq": "1-home.png",
+       "alt": "Decoración Fácil: inicio con eventos y recordatorios",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/decorafacil-cel-es-2.webp",
+       "arq": "2-event.png",
+       "alt": "Decoración Fácil: evento con etapas y contrato",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/decorafacil-cel-es-3.webp",
+       "arq": "3-inventory.png",
+       "alt": "Decoración Fácil: inventario con las piezas libres hoy",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/decorafacil-cel-es-4.webp",
+       "arq": "4-scenes.png",
+       "alt": "Decoración Fácil: escena armada con fotos del inventario",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/decorafacil-cel-es-5.webp",
+       "arq": "5-kits.png",
+       "alt": "Decoración Fácil: kits con precio, costo y margen",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/decorafacil-cel-es-6.webp",
+       "arq": "6-calendar.png",
+       "alt": "Decoración Fácil: agenda con montaje, evento y desmontaje",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/decorafacil-cel-es-7.webp",
+       "arq": "7-balloons.png",
+       "alt": "Decoración Fácil: calculadora de globos",
+       "w": 540,
+       "h": 1170
+      },
+      {
+       "src": "prints/decorafacil-cel-es-8.webp",
+       "arq": "8-reports.png",
+       "alt": "Decoración Fácil: informes con gráficos (Premium)",
+       "w": 540,
+       "h": 1170
+      }
+     ]
+    }
+   },
+   "completa": {
+    "intro": [
+     "Decora Fácil é o app de gestão para quem faz decoração de festas, pegue e monte e locação de peças. Orçamento, agenda, acervo, contrato e caixa no mesmo lugar, sem internet e sem cadastro."
+    ],
+    "blocos": [
+     {
+      "t": "A mesma peça nunca em duas festas",
+      "c": [
+       {
+        "p": "Cada peça do acervo mostra quantas estão livres em cada data. A agenda soma o que sai, o que volta e o que está atrasado, para você nunca alugar em dobro."
+       }
+      ]
+     },
+     {
+      "t": "Grátis, para sempre",
+      "c": [
+       {
+        "li": [
+         "Eventos e orçamentos com sinal, saldo, caução e forma de pagamento",
+         "Agenda do mês com montagem, retirada e devolução",
+         "Acervo com fotos, quantidade, valor e disponibilidade por data",
+         "Kits e pacotes com preço combinado",
+         "Clientes com telefone e histórico de festas",
+         "Orçamento, contrato, termo de retirada, checklist e recibo em PDF com o seu logotipo",
+         "Pegue e monte: o que sai, o que volta e conferência na volta, com avaria",
+         "Moodboard do tema e equipe do evento",
+         "Caixa do mês: entradas, saídas e o que falta receber",
+         "Calculadora de balões",
+         "Lembretes no celular",
+         "Backup em arquivo com senha"
+        ]
+       },
+       {
+        "p": "Grátis para sempre: até 5 eventos por mês, 20 peças, 2 kits, 5 clientes, 2 fotos por peça, 1 cena montada e 1 moodboard. O Premium libera tudo sem limite."
+       }
+      ]
+     },
+     {
+      "t": "Premium",
+      "premium": true,
+      "c": [
+       {
+        "li": [
+         "Eventos, orçamentos, peças, kits, clientes, fotos e moodboards sem limite",
+         "Montar a cena com as fotos do acervo sobre o salão, com a soma do aluguel",
+         "Quanto sobrou em cada festa e peças que já se pagaram",
+         "Balões até a compra, em metros ou pés, descontando o estoque",
+         "Lista de carga por caixa e etiquetas com QR Code",
+         "Fotos da saída e da volta lado a lado no termo",
+         "Avisos de orçamento parado e de data disputada",
+         "Festa do ano que vem com a foto da última festa",
+         "Rota do dia com o mapa das paradas",
+         "Avisar o cliente pelo WhatsApp ou Telegram, com mensagem pronta e editável",
+         "Catálogo de temas em imagem para o status e em PDF",
+         "Variações de cor com estoque separado por peça",
+         "QR Code Pix com o valor nos PDFs",
+         "Relatórios com gráficos e exportação em PDF e planilha",
+         "Conta e nuvem opcionais: celular e computador com os mesmos dados",
+         "Programa para computador"
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Sem internet e sem cadastro",
+      "c": [
+       {
+        "p": "Tudo fica no seu celular. A conta e a nuvem são opcionais e só para assinantes."
+       }
+      ]
+     }
+    ],
+    "notas": [
+     "Para decoradora de festas, locação de decoração, aluguel de peças, festa infantil, chá revelação, casamento, 15 anos, mesa posta, balões e arco de balões, provençal e pegue e monte."
+    ]
+   },
+   "printsCelular": [
+    {
+     "src": "prints/decorafacil-cel-pt-1.webp",
+     "arq": "prints-pt/1-home.png",
+     "alt": "Início do Decora Fácil com eventos e lembretes",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/decorafacil-cel-pt-2.webp",
+     "arq": "prints-pt/2-event.png",
+     "alt": "Evento com etapas e contrato",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/decorafacil-cel-pt-3.webp",
+     "arq": "prints-pt/3-inventory.png",
+     "alt": "Acervo com as peças livres hoje",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/decorafacil-cel-pt-4.webp",
+     "arq": "prints-pt/4-scenes.png",
+     "alt": "Cena montada com as fotos do acervo",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/decorafacil-cel-pt-5.webp",
+     "arq": "prints-pt/5-kits.png",
+     "alt": "Kits com preço, custo e margem",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/decorafacil-cel-pt-6.webp",
+     "arq": "prints-pt/6-calendar.png",
+     "alt": "Agenda com montagem, evento e desmontagem",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/decorafacil-cel-pt-7.webp",
+     "arq": "prints-pt/7-balloons.png",
+     "alt": "Calculadora de balões",
+     "w": 540,
+     "h": 1170
+    },
+    {
+     "src": "prints/decorafacil-cel-pt-8.webp",
+     "arq": "prints-pt/8-reports.png",
+     "alt": "Relatórios com gráficos (Premium)",
+     "w": 540,
+     "h": 1170
+    }
+   ]
   },
   {
    "slug": "dedetizadorafacil",
